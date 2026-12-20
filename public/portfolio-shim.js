@@ -16,7 +16,7 @@
   var BASE = "/kittyspout-demo";
   var CART_KEY = "ks_demo_cart";
   var GIFT_TITLE = "FREE";
-  var PAYMENT_MSG = "Démo portfolio : paiement désactivé.";
+  var PAYMENT_MSG = "Portfolio demo: checkout disabled.";
   var FORM_MSG = "Démo portfolio : l'envoi de formulaires est désactivé.";
 
   // The live store sends a fountain added to the cart straight to checkout (straight-to-checkout.js): in the demo,

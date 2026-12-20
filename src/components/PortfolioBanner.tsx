@@ -24,9 +24,9 @@ export function PortfolioBanner() {
         textTransform: "none",
       }}
     >
-      <span>Reproduction réalisée pour mon portfolio — ce n&apos;est pas le site officiel de la marque. Aucun achat possible.</span>
+      <span>Portfolio rebuild: not the official brand website. No purchases possible.</span>
       <a href={REPO_URL} target="_blank" rel="noopener" style={{ color: "inherit", textDecoration: "underline" }}>
-        Voir le code
+        View code
       </a>
       <a href={PORTFOLIO_URL} style={{ color: "inherit", textDecoration: "underline" }}>
         ← Portfolio
