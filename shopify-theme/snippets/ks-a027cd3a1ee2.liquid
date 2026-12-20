@@ -1,0 +1,126 @@
+{% raw %}<div id="shopify-section-template--22421643722972__rich_text_TYjz4P" class="shopify-section index-section"><div class="trustpilot">
+    <div class="tp-reviews-bar tpb-dynamic-center-24-20-0-4" data-tp-style="dynamic"><div
+        class="trustpilot-widget"
+        data-locale="de-DE"
+        data-template-id="5419b6ffb0d04a076446a9af"
+        data-businessunit-id="612696f3a34a67001d2748e7"
+        data-style-height="24px"
+        data-style-width="420px"
+        data-theme="light"
+        data-text-color="#191919"
+      >
+        <a href="https://www.trustpilot.com/review/kittyspout.com?utm_medium=trustbox&utm_source=MicroCombo" target="_blank" rel="noopener noreferrer">Trustpilot</a>
+      </div>
+      <script>
+        /* Load the TrustBox bootstrap once per page, then init any widgets rendered after load */
+        (function () {
+          function initAll() {
+            if (!window.Trustpilot) return;
+            document.querySelectorAll('.tp-reviews-bar .trustpilot-widget').forEach(function (el) {
+              if (!el.dataset.tpLoaded) {
+                el.dataset.tpLoaded = '1';
+                window.Trustpilot.loadFromElement(el, true);
+              }
+            });
+          }
+          if (window.__tpBootstrapRequested) { initAll(); return; }
+          window.__tpBootstrapRequested = true;
+          var s = document.createElement('script');
+          s.src = '{% endraw %}{{ 'ks-bootstrap.js' | asset_url }}{% raw %}';
+          s.async = true;
+          s.onload = initAll;
+          document.head.appendChild(s );
+        })();
+      </script></div>
+
+<style>
+  .tp-reviews-bar.tpb-dynamic-center-24-20-0-4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    
+    margin-top: 0px;
+    margin-bottom: 4px;
+    /* Crop-proofing: never let a parent clip or shrink the widget */
+    overflow: visible !important;
+    flex-shrink: 0;
+  }
+  
+  /* Snug mode: sections wrap this snippet in their own spacer divs
+     (e.g. the hero's .review-row has margin-bottom:15px). Collapse those
+     so the "Space below" slider is the ONLY gap between the bar and the
+     headline — same tight look in every section. */
+  .review-row:has(> .tp-reviews-bar.tpb-dynamic-center-24-20-0-4),
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-center-24-20-0-4) {
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-20-0-4 .trustpilot-widget {
+    width: 420px;
+    max-width: 100%;
+    height: 24px;
+    flex-shrink: 0;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-20-0-4 .trustpilot-widget iframe {
+    /* The TrustBox sets its own inline size; guard against theme CSS
+       that squeezes iframes (e.g. iframe { max-width:100% } on a
+       narrower parent would crop/center the widget content) */
+    min-width: 100%;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-20-0-4 .tp-static-link {
+    display: inline-flex;
+    align-items: center;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-20-0-4 .tp-static-img {
+    display: block;
+    height: 24px;
+    width: auto;
+    max-width: none;
+    mix-blend-mode: multiply;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-20-0-4 .tp-gold-stars { display: flex; }
+  .tp-reviews-bar.tpb-dynamic-center-24-20-0-4 .tp-gold-stars svg {
+    width: 16px;
+    height: 16px;
+    fill: #f5a623;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-20-0-4 .tp-gold-text p {
+    margin: 0;
+    font-size: 16px;
+    line-height: normal;
+    font-family: inherit;
+  }
+  @media screen and (max-width: 768px) {
+    .tp-reviews-bar.tpb-dynamic-center-24-20-0-4 .tp-static-img {
+      height: 20px;
+    }
+    /* MOBILE FIX — keep the full desktop widget (stars + "4,562 reviews
+       on Trustpilot") and scale it down proportionally, anchored LEFT.
+       Shrinking the iframe width instead (old behavior) makes the widget
+       drop the review count and center itself. */
+    .tp-reviews-bar.tpb-dynamic-center-24-20-0-4 .trustpilot-widget {
+      width: 420px;
+      max-width: none;
+      height: 24px;
+      transform: scale(calc(20 / 24));
+      transform-origin: left center;
+      /* remove the layout gap left behind by the scale-down */
+      margin-right: calc(-420px * (1 - (20 / 24)));
+      margin-top: calc(-24px * (1 - (20 / 24)) / 2);
+      margin-bottom: calc(-24px * (1 - (20 / 24)) / 2);
+    }
+    
+    .tp-reviews-bar.tpb-dynamic-center-24-20-0-4 .trustpilot-widget { transform-origin: center center; margin-right: 0; }
+    
+  }
+  /* Small phones (e.g. 360px): the scaled widget is ~350px wide and ran ~7px past the screen edge.
+     Scale it 5% further there so it fits (2026-10-07). */
+  @media screen and (max-width: 374px) {
+    .tp-reviews-bar.tpb-dynamic-center-24-20-0-4 .trustpilot-widget {
+      transform: scale(calc(20 / 24 * 0.95));
+      
+    }
+  }
+</style>
+  </div><div class="text-center page-width page-width--narrow"><div class="theme-block" ><h2>Von über 600.000 Katzeneltern vertraut</h2></div></div></div>{% endraw %}

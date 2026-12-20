@@ -1,0 +1,353 @@
+{% raw %}<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+  .ks-article *{box-sizing:border-box;}
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+  .ks-a__header{max-width:var(--ks-max);}
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+  .ks-a__meta>span{white-space:nowrap;}
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+  .ks-a__body p{margin:0 0 1.15em;}
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+  .ks-a__body li{margin:.4em 0;}
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+  .ks-a__toc li{margin:0 0 9px;}
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+  .ks-a__byline:hover{color:var(--ks-accent);}
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+  .ks-a__ab-bio p{margin:0 0 10px;}
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+  @media (max-width:989px){
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+    .ks-a__sidebar{display:none;}
+    .ks-a__body{font-size:16px;}
+    .ks-a__meta{row-gap:4px;}
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+    .ks-a__ab-media{flex:none;}
+  }
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+</style>
+
+<article class="ks-article">
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Startseite</a></li>
+      <li><a href="/blogs/blog">Blogs</a></li>
+      <li aria-current="page">Ein Ratgeber zum Hecheln bei Katzen in jeder Situation</li>
+    </ol>
+  </nav>
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Ein Ratgeber zum Hecheln bei Katzen in jeder Situation</h1>
+    <p class="ks-a__meta">
+      <span>Von <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Veröffentlicht am <time datetime="2026-09-29">29. Sep. 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>7 Min. Lesezeit</span>
+    </p>
+  </header>
+
+  <div class="ks-a__grid">
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+          <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/cat_panting_e74e4708-c0b9-47ed-99dd-7169ff626904.jpg?v=1797175510"
+               srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/cat_panting_e74e4708-c0b9-47ed-99dd-7169ff626904.jpg?v=1797175510 1280w"
+               sizes="(min-width: 990px) 760px, 100vw"
+               alt="Ein Ratgeber zum Hecheln bei Katzen in jeder Situation"
+               width="1400" height="934" fetchpriority="high">
+        </figure><details class="ks-a__toc-mobile">
+          <summary>Auf dieser Seite</summary>
+          <nav aria-label="Auf dieser Seite (mobil)"><ol><li><a href="#sec-panting-after-play-1">Hecheln nach dem Spielen</a></li><li><a href="#sec-panting-in-hot-weather-2">Hecheln bei heißem Wetter</a></li><li><a href="#sec-panting-in-the-car-3">Hecheln im Auto</a></li><li><a href="#sec-call-the-vet-if-your-cat-is-struggling-to-breathe-4">Rufen Sie den Tierarzt, wenn Ihre Katze Atemnot hat</a></li></ol></nav>
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+        <p dir="ltr"><span>Atemnot ist bei einer Katze kein Symptom zum Abwarten. Wenn Sie das gerade beobachten, braucht sie jetzt tierärztliche Hilfe, bevor Sie weiterlesen.</span></p>
+<p dir="ltr"><span>Alles andere über das Hecheln bei Katzen lohnt sich genau zu verstehen, denn es funktioniert anders, als die meisten Besitzer annehmen. Ein Hund hechelt, um sich abzukühlen. Eine Katze gibt Wärme vor allem ab, indem sie sich putzt und den Speichel aus dem Fell verdunsten lässt, und indem sie Blutgefäße nahe der Haut weitet, damit Wärme abstrahlt.</span></p>
+<div style="max-width: 340px; aspect-ratio: 9/16; margin: 0 auto;"><iframe src="https://www.youtube-nocookie.com/embed/gWKGB8HWyMQ?rel=0&amp;playsinline=1" title="YouTube Shorts video" style="width: 100%; height: 100%; border: 0;">
+  </iframe></div>
+<p dir="ltr"><span>Hecheln setzt erst ein, wenn diese Wege ausgeschöpft sind. Das ist wichtiger, als es klingt. Weil Hecheln am Ende dieser Abfolge auftritt, sagt Ihnen eine hechelnde Katze immer, dass sie an eine Grenze gestoßen ist.</span></p>
+<p dir="ltr"><span>Welche Grenze, ist die einzige Frage, die sich lohnt. Es gibt drei alltägliche Antworten und eine, die einen Anruf erfordert, und ich gehe sie in der Reihenfolge durch, in der Sie ihnen am wahrscheinlichsten begegnen.</span></p>
+<h2 id="sec-panting-after-play-1" dir="ltr"><span>Hecheln nach dem Spielen</span></h2>
+<p dir="ltr"><span>Nach einer wilden Spielrunde sehen Sie, wie Ihre Katze geliehenen Sauerstoff zurückzahlt. Sie ist gesprintet, ihre Muskeln haben mehr verbraucht, als die Lunge liefern konnte, und jetzt holt die Atmung auf. Bei einer gesunden Katze legt sich das innerhalb von ein, zwei Minuten nach dem Spielende.</span></p>
+<p dir="ltr"><span>Starkes Atmen, das sich so schnell legt, ist die Variante, die mir am wenigsten Sorgen macht. Dass es so leicht auftritt, liegt daran, dass Katzen nicht für Ausdauerläufe gebaut sind, wie International Cat Care in </span><a href="https://icatcare.org/articles/playing-with-your-cat"><span>seinen Empfehlungen zum Spielen</span></a><span> deutlich sagt:</span></p>
+<blockquote>
+<p dir="ltr"><span>Katzen sind Sprinter, keine Marathonläufer ... eine Minute wilder Aktivität ist ein gutes Ergebnis.</span></p>
+</blockquote>
+<p dir="ltr"><span>Nehmen Sie das ernst. Eine Minute ist nach ihrem Maßstab eine ganze Spielrunde, und das rückt die meisten Sorgen über Hecheln nach dem Spielen in ein anderes Licht.</span></p>
+<p dir="ltr"><span>Wenn Ihre Katze also nach zwanzig Minuten mit einer Spielangel hechelte, war sie nicht unfit. Sie wurde zwanzigmal über die Länge hinaus gefordert, für die sie gebaut ist. Besonders Kätzchen spielen, bis sie umfallen; ihre Spiellust überdauert ihren Körper.</span></p>
+<p dir="ltr"><span>Ihre Katze hörte nicht auf, weil das Spielzeug sie nie zum Abschluss kommen ließ. Eine Jagd endet, wenn etwas gefangen wird, und ein Laserpunkt kann das nie, also läuft die Verfolgung ohne Signal weiter, dass sie vorbei ist.</span></p>
+<p dir="ltr"><span>Das ist keine Vermutung. In einer Online-Querschnittsumfrage von Lori Kogan und Emma Grigg wurden 618 Antworten ausgewertet, und sie fanden, dass Laserspiel </span><a href="https://www.mdpi.com/2076-2615/11/8/2178"><span>mit zwanghaften, sich wiederholenden Verhaltensweisen verbunden ist</span></a><span>. Ihre Erklärung war das fehlende Ende:</span></p>
+<blockquote>
+<p dir="ltr"><span>Spiel allein mit Laserlicht erlaubt es Katzen jedoch nicht, die Jagdsequenz abzuschließen.</span></p>
+</blockquote>
+<p dir="ltr"><span>In derselben Umfrage zeigten reine Wohnungskatzen und junge Katzen im Alter von ein bis zwei Jahren eine höhere Wahrscheinlichkeit für diese Verhaltensweisen. Dieses Profil passt auf die meisten Katzen, deren Besitzer nach Antworten zum Hecheln suchen.</span></p>
+<p dir="ltr"><span>Sie können sich auch nicht darauf verlassen, den Moment zu erkennen, in dem Ihre Katze genug hat. Das Team von Julia Henning an der University of Adelaide </span><a href="https://doi.org/10.1080/08927936.2026.2708478"><span>untersuchte elf Videos</span></a><span> von Menschen, die mit Katzen spielten, die sichtbar ablehnten, und las jeweils die ersten hundert Kommentare. Der Anteil zustimmender Kommentare reichte von 75 Prozent bei einem Video bis 93 Prozent bei einem anderen. Die Zuschauer sahen eine Katze Nein sagen und deuteten es als Katze, die Spaß hat.</span></p>
+<p dir="ltr"><span>All das liefert Ihnen eine Lösung, und sie kostet Sie überhaupt nichts.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">So geht's</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Warum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Stoppen Sie eine Spielrunde, bevor Sie etwas ändern</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Sie brauchen die Grenze Ihrer eigenen Katze, keinen Durchschnitt</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Hören Sie eine Minute vorher auf</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Hecheln markiert die Grenze</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Beenden Sie mit einem Spielzeug, das Ihre Katze fangen kann</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Es beendet die Jagd, sodass die Verfolgung einen Endpunkt hat</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Nutzen Sie einen Laser, wenn Ihre Katze ihn liebt, und lassen Sie am Ende ein echtes Spielzeug in den Strahl fallen, damit Ihre Katze mit einem echten Fang abschließt. Wenn Ihre Katze nach vier Minuten hechelt, spielen Sie drei.</span></p>
+<h2 id="sec-panting-in-hot-weather-2" dir="ltr"><span>Hecheln bei heißem Wetter</span></h2>
+<p dir="ltr"><span>Hitze ist die zweite Grenze, und an ihr hängt eine harte Linie.</span></p>
+<p dir="ltr"><span>Eine Katze kühlt sich durch Verdunstung, da sie kaum Schweißdrüsen hat. Heißes Wetter greift genau diesen einen Weg an. Ist die Luft so warm, dass Speichel nicht mehr effizient verdunstet, kann die Körperwärme nirgendwohin, und eine Überhitzung folgt schnell.</span></p>
+<p dir="ltr"><span>Deshalb entscheidet die Körpertemperatur, ob es unangenehm bleibt oder zum Notfall wird, und die Werte sollten Sie sich merken. Dr. Lisa Goldstein nennt sie in </span><a href="https://www.preventivevet.com/pets/heatstroke-in-dogs-and-cats"><span>den Empfehlungen von Preventive Vet zum Hitzschlag</span></a><span>, und einer ist viel enger, als man erwartet.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Was Sie messen</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Der Wert</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Normale Körpertemperatur einer Katze</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">37,2 bis 38,9 °C</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Hitzschlag beginnt über</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">40 Grad Celsius</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Atmen mit offenem Maul, das bereits eine beginnende Hitzeerschöpfung sein kann</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Länger als 10 bis 30 Sekunden am Stück</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Zehn bis dreißig Sekunden sind ein kurzes Zeitfenster, für zwei Gruppen, um die Sie sich zuerst sorgen sollten, sogar noch kürzer.</span></p>
+<p dir="ltr"><span>Kurzköpfige Rassen bewegen mit jedem Atemzug weniger Luft, und sie sind die Katzen, die Sie bei warmem Wetter am genauesten beobachten sollten. Eine Studie aus dem Jahr 2026 in der Fachzeitschrift Animals maß die Atmung von 43 Hauskatzen in einer geschlossenen Kammer, so erhält man einen genauen Wert. Brachyzephale Katzen, also die kurzköpfigen Rassen, bewegten im Verhältnis zu ihrem Körpergewicht deutlich weniger Luft als Katzen mit normaler Schnauze.</span></p>
+<p dir="ltr"><span>Das Gewicht ist der andere Faktor. Zusätzliches Fett isoliert eine Katze, die ohnehin Mühe hat, Wärme abzugeben, und erhöht den Aufwand der Bewegung. Übergewichtige Katzen erreichen den Punkt des Hechelns merklich früher.</span></p>
+<p dir="ltr"><span>An einem warmen Tag ist die Abfolge also kurz:</span></p>
+<ul>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Bringen Sie sie an einen kühleren Ort mit Luftzug</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Bieten Sie Wasser aus einem Napf oder einem Ihrer </span><a href="/"><span>Trinkbrunnen für Katzen</span></a> an</p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Lassen Sie sie zur Ruhe kommen, ohne sie anzufassen</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Diese Schritte sind wichtiger, als sie klingen. Tauchen Sie eine überhitzte Katze nicht in kaltes Wasser: Dadurch ziehen sich die oberflächlichen Blutgefäße zusammen und die Hitze wird im Inneren eingeschlossen. Kühle, bewegte Luft erledigt, was Ihre Katze ohnehin versucht. Eine Katze, die </span><a href="/blogs/blog/cat-stops-drinking-water"><span>aufgehört hat zu trinken</span></a><span>, hat dafür weniger Speichel übrig.</span></p>
+<h2 id="sec-panting-in-the-car-3" dir="ltr"><span>Hecheln im Auto</span></h2>
+<p dir="ltr"><span>Hitze und Anstrengung hinterlassen beide deutliche Spuren. Stress hinterlässt keine. Genau so überrascht eine Autofahrt die Besitzer.</span></p>
+<p dir="ltr"><span>Hilfreich ist hier, dass Stresshecheln ganz ohne Anstrengung beginnt. Es wurde nichts gejagt und der Raum ist kühl, und doch sehen Sie schnelles Atmen mit offenem Maul, das sich durch Ruhe nicht legt, weil Ihre Katze bereits ruht.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 620px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Auslöser</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Was es auslöst</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Was es beendet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Abspielen</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Ein Sprint, den die Katze nicht stoppen konnte</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Ein oder zwei Minuten Ruhe</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Hitze</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Verdunstung, die nicht genug Wärme abführt</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Kühlere Luft, manchmal ein Tierarzt</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Stress</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Überhaupt nichts Körperliches</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Nach Hause kommen</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Angst treibt den Herzschlag nach oben, und ein Herz, das härter arbeitet, braucht schneller mehr Sauerstoff. Atmen mit offenem Maul ist eine der wenigen Möglichkeiten einer Katze, schnell mehr Luft zu bewegen. In einer Transportbox ist es derselbe Mechanismus wie nach einem Sprint.</span></p>
+<p dir="ltr"><span>Hecheln in der Transportbox legt sich meist bei der Ankunft. Auf eine längere Reise sollten Sie sich </span><a href="/blogs/blog/traveling-with-cats"><span>gut vorbereiten</span></a><span>. Die Gefahr ist hier reine Rechnung. Eine gestresste Katze atmet bereits schwer, und ein geparktes Auto heizt sich schneller auf, als jeder erwartet.</span></p>
+<p dir="ltr"><span>Unterschätzen Sie nicht, wie schnell das geht. Im Schatten mit heruntergelassenen Fenstern zu parken reicht allein nicht aus.</span></p>
+<p dir="ltr"><span>Zwei Katzen in einer Transportbox behindern zudem gegenseitig die Luftzufuhr, geben Sie also jeder ihre eigene. Und ich würde eine Katze niemals in einem stehenden Auto lassen, auch nicht kurz, auch nicht im Schatten.</span></p>
+<h2 id="sec-call-the-vet-if-your-cat-is-struggling-to-breathe-4" dir="ltr"><span>Rufen Sie den Tierarzt, wenn Ihre Katze Atemnot hat</span></h2>
+<p dir="ltr"><span>Schließen Sie diese drei aus, bleibt ein Fall übrig. Es gab keinen Sprint und keine Hitze, nichts hat Ihre Katze erschreckt, und das Maul ist immer noch offen. Diese Kombination muss Ihr Tierarzt noch am selben Tag erfahren.</span></p>
+<p dir="ltr"><span>Das ist kein Hecheln mehr, und sobald Sie wissen, worauf Sie achten, sehen Sie den Unterschied quer durch den Raum.</span></p>
+<p dir="ltr"><span>Hecheln ist schnell und flach, und Ihre Katze wirkt ansonsten entspannt. Angestrengtes Atmen zieht den ganzen Körper mit hinein. Sie sehen:</span></p>
+<ul>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Einen Bauch, der bei jedem Atemzug mitdrückt</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Einen gestreckten Hals, die Ellbogen vom Brustkorb abgespreizt</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Ihre Katze sitzt aufrecht, weil Liegen es verschlimmert</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Blaues oder blasses Zahnfleisch lässt keinen Zweifel. Behandeln Sie das als Notfall.</span></p>
+<p dir="ltr"><span>Bevor Sie anrufen, nehmen Sie sich fünfzehn Sekunden für eine Zahl, denn „atmet komisch“ kann am Telefon niemand einordnen. Diese Methode stammt aus </span><a href="https://vcahospitals.com/know-your-pet/home-breathing-rate-evaluation"><span>der Anleitung von VCA zur Atemfrequenz zu Hause</span></a><span>. Die PDSA gibt Besitzern diese Anweisung: Warten Sie, bis Ihr Tier entspannt ruht oder schläft (aber nicht träumt). Zählen Sie fünfzehn Sekunden lang und multiplizieren Sie das Ergebnis mit vier.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Was zu tun ist</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Das Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Wann zählen</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Während Ihre Katze schläft oder ruhig ruht, und auf keinen Fall schnurrt</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Wie zählen</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Ein Atemzug ist, wenn sich der Brustkorb hebt und wieder senkt. Zählen Sie 15 Sekunden lang und multiplizieren Sie mit vier</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Normal</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Zwischen 15 und 30 Atemzügen pro Minute</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Tierarzt anrufen</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Dauerhaft über 30</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Kardiologen verlassen sich auf diese Atemfrequenz. Ein schleichend gestiegener Wert ist eines der frühesten Anzeichen dafür, dass ein Herz zu kämpfen hat.</span></p>
+<p dir="ltr"><span>Zwei Diagnosen machen die meisten Sorgen der Besitzer aus. Asthma ist die erste. Bestätigte Fälle häufen sich im mittleren Alter, ein Kätzchen, das durch den Flur sprintet, passt also gar nicht ins übliche Bild.</span></p>
+<p dir="ltr"><span>Herzerkrankungen sind die zweite, und die sollten Sie ernster nehmen. Die CatScan-Studie </span><a href="https://www.sciencedirect.com/science/article/abs/pii/S1760273415000685"><span>untersuchte 780 scheinbar gesunde Katzen in Tierheimen</span></a><span> und fand bei 14,7 Prozent von ihnen eine hypertrophe Kardiomyopathie. Etwa jede siebte Katze. Die Sorge ist nicht unbegründet.</span></p>
+<p dir="ltr"><span>Filmen Sie es auch. Im Behandlungszimmer passiert das nie, und dreißig Sekunden Video sagen Ihrem Tierarzt mehr als fünf Minuten Beschreibung.</span></p>
+<p dir="ltr"><span>Bringen Sie dieses Video und Ihre Zählung mit. Alles andere, was sich in letzter Zeit verändert hat, sollten Sie ebenfalls erwähnen. Dazu gehört auch, </span><a href="/blogs/blog/how-long-without-water"><span>wie lange Ihre Katze schon nichts getrunken hat</span></a>.</p>
+      </div>
+
+    </div><aside class="ks-a__sidebar" aria-label="Quellen zum Artikel">
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+              <p class="ks-a__toc-title" id="ksTocTitle">Auf dieser Seite</p>
+              <ol><li><a href="#sec-panting-after-play-1">Hecheln nach dem Spielen</a></li><li><a href="#sec-panting-in-hot-weather-2">Hecheln bei heißem Wetter</a></li><li><a href="#sec-panting-in-the-car-3">Hecheln im Auto</a></li><li><a href="#sec-call-the-vet-if-your-cat-is-struggling-to-breathe-4">Rufen Sie den Tierarzt, wenn Ihre Katze Atemnot hat</a></li></ol>
+            </nav></div>
+      </aside></div>
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+    <div class="ks-a__ab-media">
+      <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/ks-logo.gif?v=1797176460" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+    </div>
+    <div class="ks-a__ab-body">
+      <p class="ks-a__ab-kicker">Über den Autor</p>
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+      <div class="ks-a__ab-bio"><p>Alle, die für diesen Blog schreiben, teilen ihr Zuhause mit Katzen, daher sind die Fragen, die wir behandeln, oft solche, vor denen wir selbst standen. Durch den Verkauf von mehr als 1.100.000 Trinkbrunnen stehen wir außerdem mit sehr vielen Besitzern in Kontakt, und was sie uns über ihre eigenen Katzen erzählen, prägt die Themen, die wir wählen. Zusätzlich zu dieser Erfahrung arbeiten wir mit Tiermedizinern zusammen und recherchieren unsere Ratgeber anhand tiermedizinischer und wissenschaftlicher Quellen.</p></div><a class="ks-a__ab-link" href="/pages/about">Unsere Geschichte lesen</a>
+    </div>
+  </aside>
+</article><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Hecheln bei Katzen: ein Ratgeber für jede Situation",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/cat-panting" },
+  "inLanguage": "de",
+  "description": "Why cats pant after play, in hot weather and in the car, how to count your cat's resting breathing rate, and the signs that need a vet the same day.",
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/cat_panting_e74e4708-c0b9-47ed-99dd-7169ff626904.jpg?v=1790720135\u0026width=1400" ],
+  "datePublished": "2026-09-29T16:15:34-06:00",
+  "dateModified": "2026-09-29T16:15:35-06:00",
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+  "author": {
+    "@type": "Organization",
+    "name": "KittySpout Team",
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+  },
+  "publisher": {
+  "@type": "Organization",
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+  "name": "KittySpout",
+  "url": "https:\/\/www.kittyspout.com",
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+}
+}
+</script><script>
+(function(){
+  var nav = document.getElementById('ksTocDesktop');
+  if(!nav || !('IntersectionObserver' in window)) return;
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+  links.forEach(function(a){
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+    if(h){ map[id] = a; heads.push(h); }
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting && map[e.target.id]){
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+        map[e.target.id].classList.add('is-active');
+      }
+    });
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+  heads.forEach(function(h){ io.observe(h); });
+})();
+</script>
+</section>{% endraw %}

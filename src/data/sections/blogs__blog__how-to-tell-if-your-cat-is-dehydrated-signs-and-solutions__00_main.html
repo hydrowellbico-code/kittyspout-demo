@@ -1,0 +1,546 @@
+<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/blog">Blogs</a></li>
+
+      <li aria-current="page">How to Tell If Your Cat Is Dehydrated and When to Call the Vet</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">How to Tell If Your Cat Is Dehydrated and When to Call the Vet</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-12-03">3 Dec 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>10 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/Untitled_design_48_32aca291-a1b1-4574-b9d2-c81685ab0c69.jpg"
+
+               srcset="/cdn/shop/articles/Untitled_design_48_32aca291-a1b1-4574-b9d2-c81685ab0c69.jpg 700w, /cdn/shop/articles/Untitled_design_48_32aca291-a1b1-4574-b9d2-c81685ab0c69.jpg 1100w, /cdn/shop/articles/Untitled_design_48_32aca291-a1b1-4574-b9d2-c81685ab0c69.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="How to Tell If Your Cat Is Dehydrated and When to Call the Vet"
+
+               width="1400" height="1400" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-the-home-checks-that-show-whether-your-cat-is-dehydrated-1">The Home Checks That Show Whether Your Cat Is Dehydrated</a></li><li><a href="#sec-what-your-results-mean-and-how-urgent-they-are-2">What Your Results Mean and How Urgent They Are</a></li><li><a href="#sec-signs-that-need-a-vet-without-waiting-3">Signs That Need a Vet Without Waiting</a></li><li><a href="#sec-what-you-can-do-at-home-and-what-your-vet-will-do-4">What You Can Do at Home and What Your Vet Will Do</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p><meta charset="utf-8"></p>
+<p dir="ltr"><span>A cat that has gone quiet and gone off its food could be unwell in several ways, and running short of water is one of them. We'll walk you through how to tell if your cat is dehydrated with checks you can do at home.</span></p>
+<p dir="ltr"><span>In this article we’ve worked closely with KittySpout's team of in-house vets to gather their expert advice and top tips for curing feline dehydration. We’ve also included the stages when they recommend taking your cat to a medical professional.</span></p>
+<p><meta charset="utf-8"></p>
+<h2 id="sec-the-home-checks-that-show-whether-your-cat-is-dehydrated-1" dir="ltr"><span>The Home Checks That Show Whether Your Cat Is Dehydrated</span></h2>
+<p dir="ltr"><span>The gums and skin give a reading in seconds, while the scale and the litter box show change over days. Every check tells you most when you can set it beside the same check from a day your cat was well, because normal differs between cats.</span></p>
+<p dir="ltr"><span>If your cat has stopped drinking altogether, call your vet today, and our guide to </span><a href="/blogs/blog/how-long-without-water"><span>how long a cat can go without water</span></a><span> explains why that can't wait.</span></p>
+<h3 dir="ltr"><span>Touch Your Cat's Gums to Feel Whether They Are Slick or Tacky</span></h3>
+<p dir="ltr"><span>Slide a clean finger under your cat's upper lip at the side of its mouth and touch the gum just above the long canine tooth. Healthy gums are pink and slippery under your fingertip.</span></p>
+<p dir="ltr"><span>Tacky gums that make your finger drag or catch slightly are usually the earliest sign you can feel at home, because the mouth dries out before the skin loses its spring. Gums can also feel tacky in a cat that has just been stressed, so let your cat settle before you judge them.</span></p>
+<p dir="ltr"><span>Pale or white gums point to poor circulation or shock, so stop the checks and take your cat to an emergency clinic now.</span></p>
+<h3 dir="ltr"><span>Pinch the Skin Over the Shoulders and Time the Spring Back</span></h3>
+<p dir="ltr"><span>Gently gather a fold of loose skin over your cat's shoulders between your thumb and finger. Lift it a little and let go, counting "one, two" as it falls.</span></p>
+<p><meta charset="utf-8"></p>
+<p dir="ltr"><span>In a well-hydrated cat the skin drops flat before you finish counting.</span></p>
+<p dir="ltr"><span>Skin that is still sliding back when you reach "two" means dehydration has moved past the mild stage.</span></p>
+<p dir="ltr"><span>A ridge that stays up after you let go means the tissues have lost so much water that your cat needs an emergency clinic now.</span></p>
+<h3 dir="ltr"><span>Look at the Eyes and How Your Cat Is Behaving</span></h3>
+<p><span><img loading="lazy" decoding="async" src="/cdn/shop/files/lp2-plastic-hero.jpg" alt="A Bengal cat sitting next to the KittySpout 2.2L stainless steel fountain on a wooden floor." style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p dir="ltr"><span>Look at your cat's eyes from the front in good light. Eyes that sit deeper in their sockets than usual or have lost their shine are easy to misjudge, even for a trained eye, because no two cats' eyes look quite the same. Count them only alongside a tacky gum or a slow skin pinch.</span></p>
+<p dir="ltr"><span>A dehydrated cat is often lethargic: it sleeps more than usual or hides away. A cat in pain or with a fever does the same, so these signs tell you something is wrong without telling you it's water. If your cat is lethargic or hiding but its gums and skin seem normal, call your vet anyway.</span></p>
+<h3 dir="ltr"><span>Compare Your Cat's Weight and Urine Clumps With a Healthy Week</span></h3>
+<p dir="ltr"><span>Put your cat on a kitchen scale, or weigh yourself holding it and subtract your own weight. Weight lost over a day or two is mostly water, so a sudden drop below its healthy-week weight on the same scale is a reason to call your vet that day.</span></p>
+<p dir="ltr"><span>In the litter box, count the urine clumps you scoop over a day and note roughly how big they are. Fewer or smaller clumps than your cat usually makes mean less water is passing through. Big clumps aren't always good news, because </span><a href="/blogs/blog/cat-kidney-disease"><span>cat kidney disease</span></a><span> and diabetes can make a cat pass more urine while it's still short of water.</span></p>
+<p><meta charset="utf-8"></p>
+<p dir="ltr"><span>In a home with more than one cat you can't tell whose clumps are whose. Track each cat's weight instead, or use a smart litter-box monitor that logs every visit by cat.</span></p>
+<h3 dir="ltr"><span>Practice the Checks and Record Your Cat's Water and Weight While It Is Well</span></h3>
+<p dir="ltr"><span>Pick an ordinary week when your cat is eating and playing as usual. Cats vary so much that you need to know what normal feels like on your own cat, so practice both hands-on checks on a few of those days.</span></p>
+<p dir="ltr"><span>First comes the gum check: touch the same spot above the canine each time, so any change you feel later comes from your cat and not from where your finger landed.</span></p>
+<p dir="ltr"><span>The other is the skin pinch: use the same fold over the shoulders and the same count, so your healthy-week reading is one you can repeat.</span></p>
+<p dir="ltr"><span>Each morning that week, weigh your cat and fill its water bowl to a measured amount. Measure what's left the next morning and note both numbers on your phone, so a cat drinking noticeably less or much more than usual shows up as a number your vet can use.</span></p>
+<h2 id="sec-what-your-results-mean-and-how-urgent-they-are-2" dir="ltr"><span>What Your Results Mean and How Urgent They Are</span></h2>
+<!-- KittySpout branded table: dehydration signs -->
+<style>
+  .ks-tbl-scroll {
+    font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 14px;
+    border: 1px solid #ece3d2;
+    box-shadow: 0 6px 24px rgba(221, 153, 51, 0.12);
+    margin: 24px 0;
+    background: #ffffff;
+  }
+  .ks-tbl {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    min-width: 640px;
+  }
+  .ks-tbl thead th {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 15px;
+    text-align: left;
+    padding: 16px 22px;
+    vertical-align: top;
+    line-height: 1.35;
+  }
+  .ks-tbl thead th.ks-spec-head { background: #c9b89a; color: #4a3a1d; }
+  .ks-tbl thead th.ks-brand-head { background: #dd9933; }
+  .ks-tbl tbody td {
+    padding: 15px 22px;
+    font-size: 14px;
+    color: #3f3a32;
+    border-bottom: 1px solid #f1ece1;
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  .ks-tbl tbody td.ks-spec { font-weight: 600; color: #6b5733; }
+  .ks-tbl tbody tr:nth-child(odd) td { background: #ffffff; }
+  .ks-tbl tbody tr:nth-child(even) td { background: #fdf7ec; }
+  .ks-tbl tbody tr:hover td { background: #f7ecd5; transition: background .18s ease; }
+  .ks-tbl tbody tr:last-child td { border-bottom: none; }
+  @media (max-width: 600px) {
+    .ks-tbl thead th, .ks-tbl tbody td { padding: 12px 16px; font-size: 13px; }
+  }
+</style>
+<div class="ks-tbl-scroll">
+<table class="ks-tbl">
+<thead>
+<tr>
+<th class="ks-spec-head">What you find</th>
+<th class="ks-brand-head">What it usually means</th>
+<th class="ks-brand-head">What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="ks-spec">Tacky gums, skin springs back normally, cat still eating</td>
+<td>Mild dehydration</td>
+<td>Offer water and wet food, then recheck the gums; call your vet that day if your cat is older or has kidney disease or diabetes</td>
+</tr>
+<tr>
+<td class="ks-spec">Skin slow to settle</td>
+<td>Dehydration is past the mild stage</td>
+<td>Call your vet for a same-day visit</td>
+</tr>
+<tr>
+<td class="ks-spec">A sudden weight drop on the same scale</td>
+<td>Mostly water lost</td>
+<td>Call your vet that day</td>
+</tr>
+<tr>
+<td class="ks-spec">Clearly sunken eyes with slow skin, a skin tent that stays up, very pale gums, collapse or cold paws</td>
+<td>Possible shock or severe dehydration</td>
+<td>Emergency clinic now</td>
+</tr>
+<tr>
+<td class="ks-spec">Vomiting or diarrhea that keeps going, or refusing food and water</td>
+<td>Water is leaving faster than it goes in</td>
+<td>Call your vet that day</td>
+</tr>
+<tr>
+<td class="ks-spec">A male cat straining with little or no urine</td>
+<td>Possible blocked urethra</td>
+<td>Emergency clinic now</td>
+</tr>
+<tr>
+<td class="ks-spec">A sick kitten</td>
+<td>Very little reserve</td>
+<td>Vet straight away</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><meta charset="utf-8"></p>
+<h3 dir="ltr"><span>Write Down Each Result and the Time You Checked</span></h3>
+<p dir="ltr"><span>Note each gum and skin result in your phone with the time, then check again a few hours later. Two or three checks a few hours apart show whether things are getting better or worse, which your vet will want to know when you call.</span></p>
+<h3 dir="ltr"><span>Tacky Gums With a Normal Skin Pinch Mean Mild Dehydration</span></h3>
+<p dir="ltr"><span>Tacky gums with a skin pinch that still springs straight back put your cat at the mild end. Don't dismiss it, though: in the </span><a href="https://www.msdvetmanual.com/emergency-medicine-and-critical-care/fluid-therapy/the-fluid-resuscitation-plan-in-animals"><span>MSD Veterinary Manual</span></a><span> grading, a cat with semidry gums and normal skin has already lost about 4 to 5 percent of its body weight in water.</span></p>
+<p dir="ltr"><span>If your cat is still eating and playing, tacky gums can usually be handled at home. If your cat is older or has kidney disease or diabetes, call your vet that day even at this stage, because these cats have less in reserve.</span></p>
+<h3 dir="ltr"><span>Slow Skin and Sunken Eyes Mean Dehydration Has Advanced</span></h3>
+<p dir="ltr"><span>Clearly sunken eyes on top of slow skin mean severe dehydration and an emergency visit.</span></p>
+<h3 dir="ltr"><span>Age and Body Weight Can Make the Skin Pinch Unreliable</span></h3>
+<p dir="ltr"><span>In senior cats and very thin ones, the skin can fall back slowly and the eyes can look sunken even when hydration is normal. Age reduces skin elasticity, which slows the pinch, and weight loss shrinks the fat pad behind the eyes.</span></p>
+<p dir="ltr"><span>Extra fat works the other way: it can keep a heavier cat's skin springing back even when the cat is short of water.</span></p>
+<p dir="ltr"><span>For these cats, lean on the gums and on the change from their own healthy-week numbers. Comparing a cat with itself cancels out its build, which a single skin pinch can't do.</span></p>
+<h2 id="sec-signs-that-need-a-vet-without-waiting-3" dir="ltr"><span>Signs That Need a Vet Without Waiting</span></h2>
+<h3 dir="ltr"><span>Vomiting or Diarrhea Lasting 6 to 12 Hours Needs a Vet</span></h3>
+<p dir="ltr"><span>A hairball brought up once, followed by a normal meal, is a different picture from a cat being sick over and over. Each bout of vomiting or diarrhea costs water.</span></p>
+<p dir="ltr"><span>Note the time of each bout on your phone, because your vet will ask when it started and how often it's happened. If the bouts are still coming six hours after the first one, call your vet, and get your cat seen before they've gone on for half a day.</span></p>
+<p dir="ltr"><span>Call straight away if you see blood in the vomit or stool, if your cat shows weakness, or if the vomiting comes back to back with no break. These mean your cat is losing more than water, or losing it too fast to wait.</span></p>
+<h3 dir="ltr"><span>Refusing Food and Water Cuts Off Every Source of Water</span></h3>
+<p dir="ltr"><span>Refusing both meals and water means your cat needs to be seen that day, even if it still seems bright. If it normally eats wet food, missing those meals cuts off more water than you'd think, since wet food is 70 to 80 percent water by </span><a href="https://www.massey.ac.nz/about/news/how-hydrated-is-your-cat-new-study-investigates-feline-feeding-habits/"><span>Massey University's figures</span></a><span>.</span></p>
+<h3 dir="ltr"><span>Collapse or Cold Paws Mean an Emergency Vet Visit</span></h3>
+<p dir="ltr"><span>Go straight to an emergency clinic if you see any of these:</span></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Collapse, or a cat that can't stand.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Cold paws, or ears that feel cold to the touch.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Panting or fast, labored breathing.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>A pulse that feels racing or faint when you rest two fingers high on the inside of a back leg.</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Each of these can mean shock (too little blood reaching the body's tissues), heatstroke or a breathing crisis. A cat in that state may need intravenous fluids, which only a clinic can give.</span></p>
+<p dir="ltr"><span>Stop checking and phone the clinic as you set off, so the staff can be ready to start treatment the moment you walk in.</span></p>
+<h3 dir="ltr"><span>A Straining Male With No Urine May Have a Blocked Urethra</span></h3>
+<p dir="ltr"><span>From across the room, straining to pee looks much like straining to poop, so look in the litter box the moment he steps out. A normal-sized fresh clump means urine is getting through. A dry or barely damp patch or only a small clump after several tries means he needs an emergency clinic now, even in the middle of the night.</span></p>
+<p dir="ltr"><span>A male's urethra is narrow and easy to plug, and </span><a href="/blogs/blog/cat-urine-crystals"><span>cat urine crystals</span></a><span> are one of the usual culprits. Once it's blocked, the waste his kidneys should clear builds up in his blood.</span></p>
+<p dir="ltr"><span>Drinking more can't clear a urinary blockage, so leave without waiting to see whether he drinks.</span></p>
+<h3 dir="ltr"><span>Take a Sick Kitten to the Vet Without Waiting</span></h3>
+<p dir="ltr"><span>With a kitten that's vomiting or has diarrhea, we'd phone the vet before doing any checks at all, because waiting to see how it goes is the riskier choice with a cat that small. The checks mislead in kittens too: a very young kitten can already be dehydrated while its skin still springs back and its gums still feel moist.</span></p>
+<p dir="ltr"><span>Keep the kitten warm in a towel on the way, and note when it last ate or drank and when it was last sick.</span></p>
+<h2 id="sec-what-you-can-do-at-home-and-what-your-vet-will-do-4" dir="ltr"><span>What You Can Do at Home and What Your Vet Will Do</span></h2>
+<h3 dir="ltr"><span>Offer Water and Wet Food and Recheck the Gums Within Hours</span></h3>
+<p dir="ltr"><span>At the mild stage, set down fresh water and offer wet food, which carries water in with every meal.</span></p>
+<p dir="ltr"><span>Ice cubes made from low-sodium broth or watered-down juice from tuna canned in spring water can tempt a bowl-shy cat. Offer one or two at a time, because a lot at once can upset a sick stomach.</span></p>
+<p dir="ltr"><span>Never use stock made with onion or garlic, which are harmful to cats.</span></p>
+<p dir="ltr"><span>A flavored rehydration drink made for cats, which your vet can suggest, often goes down better than plain water.</span></p>
+<p dir="ltr"><span>Skip the syringe unless your vet has shown you how to use one, because a struggling cat can inhale water squirted into its mouth.</span></p>
+<p dir="ltr"><span>Whichever of these your cat takes to, check the gums again after a few hours, and call your vet if they're no better.</span></p>
+<h4 dir="ltr"><span>Put a Second Fountain Where Your Cat Rests</span></h4>
+<p><span><img loading="lazy" decoding="async" src="/cdn/shop/files/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_6_043ffcca-7a53-46c2-9b80-fadf94023962.svg" alt="" width="609" height="609" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p dir="ltr"><span>A sick cat often stays curled up for hours in one place, away from the fountain or bowl it normally uses.</span></p>
+<p dir="ltr"><span>Our 2.2L Fountain is compact enough to sit right beside that spot. Its pump runs at under 20 decibels, which matters because a resting cat that isn't disturbed stays close enough to drink.</span></p>
+<p dir="ltr"><span>Each time you top it back up, measure what you add. Add that to what has gone from the usual bowl, and tell your vet if the total is well below your cat's healthy-week intake.</span></p>
+<p dir="ltr"><span>Set up a fountain while your cat is well, so it's already familiar when your cat feels unwell. If your cat's favorite resting spot is far from its usual water, pick up one of our </span><a href="/"><span>quiet stainless steel fountains made for cats</span></a><span> and put it right beside that spot.</span></p>
+<h3 dir="ltr"><span>Wet an Overheated Cat With Cold Water While You Phone Ahead</span></h3>
+<p dir="ltr"><span>Overheating in hot weather can tip into heatstroke, so start cooling straight away with cold water, which pulls heat out of the body faster than lukewarm water.</span></p>
+<p dir="ltr"><span>Wet your cat's fur with cold water from a cloth or your hands, then phone your vet so they're ready for you when you arrive. Cold tap water is enough, and ice can slow cooling by tightening the blood vessels in the skin. Don't wait for your cat to drink before you leave for the vet, because drinking can't cool a cat fast enough once heatstroke has started.</span></p>
+<h3 dir="ltr"><span>Mild Cases Get Fluids Under the Skin and Severe Ones a Drip</span></h3>
+<p dir="ltr"><span>At the clinic, your vet will usually give a mildly or moderately dehydrated cat subcutaneous fluids. That's a quick injection under the skin, which leaves a soft lump for a few hours while it's absorbed.</span></p>
+<p dir="ltr"><span>Ongoing vomiting or shock calls for an intravenous drip instead, with fluid running in fast at first to restore the cat's circulation and then more slowly over about a day.</span></p>
+<p dir="ltr"><span>Your vet will also look for the cause with blood and urine samples.</span></p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-the-home-checks-that-show-whether-your-cat-is-dehydrated-1">The Home Checks That Show Whether Your Cat Is Dehydrated</a></li><li><a href="#sec-what-your-results-mean-and-how-urgent-they-are-2">What Your Results Mean and How Urgent They Are</a></li><li><a href="#sec-signs-that-need-a-vet-without-waiting-3">Signs That Need a Vet Without Waiting</a></li><li><a href="#sec-what-you-can-do-at-home-and-what-your-vet-will-do-4">What You Can Do at Home and What Your Vet Will Do</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/ks-logo.gif" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "How to Tell If Your Cat Is Dehydrated and When to Call the Vet",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/how-to-tell-if-your-cat-is-dehydrated-signs-and-solutions" },
+
+  "inLanguage": "en",
+
+  "description": "Check your cat's gums, skin, eyes, weight and urine clumps against its normal, see how urgent each sign is, and know what to do at home.",
+
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/Untitled_design_48_32aca291-a1b1-4574-b9d2-c81685ab0c69.jpg?v=1796314812\u0026width=1400" ],
+
+  "datePublished": "2026-12-03T00:00:00-06:00",
+
+  "dateModified": "2026-12-03T10:20:12-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "KittySpout Team",
+
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+
+  "name": "KittySpout",
+
+  "url": "https:\/\/www.kittyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

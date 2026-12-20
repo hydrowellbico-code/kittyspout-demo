@@ -1,0 +1,560 @@
+<section id="shopify-section-template--28284233482460__whisker" class="shopify-section ks-whisker-adv"><link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&family=Lora:ital,wght@0,600;1,500&family=Source+Sans+3:wght@400;700&display=swap" rel="stylesheet"><style>
+
+  
+
+    #shopify-section-announcement-bar, .announcement-bar, .announcement-bar-section,
+
+    #shopify-section-announcement, .header-promo, .announcement_bar,
+
+    .shopify-section-group-header-group .announcement-bar { display: none !important; }
+
+  
+
+  
+
+    header.site-header, .site-header, .header-wrapper, .section-header,
+
+    .shopify-section-group-header-group .section-header,
+
+    .shopify-section-group-header-group sticky-header,
+
+    .shopify-section-group-header-group .header-wrapper,
+
+    [id*="shopify-section"][id*="__header"] { display: none !important; }
+
+    .main-content { padding-top: 0 !important; margin-top: 0 !important; }
+
+  
+
+  
+
+    footer.site-footer, .site-footer, .footer-wrapper,
+
+    body > .shopify-section-group-footer-group,
+
+    .shopify-section-group-footer-group { display: none !important; }
+
+  
+
+  /* A hidden store popup can still lock scrolling (SOP §17.6). */
+
+  html, body { overflow: visible !important; position: static !important; inset: auto !important; }
+
+
+
+  #wr-template--28284233482460__whisker {
+
+    --wr-page: #ffffff; --wr-mast-bg: #7a1f2b; --wr-mast-text: #ffffff;
+
+    --wr-heading: #1d1a1b; --wr-body: #262224; --wr-muted: #5c5458; --wr-link: #0f6e63;
+
+    --wr-pull-bg: #fbefea; --wr-pull-rule: #7a1f2b; --wr-pull-text: #4d3a3f;
+
+    --wr-cta-bg: #0f6e63; --wr-cta-text: #ffffff;
+
+    --wr-rev-bg: #f3f1f0; --wr-rev-border: #2a2627; --wr-rev-text: #4d4d4d; --wr-star: #00b67a;
+
+    --wr-card-border: #1d1a1b; --wr-card-bg: #ffffff; --wr-guar-bg: #1d1a1b; --wr-guar-text: #ffffff;
+
+    --wr-card-btn-bg: #7a1f2b; --wr-card-btn-text: #ffffff;
+
+    --wr-bar-bg: #0f6e63; --wr-bar-text: #ffffff;
+
+
+
+    --wr-container: 1200px; --wr-article: 748px; --wr-card: 388px;
+
+    --wr-gutter: 20px; --wr-pt: 31px; --wr-pb: 48px;
+
+    --wr-sticky-top: 32px;
+
+    --wr-para: 25px; --wr-block: 30px; --wr-img-r: 25px;
+
+    --wr-lh: 1.3;
+
+    --wr-card-r: 25px; --wr-card-bw: 1px;
+
+    --wr-logo-h: 46px; --wr-tp-scale: 0.84;
+
+    --wr-card-btn-h: 70px;
+
+    --wr-bar-w: 1000px; --wr-bar-off: 40px; --wr-bar-h: 54px; --wr-bar-r: 5px;
+
+    --wr-mast-pad: 13px;
+
+
+
+    --fs-mast: 27px; --fs-h1: 33px; --fs-date: 16px; --fs-pull: 16px;
+
+    --fs-sub: 26px; --fs-subsm: 20px; --fs-body: 19px;
+
+    --fs-card-h: 23px; --fs-card-p: 16px; --fs-card-btn: 23px;
+
+    --fs-bar: 16px; --fs-footer: 14px;
+
+
+
+    --f-head: "Libre Franklin", Arial, Helvetica, sans-serif;
+
+    --f-serif: "Lora", Georgia, "Times New Roman", serif;
+
+    --f-body: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+
+    background: var(--wr-page); color: var(--wr-body); font-family: var(--f-body);
+
+  }
+
+  @media screen and (max-width: 767px) {
+
+    #wr-template--28284233482460__whisker {
+
+      --wr-gutter: 20px; --wr-pt: 25px; --wr-pb: 30px;
+
+      --wr-para: 23px; --wr-block: 20px; --wr-img-r: 16px;
+
+      --wr-tp-scale: 0.76; --wr-card-btn-h: 58px;
+
+      --wr-bar-h: 67px; --wr-mast-pad: 12px;
+
+      --fs-mast: 22px; --fs-h1: 23px; --fs-date: 14px; --fs-pull: 14px;
+
+      --fs-sub: 20px; --fs-subsm: 20px; --fs-body: 18px;
+
+      --fs-card-h: 20px; --fs-card-p: 14px; --fs-card-btn: 20px;
+
+      --fs-bar: 14px; --fs-footer: 13px;
+
+    }
+
+  }
+
+
+
+  #wr-template--28284233482460__whisker, #wr-template--28284233482460__whisker * { box-sizing: border-box; }
+
+  #wr-template--28284233482460__whisker img { max-width: 100%; display: block; }
+
+  #wr-template--28284233482460__whisker a { color: inherit; }
+
+
+
+  #wr-template--28284233482460__whisker .wr-mast { background: var(--wr-mast-bg); color: var(--wr-mast-text); }
+
+  #wr-template--28284233482460__whisker .wr-mast-in { max-width: calc(var(--wr-container) + var(--wr-gutter) * 2); margin: 0 auto; padding: var(--wr-mast-pad) var(--wr-gutter); display: flex; align-items: baseline; gap: 14px; }
+
+  #wr-template--28284233482460__whisker .wr-mast-name { font-family: var(--f-serif); font-weight: 600; font-size: var(--fs-mast); line-height: 1.33; letter-spacing: .2px; }
+
+  #wr-template--28284233482460__whisker .wr-mast-name i { font-style: italic; font-weight: 500; }
+
+  #wr-template--28284233482460__whisker .wr-mast-sec { font-family: var(--f-head); font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; opacity: .82; border-left: 1px solid currentColor; padding-left: 14px; }
+
+
+
+  #wr-template--28284233482460__whisker .wr-wrap { max-width: calc(var(--wr-container) + var(--wr-gutter) * 2); margin: 0 auto; padding: var(--wr-pt) var(--wr-gutter) var(--wr-pb);
+
+    display: grid; grid-template-columns: minmax(0, var(--wr-article)) var(--wr-card); justify-content: space-between; align-items: start; }
+
+  #wr-template--28284233482460__whisker .wr-article { min-width: 0; }
+
+  #wr-template--28284233482460__whisker .wr-h1 { font-family: var(--f-head); font-weight: 700; font-size: var(--fs-h1); line-height: 1.3; color: var(--wr-heading); margin: 0; text-wrap: balance; }
+
+  #wr-template--28284233482460__whisker .wr-date { font-family: var(--f-head); font-size: var(--fs-date); line-height: 1.8; color: var(--wr-heading); margin: 0; }
+
+  #wr-template--28284233482460__whisker .wr-share { display: flex; gap: 6px; height: 33px; align-items: center; margin: 0 0 22px; }
+
+  #wr-template--28284233482460__whisker .wr-share span { width: 22px; height: 22px; border-radius: 3px; display: grid; place-items: center; font: 700 10px/1 var(--f-head); color: #fff; }
+
+  #wr-template--28284233482460__whisker .wr-share .s0 { background: #fff; color: #444; border: 1px solid #ddd; }
+
+  #wr-template--28284233482460__whisker .wr-share .s1 { background: #3b5998; } #wr-template--28284233482460__whisker .wr-share .s2 { background: #1d9bf0; }
+
+  #wr-template--28284233482460__whisker .wr-share .s3 { background: #c8232c; } #wr-template--28284233482460__whisker .wr-share .s4, #wr-template--28284233482460__whisker .wr-share .s5 { background: #222; }
+
+  #wr-template--28284233482460__whisker .wr-pull { background: var(--wr-pull-bg); border-left: 4px solid var(--wr-pull-rule); padding: 10px 14px 10px 12px; margin: 0 0 var(--wr-block);
+
+    font-family: var(--f-serif); font-style: italic; font-weight: 500; font-size: var(--fs-pull); line-height: 1.8; color: var(--wr-pull-text); }
+
+
+
+  #wr-template--28284233482460__whisker .wr-blk { margin: 0 0 var(--wr-block); }
+
+  #wr-template--28284233482460__whisker .wr-sub { font-family: var(--f-serif); font-weight: 600; font-size: var(--fs-sub); line-height: 1.3; color: var(--wr-heading); text-wrap: balance; }
+
+  #wr-template--28284233482460__whisker .wr-sub.is-small { font-size: var(--fs-subsm); }
+
+  #wr-template--28284233482460__whisker .wr-media { border-radius: var(--wr-img-r); overflow: hidden; }
+
+  #wr-template--28284233482460__whisker .wr-media img { width: 100%; height: auto; }
+
+  #wr-template--28284233482460__whisker .wr-media.is-contain { background: #fff; }
+
+  #wr-template--28284233482460__whisker .wr-copy { margin-bottom: calc(var(--wr-block) - var(--wr-para)); }
+
+  #wr-template--28284233482460__whisker .wr-copy p, #wr-template--28284233482460__whisker .wr-copy ul, #wr-template--28284233482460__whisker .wr-copy ol {
+
+    font-family: var(--f-body); font-size: var(--fs-body); line-height: var(--wr-lh); color: var(--wr-body); margin: 0 0 var(--wr-para); }
+
+  #wr-template--28284233482460__whisker .wr-copy ul, #wr-template--28284233482460__whisker .wr-copy ol { padding-left: 1.1em; }
+
+  #wr-template--28284233482460__whisker .wr-copy li + li { margin-top: calc(var(--wr-para) * 0.4); }
+
+  #wr-template--28284233482460__whisker .wr-copy a { color: var(--wr-link); font-weight: 700; }
+
+
+
+  #wr-template--28284233482460__whisker .wr-cta { display: flex; align-items: center; justify-content: center; width: 100%; min-height: var(--cta-h); padding: 8px 16px; background: var(--wr-cta-bg); color: var(--wr-cta-text);
+
+    text-align: center; text-decoration: none; font: 700 var(--cta-fs)/1.6 var(--f-head); letter-spacing: .4px; text-transform: uppercase; }
+
+  #wr-template--28284233482460__whisker .wr-cta-note { font-family: var(--f-head); font-weight: 600; font-size: 15px; line-height: 1.6; color: var(--wr-muted); text-align: center; margin: 10px 0 var(--wr-block); }
+
+
+
+  #wr-template--28284233482460__whisker .wr-reviews { display: flex; flex-direction: column; gap: 21px; }
+
+  #wr-template--28284233482460__whisker .wr-rev { border: 1px solid var(--wr-rev-border); border-radius: 8px; }
+
+  #wr-template--28284233482460__whisker .wr-rev-in { background: var(--wr-rev-bg); border-radius: 8px; padding: 12px; }
+
+  #wr-template--28284233482460__whisker .wr-rev p { font-family: var(--f-body); font-size: var(--rev-fs); line-height: 1.8; color: var(--wr-rev-text); margin: 0; }
+
+  #wr-template--28284233482460__whisker .wr-rev .who { display: flex; align-items: center; gap: 8px; margin-top: 6px; font: 700 14px/1.2 var(--f-head); color: var(--wr-heading); }
+
+  #wr-template--28284233482460__whisker .wr-rev .src { font-weight: 400; color: var(--wr-muted); }
+
+  #wr-template--28284233482460__whisker .wr-stars { display: inline-flex; gap: 2px; }
+
+  #wr-template--28284233482460__whisker .wr-stars i { width: 14px; height: 14px; background: var(--wr-star); display: inline-grid; place-items: center; }
+
+  #wr-template--28284233482460__whisker .wr-stars i::after { content: "\2605"; color: #fff; font-size: 10px; font-style: normal; line-height: 1; }
+
+
+
+  #wr-template--28284233482460__whisker .wr-card-col { position: sticky; top: var(--wr-sticky-top); }
+
+  #wr-template--28284233482460__whisker .wr-card { border: var(--wr-card-bw) solid var(--wr-card-border); border-radius: var(--wr-card-r); overflow: hidden; background: var(--wr-card-bg); }
+
+  #wr-template--28284233482460__whisker .wr-card-top { min-height: 168px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 14px 12px 10px; }
+
+  #wr-template--28284233482460__whisker .wr-logo { height: var(--wr-logo-h); width: auto; max-width: 80%; object-fit: contain; }
+
+  #wr-template--28284233482460__whisker .wr-tp { width: 420px; display: flex; justify-content: center; transform: scale(var(--wr-tp-scale)); transform-origin: center center;
+
+    margin: calc(-12px * (1 - var(--wr-tp-scale))) calc(-210px * (1 - var(--wr-tp-scale))); }
+
+  #wr-template--28284233482460__whisker .wr-tp .tp-reviews-bar { justify-content: center !important; margin: 0 !important; width: auto !important; }
+
+  #wr-template--28284233482460__whisker .wr-guar { background: var(--wr-guar-bg); color: var(--wr-guar-text); border-radius: 4px; padding: 5px 10px; font: 800 12px/1 var(--f-head); letter-spacing: .6px; text-transform: uppercase; }
+
+  #wr-template--28284233482460__whisker .wr-card-h { font-family: var(--f-head); font-weight: 700; font-size: var(--fs-card-h); line-height: 1.3; color: var(--wr-heading); text-align: center; margin: 22px 22px 22px; text-wrap: balance; }
+
+  #wr-template--28284233482460__whisker .wr-card-img { aspect-ratio: 1 / 1; background: #fff; }
+
+  #wr-template--28284233482460__whisker .wr-card-img img { width: 100%; height: 100%; object-fit: cover; }
+
+  #wr-template--28284233482460__whisker .wr-card-p { font-family: var(--f-head); font-weight: 700; font-size: var(--fs-card-p); line-height: 1.8; color: var(--wr-body); text-align: center; margin: 22px 26px 24px; }
+
+  #wr-template--28284233482460__whisker .wr-card-btn { display: flex; align-items: center; justify-content: center; min-height: var(--wr-card-btn-h); padding: 12px 20px; background: var(--wr-card-btn-bg); color: var(--wr-card-btn-text);
+
+    text-decoration: none; font: 700 var(--fs-card-btn)/1.3 var(--f-head); border-radius: 0 0 calc(var(--wr-card-r) - var(--wr-card-bw)) calc(var(--wr-card-r) - var(--wr-card-bw)); }
+
+  #wr-template--28284233482460__whisker .wr-card-btn:hover, #wr-template--28284233482460__whisker .wr-cta:hover, #wr-template--28284233482460__whisker .wr-bar a:hover { filter: brightness(1.08); }
+
+
+
+  #wr-template--28284233482460__whisker .wr-foot { text-align: center; font-family: var(--f-head); font-size: var(--fs-footer); line-height: 2; color: var(--wr-muted); padding: 0 var(--wr-gutter) 90px; }
+
+  #wr-template--28284233482460__whisker .wr-foot a { text-decoration: underline; margin-left: 4px; }
+
+
+
+  #wr-template--28284233482460__whisker .wr-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: flex; justify-content: center; padding: 0 var(--wr-gutter) var(--wr-bar-off);
+
+    pointer-events: none; opacity: 0; transform: translateY(12px); transition: opacity .25s, transform .25s; }
+
+  #wr-template--28284233482460__whisker .wr-bar.is-on { opacity: 1; transform: none; pointer-events: auto; }
+
+  #wr-template--28284233482460__whisker .wr-bar a { display: flex; align-items: center; justify-content: center; width: var(--wr-bar-w); max-width: 100%; min-height: var(--wr-bar-h); padding: 10px;
+
+    border-radius: var(--wr-bar-r); background: var(--wr-bar-bg); color: var(--wr-bar-text); text-decoration: none; font: 800 var(--fs-bar)/1.6 var(--f-head); letter-spacing: .6px; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
+
+  @media (prefers-reduced-motion: reduce) { #wr-template--28284233482460__whisker .wr-bar { transition: none; } }
+
+
+
+  @media screen and (max-width: 767px) {
+
+    #wr-template--28284233482460__whisker .wr-mast-sec { display: none; }
+
+    #wr-template--28284233482460__whisker .wr-wrap { grid-template-columns: minmax(0, 1fr); row-gap: 42px; }
+
+    #wr-template--28284233482460__whisker .wr-h1 { margin-bottom: 6px; }
+
+    #wr-template--28284233482460__whisker .wr-pull { margin-bottom: 30px; }
+
+    #wr-template--28284233482460__whisker .wr-reviews { padding: 0 13px; gap: 46px; }
+
+    #wr-template--28284233482460__whisker .wr-card-col { position: static; }
+
+    #wr-template--28284233482460__whisker .wr-card-top { min-height: 0; padding: 16px 12px 12px; }
+
+    #wr-template--28284233482460__whisker .wr-card-h { margin: 20px 16px; }
+
+    #wr-template--28284233482460__whisker .wr-card-p { margin: 20px 22px; }
+
+    #wr-template--28284233482460__whisker .wr-bar { padding: 0; }
+
+    #wr-template--28284233482460__whisker .wr-bar a { width: 100%; border-radius: 0; }
+
+  }
+
+</style>
+
+
+
+<div id="wr-template--28284233482460__whisker" class="wr-root">
+
+  <header class="wr-mast"><div class="wr-mast-in">
+
+    <div class="wr-mast-name">The Whisker <i>Report</i></div><div class="wr-mast-sec">Feline Health & Wellness</div></div></header>
+
+
+
+  <div class="wr-wrap">
+
+    <article class="wr-article">
+
+      <h1 class="wr-h1">Vet Warns: "Scrubbing Your Cat's Water Bowl Every Day Is Quietly Pushing Them Toward Kidney Disease"</h1>
+
+      <p class="wr-date" data-wr-date data-auto="true" data-time="at 9:17 am EST">Nov 7, 2026 at 9:17 am EST</p><div class="wr-share" aria-hidden="true"><span class="s0">&lt;</span><span class="s1">f</span><span class="s2">x</span><span class="s3">p</span><span class="s4">@</span><span class="s5">&#9113;</span></div><p class="wr-pull">“Every cat owner who scrubs the bowl every day thinks they’re keeping it clean. They’re actually making the invisible problem worse.” —Dr. Katie, DVM</p><div class="wr-media wr-blk" ><img src="/cdn/shop/files/wr26-bowl-scrub-hero.jpg" alt="Hands scrubbing a cat&#39;s water bowl at the sink while a tabby cat watches, with a magnified view of biofilm bacteria" srcset="/cdn/shop/files/wr26-bowl-scrub-hero.jpg 375w, /cdn/shop/files/wr26-bowl-scrub-hero.jpg 750w, /cdn/shop/files/wr26-bowl-scrub-hero.jpg 1100w, /cdn/shop/files/wr26-bowl-scrub-hero.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk" >You scrub your cat's water bowl every day. That's the problem.</h2><div class="wr-copy" ><p>If you wash your cat's water bowl every single day...</p><p>Then you're already doing more than most cat owners. And it's still not working.</p><p>Because scrubbing doesn't clean a cat's bowl.</p><p>The slime you can't fully see is called biofilm, and it rebuilds itself within hours of every wash.</p><p>Worse, scrubbing is part of what keeps it coming back.</p><p>So your cat walks up, takes two sips and walks away. You think they're picky. They're actually avoiding it.</p><p>They can smell what's living on the inside of that bowl, even when it looks spotless to you.</p><p>Lazy owners aren't the ones I see this in. The cleanest homes I see have it too.</p><p>It comes down to what scrubbing does to a bowl, and why cats with a full, freshly washed water bowl still don't drink enough.</p><p>Low water intake is tied to kidney disease, bladder stones and UTIs.</p><p>And by the time it shows up at a checkup, the damage to their kidneys is often already done.</p><p>Here's what's really going on inside that bowl, and the one test that proves it in five seconds.</p></div><div class="wr-media wr-blk" ><img src="/cdn/shop/files/wr26-vet-exam-table.jpg" alt="A tired cat lying on a vet&#39;s exam table while the vet holds her head in her hands" srcset="/cdn/shop/files/wr26-vet-exam-table.jpg 375w, /cdn/shop/files/wr26-vet-exam-table.jpg 750w, /cdn/shop/files/wr26-vet-exam-table.jpg 1100w, /cdn/shop/files/wr26-vet-exam-table.jpg 1500w" width="1500" height="1500" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk" >Why Scrubbing Your Cat's Bowl Doesn't Clean It</h2><div class="wr-copy" ><p>I'm Dr. Katie. I'm a veterinarian, and cat hydration is the conversation I have more than any other.</p><p>It always starts the same way. An owner brings in a cat with urine that's too concentrated, or kidney values that are starting to creep.</p><p>"I don't understand," they tell me. "I scrub her bowl every single night. Hot water, soap, the works!"</p><p>Then I ask them to go home and run a finger around the inside of that bowl the next morning.</p><p>They always call me back. A slippery coating on the walls. A pink or orange ring right at the waterline. Less than a day after they scrubbed it.</p></div><div class="wr-media wr-blk" ><img src="/cdn/shop/files/wr26-bowl-finger-test.jpg" alt="A fingertip with a faint pink smudge over a washed cat water bowl with a thin pink line at the waterline" srcset="/cdn/shop/files/wr26-bowl-finger-test.jpg 375w, /cdn/shop/files/wr26-bowl-finger-test.jpg 750w, /cdn/shop/files/wr26-bowl-finger-test.jpg 1100w, /cdn/shop/files/wr26-bowl-finger-test.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><div class="wr-copy" ><p>Here's why.</p><p>Every time you scrub a plastic bowl, your sponge leaves tiny scratches. So does your cat's barbed tongue, every time they drink.</p><p>Every scratch is a place for bacteria to anchor where your sponge can't reach.</p><p>Scrubbing knocks off the top layer. The bacteria sitting in the scratches survive, and the film rebuilds itself within hours of every wash.</p><p>Ceramic bowls look smoother, but the film still builds up on the glaze, and a chipped glaze holds it even better.</p><p>The sponge you scrub it with is worse. In the NSF germ study I'll show you below, the dish sponge was the germiest thing they swabbed.</p><p>So the harder you scrub, the more places you give it to hide.</p></div><div class="wr-media wr-blk" ><img src="/cdn/shop/files/wr26-bowl-sponge-scratches.jpg" alt="A just-scrubbed plastic bowl covered in sponge scratches with pink film left in them, with a magnified view of bacteria inside a scratch" srcset="/cdn/shop/files/wr26-bowl-sponge-scratches.jpg 375w, /cdn/shop/files/wr26-bowl-sponge-scratches.jpg 750w, /cdn/shop/files/wr26-bowl-sponge-scratches.jpg 1100w, /cdn/shop/files/wr26-bowl-sponge-scratches.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk" >What's Actually Growing In Your Cat's "Clean" Bowl</h2><div class="wr-copy" ><p>Let me walk you through it.</p><p>Bacteria are everywhere. They ride in on your cat's saliva, on food crumbs from their whiskers, and on dust in the air.</p><p>In open water they drift around on their own. Scientists call these planktonic bacteria, and on their own they're easy to rinse away.</p><p>But once they settle on the wall of a bowl, they change.</p><p>Here's what happens:</p><ul><li>They anchor themselves to the surface, and in a plastic bowl, deep in the scratches, and stop drifting</li><li>They start making a sticky slime called extracellular polymeric substance, or EPS</li><li>They signal each other with chemical messages, a process called quorum sensing, and build the colony together</li><li>The slime grows into a layered film that shields the bacteria inside it from water and soap</li></ul></div><div class="wr-media wr-blk" ><img src="/cdn/shop/files/wr26-bowl-biofilm-closeup.jpg" alt="A calico cat drinking from a small ceramic water bowl with a pink film ring, with a magnified view of biofilm bacteria" srcset="/cdn/shop/files/wr26-bowl-biofilm-closeup.jpg 375w, /cdn/shop/files/wr26-bowl-biofilm-closeup.jpg 750w, /cdn/shop/files/wr26-bowl-biofilm-closeup.jpg 1100w, /cdn/shop/files/wr26-bowl-biofilm-closeup.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><div class="wr-copy" ><p>That film is called a biofilm. It's the slippery coating you feel the morning after you scrub.</p><p>The pink ring at the waterline is a bacterium called Serratia marcescens. It shows up wherever water sits still and the chlorine from your tap has faded. On its own it won't hurt your cat. It's the part of the biofilm you can actually see.</p><p>Soap and a sponge wipe off the surface. The EPS keeps the colony underneath holding on. That's why it comes back no matter how hard you scrub.</p></div><div class="wr-media wr-blk" ><img src="/cdn/shop/files/wr26-bowl-lab-swab.jpg" alt="A gloved hand swabbing a pet water bowl next to petri dishes growing bacteria and mold" srcset="/cdn/shop/files/wr26-bowl-lab-swab.jpg 375w, /cdn/shop/files/wr26-bowl-lab-swab.jpg 750w, /cdn/shop/files/wr26-bowl-lab-swab.jpg 1100w, /cdn/shop/files/wr26-bowl-lab-swab.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk" >What Researchers Found In Pet Bowls</h2><div class="wr-copy" ><p>You don't have to take my word for it.</p><p>In 2011, NSF International, the public health and safety organization, swabbed 30 everyday items in 22 volunteer households to see where germs were hiding.</p><p>Pet bowls came in fourth. Only the dish sponge, the kitchen sink and the toothbrush holder had more.</p><p>The average pet bowl carried 1,476,612 microorganisms per 10 square centimeters.</p><p>And in those homes, the pet bowls had:</p><ul><li>E. coli in 9% of homes</li><li>Staphylococcus in 14%</li><li>Coliform bacteria, the group that includes bacteria from the gut, in 18%</li><li>Yeast and mold in 45%</li></ul><p>These are bowls people wash. That's the kind of thing building up in a bowl your cat drinks from every day.</p><p>Cats descend from desert animals. Their thirst drive is naturally low, which is why so many of them don't drink enough on their own. Put a cat on dry food and the gap gets bigger.</p><p>Over time, chronic low water intake is tied to kidney disease, bladder stones and UTIs, three of the most common problems I treat.</p><p>So when the one water source in the house smells off, your cat doesn't complain. They just drink less.</p></div><div class="wr-media wr-blk" ><img src="/cdn/shop/files/wr26-bowl-still-water.jpg" alt="A day-old cat water bowl with crumbs, specks and a faint pink ring while a cat walks away" srcset="/cdn/shop/files/wr26-bowl-still-water.jpg 375w, /cdn/shop/files/wr26-bowl-still-water.jpg 750w, /cdn/shop/files/wr26-bowl-still-water.jpg 1100w, /cdn/shop/files/wr26-bowl-still-water.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk" >Why Still Water Makes It Worse</h2><div class="wr-copy" ><p>Even a perfectly scrubbed bowl has a second problem: the water just sits there.</p><p>Every hour it sits, your cat's saliva, food crumbs and dust settle into it, and the bacteria left on the bowl have everything they need.</p><p>Tap water carries chlorine, sediment and minerals, and in some homes, traces of heavy metals. Cats can taste and smell what we don't notice.</p><p>Topping it up doesn't help. Dumping and refilling doesn't help. The bowl itself is the problem.</p><p>So quit scrubbing harder. Stop giving your cat water in a bowl.</p></div><div class="wr-media wr-blk" ><img src="/cdn/shop/files/wr26-bowl-plastic-vs-steel.jpg" alt="A scratched, slimy plastic bowl next to the smooth stainless steel basin of a fountain with clear water" srcset="/cdn/shop/files/wr26-bowl-plastic-vs-steel.jpg 375w, /cdn/shop/files/wr26-bowl-plastic-vs-steel.jpg 750w, /cdn/shop/files/wr26-bowl-plastic-vs-steel.jpg 1100w, /cdn/shop/files/wr26-bowl-plastic-vs-steel.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk" >What A Safe Water Setup Actually Needs</h2><div class="wr-copy" ><p>A cat's water setup needs three things working together: a surface with no scratches for biofilm to anchor in, a filter that takes out what cats don't like, and moving water that tempts them to come back.</p><p>Stainless steel checks the first box. It's non-porous, so bacteria has nothing to grip onto, nothing to hide in, even between cleanings. It's the same material you trust for your own cookware.</p><p>After years of recommending stainless steel, there's one fountain I point every owner to: <a href="/products/2-2l-fountain" title="KittySpout 2.2L">KittySpout</a>.</p></div><div class="wr-media wr-blk" ><a href="/products/2-2l-fountain"><img src="/cdn/shop/files/wr26-2-2l-grey-cat-drinks.jpg" alt="A grey and white cat drinking from the KittySpout 2.2L fountain" srcset="/cdn/shop/files/wr26-2-2l-grey-cat-drinks.jpg 375w, /cdn/shop/files/wr26-2-2l-grey-cat-drinks.jpg 750w, /cdn/shop/files/wr26-2-2l-grey-cat-drinks.jpg 1100w, /cdn/shop/files/wr26-2-2l-grey-cat-drinks.jpg 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</a></div><h2 class="wr-sub wr-blk" >The Fountain I Recommend To Cat Owners</h2><div class="wr-copy" ><p>The KittySpout 2.2L is built around a stainless steel basin and spout, so there's no scratched plastic bowl for biofilm to anchor in. The water keeps moving and runs through 3-layer filtration that filters out 99% of impurities.</p><p>It's compact enough for an apartment or a single-cat home, quiet enough to sit in a bedroom, and the whole basin goes in the dishwasher. No more scrubbing a bowl every night.</p><p>The thing owners tell me first is always the same: their cat walked straight up to it and started drinking. Cats who took two sips from their bowl and walked away start coming back to it all day.</p></div><div class="wr-media wr-blk" ><img src="/cdn/shop/files/wr26-cat-drinks-2-2l-living-room.jpg" alt="A tabby cat drinking from the KittySpout 2.2L fountain in a living room" srcset="/cdn/shop/files/wr26-cat-drinks-2-2l-living-room.jpg 375w, /cdn/shop/files/wr26-cat-drinks-2-2l-living-room.jpg 750w, /cdn/shop/files/wr26-cat-drinks-2-2l-living-room.jpg 1100w, /cdn/shop/files/wr26-cat-drinks-2-2l-living-room.jpg 1500w" width="1500" height="1500" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk" >What Cat Owners Noticed After Switching</h2><div class="wr-copy" ><p>I'm not the only one who's seen it. These are real KittySpout reviews from cat owners who swapped the water bowl for a fountain.</p><p>"This product has saved our cat's health. He suddenly started refusing to drink from his bowl. He happily drinks from the cat fountain now. Excellent." —Rachel B., Trustpilot</p><p>"My two cats preferred drinking water from a plastic mug in the bathroom sink(!). I got KittySpout to try to break that habit and it seems to be working. Both of them drink almost exclusively from the fountain now and haven't been begging me to put back the mug in the sink. Hooray!" —ELeslie, Trustpilot</p><p>"Cats now won't drink from a water bowl, only from the fountain." —Woody F., Trustpilot</p></div><div class="wr-media wr-blk" ><img src="/cdn/shop/files/wr26-2-2l-bengal-real.jpg" alt="A Bengal cat sitting beside the KittySpout 2.2L fountain" srcset="/cdn/shop/files/wr26-2-2l-bengal-real.jpg 375w, /cdn/shop/files/wr26-2-2l-bengal-real.jpg 750w, /cdn/shop/files/wr26-2-2l-bengal-real.jpg 1100w, /cdn/shop/files/wr26-2-2l-bengal-real.jpg 1500w" width="1500" height="1001" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk is-small" >What Makes The KittySpout 2.2L Different?</h2><div class="wr-copy" ><p>After recommending it for years and hearing back from owners, here's what sets KittySpout apart:</p><ul><li><strong>Stainless Steel Basin And Spout</strong> that's non-porous, so bacteria has nothing to grip onto</li><li><strong>Moving, Filtered Water</strong> with 3-layer filtration that filters out 99% of impurities, including hair, debris and chlorine</li><li><strong>Quiet Pump</strong> rated under 25dB, so it won't startle shy cats</li><li><strong>Dishwasher Safe</strong>, so cleaning takes minutes, not a nightly scrubbing session</li><li><strong>LED Water-Level Window</strong> so you can see when it's time to top it up</li><li><strong>365-Day Satisfaction Guarantee</strong> if your cat doesn't take to it</li></ul></div><div class="wr-media wr-blk" ><a href="/products/2-2l-fountain"><img src="/cdn/shop/files/image_1_03bc2f66-23de-4f60-8abe-21642b1c9dbc.png" alt="The KittySpout 2.2L with its free gifts: shipping, cleaning kit, cat toy and mystery gift" srcset="/cdn/shop/files/image_1_03bc2f66-23de-4f60-8abe-21642b1c9dbc.png 375w, /cdn/shop/files/image_1_03bc2f66-23de-4f60-8abe-21642b1c9dbc.png 750w, /cdn/shop/files/image_1_03bc2f66-23de-4f60-8abe-21642b1c9dbc.png 1100w, /cdn/shop/files/image_1_03bc2f66-23de-4f60-8abe-21642b1c9dbc.png 1500w" width="1500" height="1500" loading="lazy" sizes="(max-width: 767px) 100vw, 748px" style="object-position:79.395% 39.258%;">
+</a></div><h2 class="wr-sub wr-blk" >Where Can I Get The KittySpout 2.2L?</h2><div class="wr-copy" ><p>If you want to help your cat drink more, and lower their risk of kidney disease, bladder stones and UTIs... without scrubbing a water bowl every single night... then you'll want to check the offer below.</p><p>Right now, KittySpout is running 50% off the 2.2L, with free gifts and free shipping on every order.</p><p>Offers like this don't last, and the most popular fountains sell out fast.</p><p>If you leave this page without checking, there's no guarantee the discount will still be there when you come back.</p></div><h2 class="wr-sub wr-blk" >Covered By A 365-Day Satisfaction Guarantee</h2><div class="wr-copy" ><p>KittySpout backs every fountain with a 365-day satisfaction guarantee. If your cat doesn't take to it, we’ll fix it, swap it, or refund it within 45 days.</p><p>With thousands of reviews from cat owners, the odds are good your cat will love it. But if they don't, you have a full year to decide.</p></div><div class="wr-media wr-blk" ><img src="/cdn/shop/files/wr26-xray-bladder-stones.jpg" alt="A cat X-ray with bladder stones circled in red" srcset="/cdn/shop/files/wr26-xray-bladder-stones.jpg 375w, /cdn/shop/files/wr26-xray-bladder-stones.jpg 750w, /cdn/shop/files/wr26-xray-bladder-stones.jpg 1100w, /cdn/shop/files/wr26-xray-bladder-stones.jpg 1500w" width="1500" height="837" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk" >How Much Longer Will You Keep Scrubbing That Bowl?</h2><div class="wr-copy" ><p>Cats that don't drink enough, day after day, face a higher risk of:</p><ul><li>Kidney disease</li><li>Bladder stones and urinary blockages</li><li>UTIs</li></ul><p>That's a lot of discomfort for your cat... and a lot of vet bills.</p><p>Tonight, run your finger around the inside of your cat's bowl. Feel what's been growing in there since you last washed it.</p><p>Don't wait for the signs to show up first.</p><p>Don't wait for that late-night emergency visit.</p><p>Clean, moving water in a stainless steel fountain is one of the simplest things you can do to help your cat drink more, every single day.</p><p>For a fraction of what a single emergency visit costs, you can give your cat water they actually want to drink.</p><p>The choice is yours: keep scrubbing the bowl and hope for the best, or stop giving your cat water in a bowl.</p><p><a href="/products/2-2l-fountain" title="KittySpout 2.2L">Click the button below to check if the KittySpout 2.2L is still available at 50% off!</a></p><p>I wish every cat owner knew this before they scrubbed their first water bowl.</p><p><strong>Don't wait for a vet visit to make the switch. Your cat's health, and your peace of mind, depend on the choice you make right now.</strong></p></div><div  style="--cta-h: 46px; --cta-fs: 16px;" class="wr-cta-wrap" data-cta-m-h="68" data-cta-m-fs="14">
+
+              <a class="wr-cta" href="/products/2-2l-fountain">Apply discount and check availability</a><p class="wr-cta-note">Click the button above to see if KittySpout is still offering 50% off and free shipping</p></div>
+
+            <style>@media screen and (max-width: 767px) { #wr-template--28284233482460__whisker [data-cta-m-h="68"][data-cta-m-fs="14"] { --cta-h: 68px; --cta-fs: 14px; } }</style><div class="wr-reviews"><div class="wr-rev"  style="--rev-fs: 16px;" data-rev-m="14"><div class="wr-rev-in">
+
+              <p>"My cat was having digestive issues and I noticed she wasn't drinking from her bowl, she was drinking from my water glass. She prefers the fountain (2, actually) by far. The fountain is easy to maintain. Once a week, I clean the fountains and she jumps up and drinks her fill. I suggest your fountain to every cat owner. Both of us love your fountains."</p>
+
+              <div class="who">Henry E. <span class="wr-stars"><i></i><i></i><i></i><i></i><i></i></span> <span class="src">Trustpilot</span></div>
+
+            </div></div>
+
+            <style>@media screen and (max-width: 767px) { #wr-template--28284233482460__whisker [data-rev-m="14"] { --rev-fs: 14px; } }</style><div class="wr-rev"  style="--rev-fs: 16px;" data-rev-m="14"><div class="wr-rev-in">
+
+              <p>"Both my cats drink so much more water Not very often would I see the cats drinking from their normal bowl instead they would prefer to drink from a puddle in the garden. Since I purchased the kitty fountain They now no longer drink from dirty puddles and they seem to enjoy drinking from the fountain they also like to play with the water 100% happy cat customers"</p>
+
+              <div class="who">Christopher K. <span class="wr-stars"><i></i><i></i><i></i><i></i><i></i></span> <span class="src">Trustpilot</span></div>
+
+            </div></div>
+
+            <style>@media screen and (max-width: 767px) { #wr-template--28284233482460__whisker [data-rev-m="14"] { --rev-fs: 14px; } }</style><div class="wr-rev"  style="--rev-fs: 16px;" data-rev-m="14"><div class="wr-rev-in">
+
+              <p>"I have 4 indoor cats that love to drink from the Kittyspout fountain. The 8 month old cat likes to dip her front paws into the water. Of course, I have to clean it more often but it's not difficult to clean. They were without the fountain for approx 1 month due to a pump malfunction and begrudgingly drank from a bowl that I had to fill twice a day. They circled me as I was fixing the fountain. As soon as I was finished setting up the kittyspout with the new parts, all 4 of them dove in. This is a sanitary and easy way to keep fresh water for your pets."</p>
+
+              <div class="who">Martha C. <span class="wr-stars"><i></i><i></i><i></i><i></i><i></i></span> <span class="src">Trustpilot</span></div>
+
+            </div></div>
+
+            <style>@media screen and (max-width: 767px) { #wr-template--28284233482460__whisker [data-rev-m="14"] { --rev-fs: 14px; } }</style></div></article>
+
+
+
+    <aside class="wr-card-col">
+
+      <div class="wr-card">
+
+        <div class="wr-card-top"><img src="/cdn/shop/files/wr26-kittyspout-logo.png" alt="KittySpout" srcset="/cdn/shop/files/wr26-kittyspout-logo.png 352w, /cdn/shop/files/wr26-kittyspout-logo.png 600w" width="600" height="122" class="wr-logo">
+<div class="wr-tp"><div class="tp-reviews-bar tpb-dynamic-center-24-24-0-0" data-tp-style="dynamic"><div
+        class="trustpilot-widget"
+        data-locale="en-US"
+        data-template-id="5419b6ffb0d04a076446a9af"
+        data-businessunit-id="612696f3a34a67001d2748e7"
+        data-style-height="24px"
+        data-style-width="420px"
+        data-theme="light"
+        data-text-color="#191919"
+      >
+        <a href="https://www.trustpilot.com/review/kittyspout.com?utm_medium=trustbox&utm_source=MicroCombo" target="_blank" rel="noopener noreferrer">Trustpilot</a>
+      </div>
+      <script>
+        /* Load the TrustBox bootstrap once per page, then init any widgets rendered after load */
+        (function () {
+          function initAll() {
+            if (!window.Trustpilot) return;
+            document.querySelectorAll('.tp-reviews-bar .trustpilot-widget').forEach(function (el) {
+              if (!el.dataset.tpLoaded) {
+                el.dataset.tpLoaded = '1';
+                window.Trustpilot.loadFromElement(el, true);
+              }
+            });
+          }
+          if (window.__tpBootstrapRequested) { initAll(); return; }
+          window.__tpBootstrapRequested = true;
+          var s = document.createElement('script');
+          s.src = '/tp/bootstrap.js';
+          s.async = true;
+          s.onload = initAll;
+          document.head.appendChild(s );
+        })();
+      </script></div>
+
+<style>
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    
+    margin-top: 0px;
+    margin-bottom: 0px;
+    /* Crop-proofing: never let a parent clip or shrink the widget */
+    overflow: visible !important;
+    flex-shrink: 0;
+  }
+  
+  /* Snug mode: sections wrap this snippet in their own spacer divs
+     (e.g. the hero's .review-row has margin-bottom:15px). Collapse those
+     so the "Space below" slider is the ONLY gap between the bar and the
+     headline — same tight look in every section. */
+  .review-row:has(> .tp-reviews-bar.tpb-dynamic-center-24-24-0-0),
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-center-24-24-0-0) {
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .trustpilot-widget {
+    width: 420px;
+    max-width: 100%;
+    height: 24px;
+    flex-shrink: 0;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .trustpilot-widget iframe {
+    /* The TrustBox sets its own inline size; guard against theme CSS
+       that squeezes iframes (e.g. iframe { max-width:100% } on a
+       narrower parent would crop/center the widget content) */
+    min-width: 100%;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-static-link {
+    display: inline-flex;
+    align-items: center;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-static-img {
+    display: block;
+    height: 24px;
+    width: auto;
+    max-width: none;
+    mix-blend-mode: multiply;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-gold-stars { display: flex; }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-gold-stars svg {
+    width: 16px;
+    height: 16px;
+    fill: #f5a623;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-gold-text p {
+    margin: 0;
+    font-size: 16px;
+    line-height: normal;
+    font-family: inherit;
+  }
+  @media screen and (max-width: 768px) {
+    .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-static-img {
+      height: 24px;
+    }
+    /* MOBILE FIX — keep the full desktop widget (stars + "4,562 reviews
+       on Trustpilot") and scale it down proportionally, anchored LEFT.
+       Shrinking the iframe width instead (old behavior) makes the widget
+       drop the review count and center itself. */
+    .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .trustpilot-widget {
+      width: 420px;
+      max-width: none;
+      height: 24px;
+      transform: scale(calc(24 / 24));
+      transform-origin: left center;
+      /* remove the layout gap left behind by the scale-down */
+      margin-right: calc(-420px * (1 - (24 / 24)));
+      margin-top: calc(-24px * (1 - (24 / 24)) / 2);
+      margin-bottom: calc(-24px * (1 - (24 / 24)) / 2);
+    }
+    
+    .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .trustpilot-widget { transform-origin: center center; margin-right: 0; }
+    
+  }
+  /* Small phones (e.g. 360px): the scaled widget is ~350px wide and ran ~7px past the screen edge.
+     Scale it 5% further there so it fits (2026-10-07). */
+  @media screen and (max-width: 374px) {
+    .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .trustpilot-widget {
+      transform: scale(calc(24 / 24 * 0.95));
+      
+    }
+  }
+</style></div><div class="wr-guar">365-Day Satisfaction Guarantee</div></div><h2 class="wr-card-h">Help Your Cat Drink More Every Day With KittySpout</h2><div class="wr-card-img"><img src="/cdn/shop/files/image_1_03bc2f66-23de-4f60-8abe-21642b1c9dbc.png" alt="The KittySpout 2.2L fountain with its free gifts" srcset="/cdn/shop/files/image_1_03bc2f66-23de-4f60-8abe-21642b1c9dbc.png 352w, /cdn/shop/files/image_1_03bc2f66-23de-4f60-8abe-21642b1c9dbc.png 800w" width="800" height="800" loading="lazy" style="object-position:79.395% 39.258%;"></div><p class="wr-card-p">Get the #1 vet-recommended cat fountain in America for cleaner water and better hydration</p><a class="wr-card-btn" href="/products/2-2l-fountain">Check Availability ›</a>
+
+      </div>
+
+    </aside>
+
+  </div>
+
+
+
+  <footer class="wr-foot">
+
+    <div>© 2026 The Whisker Report. All Rights Reserved. <a href="/policies/privacy-policy">Privacy Policy</a> <a href="/policies/terms-of-service">Terms of Use</a></div><div>THIS IS AN ADVERTISEMENT AND NOT AN ACTUAL NEWS ARTICLE, BLOG, OR CONSUMER PROTECTION UPDATE</div></footer><div class="wr-bar" data-wr-bar data-reveal="60"><a href="/products/2-2l-fountain">GET 50% OFF NOW!</a></div></div>
+
+
+
+<script>
+
+  (function () {
+
+    var root = document.getElementById('wr-template--28284233482460__whisker');
+
+    if (!root) return;
+
+    var d = root.querySelector('[data-wr-date]');
+
+    if (d && d.getAttribute('data-auto') === 'true') {
+
+      var m = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], n = new Date();
+
+      d.textContent = m[n.getMonth()] + ' ' + n.getDate() + ', ' + n.getFullYear() + ' ' + (d.getAttribute('data-time') || '');
+
+    }
+
+    var bar = root.querySelector('[data-wr-bar]');
+
+    if (bar) {
+
+      var pct = parseFloat(bar.getAttribute('data-reveal')) || 0;
+
+      var t = function () { bar.classList.toggle('is-on', window.scrollY > window.innerHeight * pct / 100); };
+
+      window.addEventListener('scroll', t, { passive: true }); t();
+
+    }
+
+  })();
+
+</script>
+
+
+
+
+
+</section>

@@ -1,0 +1,486 @@
+<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/blog">Blogs</a></li>
+
+      <li aria-current="page">Why Do Cats Knead? And How to Stop the Claws Hurting</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Why Do Cats Knead? And How to Stop the Claws Hurting</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-09-29">29 Sep 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>9 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/Image_of_cat_kneading_4d7bce59-5ba6-4a47-b113-87db940f4af7.jpg"
+
+               srcset="/cdn/shop/articles/Image_of_cat_kneading_4d7bce59-5ba6-4a47-b113-87db940f4af7.jpg 700w, /cdn/shop/articles/Image_of_cat_kneading_4d7bce59-5ba6-4a47-b113-87db940f4af7.jpg 1100w, /cdn/shop/articles/Image_of_cat_kneading_4d7bce59-5ba6-4a47-b113-87db940f4af7.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="Why Do Cats Knead? And How to Stop the Claws Hurting"
+
+               width="1400" height="933" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-kneading-does-four-jobs-at-once-1">Kneading Does Four Jobs at Once</a></li><li><a href="#sec-four-fixes-for-painful-kneading-2">Four Fixes for Painful Kneading</a></li><li><a href="#sec-kneading-session-length-and-the-glazed-over-look-3">Kneading Session Length and the Glazed-Over Look</a></li><li><a href="#sec-hind-leg-and-four-paw-kneading-4">Hind-Leg and Four-Paw Kneading</a></li><li><a href="#sec-when-a-change-in-kneading-needs-a-vet-5">When a Change in Kneading Needs a Vet</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p dir="ltr"><span>Kneading is the slow push-and-pull a cat makes with its front paws against something soft. Owners bring two questions to it: why do cats knead, and how do you stop it hurting?</span></p>
+<p dir="ltr"><span>Answering the first: the movement does four separate jobs, and only one of them is really about how your cat feels towards you. The second is that you almost never have to choose between the affection and your skin.</span></p>
+<p dir="ltr"><span>This gets asked more often than owners expect, and it usually comes wrapped in an apology. Wanting the scratching to stop does not make you a bad owner. It makes you someone whose cat has claws.</span></p>
+<h2 id="sec-kneading-does-four-jobs-at-once-1" dir="ltr"><span>Kneading Does Four Jobs at Once</span></h2>
+<p style="text-align: center;"><span><iframe src="https://www.tiktok.com/player/v1/7470002850374946053?music_info=1&amp;description=1" width="325" height="580" title="TikTok video by @veterinarysecrets" style="border: 0;">
+</iframe></span></p>
+<h3 dir="ltr"><span>1. The Nursing Reflex Never Switched Off</span></h3>
+<p dir="ltr"><span>A nursing kitten presses alternately against its mother's mammary gland to bring the milk down. Oklahoma State University animal behavior scientist Fanucchi puts the mechanics plainly: "The way the behavior starts is: they knead the mother's mammary glands to actually suck the milk."</span></p>
+<p dir="ltr"><span>Which is where the habit comes from. Laid down in the first weeks of life, the pattern comes bundled with warmth and safety and food, and it survives weaning still attached to that company.</span></p>
+<p dir="ltr"><span>What it does not survive with is the expectation. Certified applied animal behaviorist Kristyn Vitale draws the line in </span><a href="https://www.scientificamerican.com/article/why-do-cats-knead-like-theyre-making-biscuits/"><span>Scientific American</span></a><span>: "Adult cats aren't expecting their favorite blanket or human to start lactating."</span></p>
+<p dir="ltr"><span>Your cat is repeating a movement that carries good associations. That is a different thing entirely.</span></p>
+<h3 dir="ltr"><span>2. Scent Glands in the Paw Pads Mark Whatever Gets Kneaded</span></h3>
+<p dir="ltr"><span>Between each toe pad sits a scent gland. Press the paw down and it compresses against whatever is underneath, transferring a little of your cat's own smell onto it.</span></p>
+<p dir="ltr"><span>Which means a kneading cat is depositing as well as remembering. Fanucchi describes the movement stretching the muscles while activating those glands, a friendly way for a cat to stake a claim on a favorite person or sleeping spot.</span></p>
+<p dir="ltr"><span>As compliments go it is stranger than "she loves you", and more specific: your cat is labeling you. Much of </span><a href="/blogs/blog/how-cats-choose-their-favorite-person"><span>how cats choose their favorite person</span></a><span> works on the same logic.</span></p>
+<h3 dir="ltr"><span>3. The Same Movement Stretches the Forelimbs</span></h3>
+<p dir="ltr"><span>Extend the paw, draw it back, repeat: that simple cycle takes the forelimb through its full range of movement under the cat's own body weight.</span></p>
+<p dir="ltr"><span>Which explains the clustering: cats knead on waking and before sleeping because that is when a stretch is worth having.</span></p>
+<h3 dir="ltr"><span>4. Blanket-Suckling Traces Back to How Early a Kitten Was Weaned</span></h3>
+<p dir="ltr"><span>Some cats do not stop at kneading the blanket. They take a mouthful of it and suckle while they work, and owners often wonder whether they caused it.</span></p>
+<p dir="ltr"><span>Evidence points elsewhere. Ahola studied 5,726 Finnish domestic cats and found those weaned before eight weeks of age significantly more likely to show owner-reported behavior problems than cats weaned at twelve to thirteen weeks.</span></p>
+<p dir="ltr"><span>Ahola recorded wool sucking in 32% of that sample, less common again in cats weaned late or not at all. Weaning ends the suckling before the drive to do it has faded. The behavior carries on and finds fabric.</span></p>
+<p dir="ltr"><span>For the same reason, twelve weeks rather than eight is the sensible minimum on any </span><a href="/blogs/blog/new-kitten-checklist"><span>new kitten checklist</span></a><span>.</span></p>
+<p dir="ltr"><span>One last thing here, because it worries people. A cat that never kneads at all is not withholding anything. Vitale is direct about it: "If your cat doesn't knead, that doesn't mean it doesn't have a bond with you. There are probably other affiliative behaviors they show." That might be </span><a href="/blogs/blog/why-do-some-cats-like-to-sit-on-shoulders"><span>sitting on your shoulders</span></a><span> or sleeping against your back.</span></p>
+<p dir="ltr"><span>Julia Albright of the University of Tennessee allows that a non-kneader might be slightly stressed. She is equally clear it may just be a cat who does not express affection that particular way.</span></p>
+<h2 id="sec-four-fixes-for-painful-kneading-2" dir="ltr"><span>Four Fixes for Painful Kneading</span></h2>
+<h3 dir="ltr"><span>1. One Dedicated Blanket Becomes the Cat's Kneading Spot</span></h3>
+<p dir="ltr"><span>Put a thick plush blanket on your lap before the cat settles, every time, and let the kneading happen on that.</span></p>
+<p dir="ltr"><span>Your cat is choosing a texture, and plush competes very well against skin. Most cats knead one habitual spot, so you are usually only substituting in one place.</span></p>
+<p dir="ltr"><span>I put this first because it needs your cat's cooperation exactly once. Owners who keep it up describe cats that come to prefer the blanket and wait for it to go down before climbing up.</span></p>
+<h3 dir="ltr"><span>2. Trim Claws Fortnightly, Never for an Outdoor Cat</span></h3>
+<p dir="ltr"><span>Where the blanket fails, the claw itself is the next place to look. Blunting the tip removes the puncture without removing the claw, and owners who stay on top of it tend to settle into a fortnightly rhythm.</span></p>
+<p dir="ltr"><span>Two caveats rarely attached to this advice. If your cat goes outside unsupervised, do not trim: those claws are how it gets away from trouble.</span></p>
+<p dir="ltr"><span>Older cats also retract their claws less easily than young ones. So if your senior cat has started catching you more often, that is mechanics, and scolding is both unkind and pointless.</span></p>
+<h3 dir="ltr"><span>3. Lift the Paw and Say Ouch, But Never Punish the Behavior</span></h3>
+<p dir="ltr"><span>For the cat that refuses the blanket and hates the clippers, a third option works in the moment itself.</span></p>
+<p dir="ltr"><span>Here is how. Slide a fingertip under the offending claws to lift them off your skin, and mark it with a short sharp sound at the same time. You are interrupting, and the contact never ends. The cat learns to soften.</span></p>
+<p dir="ltr"><span>What you must not do is punish it. No shouting, no water spray, no shutting the cat out of the room.</span></p>
+<p dir="ltr"><span>Kneading is instinctive and self-reinforcing. Punishing an involuntary behavior teaches a cat to be wary of you, and does nothing about the claws.</span></p>
+<h3 dir="ltr"><span>4. Declawing Amputates the Last Toe Bone</span></h3>
+<p dir="ltr"><span>One option remains, and owners in real pain do ask about it. Declawing is not a nail trim: it amputates the last bone of each toe, and the evidence on what follows is not ambiguous.</span></p>
+<p dir="ltr"><span>A retrospective study in the </span><a href="https://journals.sagepub.com/doi/10.1177/1098612X17705044"><span>Journal of Feline Medicine and Surgery</span></a><span> compared 137 declawed cats against 137 that had not been declawed. Declawing was associated with a higher risk of persistent pain, showing up as inappropriate elimination and as biting.</span></p>
+<p dir="ltr"><span>Spell that trade out and it gets worse. A cat that can no longer use its claws reaches for its teeth instead, and a cat in ongoing foot pain starts avoiding the litter tray. You would be swapping scratched forearms for two harder problems.</span></p>
+<p dir="ltr"><span>Lawmakers have read that same evidence and acted on it. Declawing is now banned outright across the UK, Australia and New Zealand, and in a growing number of US states.</span></p>
+<h2 id="sec-kneading-session-length-and-the-glazed-over-look-3" dir="ltr"><span>Kneading Session Length and the Glazed-Over Look</span></h2>
+<p dir="ltr"><span>A long kneading session is normal, and so is the glazed-over look. Owners ask about duration far more often than intensity: the cat works away for five or ten minutes, eyes half shut.</span></p>
+<p dir="ltr"><span>Glazed over means the motion is working. A vet-reviewed guide from </span><a href="https://www.dutch.com/blogs/cats/cat-kneading-blanket"><span>Dutch</span></a><span>, updated in July 2026, says exactly that: "Cats find kneading soothing, and your cat may look like they're in a trance because the kneading motion is calming to them."</span></p>
+<p dir="ltr"><span>Knowing where the pattern came from helps. Albright explains: "A kitten kneads on his mother's abdomen as a way of telling her he is hungry and ready for her milk." A kitten purrs at the same time to ask its mother to stay still. It usually falls asleep mid-feed.</span></p>
+<p dir="ltr"><span>Adult cats run exactly that course, ending in sleep.</span></p>
+<p dir="ltr"><span>Length on its own tells you very little. What the kneading is paired with tells you a great deal. That same guide flags kneading alongside stiff body language or aggression as a possible sign of anxiety, and that pairing is worth raising with your vet. A long purring session that ends in a sleeping cat is not.</span></p>
+<h2 id="sec-hind-leg-and-four-paw-kneading-4" dir="ltr"><span>Hind-Leg and Four-Paw Kneading</span></h2>
+<p dir="ltr"><span>Of everything owners ask about why do cats knead, this is the corner with almost nothing written about it anywhere. Some cats do not stop at the front paws. They tread with the back legs too, often straddling a leg, an arm or a soft toy.</span></p>
+<p dir="ltr"><span>Notice that every clinical description of kneading is of the front paws alternating. Albright opens </span><a href="https://theconversation.com/why-do-cats-knead-with-their-paws-156254"><span>her own explainer</span></a><span> exactly there: "Do you ever see your cat shifting his front paws back and forth just before settling down for a nap?" A cat recruiting its hind legs is doing something less common, which is exactly why it looks wrong to the person underneath it.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 620px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;"></th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Front-paw kneading</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Hind legs brought in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">How common</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">The documented default</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">A minority of cats</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Described in the literature</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Yes, consistently</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Almost nowhere</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Typical posture</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Cat sits or lies, paws alternating</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Often straddling a leg, arm or toy</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">What it tells you</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">The four jobs above</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Nothing extra on its own</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p> <meta charset="utf-8"><span>It turns up in spayed and neutered cats. It can begin suddenly in an adult that has never done it before, and owners hunting for an explanation find forum threads years old and very little else.</span></p>
+<p dir="ltr"><span>Almost all of them land on the same worry, which is whether the movement is sexual. I would rather be straight with you than sound certain. No veterinary literature describes hind-leg kneading as harmful, and none establishes it as sexual either. Owners reach for that explanation because nobody has offered them a better one.</span></p>
+<p dir="ltr"><span>Treat it as a variant of a normal behavior. One picture does look different: treading that comes with rippling skin along the spine, dilated pupils and a cat that seems startled by its own back end. Read up on </span><a href="/blogs/blog/understanding-feline-hyperesthesia-the-twitchy-cat-syndrome"><span>feline hyperesthesia</span></a><span> before dismissing that combination.</span></p>
+<p dir="ltr"><span>Otherwise, judge it the way you would judge any other version of kneading. Which brings us to the only rule that really matters.</span></p>
+<h2 id="sec-when-a-change-in-kneading-needs-a-vet-5" dir="ltr"><span>When a Change in Kneading Needs a Vet</span></h2>
+<p dir="ltr"><span>Four jobs, sessions that run to ten minutes, a back-leg variant. Ask why do cats knead and you get four answers; ask how it should look and you get as many again.</span></p>
+<p dir="ltr"><span>Almost everything varies between individual cats, which is precisely why no absolute threshold works. A change in your cat's kneading is what needs a vet, not the kneading itself.</span></p>
+<p dir="ltr"><span>Change is the signal, measured against your own cat's normal. Veterinary behavior expert </span><a href="https://www.preventivevet.com/cats/why-do-cats-knead"><span>Dr Susan Krebsbach</span></a><span> puts the threshold where I would:</span></p>
+<p dir="ltr"><span>"Obsessive kneading, especially if you observe a marked change in the behavior..."</span></p>
+<p dir="ltr"><span>Her threshold for picking up the phone is mine too.</span></p>
+<p dir="ltr"><span>Two reasons a change deserves attention. Kneading triggers a release of dopamine, so a cat that is uncomfortable can settle into it as self-soothing and then repeat it well past its usual pattern.</span></p>
+<p dir="ltr"><span>Cats also hide discomfort extremely well. The Waltham Petcare Science Institute published a two-part validation study in July 2026, built from 1,324 cat owners across the US and UK, and their FelQoL quality-of-life questionnaire exists for that exact reason: cats mask discomfort, which makes physical and behavioral problems hard to spot.</span></p>
+<p dir="ltr"><span>More often than not, a cat showing a change in behavior is in some discomfort. Joint pain is the most commonly missed cause in cats over about seven.</span></p>
+<p dir="ltr"><span>Arthritis is far more common from middle age onward than most owners expect, and almost none of those cats limp in a way you would notice at home.</span></p>
+<p dir="ltr"><span>All of which is why a change is what your vet needs to hear about. These are the shifts worth writing down before the appointment.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">What changed</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">What to tell your vet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Duration</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">How long a session now runs against how long it used to</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Insistence</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Whether the cat settles afterwards or starts again</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Place or person</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">A new spot, or a person it never kneaded before</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Reluctance</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Kneading less, or stopping partway through</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p> <meta charset="utf-8"><span>Widen that list. Cats announce illness through small changes in habit long before anything looks dramatic, so note any shift in </span><a href="/blogs/blog/cat-stops-drinking-water"><span>how much an older cat drinks</span></a><span> from their bowl or </span><a href="/"><span>cat drinking fountain</span></a><span> at the same time.</span></p>
+<p dir="ltr"><span>Litter tray habits deserve the same attention, and the </span><a href="/blogs/blog/cat-uti-symptoms"><span>early signs owners miss</span></a><span> are worth knowing before you need them.</span></p>
+<p dir="ltr"><span>Your vet examines your cat in three dimensions and can feel joints an article never can. The final word on any change is always theirs.</span></p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-kneading-does-four-jobs-at-once-1">Kneading Does Four Jobs at Once</a></li><li><a href="#sec-four-fixes-for-painful-kneading-2">Four Fixes for Painful Kneading</a></li><li><a href="#sec-kneading-session-length-and-the-glazed-over-look-3">Kneading Session Length and the Glazed-Over Look</a></li><li><a href="#sec-hind-leg-and-four-paw-kneading-4">Hind-Leg and Four-Paw Kneading</a></li><li><a href="#sec-when-a-change-in-kneading-needs-a-vet-5">When a Change in Kneading Needs a Vet</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/ks-logo.gif" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "Why Do Cats Knead? And How to Stop the Claws Hurting",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/knead" },
+
+  "inLanguage": "en",
+
+  "description": "Kneading does four jobs, from nursing memory to scent marking. Learn how to stop painful claws without punishment and when a change needs a vet.",
+
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/Image_of_cat_kneading_4d7bce59-5ba6-4a47-b113-87db940f4af7.jpg?v=1790718624\u0026width=1400" ],
+
+  "datePublished": "2026-09-29T15:50:22-06:00",
+
+  "dateModified": "2026-09-29T15:50:24-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "KittySpout Team",
+
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+
+  "name": "KittySpout",
+
+  "url": "https:\/\/www.kittyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

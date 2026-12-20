@@ -1,0 +1,78 @@
+<div id="shopify-section-template--22858653237468__cw_announcement_bar_mLAVwG" class="shopify-section">
+<div
+  id="cw-announcement-template--22858653237468__cw_announcement_bar_mLAVwG"
+  class="cw-announcement-bar"
+  >
+
+  
+
+      <div class="cw-announcement-bar__left">
+        <p class="cw-announcement-bar__text">UP TO 52% OFF + FREE GIFTS</p>
+      </div>
+    
+  
+
+      <div class="cw-announcement-bar__center">
+        <p class="cw-announcement-bar__text">VETERINARIAN RECOMMENDED</p>
+      </div>
+    
+  
+
+      <div class="cw-announcement-bar__right">
+        <p class="cw-announcement-bar__text">365-DAY GUARANTEE</p>
+      </div>
+    
+  
+</div>
+
+<script>
+(function () {
+  var barId = 'cw-announcement-template--22858653237468__cw_announcement_bar_mLAVwG';
+
+  function initCwAnnouncement() {
+    var customBar = document.getElementById(barId);
+    if (!customBar) return;
+
+    document.body.classList.add('has-cw-announcement');
+
+    var headerSection =
+      document.querySelector('[data-section-type="header"]') ||
+      document.querySelector('#shopify-section-header') ||
+      document.querySelector('[id*="__header"]');
+
+    if (headerSection && headerSection.parentNode) {
+      if (customBar.parentNode !== headerSection.parentNode || customBar.nextElementSibling !== headerSection) {
+        headerSection.parentNode.insertBefore(customBar, headerSection);
+      }
+    }
+
+    if (customBar.dataset.link && !customBar.dataset.clickBound) {
+      customBar.style.pointerEvents = 'auto';
+      customBar.addEventListener('click', function () {
+        window.location.href = customBar.dataset.link;
+      });
+      customBar.dataset.clickBound = 'true';
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initCwAnnouncement);
+  } else {
+    initCwAnnouncement();
+  }
+
+  window.addEventListener('load', initCwAnnouncement);
+  document.addEventListener('shopify:section:load', initCwAnnouncement);
+  document.addEventListener('shopify:section:reorder', initCwAnnouncement);
+
+  var observer = new MutationObserver(function () {
+    initCwAnnouncement();
+  });
+
+  observer.observe(document.documentElement, {
+    childList: true,
+    subtree: true
+  });
+})();
+</script>
+</div>

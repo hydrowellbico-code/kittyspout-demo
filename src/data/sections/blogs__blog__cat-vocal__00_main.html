@@ -1,0 +1,471 @@
+<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/blog">Blogs</a></li>
+
+      <li aria-current="page">Why Is My Cat So Vocal? Understanding Your Talkative Cat</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Why Is My Cat So Vocal? Understanding Your Talkative Cat</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Updated <time datetime="2026-10-08">8 Oct 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>8 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/vocal-cat_da03f8e1-e5e2-4db9-a42c-0e8e31439318.jpg"
+
+               srcset="/cdn/shop/articles/vocal-cat_da03f8e1-e5e2-4db9-a42c-0e8e31439318.jpg 700w, /cdn/shop/articles/vocal-cat_da03f8e1-e5e2-4db9-a42c-0e8e31439318.jpg 1100w, /cdn/shop/articles/vocal-cat_da03f8e1-e5e2-4db9-a42c-0e8e31439318.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="Why Is My Cat So Vocal? Understanding Your Talkative Cat"
+
+               width="1400" height="1325" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-rule-out-pain-and-illness-before-you-treat-meowing-as-behaviour-1">Rule Out Pain And Illness Before You Treat Meowing As Behaviour</a></li><li><a href="#sec-a-noisy-week-home-from-the-cattery-settles-without-treatment-2">A Noisy Week Home From The Cattery Settles Without Treatment</a></li><li><a href="#sec-dawn-and-dusk-are-when-your-cat-is-built-to-be-busy-3">Dawn And Dusk Are When Your Cat Is Built To Be Busy</a></li><li><a href="#sec-announcing-after-the-litter-tray-is-usually-a-habit-4">Announcing After The Litter Tray Is Usually A Habit</a></li><li><a href="#sec-meowing-after-every-meal-is-rarely-about-more-food-5">Meowing After Every Meal Is Rarely About More Food</a></li><li><a href="#sec-some-breeds-are-simply-built-to-talk-more-6">Some Breeds Are Simply Built To Talk More</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p dir="ltr"><span>Plenty of owners ask why their cat is so vocal, even after checking the obvious things like food, water and their litter tray.</span></p>
+<p dir="ltr"><span>A cat who has always talked is a different problem from one who started meowing three weeks ago. A cat meowing a lot at one particular hour is telling you far more than a noisy cat who chats all day.</span></p>
+<p dir="ltr"><span>In this article I will be examining what vocal cats are trying to communicate exactly, and examine certain environments that will naturally make your cat more talkative.'</span></p>
+<p dir="ltr" style="text-align: center;"><span><iframe src="https://www.tiktok.com/player/v1/7513414708095913238?music_info=1&amp;description=1" width="325" height="580" title="TikTok video by @kittysittycatbehaviour" style="border: 0;">
+</iframe></span></p>
+<h2 id="sec-rule-out-pain-and-illness-before-you-treat-meowing-as-behaviour-1" dir="ltr"><span>Rule Out Pain And Illness Before You Treat Meowing As Behaviour</span></h2>
+<p dir="ltr"><span>Before the clock, one thing gets checked first. Discomfort makes a cat louder long before it makes them look unwell, and the ones worth worrying about are those talking at no fixed hour and after no fixed event. They have given you no pattern to work from at all. In a middle-aged or older cat, treat that as a body question until proven otherwise.</span></p>
+<h3 dir="ltr"><span>Nine in ten cats over twelve have arthritis on film and almost none limp</span></h3>
+<p dir="ltr"><span>Writing in the Journal of Feline Medicine and Surgery, David Bennett and colleagues at Glasgow found radiographic osteoarthritis in 61% of cats over six, and around 90% in those past twelve. Most had been recognised by neither owner nor vet.</span></p>
+<p dir="ltr"><span>That surprises people, because we expect a limp. Cats rarely limp. The real signs are catalogued by </span><a href="https://cvm.ncsu.edu/comparative-pain-research-and-education-center/arthritis-pain-in-cats/"><span>NC State's Comparative Pain Research centre</span></a><span>: jumping onto furniture less often and grooming less. Difficulty using the litter tray. Avoiding climbing and running.</span></p>
+<p dir="ltr"><span>Of those, watch the windowsill above all. A cat who has given up one they used to clear in a single jump is worth mentioning at the appointment.</span></p>
+<h3 dir="ltr"><span>Thyroid and blood pressure are the two tests to ask for by name</span></h3>
+<p dir="ltr"><span>Joints are only half of it. Hyperthyroidism is among the commonest hormonal disorders of older cats, and an overactive thyroid produces exactly the animal you are describing: a restless cat who is hungry and loud.</span></p>
+<p dir="ltr"><span>Blood pressure is the partner test, because hypertension often travels alongside thyroid disease. The </span><a href="https://www.canadianveterinarians.net/media/0g4bes1x/dr-margie-scherk-isfm-hypertension-guidelines-jfms-2017.pdf"><span>ISFM consensus guidelines</span></a><span> recommend checking it at least every 12 months in healthy cats from seven years old, and every 6 to 12 months once they pass eleven.</span></p>
+<p dir="ltr"><span>Ask for a thyroid panel and a blood pressure reading by name. Both are quick, and both are easy to leave off a routine visit if nobody raises them. </span><a href="https://www.vet.cornell.edu/hospitals/services/internal-medicine-0/feline-hyperthyroidism"><span>Cornell</span></a><span> also puts around 98% of hyperthyroid cases down to a benign thyroid enlargement, so a positive result is usually treatable news. Should the bloods point at the kidneys, we have covered </span><a href="/blogs/blog/cat-kidney-disease"><span>kidney disease in cats</span></a><span> separately.</span></p>
+<h3 dir="ltr"><span>Crying in or after the litter tray cannot wait until morning</span></h3>
+<p dir="ltr"><span>One presentation sits apart. A tomcat crying in the tray while straining to pass urine needs the emergency service tonight, not an appointment next week. Males block and females very rarely do. The full list of </span><a href="/blogs/blog/cat-uti-symptoms"><span>urinary symptoms to watch for</span></a><span> is worth reading before you need it.</span></p>
+<h2 id="sec-a-noisy-week-home-from-the-cattery-settles-without-treatment-2" dir="ltr"><span>A Noisy Week Home From The Cattery Settles Without Treatment</span></h2>
+<p dir="ltr"><span>Once illness is off the table, ask what happened just before the noise began. A boarding stay is the clearest example. It is why owners so often ask why is my cat so vocal in the week they get their cat home. Cats run on predictability. A cattery removes all of it at once: different room, different smells, different people.</span></p>
+<p dir="ltr"><span>In reality that shows up as a few days of a cat who follows you between rooms and cries when you shut a door. Owners often feel apologetic for finding it hard, which always strikes me as the wrong way round. One owner on </span><a href="https://thecatsite.com/threads/after-first-visit-to-the-cattery.304708/"><span>TheCatSite</span></a><span> collected a six-month-old after two nights away:</span></p>
+<p dir="ltr"><span>Since she got home she's been very needy and very affectionate. However she seems to have picked up a new behaviour, crying when she's in another room. The cry is deeper than what I've heard before.</span></p>
+<p dir="ltr"><span>Such clinginess is the norm, and </span><a href="https://www.takuruavets.nz/boarding-cattery/settling-home-after-boarding"><span>most cats return to normal quickly</span></a><span>. Your instinct will be to compensate with extra attention. Cerna's owners tried exactly that: where they judged the vocalising to be attention-seeking, attention stopped it in 43.2% of cases. More than half the time it bought them nothing. A duller move works better.</span></p>
+<p dir="ltr"><span>Put the old routine back exactly as it was. Feed at the hour you always fed, in the room you always used, and keep the evening shape they know. Let them out of the carrier somewhere quiet with food and their </span><a href="/"><span>cat water fountain</span></a><span> nearby.</span></p>
+<p dir="ltr"><span>There is a limit to that patience. Vocalisation still going after a week, or a cat off their food with it, is no longer settling and I would get them seen by a vet.</span></p>
+<h2 id="sec-dawn-and-dusk-are-when-your-cat-is-built-to-be-busy-3" dir="ltr"><span>Dawn And Dusk Are When Your Cat Is Built To Be Busy</span></h2>
+<h3 dir="ltr"><span>Early morning noise follows a hunting clock you cannot reset</span></h3>
+<p dir="ltr"><span>Early noise is the clock doing its job. Cats are crepuscular and wired to be most active around dawn and dusk, so a five o'clock cat is running to schedule.</span></p>
+<p dir="ltr"><span>Night is not the default either. The vocal cats in </span><a href="https://www.mdpi.com/2076-2615/10/6/1092"><span>Petra Cerna's Edinburgh cohort</span></a><span> split almost evenly, 35.1% mostly night vocalisers against 34.4% mostly daytime. Cerna's team also asked the owners how much it wore them down, and 40.5% scored it 3 or more on a five-point stress scale.</span></p>
+<p dir="ltr"><span>Knowing that changes how you read the clock. Your five o'clock alarm call is not a behaviour problem. It is a small predator doing what the light tells it to do. Breakfast just happens to sit behind a door.</span></p>
+<p dir="ltr"><span>Arrivals run on that same wiring. Demirbas and colleagues timed cats greeting their owners at the door for Ethology in December 2025, and their counts were not subtle: 4.3 meows in the first 100 seconds with men against 1.8 with women. The authors put that down to men talking to their cats less, so the cats work harder to be noticed.</span></p>
+<p dir="ltr"><span>You can shift that peak, but you cannot switch it off. A hunting-style play session late in the evening, followed by the last meal of the day, moves it later for many cats. Getting up to feed them backfires. It turns a biological rhythm into a trained one.</span></p>
+<h3 dir="ltr"><span>Night waking needs a different plan from morning noise</span></h3>
+<p dir="ltr"><span>After-dark waking has its own causes and its own fixes, which we set out in our post about </span><span>why your cat meows at night</span><span>.</span></p>
+<h2 id="sec-announcing-after-the-litter-tray-is-usually-a-habit-4" dir="ltr"><span>Announcing After The Litter Tray Is Usually A Habit</span></h2>
+<p dir="ltr"><span>Plenty of cats announce a successful visit. They use the tray, shout about it, and carry on with the afternoon. It is harmless, and nobody knows for certain why they do it.</span></p>
+<p dir="ltr"><span>Even so, one version of it does matter, and the dividing line is whether the noise comes on the way out or during the squat. A cat shouting as they leave the tray is offering commentary, and you can safely ignore it. A cat crying mid-stream needs examining the same day.</span></p>
+<p dir="ltr"><span>One comparison shows why that line matters. Tracking </span><a href="https://www.nature.com/articles/s41598-025-12360-5"><span>5,230 cats over eleven years</span></a><span>, Scientific Reports recorded blocked males at 7.4% across the whole population and 36% among those already showing signs. The straining multiplies the risk roughly fivefold.</span></p>
+<h2 id="sec-meowing-after-every-meal-is-rarely-about-more-food-5" dir="ltr"><span>Meowing After Every Meal Is Rarely About More Food</span></h2>
+<p dir="ltr"><span>Food is the other trigger owners misread. A cat who empties a bowl and immediately asks again is easy to write off as greedy. In an older cat it is more often a metabolic signal.</span></p>
+<p dir="ltr"><span>petMD's veterinary guide is blunt about it. A cat persistently hungry and vocal, particularly one losing weight, may be hyperthyroid or hypertensive or diabetic.</span></p>
+<p dir="ltr"><span>Behind that list sits a mechanism, and Cornell describes it plainly. A hyperthyroid cat runs on high drive, restless and unusually vocal, with an appetite that climbs while the weight drops.</span></p>
+<p dir="ltr"><span>Weight is therefore the number I would watch. A cat eating well and still getting lighter needs a blood test before a bigger bowl, and if you have no recent figure to compare against, the practice will almost always have one on file from the last vaccination.</span></p>
+<h2 id="sec-some-breeds-are-simply-built-to-talk-more-6" dir="ltr"><span>Some Breeds Are Simply Built To Talk More</span></h2>
+<p dir="ltr"><span>Sometimes the checks come back clean and nothing in the day explains it, and the answer to why is my cat so vocal is simply who your cat is. A short list of breeds are talkative by design, and if yours is on it, a running commentary is their baseline.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 620px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Breed</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">What the voice is like</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Why it talks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Siamese</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Loud meows, yowls, chirps and trills</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">The most vocal breed there is. The trait runs so consistently it is almost certainly genetic</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Oriental Shorthair</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Indistinguishable from a Siamese</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Identical to the Siamese in everything except coat colour</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Balinese</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Softer than a Siamese and less demanding</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">A long-coated Siamese relative that kept the temperament</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Japanese Bobtail</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Soft chirps and sing-song meows</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Developed naturally in Japan. Owners describe it as conversation</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Tonkinese</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Meows and trills, and answers you directly</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">A Siamese and Burmese cross, so vocal from both sides</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Burmese</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Musical, gentle meows and trills</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">People-oriented, and uses its voice to stay in contact</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Sphynx</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Meows, chirps, trills and yowls</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Known as a Velcro cat for its intense need for company</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Bengal</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">A wide range including chirps and yowling</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Asian leopard cat ancestry, plus Burmese in the mix</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Peterbald</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Near-constant conversation</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Bred from Oriental Shorthairs, the second most vocal breed</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Savannah</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Meows, chirps, growls and hisses</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">African serval ancestry gives a wide repertoire</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Singapura</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Small insistent meows</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Asks for attention and rarely feels it has had enough</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p> <meta charset="utf-8"><span>Nearly every entry traces back to Siamese stock or to Asian origins, and almost all were bred toward human company. In these breeds excessive meowing is sociability finding an outlet. The yowling is the same instinct at higher volume.</span></p>
+<p dir="ltr"><span>Living alongside us widened that range. Danilo Russo's group at Naples compared </span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12695941/"><span>248 meows across six felid species</span></a><span> in December 2025, finding domestic cats far more variable than their wild relatives and purrs identifying the individual cat 85.5% of the time against 64.4% for meows. No two talkative cats sound alike, because the meow is the least consistent thing a cat says.</span></p>
+<p dir="ltr"><span>Breed explains where your cat started, and you will hear those lineages in a moggy too, including </span><a href="/blogs/blog/bengal-personality"><span>the Bengal personality</span></a><span>. It does not override the checks above.</span></p>
+<p dir="ltr"><span>So carry one question to the appointment, whatever the breed. Is this cat louder than it was six months ago? A yowl that is new belongs with your vet before it belongs with a behaviour plan.</span></p>
+<p> </p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-rule-out-pain-and-illness-before-you-treat-meowing-as-behaviour-1">Rule Out Pain And Illness Before You Treat Meowing As Behaviour</a></li><li><a href="#sec-a-noisy-week-home-from-the-cattery-settles-without-treatment-2">A Noisy Week Home From The Cattery Settles Without Treatment</a></li><li><a href="#sec-dawn-and-dusk-are-when-your-cat-is-built-to-be-busy-3">Dawn And Dusk Are When Your Cat Is Built To Be Busy</a></li><li><a href="#sec-announcing-after-the-litter-tray-is-usually-a-habit-4">Announcing After The Litter Tray Is Usually A Habit</a></li><li><a href="#sec-meowing-after-every-meal-is-rarely-about-more-food-5">Meowing After Every Meal Is Rarely About More Food</a></li><li><a href="#sec-some-breeds-are-simply-built-to-talk-more-6">Some Breeds Are Simply Built To Talk More</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/ks-logo.gif" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "Why Is My Cat So Vocal? Understanding Your Talkative Cat",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/cat-vocal" },
+
+  "inLanguage": "en",
+
+  "description": "A talkative cat can be telling you about pain, thyroid trouble or a urinary blockage. Learn to tell illness from routine, stress, hunting or breed.",
+
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/vocal-cat_da03f8e1-e5e2-4db9-a42c-0e8e31439318.jpg?v=1790718361\u0026width=1400" ],
+
+  "datePublished": "2026-09-29T15:46:00-06:00",
+
+  "dateModified": "2026-10-08T07:06:54-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "KittySpout Team",
+
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+
+  "name": "KittySpout",
+
+  "url": "https:\/\/www.kittyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

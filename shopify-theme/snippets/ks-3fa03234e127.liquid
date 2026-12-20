@@ -1,0 +1,340 @@
+{% raw %}<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+  .ks-article *{box-sizing:border-box;}
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+  .ks-a__header{max-width:var(--ks-max);}
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+  .ks-a__meta>span{white-space:nowrap;}
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+  .ks-a__body p{margin:0 0 1.15em;}
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+  .ks-a__body li{margin:.4em 0;}
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+  .ks-a__toc li{margin:0 0 9px;}
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+  .ks-a__byline:hover{color:var(--ks-accent);}
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+  .ks-a__ab-bio p{margin:0 0 10px;}
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+  @media (max-width:989px){
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+    .ks-a__sidebar{display:none;}
+    .ks-a__body{font-size:16px;}
+    .ks-a__meta{row-gap:4px;}
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+    .ks-a__ab-media{flex:none;}
+  }
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+</style>
+
+<article class="ks-article">
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Startseite</a></li>
+      <li><a href="/blogs/blog">Blogs</a></li>
+      <li aria-current="page">Wie viel Wasser Ihre Katze täglich trinken sollte</li>
+    </ol>
+  </nav>
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Wie viel Wasser Ihre Katze täglich trinken sollte</h1>
+    <p class="ks-a__meta">
+      <span>Von <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Veröffentlicht am <time datetime="2026-12-03">3. Dez. 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>7 Min. Lesezeit</span>
+    </p>
+  </header>
+
+  <div class="ks-a__grid">
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+          <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-2-2l-grey-cat-drinks.jpg?v=1797175578"
+               srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-2-2l-grey-cat-drinks.jpg?v=1797175578 1500w"
+               sizes="(min-width: 990px) 760px, 100vw"
+               alt="Wie viel Wasser Ihre Katze täglich trinken sollte"
+               width="1400" height="939" fetchpriority="high">
+        </figure><details class="ks-a__toc-mobile">
+          <summary>Auf dieser Seite</summary>
+          <nav aria-label="Auf dieser Seite (mobil)"><ol><li><a href="#sec-daily-water-for-your-cat-by-weight-and-diet-1">Tägliche Wassermenge für Ihre Katze nach Gewicht und Ernährung</a></li><li><a href="#sec-how-to-measure-what-your-cat-drinks-at-home-2">So messen Sie zu Hause, was Ihre Katze trinkt</a></li><li><a href="#sec-too-much-or-too-little-water-and-when-to-see-a-vet-3">Zu viel oder zu wenig Wasser und wann Sie zum Tierarzt sollten</a></li><li><a href="#sec-raising-intake-when-your-cat-falls-short-4">Die Aufnahme steigern, wenn Ihre Katze zu wenig trinkt</a></li></ol></nav>
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+        <p><meta charset="utf-8"></p>
+<p dir="ltr"><span>Zu wenig und zu viel Trinken können bei einer Katze beide auf Probleme hinweisen, und keines ist leicht zu erkennen, bis Sie wissen, wie viel Wasser Ihre Katze täglich trinken sollte. Auch wir leben mit Katzen und haben schon über den Näpfen unserer eigenen Katzen gestanden und versucht einzuschätzen, ob sie genug trinken.</span></p>
+<p dir="ltr"><span>Zuerst kommt eine Gewichtstabelle in Unzen und Millilitern, dazu, wie viel vom täglichen Wasserbedarf Ihrer Katze eine Dose Nassfutter abdeckt. Danach zeigt eine Messbecher-Routine, was Ihre Katze wirklich trinkt, und der folgende Abschnitt nennt die Mengen, bei denen Sie zum Tierarzt sollten.</span></p>
+<h2 id="sec-daily-water-for-your-cat-by-weight-and-diet-1" dir="ltr"><span>Tägliche Wassermenge für Ihre Katze nach Gewicht und Ernährung</span></h2>
+<h3 dir="ltr"><span>Etwa 120 ml pro 2,3 kg Körpergewicht aus Futter und Napf zusammen</span></h3>
+<p dir="ltr"><span>Jede Zeile der Tabelle unten nutzt die Mitte der Spanne, </span><a href="https://www.cityvet.com/why-is-my-cat-drinking-lots-of-water/"><span>die die Tierärzte von CityVet angeben</span></a><span>: 3,5 bis 4,5 Unzen pro Tag für je 5 Pfund, also etwa 4 Unzen pro 5 Pfund (rund 120 ml pro 2,3 kg).</span></p>
+<p dir="ltr"><span>Nutzen Sie die Zeile für das Idealgewicht Ihrer Katze, denn zusätzliches Fett braucht kaum Wasser; liegt es zwischen zwei Zeilen, nehmen Sie die nähere.</span></p>
+<!-- KittySpout branded table: daily water by lean weight -->
+<style>
+  .ks-tbl-scroll {
+    font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 14px;
+    border: 1px solid #ece3d2;
+    box-shadow: 0 6px 24px rgba(221, 153, 51, 0.12);
+    margin: 24px 0;
+    background: #ffffff;
+  }
+  .ks-tbl {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    min-width: 520px;
+  }
+  .ks-tbl thead th {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 15px;
+    text-align: left;
+    padding: 16px 22px;
+    vertical-align: top;
+    line-height: 1.35;
+  }
+  .ks-tbl thead th.ks-spec-head { background: #c9b89a; color: #4a3a1d; }
+  .ks-tbl thead th.ks-brand-head { background: #dd9933; }
+  .ks-tbl tbody td {
+    padding: 15px 22px;
+    font-size: 14px;
+    color: #3f3a32;
+    border-bottom: 1px solid #f1ece1;
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  .ks-tbl tbody td.ks-spec { font-weight: 600; color: #6b5733; }
+  .ks-tbl tbody tr:nth-child(odd) td { background: #ffffff; }
+  .ks-tbl tbody tr:nth-child(even) td { background: #fdf7ec; }
+  .ks-tbl tbody tr:hover td { background: #f7ecd5; transition: background .18s ease; }
+  .ks-tbl tbody tr:last-child td { border-bottom: none; }
+  @media (max-width: 600px) {
+    .ks-tbl thead th, .ks-tbl tbody td { padding: 12px 16px; font-size: 13px; }
+  }
+</style>
+<div class="ks-tbl-scroll">
+<table class="ks-tbl">
+<thead>
+<tr>
+<th class="ks-spec-head">Idealgewicht Ihrer Katze</th>
+<th class="ks-brand-head">Tägliches Wasser, Futter und Napf zusammen</th>
+<th class="ks-brand-head">In Millilitern</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="ks-spec">6 lb</td>
+<td>etwa 4,8 oz</td>
+<td>etwa 140 ml</td>
+</tr>
+<tr>
+<td class="ks-spec">8 lb</td>
+<td>etwa 6,4 oz</td>
+<td>etwa 190 ml</td>
+</tr>
+<tr>
+<td class="ks-spec">10 lb</td>
+<td>etwa 8 oz (1 Tasse)</td>
+<td>etwa 235 ml</td>
+</tr>
+<tr>
+<td class="ks-spec">12 lb</td>
+<td>etwa 9,6 oz</td>
+<td>etwa 285 ml</td>
+</tr>
+<tr>
+<td class="ks-spec">14 lb</td>
+<td>etwa 11,2 oz</td>
+<td>etwa 330 ml</td>
+</tr>
+<tr>
+<td class="ks-spec">16 lb</td>
+<td>etwa 12,8 oz</td>
+<td>etwa 380 ml</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><meta charset="utf-8"></p>
+<p dir="ltr"><span>Gesunde Katzen liegen oft etwas unter ihrer Zeile, ein leichtes Unterschreiten ohne weitere Anzeichen ist also meist in Ordnung.</span></p>
+<h3 dir="ltr"><span>Berechnen Sie das Wasser in einer Dose aus ihrem Feuchtigkeitsanteil</span></h3>
+<p dir="ltr"><span>Suchen Sie den maximalen Feuchtigkeitsgehalt in den analytischen Bestandteilen auf dem Etikett Ihrer Dose und multiplizieren Sie das Nettogewicht der Dose in Gramm mit diesem Prozentsatz. Eine typische 85-g-Pastete enthält bis zu etwa 66 ml Wasser.</span></p>
+<p><meta charset="utf-8"></p>
+<p dir="ltr"><span>Rezepturen in Soße oder Brühe können feuchter sein als eine Pastete, lesen Sie also den Wert auf Ihrer eigenen Dose. Da das Etikett einen Höchstwert angibt, rechnen wir 66 ml als das Maximum einer Pastete und zählen nur den Anteil, den Ihre Katze tatsächlich frisst.</span></p>
+<p dir="ltr"><span>Ziehen Sie dieses Dosenwasser zuerst vom Tabellenwert Ihrer Katze ab. Drei Dosen Pastete lassen einer 4,5-kg-Katze nur ein paar Esslöffel aus dem Napf übrig, ein voll aussehender Napf am Abend kann also normal sein, während eine reine Trockenfutterkatze den Großteil ihrer Zeile dort finden muss.</span></p>
+<h3 dir="ltr"><span>Übergewichtige Katzen richten sich nach dem Idealgewicht</span></h3>
+<p dir="ltr"><span>Eine 5-kg-Katze, die für 3,6 kg gebaut ist, richtet sich nach der 3,6-kg-Zeile mit 6,4 Unzen, denn Tierärzte bemessen die Mahlzeiten einer übergewichtigen Katze nach ihrem Idealgewicht, und das Wasser folgt dem Futter. Wenn ihre Rippen schwer zu ertasten sind, zeigt unsere Seite zum </span><a href="/blogs/blog/healthy-cat-weight"><span>gesunden Katzengewicht</span></a><span>, wie Sie ihr Idealgewicht an ihrer Figur einschätzen.</span></p>
+<h3 dir="ltr"><span>Kätzchen brauchen pro Kilo mehr Wasser als erwachsene Katzen</span></h3>
+<p dir="ltr"><span>Ein sehr junges Kätzchen verbraucht im Wachstum schnell Wasser und braucht daher pro Kilo Körpergewicht weit mehr Wasser als eine erwachsene Katze. Sobald es entwöhnt ist, ist Nassfutter der einfachste Weg, diesen Mehrbedarf zu decken.</span></p>
+<p dir="ltr"><span>Kätzchen dehydrieren außerdem schnell, eines, das den Großteil eines Tages nicht frisst oder trinkt, muss also noch am selben Tag zum Tierarzt.</span></p>
+<h3 dir="ltr"><span>Ältere Katzen können zu wenig trinken, ohne durstig zu wirken</span></h3>
+<p dir="ltr"><span>Das Alter ändert die Tabellenzeile nicht, aber ältere Katzen haben oft weniger Durst. Bei vielen konzentrieren die Nieren den Urin zudem schlechter, sodass mehr Wasser den Körper verlässt. Liegt eine ältere Katze wochenlang etwas unter ihrer Zeile, sagen Sie es Ihrem Tierarzt bei der nächsten Untersuchung, denn ein leichtes, aber stetiges Defizit ist in diesem Alter wichtiger.</span></p>
+<h3 dir="ltr"><span>Warme Räume erhöhen den Wert das ganze Jahr</span></h3>
+<p dir="ltr"><span>Eine Hitzewelle im Sommer oder ein Heizkörper, neben dem Ihre Katze schläft, erhöht ihre Wasseraufnahme. Sobald Sie das Messprotokoll unten beginnen, notieren Sie zu jedem Tag die Raumtemperatur.</span></p>
+<p dir="ltr"><span>Ein moderater Anstieg, der mit einer Hitzewelle oder dem Einschalten der Heizung beginnt, kann an der Wärme liegen und sollte nachlassen, wenn der Raum abkühlt.</span></p>
+<h2 id="sec-how-to-measure-what-your-cat-drinks-at-home-2" dir="ltr"><span>So messen Sie zu Hause, was Ihre Katze trinkt</span></h2>
+<p><span><img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Filter_Kit_fountain_original_wireless_transparent.png?v=1797176155" alt="" width="588" height="603" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<h3 dir="ltr"><span>Mehrere Tage mit einem Messbecher ergeben eine brauchbare Zahl</span></h3>
+<p dir="ltr"><span>Geben Sie beim Frühstück 2 Tassen hinein; kommen einen Tag später 1¼ zurück in den Messbecher, hat der Napf ¾ Tasse verloren. Ein einzelner Tag kann täuschen, wiederholen Sie es also drei oder mehr Tage und bilden Sie den Durchschnitt.</span></p>
+<p dir="ltr"><span>Nachdem Sie die Verdunstung abgezogen haben (der Zweitnapf unten), ist dieser Durchschnitt die Napfaufnahme Ihrer Katze. Vergleichen Sie ihn mit dem Napfwert: Tabellenzeile minus das Wasser, das ihr Futter liefert.</span></p>
+<p><meta charset="utf-8"></p>
+<h3 dir="ltr"><span>Ein unerreichbarer Zweitnapf zeigt, was verdunstet</span></h3>
+<p dir="ltr"><span>Wasser verdunstet auch, und zwar schneller neben einem Heizkörper oder in der Sommersonne, ein Teil jeder Messung ist also Verlust statt Trinken.</span></p>
+<p dir="ltr"><span>Um diesen Verlust zu messen, stellen Sie einen gleichen Napf auf ein hohes Regal, das Ihre Katze nicht erreicht, und ziehen Sie dessen Verlust vor dem Vergleich ab.</span></p>
+<h3 dir="ltr"><span>Messen Sie erst, wenn sich die Ernährung eingependelt hat</span></h3>
+<p dir="ltr"><span>In einer </span><a href="https://www.citedrive.com/en/discovery/water-intake-and-consumption-behaviour-of-colony-and-privately-owned-healthy-domestic-cats-fed-100-dry-50-dry-and-50-wet-and-100-wet-diets-a-comparison-of-research-and-home-environments/"><span>Studie aus dem Jahr 2026 mit Kolonie- und Hauskatzen</span></a><span> stieg die Wasseraufnahme nach einem Futterwechsel etwa 24 Stunden lang an, Messungen direkt nach einer Umstellung können also überschätzen, was Ihre Katze normalerweise trinkt. Beginnen Sie das Protokoll, wenn Ihre Katze mehrere Tage dasselbe Futter gefressen hat.</span></p>
+<h3 dir="ltr"><span>Gemeinsame Näpfe ergeben eine Haushaltssumme</span></h3>
+<p dir="ltr"><span>Teilen sich zwei Katzen dieselben Näpfe, ist Ihre Messbecher-Messung die Summe für beide.</span></p>
+<p dir="ltr"><span>Halbieren ergibt nur einen groben Richtwert pro Katze, denn oft trinkt eine Katze viel mehr als die andere.</span></p>
+<p dir="ltr"><span>Um eine Katze einzeln zu erfassen, geben Sie ihr für ein paar Tage einen eigenen Raum und Napf, sofern sie sich dort entspannt. Eine nervöse, eingesperrte Katze trinkt vielleicht weniger als üblich, ihre Messung könnte also unterschätzen, was sie normalerweise trinkt.</span></p>
+<h3 dir="ltr"><span>Trinkbrunnen werden daran gemessen, was Sie nachfüllen</span></h3>
+<p dir="ltr"><span>Viele Trinkbrunnen verbergen den Wasserstand, notieren Sie also jedes Nachfüllen und teilen Sie durch die abgedeckten Tage. Lassen Sie ihn einen Tag in einem Raum laufen, den Ihre Katze nicht betreten kann, um zu sehen, wie viel er von selbst verliert, und ziehen Sie auch das ab.</span></p>
+<h2 id="sec-too-much-or-too-little-water-and-when-to-see-a-vet-3" dir="ltr"><span>Zu viel oder zu wenig Wasser und wann Sie zum Tierarzt sollten</span></h2>
+<h3 dir="ltr"><span>Mehr als das Doppelte des Tageswerts gilt als zu viel</span></h3>
+<p dir="ltr"><span>Zu viel bedeutet eine Gesamtaufnahme aus Futterwasser und Napf von mehr als etwa dem Doppelten des Tageswerts Ihrer Katze. Das Tierarztteam von </span><a href="https://vethelpdirect.com/vetblog/2023/05/05/my-cat-is-drinking-more-than-usual-what-should-i-do/"><span>VetHelpDirect</span></a><span> setzt diese Grenze bei 100 ml pro Kilogramm Körpergewicht in 24 Stunden an, etwa 450 ml bei einer 4,5-kg-Katze, und Tierärzte nennen Trinken darüber Polydipsie. Eine Katze über dieser Grenze muss zum Tierarzt, auch wenn sie gesund wirkt.</span></p>
+<h3 dir="ltr"><span>Ein stetiger Anstieg über das Normale Ihrer Katze zählt trotzdem</span></h3>
+<p dir="ltr"><span>Diese Obergrenze ist ein Richtwert, und manche Katzen trinken weit über ihrem eigenen Normalwert und liegen trotzdem darunter.</span></p>
+<p dir="ltr"><span>Wenn Ihr Wochendurchschnitt immer weiter steigt oder die Urinklumpen im Katzenklo immer größer werden, rufen Sie Ihren Tierarzt an, auch wenn die Zahl gut aussieht.</span></p>
+<h3 dir="ltr"><span>Nierenerkrankung und Schilddrüsenüberfunktion steigern den Durst</span></h3>
+<p dir="ltr"><span>Eine ältere Katze, deren Protokoll immer weiter steigt, braucht Blut- und Urintests, denn die üblichen Ursachen kann nur ein Tierarzt bestätigen. Die Nierenerkrankung ist die häufigste davon und zeigt sich oft gleichzeitig als steigendes Protokoll, schwerere Urinklumpen und eine dünnere Katze.</span></p>
+<p dir="ltr"><span>Eine überaktive Schilddrüse, von Tierärzten Hyperthyreose genannt, ist eine weitere häufige Ursache bei älteren Katzen. Auch Diabetes kann den Durst erhöhen.</span></p>
+<p dir="ltr"><span>Wenn Sie diese Tests vereinbaren, fragen Sie die Praxis, ob Sie zusätzlich zum gemittelten Protokoll eine frische Urinprobe mitbringen sollen; beides zusammen kann helfen, beim ersten Termin schnell zu den richtigen Tests zu kommen.</span></p>
+<h3 dir="ltr"><span>Trockenes Zahnfleisch und eingesunkene Augen sind Anzeichen von Dehydrierung, die einen Tierarzt brauchen</span></h3>
+<p dir="ltr"><span>Zahnfleisch, das sich unter Ihrer Fingerspitze trocken oder klebrig anfühlt, bedeutet einen Tierarztbesuch noch am selben Tag. Eingesunkene Augen, Schwäche oder ungewöhnliche Schläfrigkeit (Lethargie) bedeuten, sofort Ihren Tierarzt anzurufen, außerhalb der Sprechzeiten den Notdienst. Hat Ihre Katze ganz aufgehört zu trinken, rufen Sie noch heute Ihren Tierarzt an; unser Ratgeber für den Fall, dass eine </span><a href="/blogs/blog/cat-stops-drinking-water"><span>Katze nicht mehr trinkt</span></a><span>, ordnet die wahrscheinlichen Ursachen.</span></p>
+<h2 id="sec-raising-intake-when-your-cat-falls-short-4" dir="ltr"><span>Die Aufnahme steigern, wenn Ihre Katze zu wenig trinkt</span></h2>
+<p><span><img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/luna-6reasons-r4-v3.jpg?v=1797176596" alt="Orangefarbene Katze trinkt aus dem KittySpout Luna Trinkbrunnen" width="605" height="605" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p dir="ltr"><span>Hat Ihr Tierarzt eine medizinische Ursache ausgeschlossen, beginnen Sie mit dem Futter, denn die Umstellung auf Nassfutter kann die tägliche Wassermenge stark erhöhen.</span></p>
+<h3 dir="ltr"><span>Mehr Wasser in jeder Mahlzeit erhöht die Gesamtmenge</span></h3>
+<p dir="ltr"><span>Eingeweichtes Trockenfutter bringt für den Urin einer Katze wenig, bis es etwa so feucht ist wie Dosenfutter, ein kurzer Schuss Wasser auf Trockenfutter bringt also weniger, als es scheint.</span></p>
+<p dir="ltr"><span>Stellen Sie Ihre Katze über ein bis zwei Wochen schrittweise auf Nassfutter um, alle paar Tage eine Portion, denn eine plötzliche Umstellung kann einer Katze auf den Magen schlagen.</span></p>
+<p dir="ltr"><span>Ist die Umstellung geschafft, erhöht ein Esslöffel warmes Wasser in jeder Nassmahlzeit den Wassergehalt noch etwas weiter.</span></p>
+<p dir="ltr"><span>Bei wählerischen Katzen kann ein Löffel ungesalzene Hühnerbrühe ohne Zwiebeln oder Knoblauch dazu verleiten, eine Nassmahlzeit aufzufressen. Die Flüssigkeit von Thunfisch im eigenen Saft wirkt genauso.</span></p>
+<h3 dir="ltr"><span>Stellen Sie Wassernäpfe weg vom Futterplatz</span></h3>
+<p dir="ltr"><span>Das Wasser vom Futternapf wegzustellen kann einer zögerlichen Katze helfen, mehr zu trinken, denn manche Katzen meiden Wasser neben ihrem Futter. Protokollieren Sie eine Woche mit dem Napf an seinem jetzigen Platz und eine zweite Woche mit ihm in einem anderen Raum, weit weg von Futter und Katzenklo, und vergleichen Sie dann die beiden Durchschnitte.</span></p>
+<h3 dir="ltr">
+<span>Ein Trinkbrunnen passt zu Katzen, die bewegtes Wasser lieben</span><span></span>
+</h3>
+<p dir="ltr"><span>Zwei Gewohnheiten können auf einen Brunnenfan hindeuten: am Wasserhahn im Bad warten und eine Pfote nass machen, um aus dem Napf zu trinken. Eine solche Katze trinkt aus fließendem Wasser vielleicht mehr, was einer älteren Katze mit nachlassendem Durst helfen kann.</span></p>
+<p dir="ltr"><span>Stellen Sie den Brunnen eine Woche neben den alten Napf und protokollieren Sie beides getrennt. Liegt der Wert des Brunnens vorn, stellen Sie den Napf in einen anderen Raum und halten Sie ihn gefüllt, damit Ihre Katze noch Wasser hat, falls der Brunnen leerläuft.</span></p>
+<h4 dir="ltr"><span>Ein KittySpout-Trinkbrunnen mit wasserhahnähnlichem Auslauf</span></h4>
+<p dir="ltr"><span>Für das Nachfüllprotokoll zeigt Ihnen eine Wasserstandsanzeige, wie weit das Wasser gesunken ist, und unser KittySpout 2,2L Trinkbrunnen hat eine, dazu seinen wasserhahnähnlichen Auslauf.</span></p>
+<p dir="ltr"><span>Sein Auslauf bietet einer Katze, die Wasserhähne liebt, einen Wasserstrahl auf Bodenhöhe, sodass ein Teil des Trinkens zu einem Brunnen wandern kann, den Sie nachfüllen und zählen.</span></p>
+<p dir="ltr"><span>Kaufen Sie den Brunnen oder stöbern Sie in unseren anderen </span><a href="/"><span>Trinkbrunnen mit Auslauf für Katzen</span></a><span>, wenn Sie eine andere Größe brauchen.</span></p>
+<p dir="ltr"><span><img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/luna-6reasons-r1.jpg?v=1797176596" alt="Bengalkatze trinkt aus dem KittySpout Luna Trinkbrunnen" width="602" height="602" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+      </div>
+
+    </div><aside class="ks-a__sidebar" aria-label="Quellen zum Artikel">
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+              <p class="ks-a__toc-title" id="ksTocTitle">Auf dieser Seite</p>
+              <ol><li><a href="#sec-daily-water-for-your-cat-by-weight-and-diet-1">Tägliche Wassermenge für Ihre Katze nach Gewicht und Ernährung</a></li><li><a href="#sec-how-to-measure-what-your-cat-drinks-at-home-2">So messen Sie zu Hause, was Ihre Katze trinkt</a></li><li><a href="#sec-too-much-or-too-little-water-and-when-to-see-a-vet-3">Zu viel oder zu wenig Wasser und wann Sie zum Tierarzt sollten</a></li><li><a href="#sec-raising-intake-when-your-cat-falls-short-4">Die Aufnahme steigern, wenn Ihre Katze zu wenig trinkt</a></li></ol>
+            </nav></div>
+      </aside></div>
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+    <div class="ks-a__ab-media">
+      <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/ks-logo.gif?v=1797176460" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+    </div>
+    <div class="ks-a__ab-body">
+      <p class="ks-a__ab-kicker">Über den Autor</p>
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+      <div class="ks-a__ab-bio"><p>Alle, die für diesen Blog schreiben, teilen ihr Zuhause mit Katzen, daher sind die Fragen, die wir behandeln, oft solche, vor denen wir selbst standen. Durch den Verkauf von mehr als 1.100.000 Trinkbrunnen stehen wir außerdem mit sehr vielen Besitzern in Kontakt, und was sie uns über ihre eigenen Katzen erzählen, prägt die Themen, die wir wählen. Zusätzlich zu dieser Erfahrung arbeiten wir mit Tiermedizinern zusammen und recherchieren unsere Ratgeber anhand tiermedizinischer und wissenschaftlicher Quellen.</p></div><a class="ks-a__ab-link" href="/pages/about">Unsere Geschichte lesen</a>
+    </div>
+  </aside>
+</article><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Wie viel Wasser Ihre Katze täglich trinken sollte",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/how-much-water-cat-drink" },
+  "inLanguage": "de",
+  "description": "Daily water by your cat's weight in ounces and ml, how much its food already covers, how to measure what it drinks, and when to call the vet.",
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/wr26-2-2l-grey-cat-drinks.jpg?v=1796313339\u0026width=1400" ],
+  "datePublished": "2026-12-03T10:27:19-06:00",
+  "dateModified": "2026-12-03T10:27:19-06:00",
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+  "author": {
+    "@type": "Organization",
+    "name": "KittySpout Team",
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+  },
+  "publisher": {
+  "@type": "Organization",
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+  "name": "KittySpout",
+  "url": "https:\/\/www.kittyspout.com",
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+}
+}
+</script><script>
+(function(){
+  var nav = document.getElementById('ksTocDesktop');
+  if(!nav || !('IntersectionObserver' in window)) return;
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+  links.forEach(function(a){
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+    if(h){ map[id] = a; heads.push(h); }
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting && map[e.target.id]){
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+        map[e.target.id].classList.add('is-active');
+      }
+    });
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+  heads.forEach(function(h){ io.observe(h); });
+})();
+</script>
+</section>{% endraw %}

@@ -1,0 +1,309 @@
+{% raw %}<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+  .ks-article *{box-sizing:border-box;}
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+  .ks-a__header{max-width:var(--ks-max);}
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+  .ks-a__meta>span{white-space:nowrap;}
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+  .ks-a__body p{margin:0 0 1.15em;}
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+  .ks-a__body li{margin:.4em 0;}
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+  .ks-a__toc li{margin:0 0 9px;}
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+  .ks-a__byline:hover{color:var(--ks-accent);}
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+  .ks-a__ab-bio p{margin:0 0 10px;}
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+  @media (max-width:989px){
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+    .ks-a__sidebar{display:none;}
+    .ks-a__body{font-size:16px;}
+    .ks-a__meta{row-gap:4px;}
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+    .ks-a__ab-media{flex:none;}
+  }
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+</style>
+
+<article class="ks-article">
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Startseite</a></li>
+      <li><a href="/blogs/blog">Blogs</a></li>
+      <li aria-current="page">Warum treteln Katzen? Und wie Sie verhindern, dass die Krallen wehtun</li>
+    </ol>
+  </nav>
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Warum treteln Katzen? Und wie Sie verhindern, dass die Krallen wehtun</h1>
+    <p class="ks-a__meta">
+      <span>Von <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Veröffentlicht am <time datetime="2026-09-29">29. Sep. 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>9 Min. Lesezeit</span>
+    </p>
+  </header>
+
+  <div class="ks-a__grid">
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+          <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Image_of_cat_kneading_4d7bce59-5ba6-4a47-b113-87db940f4af7.jpg?v=1797175551"
+               srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Image_of_cat_kneading_4d7bce59-5ba6-4a47-b113-87db940f4af7.jpg?v=1797175551 1280w"
+               sizes="(min-width: 990px) 760px, 100vw"
+               alt="Warum treteln Katzen? Und wie Sie verhindern, dass die Krallen wehtun"
+               width="1400" height="933" fetchpriority="high">
+        </figure><details class="ks-a__toc-mobile">
+          <summary>Auf dieser Seite</summary>
+          <nav aria-label="Auf dieser Seite (mobil)"><ol><li><a href="#sec-kneading-does-four-jobs-at-once-1">Treteln erfüllt vier Aufgaben gleichzeitig</a></li><li><a href="#sec-four-fixes-for-painful-kneading-2">Vier Lösungen für schmerzhaftes Treteln</a></li><li><a href="#sec-kneading-session-length-and-the-glazed-over-look-3">Dauer des Tretelns und der glasige Blick</a></li><li><a href="#sec-hind-leg-and-four-paw-kneading-4">Treteln mit den Hinterbeinen und allen vier Pfoten</a></li><li><a href="#sec-when-a-change-in-kneading-needs-a-vet-5">Wann eine Veränderung beim Treteln einen Tierarzt braucht</a></li></ol></nav>
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+        <p dir="ltr"><span>Treteln ist das langsame Drücken und Ziehen, das eine Katze mit ihren Vorderpfoten auf etwas Weichem macht. Besitzer haben dazu zwei Fragen: Warum treteln Katzen, und wie verhindert man, dass es wehtut?</span></p>
+<p dir="ltr"><span>Zur ersten: Die Bewegung erfüllt vier verschiedene Aufgaben, und nur eine davon hat wirklich damit zu tun, was Ihre Katze für Sie empfindet. Zur zweiten: Sie müssen sich fast nie zwischen der Zuneigung und Ihrer Haut entscheiden.</span></p>
+<p dir="ltr"><span>Diese Frage wird häufiger gestellt, als Besitzer erwarten, und meist mit einer Entschuldigung. Dass Sie wollen, dass das Kratzen aufhört, macht Sie nicht zu einem schlechten Besitzer. Es macht Sie zu jemandem, dessen Katze Krallen hat.</span></p>
+<h2 id="sec-kneading-does-four-jobs-at-once-1" dir="ltr"><span>Treteln erfüllt vier Aufgaben gleichzeitig</span></h2>
+<p style="text-align: center;"><span><iframe src="https://www.tiktok.com/player/v1/7470002850374946053?music_info=1&amp;description=1" width="325" height="580" title="TikTok-Video von @veterinarysecrets" style="border: 0;">
+</iframe></span></p>
+<h3 dir="ltr"><span>1. Der Saugreflex wurde nie abgeschaltet</span></h3>
+<p dir="ltr"><span>Ein saugendes Kätzchen drückt abwechselnd gegen die Milchdrüse seiner Mutter, um den Milchfluss anzuregen. Die Verhaltensforscherin Fanucchi von der Oklahoma State University beschreibt die Mechanik klar: „Das Verhalten beginnt so: Sie treteln die Milchdrüsen der Mutter, um tatsächlich die Milch zu saugen.“</span></p>
+<p dir="ltr"><span>Daher kommt die Gewohnheit. In den ersten Lebenswochen angelegt, ist das Muster mit Wärme, Sicherheit und Futter verknüpft, und es überdauert die Entwöhnung, noch immer mit dieser Geborgenheit verbunden.</span></p>
+<p dir="ltr"><span>Was es nicht überdauert, ist die Erwartung. Die zertifizierte Verhaltensforscherin Kristyn Vitale zieht die Grenze in </span><a href="https://www.scientificamerican.com/article/why-do-cats-knead-like-theyre-making-biscuits/"><span>Scientific American</span></a><span>: „Erwachsene Katzen erwarten nicht, dass ihre Lieblingsdecke oder ihr Mensch Milch gibt.“</span></p>
+<p dir="ltr"><span>Ihre Katze wiederholt eine Bewegung, die mit guten Erinnerungen verbunden ist. Das ist etwas völlig anderes.</span></p>
+<h3 dir="ltr"><span>2. Duftdrüsen in den Pfotenballen markieren alles, was getretelt wird</span></h3>
+<p dir="ltr"><span>Zwischen den Zehenballen sitzt jeweils eine Duftdrüse. Drückt die Pfote nach unten, presst sie sich gegen das, was darunter liegt, und überträgt ein wenig vom eigenen Geruch Ihrer Katze darauf.</span></p>
+<p dir="ltr"><span>Eine tretelnde Katze hinterlässt also etwas, während sie sich erinnert. Fanucchi beschreibt, wie die Bewegung die Muskeln dehnt und gleichzeitig diese Drüsen aktiviert – eine freundliche Art für eine Katze, Anspruch auf einen Lieblingsmenschen oder Schlafplatz zu erheben.</span></p>
+<p dir="ltr"><span>Als Kompliment ist das seltsamer als „sie liebt dich“ und genauer: Ihre Katze kennzeichnet Sie. Vieles davon, </span><a href="/blogs/blog/how-cats-choose-their-favorite-person"><span>wie Katzen ihre Lieblingsperson wählen</span></a><span>, folgt derselben Logik.</span></p>
+<h3 dir="ltr"><span>3. Dieselbe Bewegung dehnt die Vorderbeine</span></h3>
+<p dir="ltr"><span>Pfote strecken, zurückziehen, wiederholen: Dieser einfache Zyklus führt das Vorderbein unter dem eigenen Körpergewicht der Katze durch seinen vollen Bewegungsumfang.</span></p>
+<p dir="ltr"><span>Das erklärt die Häufung: Katzen treteln beim Aufwachen und vor dem Schlafen, weil sich eine Dehnung dann lohnt.</span></p>
+<h3 dir="ltr"><span>4. Das Nuckeln an Decken geht darauf zurück, wie früh ein Kätzchen entwöhnt wurde</span></h3>
+<p dir="ltr"><span>Manche Katzen hören nicht beim Treteln der Decke auf. Sie nehmen einen Zipfel ins Maul und nuckeln dabei, und Besitzer fragen sich oft, ob sie das verursacht haben.</span></p>
+<p dir="ltr"><span>Die Belege deuten woanders hin. Ahola untersuchte 5.726 finnische Hauskatzen und fand, dass vor acht Wochen entwöhnte Katzen deutlich häufiger von Besitzern gemeldete Verhaltensprobleme zeigten als mit zwölf bis dreizehn Wochen entwöhnte.</span></p>
+<p dir="ltr"><span>Ahola verzeichnete Wollsaugen bei 32 % dieser Stichprobe, seltener wiederum bei spät oder gar nicht entwöhnten Katzen. Die Entwöhnung beendet das Saugen, bevor der Trieb dazu nachgelassen hat. Das Verhalten bleibt bestehen und findet Stoff.</span></p>
+<p dir="ltr"><span>Aus demselben Grund sind zwölf statt acht Wochen das sinnvolle Minimum auf jeder </span><a href="/blogs/blog/new-kitten-checklist"><span>Checkliste für neue Kätzchen</span></a><span>.</span></p>
+<p dir="ltr"><span>Eine letzte Sache hier, weil sie Menschen beunruhigt. Eine Katze, die überhaupt nicht tretelt, enthält Ihnen nichts vor. Vitale ist da direkt: „Wenn Ihre Katze nicht tretelt, heißt das nicht, dass sie keine Bindung zu Ihnen hat. Wahrscheinlich zeigt sie andere verbindende Verhaltensweisen.“ Das kann </span><a href="/blogs/blog/why-do-some-cats-like-to-sit-on-shoulders"><span>auf Ihren Schultern sitzen</span></a><span> oder an Ihren Rücken gekuschelt schlafen sein.</span></p>
+<p dir="ltr"><span>Julia Albright von der University of Tennessee räumt ein, dass eine Katze, die nicht tretelt, leicht gestresst sein könnte. Ebenso klar sagt sie, dass es einfach eine Katze sein kann, die Zuneigung nicht auf diese Weise ausdrückt.</span></p>
+<h2 id="sec-four-fixes-for-painful-kneading-2" dir="ltr"><span>Vier Lösungen für schmerzhaftes Treteln</span></h2>
+<h3 dir="ltr"><span>1. Eine eigene Decke wird zum Tretelplatz der Katze</span></h3>
+<p dir="ltr"><span>Legen Sie jedes Mal eine dicke Plüschdecke auf Ihren Schoß, bevor sich die Katze niederlässt, und lassen Sie sie darauf treteln.</span></p>
+<p dir="ltr"><span>Ihre Katze wählt eine Textur, und Plüsch kann es sehr gut mit Haut aufnehmen. Die meisten Katzen treteln an einer gewohnten Stelle, Sie ersetzen also meist nur an einem Ort.</span></p>
+<p dir="ltr"><span>Ich nenne das zuerst, weil es die Mitarbeit Ihrer Katze genau einmal braucht. Besitzer, die dabeibleiben, beschreiben Katzen, die die Decke bevorzugen und warten, bis sie liegt, bevor sie hochklettern.</span></p>
+<h3 dir="ltr"><span>2. Krallen alle zwei Wochen kürzen, bei Freigängern nie</span></h3>
+<p dir="ltr"><span>Wenn die Decke nicht hilft, ist die Kralle selbst der nächste Ansatzpunkt. Das Abstumpfen der Spitze verhindert das Stechen, ohne die Kralle zu entfernen, und Besitzer, die dranbleiben, finden meist in einen Zwei-Wochen-Rhythmus.</span></p>
+<p dir="ltr"><span>Zwei Vorbehalte werden diesem Rat selten mitgegeben. Wenn Ihre Katze unbeaufsichtigt nach draußen geht, kürzen Sie nicht: Mit diesen Krallen entkommt sie Gefahren.</span></p>
+<p dir="ltr"><span>Ältere Katzen ziehen ihre Krallen außerdem weniger leicht ein als junge. Wenn Ihre ältere Katze Sie also öfter erwischt, ist das Mechanik, und Schimpfen ist sowohl unfreundlich als auch sinnlos.</span></p>
+<h3 dir="ltr"><span>3. Pfote anheben und „Au“ sagen, das Verhalten aber nie bestrafen</span></h3>
+<p dir="ltr"><span>Für die Katze, die die Decke verweigert und die Krallenschere hasst, funktioniert eine dritte Möglichkeit direkt im Moment selbst.</span></p>
+<p dir="ltr"><span>So geht's: Schieben Sie eine Fingerspitze unter die störenden Krallen, um sie von Ihrer Haut zu heben, und markieren Sie es gleichzeitig mit einem kurzen, scharfen Laut. Sie unterbrechen, und der Kontakt endet nie. Die Katze lernt, sanfter zu werden.</span></p>
+<p dir="ltr"><span>Was Sie nicht tun dürfen, ist bestrafen. Kein Anschreien, keine Sprühflasche, kein Aussperren der Katze aus dem Raum.</span></p>
+<p dir="ltr"><span>Treteln ist instinktiv und belohnt sich selbst. Ein unwillkürliches Verhalten zu bestrafen lehrt eine Katze, Ihnen gegenüber vorsichtig zu sein, und ändert nichts an den Krallen.</span></p>
+<h3 dir="ltr"><span>4. Das Entkrallen amputiert das letzte Zehenglied</span></h3>
+<p dir="ltr"><span>Eine Option bleibt, und Besitzer mit echten Schmerzen fragen danach. Entkrallen ist kein Krallenschneiden: Es amputiert das letzte Glied jeder Zehe, und die Belege zu den Folgen sind eindeutig.</span></p>
+<p dir="ltr"><span>Eine rückblickende Studie im </span><a href="https://journals.sagepub.com/doi/10.1177/1098612X17705044"><span>Journal of Feline Medicine and Surgery</span></a><span> verglich 137 entkrallte Katzen mit 137 nicht entkrallten. Das Entkrallen war mit einem höheren Risiko für anhaltende Schmerzen verbunden, die sich als Unsauberkeit und Beißen zeigten.</span></p>
+<p dir="ltr"><span>Rechnet man diesen Tausch durch, wird es schlimmer. Eine Katze, die ihre Krallen nicht mehr nutzen kann, greift stattdessen zu ihren Zähnen, und eine Katze mit anhaltenden Pfotenschmerzen beginnt, das Katzenklo zu meiden. Sie würden zerkratzte Unterarme gegen zwei schwerere Probleme tauschen.</span></p>
+<p dir="ltr"><span>Gesetzgeber haben dieselben Belege gelesen und gehandelt. Das Entkrallen ist in Großbritannien, Australien und Neuseeland sowie in immer mehr US-Bundesstaaten komplett verboten.</span></p>
+<h2 id="sec-kneading-session-length-and-the-glazed-over-look-3" dir="ltr"><span>Dauer des Tretelns und der glasige Blick</span></h2>
+<p dir="ltr"><span>Eine lange Tretelrunde ist normal, ebenso der glasige Blick. Besitzer fragen weit häufiger nach der Dauer als nach der Intensität: Die Katze arbeitet fünf oder zehn Minuten lang, die Augen halb geschlossen.</span></p>
+<p dir="ltr"><span>Ein glasiger Blick bedeutet, dass die Bewegung wirkt. Ein tierärztlich geprüfter Ratgeber von </span><a href="https://www.dutch.com/blogs/cats/cat-kneading-blanket"><span>Dutch</span></a><span>, aktualisiert im Juli 2026, sagt genau das: „Katzen finden Treteln beruhigend, und Ihre Katze kann wie in Trance wirken, weil die Tretelbewegung sie beruhigt.“</span></p>
+<p dir="ltr"><span>Zu wissen, woher das Muster stammt, hilft. Albright erklärt: „Ein Kätzchen tretelt auf dem Bauch seiner Mutter, um ihr zu sagen, dass es hungrig und bereit für ihre Milch ist.“ Ein Kätzchen schnurrt gleichzeitig, um seine Mutter zu bitten, stillzuhalten. Meist schläft es mitten beim Trinken ein.</span></p>
+<p dir="ltr"><span>Erwachsene Katzen durchlaufen genau diesen Ablauf und enden im Schlaf.</span></p>
+<p dir="ltr"><span>Die Dauer allein sagt sehr wenig. Womit das Treteln einhergeht, sagt sehr viel. Derselbe Ratgeber nennt Treteln zusammen mit steifer Körpersprache oder Aggression als mögliches Zeichen von Angst, und diese Kombination sollten Sie mit Ihrem Tierarzt besprechen. Eine lange, schnurrende Runde, die mit einer schlafenden Katze endet, nicht.</span></p>
+<h2 id="sec-hind-leg-and-four-paw-kneading-4" dir="ltr"><span>Treteln mit den Hinterbeinen und allen vier Pfoten</span></h2>
+<p dir="ltr"><span>Von allem, was Besitzer zum Treteln fragen, ist das der Bereich, über den fast nirgends etwas geschrieben steht. Manche Katzen hören nicht bei den Vorderpfoten auf. Sie treten auch mit den Hinterbeinen, oft über einem Bein, einem Arm oder einem Plüschtier.</span></p>
+<p dir="ltr"><span>Beachten Sie, dass jede klinische Beschreibung des Tretelns abwechselnde Vorderpfoten meint. Albright beginnt </span><a href="https://theconversation.com/why-do-cats-knead-with-their-paws-156254"><span>ihre eigene Erklärung</span></a><span> genau dort: „Sehen Sie Ihre Katze manchmal ihre Vorderpfoten hin und her bewegen, kurz bevor sie sich zum Schlafen hinlegt?“ Eine Katze, die ihre Hinterbeine einsetzt, tut etwas Selteneres, und genau deshalb wirkt es für die Person darunter falsch.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 620px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;"></th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Treteln mit den Vorderpfoten</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Hinterbeine einbezogen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Wie häufig</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Der dokumentierte Normalfall</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Eine Minderheit der Katzen</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">In der Literatur beschrieben</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Ja, regelmäßig</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Fast nirgendwo</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Typische Haltung</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Katze sitzt oder liegt, Pfoten im Wechsel</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Oft über einem Bein, Arm oder Spielzeug</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Was es Ihnen sagt</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Die vier Aufgaben oben</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Für sich allein nichts Zusätzliches</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p> <meta charset="utf-8"><span>Es tritt bei kastrierten Katzen auf. Es kann bei einer erwachsenen Katze, die es nie zuvor getan hat, plötzlich beginnen, und Besitzer, die nach einer Erklärung suchen, finden jahrealte Forenbeiträge und sehr wenig sonst.</span></p>
+<p dir="ltr"><span>Fast alle landen bei derselben Sorge, nämlich ob die Bewegung sexuell ist. Ich bin lieber ehrlich zu Ihnen, als sicher zu klingen. Keine tiermedizinische Literatur beschreibt Treteln mit den Hinterbeinen als schädlich, und keine stuft es als sexuell ein. Besitzer greifen zu dieser Erklärung, weil ihnen niemand eine bessere angeboten hat.</span></p>
+<p dir="ltr"><span>Behandeln Sie es als Variante eines normalen Verhaltens. Ein Bild sieht tatsächlich anders aus: Treten, das mit welliger Haut entlang der Wirbelsäule, geweiteten Pupillen und einer Katze einhergeht, die von ihrem eigenen Hinterteil erschreckt wirkt. Lesen Sie über </span><a href="/blogs/blog/understanding-feline-hyperesthesia-the-twitchy-cat-syndrome"><span>feline Hyperästhesie</span></a><span> nach, bevor Sie diese Kombination abtun.</span></p>
+<p dir="ltr"><span>Ansonsten beurteilen Sie es wie jede andere Form des Tretelns. Was uns zur einzigen Regel bringt, die wirklich zählt.</span></p>
+<h2 id="sec-when-a-change-in-kneading-needs-a-vet-5" dir="ltr"><span>Wann eine Veränderung beim Treteln einen Tierarzt braucht</span></h2>
+<p dir="ltr"><span>Vier Aufgaben, Runden bis zu zehn Minuten, eine Hinterbein-Variante. Fragen Sie, warum Katzen treteln, bekommen Sie vier Antworten; fragen Sie, wie es aussehen sollte, bekommen Sie noch einmal so viele.</span></p>
+<p dir="ltr"><span>Fast alles variiert zwischen einzelnen Katzen, genau deshalb funktioniert kein absoluter Grenzwert. Eine Veränderung beim Treteln Ihrer Katze braucht einen Tierarzt, nicht das Treteln selbst.</span></p>
+<p dir="ltr"><span>Veränderung ist das Signal, gemessen am Normalen Ihrer eigenen Katze. Die tiermedizinische Verhaltensexpertin </span><a href="https://www.preventivevet.com/cats/why-do-cats-knead"><span>Dr. Susan Krebsbach</span></a><span> setzt die Grenze dort, wo ich sie setzen würde:</span></p>
+<p dir="ltr"><span>„Zwanghaftes Treteln, besonders wenn Sie eine deutliche Veränderung des Verhaltens beobachten ...“</span></p>
+<p dir="ltr"><span>Ihre Schwelle, zum Telefon zu greifen, ist auch meine.</span></p>
+<p dir="ltr"><span>Zwei Gründe, warum eine Veränderung Aufmerksamkeit verdient. Treteln setzt Dopamin frei, eine Katze, der es nicht gut geht, kann sich also zur Selbstberuhigung darin verlieren und es weit über ihr übliches Muster hinaus wiederholen.</span></p>
+<p dir="ltr"><span>Katzen verbergen Unbehagen außerdem äußerst gut. Das Waltham Petcare Science Institute veröffentlichte im Juli 2026 eine zweiteilige Validierungsstudie mit 1.324 Katzenbesitzern aus den USA und Großbritannien, und ihr FelQoL-Lebensqualitätsfragebogen existiert genau aus diesem Grund: Katzen verbergen Unbehagen, was körperliche und Verhaltensprobleme schwer erkennbar macht.</span></p>
+<p dir="ltr"><span>Meistens hat eine Katze, die eine Verhaltensänderung zeigt, irgendein Unbehagen. Gelenkschmerzen sind bei Katzen über etwa sieben die am häufigsten übersehene Ursache.</span></p>
+<p dir="ltr"><span>Arthrose ist ab dem mittleren Alter weit häufiger, als die meisten Besitzer erwarten, und fast keine dieser Katzen hinkt so, dass Sie es zu Hause bemerken würden.</span></p>
+<p dir="ltr"><span>Deshalb muss Ihr Tierarzt von einer Veränderung erfahren. Das sind die Veränderungen, die Sie sich vor dem Termin notieren sollten.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Was sich verändert hat</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Was Sie Ihrem Tierarzt sagen sollten</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Dauer</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Wie lange eine Runde jetzt dauert im Vergleich zu früher</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Insistence</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Ob sich die Katze danach beruhigt oder wieder anfängt</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Ort oder Person</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Ein neuer Ort oder eine Person, bei der sie nie zuvor getretelt hat</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Reluctance</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Weniger treteln oder mittendrin aufhören</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p> <meta charset="utf-8"><span>Erweitern Sie diese Liste. Katzen kündigen Krankheiten durch kleine Gewohnheitsänderungen an, lange bevor etwas dramatisch aussieht, notieren Sie also gleichzeitig jede Veränderung darin, </span><a href="/blogs/blog/cat-stops-drinking-water"><span>wie viel eine ältere Katze trinkt</span></a><span>, ob aus ihrem Napf oder </span><a href="/"><span>Katzentrinkbrunnen</span></a><span>.</span></p>
+<p dir="ltr"><span>Die Gewohnheiten beim Katzenklo verdienen dieselbe Aufmerksamkeit, und die </span><a href="/blogs/blog/cat-uti-symptoms"><span>frühen Anzeichen, die Besitzer übersehen</span></a><span>, sollten Sie kennen, bevor Sie sie brauchen.</span></p>
+<p dir="ltr"><span>Ihr Tierarzt untersucht Ihre Katze in drei Dimensionen und kann Gelenke ertasten, was ein Artikel nie kann. Das letzte Wort zu jeder Veränderung hat immer er.</span></p>
+      </div>
+
+    </div><aside class="ks-a__sidebar" aria-label="Quellen zum Artikel">
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+              <p class="ks-a__toc-title" id="ksTocTitle">Auf dieser Seite</p>
+              <ol><li><a href="#sec-kneading-does-four-jobs-at-once-1">Treteln erfüllt vier Aufgaben gleichzeitig</a></li><li><a href="#sec-four-fixes-for-painful-kneading-2">Vier Lösungen für schmerzhaftes Treteln</a></li><li><a href="#sec-kneading-session-length-and-the-glazed-over-look-3">Dauer des Tretelns und der glasige Blick</a></li><li><a href="#sec-hind-leg-and-four-paw-kneading-4">Treteln mit den Hinterbeinen und allen vier Pfoten</a></li><li><a href="#sec-when-a-change-in-kneading-needs-a-vet-5">Wann eine Veränderung beim Treteln einen Tierarzt braucht</a></li></ol>
+            </nav></div>
+      </aside></div>
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+    <div class="ks-a__ab-media">
+      <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/ks-logo.gif?v=1797176460" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+    </div>
+    <div class="ks-a__ab-body">
+      <p class="ks-a__ab-kicker">Über den Autor</p>
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+      <div class="ks-a__ab-bio"><p>Alle, die für diesen Blog schreiben, teilen ihr Zuhause mit Katzen, daher sind die Fragen, die wir behandeln, oft solche, vor denen wir selbst standen. Durch den Verkauf von mehr als 1.100.000 Trinkbrunnen stehen wir außerdem mit sehr vielen Besitzern in Kontakt, und was sie uns über ihre eigenen Katzen erzählen, prägt die Themen, die wir wählen. Zusätzlich zu dieser Erfahrung arbeiten wir mit Tiermedizinern zusammen und recherchieren unsere Ratgeber anhand tiermedizinischer und wissenschaftlicher Quellen.</p></div><a class="ks-a__ab-link" href="/pages/about">Unsere Geschichte lesen</a>
+    </div>
+  </aside>
+</article><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Warum treteln Katzen? Und wie die Krallen nicht mehr wehtun",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/knead" },
+  "inLanguage": "de",
+  "description": "Kneading does four jobs, from nursing memory to scent marking. Learn how to stop painful claws without punishment and when a change needs a vet.",
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/Image_of_cat_kneading_4d7bce59-5ba6-4a47-b113-87db940f4af7.jpg?v=1790718624\u0026width=1400" ],
+  "datePublished": "2026-09-29T15:50:22-06:00",
+  "dateModified": "2026-09-29T15:50:24-06:00",
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+  "author": {
+    "@type": "Organization",
+    "name": "KittySpout Team",
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+  },
+  "publisher": {
+  "@type": "Organization",
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+  "name": "KittySpout",
+  "url": "https:\/\/www.kittyspout.com",
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+}
+}
+</script><script>
+(function(){
+  var nav = document.getElementById('ksTocDesktop');
+  if(!nav || !('IntersectionObserver' in window)) return;
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+  links.forEach(function(a){
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+    if(h){ map[id] = a; heads.push(h); }
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting && map[e.target.id]){
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+        map[e.target.id].classList.add('is-active');
+      }
+    });
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+  heads.forEach(function(h){ io.observe(h); });
+})();
+</script>
+</section>{% endraw %}

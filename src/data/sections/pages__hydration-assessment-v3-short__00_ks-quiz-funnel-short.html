@@ -1,0 +1,517 @@
+<section id="shopify-section-ks-quiz-funnel-short" class="shopify-section ks-quiz-section-short">
+<style data-shopify>/* ===== HIDE SITE HEADER & FOOTER ===== */
+  .section-header,
+  #shopify-section-header,
+  #shopify-section-footer,
+  .section-footer,
+  header.site-header,
+  footer.site-footer,
+  .shopify-section-header,
+  .shopify-section-footer,
+  #header,
+  #footer,
+  .header-wrapper,
+  .footer-wrapper,
+  .announcement-bar,
+  #shopify-section-announcement-bar,
+  .shopify-section-group-header-group,
+  .shopify-section-group-footer-group {
+    display: none !important;
+  }
+
+  /* ===== GOOGLE FONTS ===== */
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap');
+
+  /* ===== CSS VARIABLES ===== */
+  .ks-quiz {
+    --ks-primary: #dd9933;
+    --ks-primary-hover: #c4872d;
+    --ks-text: #1a1a1a;
+    --ks-text-light: #555555;
+    --ks-bg: #ffffff;
+    --ks-border: #e0e0e0;
+    --ks-border-hover: #dd9933;
+    --ks-progress-bg: #e8e8e8;
+    --ks-progress-fill: #dd9933;
+    --ks-cta-bg: #dd9933;
+    --ks-cta-text: #ffffff;
+    --ks-cta-radius: 50px;
+    --ks-font: 'Poppins', sans-serif;
+    font-family: var(--ks-font);
+    color: var(--ks-text);
+    background: var(--ks-bg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  .ks-quiz-inner {
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+  }
+
+  .ks-quiz-logo {
+    padding: 30px 0 10px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .ks-quiz-logo img {
+    max-height: 40px;
+    max-width: 180px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+  }
+  .ks-quiz-logo-text {
+    font-size: 26px;
+    font-weight: 700;
+    font-family: var(--ks-font);
+  }
+  .ks-quiz-logo-text .ks-logo-kitty { color: var(--ks-text); }
+  .ks-quiz-logo-text .ks-logo-spout { color: var(--ks-primary); }
+
+  .ks-progress-wrap {
+    width: 100%;
+    max-width: 480px;
+    margin: 10px auto 30px;
+  }
+  .ks-progress-bar {
+    width: 100%;
+    height: 10px;
+    background: var(--ks-progress-bg);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .ks-progress-fill {
+    height: 100%;
+    background: var(--ks-progress-fill);
+    border-radius: 10px;
+    transition: width 0.5s ease;
+    width: 0%;
+  }
+  .ks-progress-label {
+    font-size: 13px;
+    color: var(--ks-primary);
+    font-weight: 600;
+    margin-top: 4px;
+  }
+
+  .ks-step {
+    display: none;
+    animation: ksStepFadeIn 0.35s ease;
+  }
+  .ks-step.active { display: block; }
+  @keyframes ksStepFadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .ks-vet-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .ks-vet-avatar img {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 3px solid var(--ks-primary);
+    object-fit: cover;
+  }
+  .ks-vet-avatar-placeholder {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 3px solid var(--ks-primary);
+    background: #f0e6d3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+  }
+  .ks-vet-info { text-align: left; }
+  .ks-vet-info strong {
+    display: block;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--ks-text);
+  }
+  .ks-vet-info em {
+    font-size: 13px;
+    color: var(--ks-primary);
+    font-style: italic;
+  }
+
+  .ks-question-heading {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 8px;
+    color: var(--ks-text);
+  }
+  .ks-question-sub {
+    font-size: 15px;
+    color: var(--ks-text-light);
+    margin-bottom: 24px;
+  }
+
+  .ks-options {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .ks-option {
+    display: block;
+    width: 100%;
+    padding: 14px 20px;
+    border: 2px solid var(--ks-border);
+    border-radius: 10px;
+    background: var(--ks-bg);
+    font-family: var(--ks-font);
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--ks-text);
+    cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease, transform 0.15s ease;
+    text-align: center;
+  }
+  .ks-option:hover {
+    border-color: var(--ks-border-hover);
+    background: #fdf8f0;
+    transform: translateY(-1px);
+  }
+  .ks-option:active { transform: scale(0.98); }
+
+  .ks-back-btn {
+    display: inline-block;
+    background: none;
+    border: none;
+    font-family: var(--ks-font);
+    font-size: 14px;
+    color: var(--ks-text-light);
+    cursor: pointer;
+    margin-top: 14px;
+    padding: 6px 12px;
+    transition: color 0.2s ease;
+  }
+  .ks-back-btn:hover { color: var(--ks-text); }
+
+  .ks-tp-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+  }
+  .ks-tp-bar img {
+  height: 80px;
+  width: auto;
+}
+  .ks-tp-stars { display: flex; gap: 2px; }
+  .ks-tp-star-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    background: #00b67a;
+    border-radius: 3px;
+  }
+  .ks-tp-star-box svg {
+    width: 14px;
+    height: 14px;
+    fill: #fff;
+  }
+  .ks-tp-text {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ks-text);
+  }
+  .ks-tp-text strong { font-weight: 700; }
+
+  .ks-results p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--ks-text-light);
+    margin-bottom: 10px;
+  }
+  .ks-results p strong { color: var(--ks-text); }
+  .ks-results .ks-water-rec {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--ks-text);
+    font-weight: 500;
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: #fdf8f0;
+    border-left: 3px solid var(--ks-primary);
+    border-radius: 6px;
+    text-align: left;
+  }
+  .ks-results-cta {
+    display: inline-block;
+    background: var(--ks-cta-bg);
+    color: var(--ks-cta-text);
+    padding: 16px 48px;
+    border-radius: var(--ks-cta-radius);
+    font-size: 17px;
+    font-weight: 700;
+    font-family: var(--ks-font);
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    border: none;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 10px;
+  }
+  .ks-results-cta:hover {
+    background: var(--ks-primary-hover);
+    transform: translateY(-2px);
+  }
+
+  @media (max-width: 640px) {
+    .ks-question-heading { font-size: 24px; }
+    .ks-option { font-size: 15px; padding: 13px 16px; }
+    .ks-quiz-logo { padding: 20px 0 8px; }
+    .ks-vet-avatar img,
+    .ks-vet-avatar-placeholder { width: 48px; height: 48px; }
+    .ks-tp-bar { gap: 6px; }
+    .ks-tp-star-box { width: 20px; height: 20px; }
+    .ks-tp-star-box svg { width: 12px; height: 12px; }
+    .ks-results-cta { padding: 14px 32px; font-size: 15px; }
+  }</style><div class="ks-quiz" id="ks-quiz-section-short">
+  <div class="ks-quiz-inner">
+
+    <!-- LOGO -->
+    <div class="ks-quiz-logo">
+      
+        <img src="/cdn/shop/files/ks-logo.gif" alt="KittySpout" loading="eager">
+      
+    </div>
+
+    <!-- PROGRESS BAR -->
+    <div class="ks-progress-wrap">
+      <div class="ks-progress-bar">
+        <div class="ks-progress-fill" id="ksProgressFillShort"></div>
+      </div>
+      <div class="ks-progress-label" id="ksProgressLabelShort">0%</div>
+    </div>
+
+    <!-- ========== STEP 1: Hydration Confidence ========== -->
+    <div class="ks-step active" data-step="1">
+      <h1 class="ks-question-heading">Is Your Cat Drinking Enough Water?</h1>
+
+      
+      <div class="ks-vet-avatar">
+        
+          <img src="/cdn/shop/files/rv-slide-img3_ad8bb727-dbd0-4481-bcb2-63156ccda534.png" alt="Dr Alex Crow, Veterinarian">
+        
+        <div class="ks-vet-info">
+          <strong>Dr Alex Crow, Veterinarian</strong>
+          <em>Vet partner to KittySpout</em>
+        </div>
+      </div>
+      
+
+      <p class="ks-question-sub">Take Dr Alex Crow's 60-second assessment to find out</p>
+
+      <ul class="ks-options">
+        <li class="ks-option" data-next="2" data-answer="confident">Yes, I'm confident they are</li>
+        <li class="ks-option" data-next="2" data-answer="no">No, I don't think so</li>
+        <li class="ks-option" data-next="2" data-answer="unsure">Not sure / I don't know</li>
+      </ul>
+
+      <div class="ks-tp-bar">
+        <img src="/cdn/shop/files/Untitled_design_1_232345ca-0f6e-4a1a-916d-885f62de1e3c.png" alt="Trustpilot">
+        <div class="ks-tp-stars">
+          <span class="ks-tp-star-box"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+          <span class="ks-tp-star-box"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+          <span class="ks-tp-star-box"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+          <span class="ks-tp-star-box"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+          <span class="ks-tp-star-box"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+        </div>
+        <span class="ks-tp-text">Excellent | <strong>1,100,000+ Happy Cat Parents</strong></span>
+      </div>
+    </div>
+
+    <!-- ========== STEP 2: Cat Age ========== -->
+    <div class="ks-step" data-step="2">
+      <h1 class="ks-question-heading">How old is your cat?</h1>
+      <ul class="ks-options">
+        <li class="ks-option" data-next="3" data-answer="kitten">🐱 Kitten (Under 1 year)</li>
+        <li class="ks-option" data-next="3" data-answer="young_adult">🐱 Young Adult (1-3 years)</li>
+        <li class="ks-option" data-next="3" data-answer="adult">🐱 Adult (4-7 years)</li>
+        <li class="ks-option" data-next="3" data-answer="senior">🐱 Senior (8-11 years)</li>
+        <li class="ks-option" data-next="3" data-answer="elderly">🐱 Elderly (12+ years)</li>
+      </ul>
+      <div class="ks-tp-bar">
+        <img src="/cdn/shop/files/Untitled_design_1_232345ca-0f6e-4a1a-916d-885f62de1e3c.png" alt="Trustpilot">
+        <div class="ks-tp-stars">
+          <span class="ks-tp-star-box"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+          <span class="ks-tp-star-box"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+          <span class="ks-tp-star-box"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+          <span class="ks-tp-star-box"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+          <span class="ks-tp-star-box"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+        </div>
+        <span class="ks-tp-text">Excellent | <strong>1,100,000+ Happy Cat Parents</strong></span>
+      </div>
+      <button class="ks-back-btn" onclick="ksQuizShortBack()">&larr; BACK</button>
+    </div>
+
+    <!-- ========== STEP 3: Concerns ========== -->
+    <div class="ks-step" data-step="3">
+      <h1 class="ks-question-heading">Are you concerned about any of these?</h1>
+      <ul class="ks-options">
+        <li class="ks-option" data-next="4" data-answer="kidney_uti">Kidney problems or UTIs</li>
+        <li class="ks-option" data-next="4" data-answer="health_longevity">Overall health and longevity</li>
+        <li class="ks-option" data-next="4" data-answer="low_energy">Low energy levels</li>
+        <li class="ks-option" data-next="4" data-answer="prevent_issues">Preventing future health issues</li>
+        <li class="ks-option" data-next="4" data-answer="seems_healthy">My cat seems healthy</li>
+      </ul>
+      <div class="ks-tp-bar">
+        <span class="ks-tp-text">Excellent | <strong>1,100,000+ Happy Cat Parents</strong></span>
+      </div>
+      <button class="ks-back-btn" onclick="ksQuizShortBack()">&larr; BACK</button>
+    </div>
+
+    <!-- ========== STEP 4: Results ========== -->
+    <div class="ks-step" data-step="4">
+      <h1 class="ks-question-heading">Assessment Results</h1>
+      <div class="ks-results">
+        <p id="ksResultLine1Short"></p>
+        <p id="ksResultLine2Short"></p>
+      </div>
+
+      <div class="ks-tp-bar" style="margin-top:16px;margin-bottom:16px;">
+        <span class="ks-tp-text">Excellent | <strong>1,100,000+ Happy Cat Parents</strong></span>
+      </div>
+
+      <a href="/products/colored-wireless2" class="ks-results-cta">SEE MY HYDRATION KIT →</a>
+      <br>
+      <button class="ks-back-btn" onclick="ksQuizShortBack()">&larr; BACK</button>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function() {
+  'use strict';
+
+  var currentStep = 1;
+  var history = [1];
+  var answers = {};
+
+  /* Progress: 4 steps */
+  var progressMap = {1:0, 2:33, 3:66, 4:100};
+
+  function getStepEl(n) {
+    return document.querySelector('#ks-quiz-section-short .ks-step[data-step="' + n + '"]');
+  }
+
+  function updateProgress(step) {
+    var pct = progressMap[step] || 0;
+    var fill = document.getElementById('ksProgressFillShort');
+    var label = document.getElementById('ksProgressLabelShort');
+    if (fill) fill.style.width = pct + '%';
+    if (label) label.textContent = pct + '%';
+  }
+
+  function showStep(n) {
+    var steps = document.querySelectorAll('#ks-quiz-section-short .ks-step');
+    for (var i = 0; i < steps.length; i++) {
+      steps[i].classList.remove('active');
+    }
+    var target = getStepEl(n);
+    if (target) {
+      target.classList.add('active');
+      target.style.animation = 'none';
+      target.offsetHeight;
+      target.style.animation = '';
+    }
+    currentStep = n;
+    updateProgress(n);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    if (n === 4) buildResults();
+  }
+
+  window.ksQuizShortGoTo = function(n) {
+    if (currentStep !== n) history.push(n);
+    showStep(n);
+  };
+
+  window.ksQuizShortBack = function() {
+    if (history.length > 1) {
+      history.pop();
+      var prev = history[history.length - 1];
+      showStep(prev);
+    }
+  };
+
+  function handleOptionClick(e) {
+    var option = e.target.closest('.ks-option');
+    if (!option) return;
+    var nextStep = parseInt(option.getAttribute('data-next'));
+    var answer = option.getAttribute('data-answer');
+
+    answers['step_' + currentStep] = answer;
+
+    option.style.borderColor = getComputedStyle(document.querySelector('.ks-quiz')).getPropertyValue('--ks-primary').trim();
+    option.style.background = '#fdf8f0';
+
+    setTimeout(function() {
+      option.style.borderColor = '';
+      option.style.background = '';
+      if (nextStep) {
+        history.push(nextStep);
+        showStep(nextStep);
+      }
+    }, 200);
+  }
+
+  function buildResults() {
+    var l1 = document.getElementById('ksResultLine1Short');
+    var l2 = document.getElementById('ksResultLine2Short');
+
+    if (l1) l1.innerHTML = 'We\'re excited to share <strong>your cat\'s personalized Hydration &amp; Happiness Kit!</strong>';
+    if (l2) l2.innerHTML = 'Dr Alex Crow has chosen this kit that has already helped over 1,100,000+ cats drink the water they need. Get it below with <strong>50% OFF + FREE GIFT!</strong>';
+  }
+
+  function init() {
+    document.querySelectorAll('#ks-quiz-section-short .ks-option').forEach(function(opt) {
+      opt.addEventListener('click', handleOptionClick);
+    });
+    updateProgress(1);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>
+
+
+</section>

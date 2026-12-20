@@ -1,0 +1,507 @@
+{% raw %}<div id="shopify-section-template--28491937874140__lp3_top" class="shopify-section kvq-section"><style>
+  
+  
+header.site-header, .site-header, .header-wrapper, .header-sticky-wrapper,
+    .shopify-section-group-header-group sticky-header { display: none !important; }
+    .main-content { padding-top: 0 !important; margin-top: 0 !important; }
+  
+  
+  /* A hidden store popup can still lock scrolling (SOP §17.6). */
+  html, body { overflow: visible !important; position: static !important; inset: auto !important; }
+
+  #kvq-template--28491937874140__lp3_top {
+    --kvq-bg: #FFFFFF;
+    --kvq-ink: #171717;
+    --kvq-accent: #DD9933;
+    --kvq-accent-h: #C4872D;
+    --kvq-btn-text: #FFFFFF;
+    --kvq-card: #FFFFFF;
+    --kvq-line: #E3DCCD;
+    --kvq-av-bg: #E8E8E1;
+    --kvq-av-ink: #555555;
+    --kvq-dot: #D6CDB9;
+    --kvq-dot-on: #171717;
+    --kvq-tp: #00B67A;
+    --kvq-tp-off: #DCDCE6;
+    --kvq-rv-ink: #191919;
+    --kvq-rv-muted: #555555;
+    --kvq-h2-m: 26px;
+    --kvq-h2-d: 40px;
+    --kvq-btn-m: 17px;
+    --kvq-btn-d: 17px;
+    --kvq-btn-r: 60px;
+    --kvq-card-r: 18px;
+    --kvq-max: 1160px;
+    --kvq-side-m: 24px;
+    --kvq-side-d: 40px;
+    --kvq-shadow: 0 10px 28px rgba(26, 26, 26, 0.14);
+    background: var(--kvq-bg);
+    color: var(--kvq-ink);
+    font-family: Poppins, system-ui, -apple-system, sans-serif;
+    overflow-wrap: break-word;
+    padding-top: 0px;
+    padding-bottom: 0px;
+  }
+  #kvq-template--28491937874140__lp3_top *, #kvq-template--28491937874140__lp3_top *::before, #kvq-template--28491937874140__lp3_top *::after { box-sizing: border-box; }
+  #kvq-template--28491937874140__lp3_top h1, #kvq-template--28491937874140__lp3_top h2, #kvq-template--28491937874140__lp3_top h3, #kvq-template--28491937874140__lp3_top p, #kvq-template--28491937874140__lp3_top figure, #kvq-template--28491937874140__lp3_top blockquote { margin: 0; }
+  #kvq-template--28491937874140__lp3_top h1, #kvq-template--28491937874140__lp3_top h2, #kvq-template--28491937874140__lp3_top h3 { font-family: inherit; letter-spacing: normal; text-transform: none; }
+  #kvq-template--28491937874140__lp3_top .kvq-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+  #kvq-template--28491937874140__lp3_top .kvq-wrap { max-width: var(--kvq-max); margin: 0 auto; padding-left: var(--kvq-side-m); padding-right: var(--kvq-side-m); }
+  #kvq-template--28491937874140__lp3_top .kvq-h2 { font-weight: 600; font-size: var(--kvq-h2-m); line-height: 1.25; color: var(--kvq-ink); }
+
+  /* Buttons */
+  #kvq-template--28491937874140__lp3_top .kvq-btn {
+    display: inline-flex; align-items: center; justify-content: center; text-align: center;
+    min-height: 54px; padding: 16px 32px; border-radius: var(--kvq-btn-r);
+    background: var(--kvq-accent); color: var(--kvq-btn-text);
+    font-family: inherit; font-weight: 600; font-size: var(--kvq-btn-m); line-height: 1.2;
+    text-decoration: none; border: 0; cursor: pointer; transition: background .15s;
+  }
+  #kvq-template--28491937874140__lp3_top .kvq-btn:hover, #kvq-template--28491937874140__lp3_top .kvq-btn:focus-visible { background: var(--kvq-accent-h); color: var(--kvq-btn-text); }
+
+  /* Panels with a fade in and out (bands) */
+  #kvq-template--28491937874140__lp3_top .kvq-panel {
+    background: linear-gradient(to bottom, var(--bg-top) 0px, var(--bg) var(--fade-top), var(--bg) calc(100% - var(--fade-bottom)), var(--bg-bottom) 100%);
+    padding-top: var(--pt-m); padding-bottom: var(--pb-m);
+  }
+
+  /* Comment bubble (question) */
+  #kvq-template--28491937874140__lp3_top .kvq-bub {
+    display: flex; gap: 10px; align-items: center; background: var(--kvq-card);
+    border: 1px solid var(--kvq-line); border-radius: 20px 20px 20px 6px;
+    box-shadow: var(--kvq-shadow); padding: 10px 16px 10px 10px; text-align: left;
+  }
+  #kvq-template--28491937874140__lp3_top .kvq-av {
+    flex: none; width: var(--av-m, 30px); height: var(--av-m, 30px); border-radius: 50%;
+    background: var(--kvq-av-bg); color: var(--kvq-av-ink); display: flex; align-items: center; justify-content: center;
+  }
+  #kvq-template--28491937874140__lp3_top .kvq-av svg { width: 60%; height: 60%; }
+  #kvq-template--28491937874140__lp3_top .kvq-bub__q { font-weight: 600; line-height: 1.3; color: var(--kvq-ink); }
+
+  /* HERO */
+  #kvq-template--28491937874140__lp3_top .kvq-hero { background: var(--hero-bg); padding: var(--hero-pt-m) 0 var(--hero-pb-m); display: flex; flex-direction: column; }
+  #kvq-template--28491937874140__lp3_top .kvq-hero__h { position: relative; z-index: 2; padding: 0 var(--kvq-side-m); }
+  #kvq-template--28491937874140__lp3_top .kvq-hero h1 { font-weight: 600; font-size: var(--hero-h1-m); line-height: 1.1; letter-spacing: -0.015em; color: var(--hero-ink); }
+  #kvq-template--28491937874140__lp3_top .kvq-hero h1 span { color: var(--hero-mark); white-space: nowrap; }
+  /* Desktop option: the headline sits in a comment-reply bubble (2026-11-23). Off = these wrappers vanish. */
+  #kvq-template--28491937874140__lp3_top .kvq-hbub, #kvq-template--28491937874140__lp3_top .kvq-hbub__t { display: contents; }
+  #kvq-template--28491937874140__lp3_top .kvq-hbub__av, #kvq-template--28491937874140__lp3_top .kvq-hbub__l { display: none; }
+  #kvq-template--28491937874140__lp3_top .kvq-hero__fig { position: relative; margin: calc(var(--hero-overlap-m) * -1) 0 0; width: 100%; height: var(--hero-img-h-m); overflow: hidden; }
+  #kvq-template--28491937874140__lp3_top .kvq-hero__fig img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--hero-pos-m); }
+  /* Mobile photo zoom-out: the photo shrinks from its top edge and its sides melt into the hero background (2026-11-23). */
+  #kvq-template--28491937874140__lp3_top .kvq-hero__fig img.kvq-hero__img-m {
+    transform: scale(var(--img-scale-m)); transform-origin: 50% 0;
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 var(--img-edge-m), #000 calc(100% - var(--img-edge-m)), transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0, #000 var(--img-edge-m), #000 calc(100% - var(--img-edge-m)), transparent 100%);
+  }
+  #kvq-template--28491937874140__lp3_top .kvq-hero__img-d { display: none !important; }
+  #kvq-template--28491937874140__lp3_top .kvq-hero__fade-t { position: absolute; left: 0; right: 0; top: 0; height: var(--hero-fade-t-m); background: linear-gradient(to bottom, var(--hero-bg) 0%, var(--hero-bg-75) 30%, var(--hero-bg-0) 100%); pointer-events: none; }
+  #kvq-template--28491937874140__lp3_top .kvq-hero__fade-b { position: absolute; left: 0; right: 0; bottom: 0; height: var(--hero-fade-b-m); background: linear-gradient(to bottom, var(--hero-bg-0), var(--hero-bg)); pointer-events: none; }
+  #kvq-template--28491937874140__lp3_top .kvq-hero__fade-r { display: none; }
+  #kvq-template--28491937874140__lp3_top .kvq-hero__pill {
+    position: absolute; left: 50%; top: var(--pill-top-m); transform: translate(-50%, -50%);
+    height: 40px; padding: 0 18px; display: flex; align-items: center; white-space: nowrap;
+    background: var(--pill-bg); border: 1px solid var(--pill-border); border-radius: 999px;
+    font-weight: 600; font-size: var(--pill-m); color: var(--pill-ink);
+  }
+  #kvq-template--28491937874140__lp3_top .kvq-hero__body { padding: 14px var(--kvq-side-m) 0; display: flex; flex-direction: column; gap: 18px; }
+  /* Mobile option: the button sits on the photo's bottom edge (2026-11-23). */
+  @media (max-width: 749px) {
+    /* Whole photo at full width: the frame takes the photo's own shape, so nothing is cropped off its sides. */
+    #kvq-template--28491937874140__lp3_top .kvq-hero--whole-m .kvq-hero__fig { height: auto; }
+    #kvq-template--28491937874140__lp3_top .kvq-hero--whole-m .kvq-hero__fig img.kvq-hero__img-m { height: auto; }
+    #kvq-template--28491937874140__lp3_top .kvq-hero--cta-over-m { position: relative; }
+    #kvq-template--28491937874140__lp3_top .kvq-hero--cta-over-m .kvq-hero__body { position: absolute; left: 0; right: 0; bottom: var(--cta-bottom-m); padding-top: 0; z-index: 2; }
+  }
+  #kvq-template--28491937874140__lp3_top .kvq-hero__sub { font-size: var(--hero-sub-m); line-height: 1.5; color: var(--hero-sub-ink); }
+  #kvq-template--28491937874140__lp3_top .kvq-hero__body .kvq-btn { width: 100%; }
+  #kvq-template--28491937874140__lp3_top .kvq-after { height: var(--after-m); background: linear-gradient(to bottom, var(--hero-bg), var(--after-to)); }
+
+  /* QUESTIONS */
+  #kvq-template--28491937874140__lp3_top .kvq-qs__grid { display: flex; flex-direction: column; gap: 22px; }
+  #kvq-template--28491937874140__lp3_top .kvq-qs__intro { display: contents; }
+  #kvq-template--28491937874140__lp3_top .kvq-qs__h { order: 1; }
+  #kvq-template--28491937874140__lp3_top .kvq-qs__stack { order: 2; display: flex; flex-direction: column; padding: 8px 0; }
+  #kvq-template--28491937874140__lp3_top .kvq-qs__copy { order: 3; display: flex; flex-direction: column; gap: 12px; }
+  #kvq-template--28491937874140__lp3_top .kvq-qs__stack .kvq-bub { max-width: var(--bub-w-m); font-size: var(--bub-m); position: relative; }
+  #kvq-template--28491937874140__lp3_top .kvq-qs__stack .kvq-bub + .kvq-bub { margin-top: calc(var(--bub-overlap-m) * -1); }
+  #kvq-template--28491937874140__lp3_top .kvq-qs__stack .kvq-bub:nth-child(3n+1) { align-self: flex-start; transform: rotate(calc(var(--tilt) * -1)); }
+  #kvq-template--28491937874140__lp3_top .kvq-qs__stack .kvq-bub:nth-child(3n+2) { align-self: flex-end; transform: rotate(calc(var(--tilt) * 0.67)); }
+  #kvq-template--28491937874140__lp3_top .kvq-qs__stack .kvq-bub:nth-child(3n) { align-self: center; transform: rotate(calc(var(--tilt) * -0.5)); }
+  #kvq-template--28491937874140__lp3_top .kvq-qs__stack .kvq-bub:nth-child(4) { transform: rotate(var(--tilt)); }
+  #kvq-template--28491937874140__lp3_top .kvq-qs__stack .kvq-bub:nth-child(5) { transform: rotate(calc(var(--tilt) * -0.67)); }
+  #kvq-template--28491937874140__lp3_top .kvq-qs__stack .kvq-bub:nth-child(6) { transform: rotate(calc(var(--tilt) * 0.5)); }
+  #kvq-template--28491937874140__lp3_top .kvq-qs__p1, #kvq-template--28491937874140__lp3_top .kvq-qs__p2 { font-size: var(--qs-p-m); line-height: 1.65; }
+  #kvq-template--28491937874140__lp3_top .kvq-qs__p1 { color: var(--qs-p1); }
+  #kvq-template--28491937874140__lp3_top .kvq-qs__p2 { color: var(--qs-p2); }
+
+  /* CAROUSELS (videos + reviews) */
+  #kvq-template--28491937874140__lp3_top .kvq-track {
+    list-style: none; margin: 0; display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
+    scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  #kvq-template--28491937874140__lp3_top .kvq-track::-webkit-scrollbar { display: none; }
+  #kvq-template--28491937874140__lp3_top .kvq-track > li { flex: none; scroll-snap-align: center; }
+  #kvq-template--28491937874140__lp3_top .kvq-nav { display: flex; align-items: center; justify-content: center; gap: 20px; padding: 0 24px; }
+  #kvq-template--28491937874140__lp3_top .kvq-navbtn {
+    width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--kvq-line); background: var(--kvq-card);
+    color: var(--kvq-ink); display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0;
+  }
+  #kvq-template--28491937874140__lp3_top .kvq-navbtn:hover { border-color: var(--kvq-ink); }
+  #kvq-template--28491937874140__lp3_top .kvq-dots { display: flex; align-items: center; gap: 6px; }
+  #kvq-template--28491937874140__lp3_top .kvq-dots span { width: 8px; height: 8px; border-radius: 999px; background: var(--kvq-dot); transition: width .2s, background .2s; }
+  #kvq-template--28491937874140__lp3_top .kvq-dots span.is-on { width: 22px; background: var(--kvq-dot-on); }
+
+  #kvq-template--28491937874140__lp3_top .kvq-vids .kvq-track { gap: var(--v-gap-m); padding: 8px var(--v-pad-m) 28px; }
+  #kvq-template--28491937874140__lp3_top .kvq-vids .kvq-track > li { width: var(--v-w-m); display: flex; flex-direction: column; gap: 14px; }
+  #kvq-template--28491937874140__lp3_top .kvq-vids__q { min-height: var(--v-qh-m); display: flex; align-items: flex-end; }
+  #kvq-template--28491937874140__lp3_top .kvq-vids .kvq-bub { padding: 12px 16px 12px 12px; max-width: 100%; }
+  #kvq-template--28491937874140__lp3_top .kvq-vids .kvq-bub__q { font-size: var(--v-q-m); }
+  #kvq-template--28491937874140__lp3_top .kvq-vids__media { position: relative; width: 100%; aspect-ratio: 9 / 16; border-radius: var(--v-r); overflow: hidden; background: var(--v-media-bg); }
+  #kvq-template--28491937874140__lp3_top .kvq-vids__media video, #kvq-template--28491937874140__lp3_top .kvq-vids__media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  #kvq-template--28491937874140__lp3_top .kvq-vids__play {
+    position: absolute; inset: 0; margin: auto; width: 64px; height: 64px; border-radius: 50%; border: 0; padding: 0;
+    background: var(--v-play-bg); color: var(--v-play-ink); display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 6px 18px rgba(27, 42, 78, 0.18); cursor: pointer; transition: transform .15s;
+  }
+  #kvq-template--28491937874140__lp3_top .kvq-vids__play:hover { transform: scale(1.06); }
+  #kvq-template--28491937874140__lp3_top .kvq-vids__media.is-playing .kvq-vids__play { display: none; }
+
+  #kvq-template--28491937874140__lp3_top .kvq-revs { display: flex; flex-direction: column; gap: 16px; }
+  #kvq-template--28491937874140__lp3_top .kvq-revs .kvq-h2 { text-align: var(--rv-align-m); padding: 0 var(--kvq-side-m); }
+  #kvq-template--28491937874140__lp3_top .kvq-revs .kvq-track { gap: var(--rv-gap-m); padding: 4px var(--kvq-side-m) 28px; align-items: stretch; }
+  #kvq-template--28491937874140__lp3_top .kvq-revs .kvq-track > li { width: var(--rv-w-m); display: flex; }
+  #kvq-template--28491937874140__lp3_top .kvq-rcard {
+    width: 100%; background: var(--kvq-card); border: 1px solid var(--kvq-line); border-radius: var(--kvq-card-r);
+    padding: var(--rv-pad-m); display: flex; flex-direction: column; gap: 12px;
+  }
+  #kvq-template--28491937874140__lp3_top .kvq-stars { display: inline-flex; gap: 2px; }
+  #kvq-template--28491937874140__lp3_top .kvq-star { width: var(--star, 20px); height: var(--star, 20px); background: var(--kvq-tp); display: flex; align-items: center; justify-content: center; }
+  #kvq-template--28491937874140__lp3_top .kvq-star svg { width: 70%; height: 70%; }
+  #kvq-template--28491937874140__lp3_top .kvq-star--off { background: var(--kvq-tp-off); }
+  #kvq-template--28491937874140__lp3_top .kvq-rquote { flex: 1; font-size: var(--rv-q-m); line-height: 1.55; color: var(--kvq-rv-ink); }
+  #kvq-template--28491937874140__lp3_top .kvq-rfoot { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 10px; padding-top: 12px; border-top: 1px solid var(--rv-divider); }
+  #kvq-template--28491937874140__lp3_top .kvq-rname { font-weight: 600; font-size: 16px; color: var(--kvq-rv-ink); }
+  #kvq-template--28491937874140__lp3_top .kvq-rdate { font-size: 13px; color: var(--kvq-rv-muted); }
+  #kvq-template--28491937874140__lp3_top .kvq-tpline { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 12px; padding: 0 24px; --star: 24px; }
+  #kvq-template--28491937874140__lp3_top .kvq-tpline p { font-size: var(--tp-m); line-height: 1.5; color: var(--kvq-rv-ink); }
+  #kvq-template--28491937874140__lp3_top .kvq-tpline a { color: inherit; }
+
+  /* BUY HEADING */
+  #kvq-template--28491937874140__lp3_top .kvq-buyh .kvq-h2 { text-align: var(--bh-align-m); }
+
+  /* FAQ */
+  #kvq-template--28491937874140__lp3_top .kvq-faq .kvq-wrap { max-width: var(--faq-max); display: flex; flex-direction: column; gap: 8px; }
+  #kvq-template--28491937874140__lp3_top .kvq-acc { border-bottom: 1px solid var(--kvq-line); }
+  #kvq-template--28491937874140__lp3_top .kvq-acc summary {
+    list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px;
+    min-height: 44px; padding: 16px 0; font-weight: 600; font-size: var(--faq-q-m); line-height: 1.4; color: var(--kvq-ink);
+  }
+  #kvq-template--28491937874140__lp3_top .kvq-acc summary::-webkit-details-marker { display: none; }
+  #kvq-template--28491937874140__lp3_top .kvq-acc summary svg { flex: none; transition: transform .15s; }
+  #kvq-template--28491937874140__lp3_top .kvq-acc[open] summary svg { transform: rotate(45deg); }
+  #kvq-template--28491937874140__lp3_top .kvq-acc__a { padding: 0 0 20px; font-size: var(--faq-a-m); line-height: 1.65; color: var(--faq-a-ink); }
+  #kvq-template--28491937874140__lp3_top .kvq-acc__a p { margin: 0 0 .6em; }
+  #kvq-template--28491937874140__lp3_top .kvq-acc__a p:last-child { margin-bottom: 0; }
+  #kvq-template--28491937874140__lp3_top .kvq-acc__a a { color: inherit; }
+
+  /* SIGNUP */
+  #kvq-template--28491937874140__lp3_top .kvq-before { height: var(--before-m); background: linear-gradient(to bottom, var(--before-from), var(--foot-bg)); }
+  #kvq-template--28491937874140__lp3_top .kvq-foot { background: var(--foot-bg); padding: var(--pt-m) 0 var(--pb-m); }
+  #kvq-template--28491937874140__lp3_top .kvq-foot .kvq-wrap { display: flex; flex-direction: column; gap: 14px; }
+  #kvq-template--28491937874140__lp3_top .kvq-foot__inner { max-width: 520px; display: flex; flex-direction: column; gap: 14px; }
+  #kvq-template--28491937874140__lp3_top .kvq-foot__h { font-weight: 600; font-size: var(--foot-h-m); line-height: 1.25; color: var(--foot-ink); }
+  #kvq-template--28491937874140__lp3_top .kvq-foot__p { font-size: 15px; line-height: 1.5; color: var(--foot-label); }
+  #kvq-template--28491937874140__lp3_top .kvq-foot__form { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; margin: 0; }
+  #kvq-template--28491937874140__lp3_top .kvq-foot__form label { flex: 1 1 220px; display: flex; flex-direction: column; gap: 6px; margin: 0; padding: 0; font-family: inherit; font-weight: 400; font-size: 13px; line-height: 1.4; letter-spacing: normal; text-transform: none; color: var(--foot-label); }
+  #kvq-template--28491937874140__lp3_top .kvq-foot__form input[type="email"] {
+    width: 100%; height: 54px; border-radius: 999px; border: 1px solid var(--foot-input-line); background: #FFFFFF;
+    padding: 0 20px; font-family: inherit; font-size: 16px; color: var(--kvq-ink); margin: 0 !important; box-shadow: none;
+  }
+  #kvq-template--28491937874140__lp3_top .kvq-foot__form .kvq-btn { flex: 0 0 auto; height: 54px; min-height: 54px; padding: 0 28px; font-size: 16px; }
+  #kvq-template--28491937874140__lp3_top .kvq-foot__msg { font-size: 15px; color: var(--foot-ink); }
+
+  /* STICKY BAR */
+  #kvq-template--28491937874140__lp3_top .kvq-sticky {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: var(--st-bg);
+    border-top: 1px solid var(--kvq-line); box-shadow: 0 -6px 20px rgba(26, 26, 26, 0.08);
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    transform: translateY(110%); transition: transform .25s ease; visibility: hidden;
+  }
+  #kvq-template--28491937874140__lp3_top .kvq-sticky.is-on { transform: none; visibility: visible; }
+  #kvq-template--28491937874140__lp3_top .kvq-sticky__in { max-width: var(--kvq-max); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  #kvq-template--28491937874140__lp3_top .kvq-sticky__p { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  #kvq-template--28491937874140__lp3_top .kvq-sticky__p img { flex: none; width: 44px; height: 44px; object-fit: cover; border-radius: 10px; border: 1px solid var(--kvq-line); }
+  #kvq-template--28491937874140__lp3_top .kvq-sticky__p span { font-weight: 600; font-size: 14px; line-height: 1.3; color: var(--st-ink); }
+  #kvq-template--28491937874140__lp3_top .kvq-sticky .kvq-btn { flex: none; padding: 12px 18px; font-size: var(--st-btn-m); white-space: nowrap; }
+  
+  
+
+  @media (min-width: 750px) {
+    #kvq-template--28491937874140__lp3_top { padding-top: 0px; padding-bottom: 0px; }
+    #kvq-template--28491937874140__lp3_top .kvq-wrap { padding-left: var(--kvq-side-d); padding-right: var(--kvq-side-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-h2 { font-size: var(--kvq-h2-d); line-height: 1.2; }
+    #kvq-template--28491937874140__lp3_top .kvq-btn { font-size: var(--kvq-btn-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-panel { padding-top: var(--pt-d); padding-bottom: var(--pb-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-av { width: var(--av-d, 40px); height: var(--av-d, 40px); }
+
+    #kvq-template--28491937874140__lp3_top .kvq-hero { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: 1fr auto auto 1fr; padding: 0; }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__fig { grid-column: 1; grid-row: 1 / 5; margin: 0; width: auto; height: var(--hero-img-h-d); aspect-ratio: var(--hero-ratio-d); max-width: 50vw; }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__fig img { object-position: var(--hero-pos-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__img-m { display: none !important; }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__img-d { display: block !important; }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__fade-t, #kvq-template--28491937874140__lp3_top .kvq-hero__fade-b { display: none; }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__fade-r { display: block; position: absolute; top: 0; bottom: 0; right: 0; width: var(--hero-fade-r-d); background: linear-gradient(to right, var(--hero-bg-0), var(--hero-bg)); pointer-events: none; }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__pill { top: var(--pill-top-d); height: 42px; padding: 0 20px; font-size: var(--pill-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__h { grid-column: 2; grid-row: 2; padding: 0 var(--hero-pr-d) 0 var(--hero-pl-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__h h1 { max-width: var(--hero-text-w-d); font-size: var(--hero-h1-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__h--bub-d .kvq-hbub {
+      display: flex; align-items: flex-start; gap: var(--hb-gap); position: relative; width: fit-content; max-width: var(--hero-text-w-d);
+      background: var(--hb-bg); border-radius: var(--hb-r); padding: var(--hb-pad-y) var(--hb-pad-x);
+    }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__h--bub-d .kvq-hbub::after {
+      content: ""; position: absolute; left: 0; top: calc(100% - 1px); width: 0; height: 0;
+      border-top: var(--hb-tail) solid var(--hb-bg); border-right: var(--hb-tail) solid transparent;
+    }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__h--bub-d .kvq-hbub { border-bottom-left-radius: 0; }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__h--bub-d .kvq-hbub__av {
+      display: flex; flex: none; align-items: center; justify-content: center; overflow: hidden;
+      width: var(--hb-av); height: var(--hb-av); border-radius: 50%; background: var(--kvq-av-bg); color: var(--kvq-av-ink);
+    }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__h--bub-d .kvq-hbub__av img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__h--bub-d .kvq-hbub__av svg { width: 60%; height: 60%; }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__h--bub-d .kvq-hbub__t { display: block; min-width: 0; }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__h--bub-d .kvq-hbub__l { display: block; margin: 0 0 6px; font-weight: 400; font-size: var(--hb-label); line-height: 1.3; color: var(--hb-label-ink); }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__h--bub-d .kvq-hbub h1 { font-size: var(--hb-h1); line-height: 1.15; letter-spacing: -0.01em; color: var(--hb-ink); max-width: none; }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__h--bub-d .kvq-hbub h1 span { color: var(--hb-mark); }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__body { grid-column: 2; grid-row: 3; padding: var(--hero-gap-d) var(--hero-pr-d) 0 var(--hero-pl-d); align-items: flex-start; gap: var(--hero-gap-d); max-width: calc(var(--hero-text-w-d) + var(--hero-pl-d) + var(--hero-pr-d)); }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__sub { font-size: var(--hero-sub-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-hero__body .kvq-btn { width: auto; padding: 22px 56px; font-size: var(--hero-btn-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-after { height: var(--after-d); }
+
+    #kvq-template--28491937874140__lp3_top .kvq-qs .kvq-wrap { max-width: var(--qs-max-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-qs__grid { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 32px 72px; }
+    #kvq-template--28491937874140__lp3_top .kvq-qs__stack { order: 0; flex: 1 1 460px; min-width: 0; max-width: 560px; }
+    #kvq-template--28491937874140__lp3_top .kvq-qs__intro { order: 1; flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+    #kvq-template--28491937874140__lp3_top .kvq-qs__stack .kvq-bub { max-width: var(--bub-w-d); font-size: var(--bub-d); padding: 14px 24px 14px 14px; }
+    #kvq-template--28491937874140__lp3_top .kvq-qs__stack .kvq-bub + .kvq-bub { margin-top: calc(var(--bub-overlap-d) * -1); }
+    #kvq-template--28491937874140__lp3_top .kvq-qs__p1, #kvq-template--28491937874140__lp3_top .kvq-qs__p2 { font-size: var(--qs-p-d); }
+
+    #kvq-template--28491937874140__lp3_top .kvq-vids .kvq-track { gap: var(--v-gap-d); padding: 8px max(var(--kvq-side-d), calc((100% - var(--v-row-d)) / 2)) 28px; }
+    #kvq-template--28491937874140__lp3_top .kvq-vids .kvq-track > li { width: var(--v-w-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-vids__q { min-height: var(--v-qh-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-vids .kvq-bub__q { font-size: var(--v-q-d); }
+
+    #kvq-template--28491937874140__lp3_top .kvq-revs { gap: 28px; }
+    #kvq-template--28491937874140__lp3_top .kvq-revs .kvq-h2 { text-align: var(--rv-align-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-buyh .kvq-h2 { text-align: var(--bh-align-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-revs .kvq-track { gap: var(--rv-gap-d); padding: 4px max(var(--kvq-side-d), calc((100% - var(--rv-row-d)) / 2)) 28px; }
+    #kvq-template--28491937874140__lp3_top .kvq-revs .kvq-track > li { width: var(--rv-w-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-rcard { padding: var(--rv-pad-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-rquote { font-size: var(--rv-q-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-tpline p { font-size: var(--tp-d); }
+
+    #kvq-template--28491937874140__lp3_top .kvq-faq .kvq-wrap { gap: 16px; }
+    #kvq-template--28491937874140__lp3_top .kvq-acc summary { font-size: var(--faq-q-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-acc__a { font-size: var(--faq-a-d); }
+
+    #kvq-template--28491937874140__lp3_top .kvq-before { height: var(--before-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-foot { padding: var(--pt-d) 0 var(--pb-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-foot__h { font-size: var(--foot-h-d); }
+    #kvq-template--28491937874140__lp3_top .kvq-sticky { padding: 12px 40px calc(12px + env(safe-area-inset-bottom)); }
+    #kvq-template--28491937874140__lp3_top .kvq-sticky .kvq-btn { font-size: var(--st-btn-d); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #kvq-template--28491937874140__lp3_top .kvq-sticky, #kvq-template--28491937874140__lp3_top .kvq-dots span { transition: none; }
+  }
+</style><div id="kvq-template--28491937874140__lp3_top" class="kvq"><section class="kvq-hero kvq-hero--cta-over-m kvq-hero--whole-m" aria-labelledby="kvq-h1-hero" style="--hero-bg: #171717; --hero-bg-0: rgba(23, 23, 23, 0); --hero-bg-75: rgba(23, 23, 23, 0.75); --hero-ink: #FFFFFF; --hero-mark: #DD9933; --hero-sub-ink: #FFFFFF; --hero-h1-m: 33px; --hero-h1-d: 64px; --hero-sub-m: 16px; --hero-sub-d: 22px; --hero-btn-d: 19px; --hero-pt-m: 28px; --hero-pb-m: 0px; --cta-bottom-m: 24px; --img-scale-m: 1.0; --img-edge-m: 0%; --hb-bg: #FFFFFF; --hb-ink: #171717; --hb-mark: #DD9933; --hb-label-ink: #6B6B6B; --hb-h1: 46px; --hb-label: 17px; --hb-r: 14px; --hb-av: 64px; --hb-gap: 18px; --hb-pad-y: 24px; --hb-pad-x: 28px; --hb-tail: 20px; --hero-overlap-m: 34px; --hero-img-h-m: 505px; --hero-img-h-d: 780px; --hero-ratio-d: 1006 / 1722; --hero-pos-m: 50% 50%; --hero-pos-d: 50% 50%; --hero-fade-t-m: 130px; --hero-fade-b-m: 0px; --hero-fade-r-d: 110px; --hero-text-w-d: 640px; --hero-pl-d: 72px; --hero-pr-d: 64px; --hero-gap-d: 28px; --pill-top-m: 87%; --pill-top-d: 69%; --pill-bg: #1B2A4E; --pill-ink: #FFFFFF; --pill-border: rgba(255, 255, 255, 0.28); --pill-m: 14px; --pill-d: 15px;" >
+          <div class="kvq-hero__h kvq-hero__h--bub-d">
+            <div class="kvq-hbub">
+              <span class="kvq-hbub__av" aria-hidden="true"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp3-vet-avatar-3.jpg?v=1797176596" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp3-vet-avatar-3.jpg?v=1797176596 400w" width="200" height="200" loading="eager"></span>
+              <div class="kvq-hbub__t"><p class="kvq-hbub__l">Antwort von Dr. Crow</p><h1 id="kvq-h1-hero">Die Antwort des Tierarztes: Trinkbrunnen sind <span>kein Trend</span></h1>
+              </div>
+            </div>
+          </div>
+          <figure class="kvq-hero__fig"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp3-vet-hero-mobile-nocaption.jpg?v=1797176596" alt="Dr. Alex Crow in marineblauer Praxiskleidung mit Stethoskop hält sein Handy und lächelt in die Kamera" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp3-vet-hero-mobile-nocaption.jpg?v=1797176596 1006w" width="1200" height="1622" loading="eager" class="kvq-hero__img-m" fetchpriority="high" sizes="100vw"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp3-vet-hero-desktop-nocaption.jpg?v=1797176596" alt="Dr. Alex Crow in marineblauer Praxiskleidung mit Stethoskop hält sein Handy und lächelt in die Kamera" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp3-vet-hero-desktop-nocaption.jpg?v=1797176596 1006w" width="1200" height="2054" loading="eager" class="kvq-hero__img-d" sizes="(min-width: 750px) 460px, 1px"><div class="kvq-hero__fade-t" aria-hidden="true"></div>
+            <div class="kvq-hero__fade-b" aria-hidden="true"></div>
+            <div class="kvq-hero__fade-r" aria-hidden="true"></div></figure>
+          <div class="kvq-hero__body"><a class="kvq-btn" href="#buy">DIE WAHL DES TIERARZTES ANSEHEN</a></div>
+        </section><div class="kvq-after" aria-hidden="true" style="--hero-bg: #171717; --after-to: #FFFFFF; --after-m: 0px; --after-d: 72px;"></div><section class="kvq-panel kvq-qs" aria-labelledby="kvq-qs-questions" style="--bg-top: #FFFFFF; --bg: #FFFFFF; --bg-bottom: #FFFFFF; --fade-top: 0px; --fade-bottom: 0px; --pt-m: 28px; --pb-m: 28px; --pt-d: 48px; --pb-d: 40px; --bub-m: 15px; --bub-d: 20px; --bub-w-m: 322px; --bub-w-d: 440px; --bub-overlap-m: 6px; --bub-overlap-d: 8px; --tilt: 3deg; --av-m: 30px; --av-d: 40px; --qs-p-m: 16px; --qs-p-d: 20px; --qs-p1: #4A4640; --qs-p2: #171717; --qs-max-d: 1160px;" >
+          <div class="kvq-wrap">
+            <div class="kvq-qs__grid">
+              <div class="kvq-qs__intro">
+                <h2 id="kvq-qs-questions" class="kvq-h2 kvq-qs__h">Die Fragen, die Katzeneltern immer wieder stellen</h2>
+                <div class="kvq-qs__copy"><p class="kvq-qs__p1">Als Katzenbesitzer wollen wir das Beste für unser Baby. Wenn wir nach Wegen suchen, unsere Katze gesund zu halten, tauchen tausend Fragen auf.</p><p class="kvq-qs__p2">Also haben wir unseren Lieblingstierarzt Dr. Alex Crow angerufen, und er hat die häufigsten Fragen von Katzeneltern beantwortet.</p></div>
+              </div>
+              <div class="kvq-qs__stack" role="list"><div class="kvq-bub" role="listitem" style="z-index: 1"><span class="kvq-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span><p class="kvq-bub__q">Aber wird meine Katze ihn wirklich benutzen?</p></div><div class="kvq-bub" role="listitem" style="z-index: 2"><span class="kvq-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span><p class="kvq-bub__q">Ist Edelstahl wirklich besser als Plastik?</p></div><div class="kvq-bub" role="listitem" style="z-index: 3"><span class="kvq-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span><p class="kvq-bub__q">Muss er an den Strom angeschlossen werden?</p></div><div class="kvq-bub" role="listitem" style="z-index: 4"><span class="kvq-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span><p class="kvq-bub__q">Wie reinige ich ihn?</p></div><div class="kvq-bub" role="listitem" style="z-index: 5"><span class="kvq-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span><p class="kvq-bub__q">Wird meine Katze überall Wasser verspritzen?</p></div><div class="kvq-bub" role="listitem" style="z-index: 6"><span class="kvq-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span><p class="kvq-bub__q">Was passiert bei einem Stromausfall?</p></div></div>
+            </div>
+          </div>
+        </section><section class="kvq-panel kvq-vids" aria-label="Dr. Alex Crow beantwortet Fragen von Katzeneltern" data-kvq-car style="--bg-top: #FFFFFF; --bg: #F2E9D7; --bg-bottom: #F2E9D7; --fade-top: 200px; --fade-bottom: 0px; --pt-m: 60px; --pb-m: 64px; --pt-d: 96px; --pb-d: 96px; --v-w-m: 300px; --v-w-d: 320px; --v-gap-m: 16px; --v-gap-d: 28px; --v-pad-m: 45px; --v-row-d: 1160px; --v-q-m: 17px; --v-q-d: 18px; --v-qh-m: 96px; --v-qh-d: 100px; --v-r: 24px; --v-media-bg: #171717; --v-play-bg: #FFFFFF; --v-play-ink: #171717; --av-m: 34px; --av-d: 34px;" ><ul class="kvq-track" data-kvq-track tabindex="0"><li >
+                  <div class="kvq-vids__q">
+                    <div class="kvq-bub"><span class="kvq-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span><h3 class="kvq-bub__q">„Was muss der richtige Katzenbrunnen unbedingt haben?“</h3></div>
+                  </div>
+                  <div class="kvq-vids__media" data-kvq-media><video playsinline preload="none" aria-label="Dr. Alex Crow antwortet: Was muss der richtige Katzenbrunnen unbedingt haben?" poster="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/68ea77e305634a2d9e4b484882f79f1f.thumbnail.0000000000.jpg?v=1797176682" data-kvq-video><source src="https://cdn.shopify.com/videos/c/o/v/7005ddf0fb3d489c952c9508f422045b.mp4" type="video/mp4"></video>
+                      <button type="button" class="kvq-vids__play" aria-label="Antwort des Tierarztes abspielen: „Was muss der richtige Katzenbrunnen unbedingt haben?“" data-kvq-play><svg width="26" height="26" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M5 2.5v15l13-7.5z"/></svg></button></div>
+                </li><li >
+                  <div class="kvq-vids__q">
+                    <div class="kvq-bub"><span class="kvq-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span><h3 class="kvq-bub__q">„Warum ist dieser Trinkbrunnen den dreifachen Preis wert?“</h3></div>
+                  </div>
+                  <div class="kvq-vids__media" data-kvq-media><video playsinline preload="none" aria-label="Dr. Alex Crow antwortet: Warum ist dieser Trinkbrunnen den dreifachen Preis wert?" poster="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/84a30ef0311a4e27b69e5c30945d096f.thumbnail.0000000000.jpg?v=1797176705" data-kvq-video><source src="https://cdn.shopify.com/videos/c/o/v/3ad8022481d84a7b936c9c10a5f64b89.mp4" type="video/mp4"></video>
+                      <button type="button" class="kvq-vids__play" aria-label="Antwort des Tierarztes abspielen: „Warum ist dieser Trinkbrunnen den dreifachen Preis wert?“" data-kvq-play><svg width="26" height="26" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M5 2.5v15l13-7.5z"/></svg></button></div>
+                </li><li >
+                  <div class="kvq-vids__q">
+                    <div class="kvq-bub"><span class="kvq-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span><h3 class="kvq-bub__q">„Lohnen sich Katzenbrunnen wirklich oder sind sie nur ein Trend?“</h3></div>
+                  </div>
+                  <div class="kvq-vids__media" data-kvq-media><video playsinline preload="none" aria-label="Dr. Alex Crow antwortet: Lohnen sich Katzenbrunnen wirklich oder sind sie nur ein Trend?" poster="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/58fb1d93efd540d9a93114e9e2afd6e4.thumbnail.0000000000.jpg?v=1797176682" data-kvq-video><source src="https://cdn.shopify.com/videos/c/o/v/c7aac44bc8ab498193f44318546f07a1.mp4" type="video/mp4"></video>
+                      <button type="button" class="kvq-vids__play" aria-label="Antwort des Tierarztes abspielen: „Lohnen sich Katzenbrunnen wirklich oder sind sie nur ein Trend?“" data-kvq-play><svg width="26" height="26" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M5 2.5v15l13-7.5z"/></svg></button></div>
+                </li><li >
+                  <div class="kvq-vids__q">
+                    <div class="kvq-bub"><span class="kvq-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span><h3 class="kvq-bub__q">„Sollte ich meine Katze vom Napf auf einen Trinkbrunnen umstellen?“</h3></div>
+                  </div>
+                  <div class="kvq-vids__media" data-kvq-media><video playsinline preload="none" aria-label="Dr. Alex Crow antwortet: Sollte ich meine Katze vom Napf auf einen Trinkbrunnen umstellen?" poster="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/7d09bda8db5d4874ab4d22ef5c58a247.thumbnail.0000000000.jpg?v=1797176705" data-kvq-video><source src="https://cdn.shopify.com/videos/c/o/v/500fa441f7184f89916dbd654ef96815.mp4" type="video/mp4"></video>
+                      <button type="button" class="kvq-vids__play" aria-label="Antwort des Tierarztes abspielen: „Sollte ich meine Katze vom Napf auf einen Trinkbrunnen umstellen?“" data-kvq-play><svg width="26" height="26" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M5 2.5v15l13-7.5z"/></svg></button></div>
+                </li><li >
+                  <div class="kvq-vids__q">
+                    <div class="kvq-bub"><span class="kvq-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span><h3 class="kvq-bub__q">„Edelstahl- oder Plastikbrunnen, spielt das wirklich eine Rolle?“</h3></div>
+                  </div>
+                  <div class="kvq-vids__media" data-kvq-media><video playsinline preload="none" aria-label="Dr. Alex Crow antwortet: Edelstahl- oder Plastikbrunnen, spielt das wirklich eine Rolle?" poster="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/5e8a23460ca1496c8e7e541267ccd28b.thumbnail.0000000000.jpg?v=1797176682" data-kvq-video><source src="https://cdn.shopify.com/videos/c/o/v/a8f79b7ba8174abd99c589c6e4ba367f.mp4" type="video/mp4"></video>
+                      <button type="button" class="kvq-vids__play" aria-label="Antwort des Tierarztes abspielen: „Edelstahl- oder Plastikbrunnen, spielt das wirklich eine Rolle?“" data-kvq-play><svg width="26" height="26" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M5 2.5v15l13-7.5z"/></svg></button></div>
+                </li><li >
+                  <div class="kvq-vids__q">
+                    <div class="kvq-bub"><span class="kvq-av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span><h3 class="kvq-bub__q">„Wie bringt man eine Katze am besten zum Trinken?“</h3></div>
+                  </div>
+                  <div class="kvq-vids__media" data-kvq-media><video playsinline preload="none" aria-label="Dr. Alex Crow antwortet: Wie bringt man eine Katze am besten zum Trinken?" poster="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/627e770feff446cb80154118363c7eb0.thumbnail.0000000000.jpg?v=1797176682" data-kvq-video><source src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/627e770feff446cb80154118363c7eb0.HD-1080p-2.5Mbps-102151223_7d8217e3-eeb1-48fb-adf9-ef9016ef86a6.mp4?v=1797274316" type="video/mp4"></video>
+                      <button type="button" class="kvq-vids__play" aria-label="Antwort des Tierarztes abspielen: „Wie bringt man eine Katze am besten zum Trinken?“" data-kvq-play><svg width="26" height="26" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M5 2.5v15l13-7.5z"/></svg></button></div>
+                </li></ul>
+          <div class="kvq-nav">
+            <button type="button" class="kvq-navbtn" aria-label="Vorherige Frage" data-kvq-step="-1"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4l-6 6 6 6"/></svg></button><div class="kvq-dots" aria-hidden="true" data-kvq-dots></div><button type="button" class="kvq-navbtn" aria-label="Nächste Frage" data-kvq-step="1"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 4l6 6-6 6"/></svg></button>
+          </div>
+        </section><section class="kvq-panel kvq-revs" aria-labelledby="kvq-rev-reviews" data-kvq-car style="--bg-top: #F2E9D7; --bg: #F2E9D7; --bg-bottom: #F2E9D7; --fade-top: 0px; --fade-bottom: 0px; --pt-m: 20px; --pb-m: 24px; --pt-d: 40px; --pb-d: 48px; --rv-w-m: 300px; --rv-w-d: 380px; --rv-gap-m: 12px; --rv-gap-d: 20px; --rv-row-d: 1160px; --rv-pad-m: 16px; --rv-pad-d: 24px; --rv-q-m: 15px; --rv-q-d: 16px; --rv-divider: #E5E5E5; --rv-align-m: left; --rv-align-d: center; --tp-m: 15px; --tp-d: 17px;" >
+          <h2 id="kvq-rev-reviews" class="kvq-h2">Katzeneltern haben es selbst gesagt …</h2>
+          <div>
+            <ul class="kvq-track" data-kvq-track tabindex="0" aria-label="Kundenbewertungen"><li >
+                    <figure class="kvq-rcard">
+                      <span class="kvq-stars" role="img" aria-label="5 von 5 Sternen"><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span>
+                      <blockquote class="kvq-rquote">„Anfangs war ich skeptisch. Denn mein Kater trinkt gern aus dem Wasserhahn im Bad. Nachdem ich ihm gezeigt hatte, wie das Wasser im Trinkbrunnen läuft, ist er direkt hingegangen. Sehr zufrieden damit.“</blockquote>
+                      <figcaption class="kvq-rfoot"><span class="kvq-rname">Darlene Keogh</span><span class="kvq-rdate">Aug 2026</span></figcaption>
+                    </figure>
+                  </li><li >
+                    <figure class="kvq-rcard">
+                      <span class="kvq-stars" role="img" aria-label="5 von 5 Sternen"><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span>
+                      <blockquote class="kvq-rquote">„Meine beiden Katzen trinken so viel mehr Wasser. Aus ihrem normalen Napf sah ich sie nur selten trinken, sie tranken lieber aus einer Pfütze im Garten. Seit ich den Kitty-Brunnen gekauft habe, trinken sie nicht mehr aus schmutzigen Pfützen, sie trinken offenbar gern aus dem Brunnen und spielen auch mit dem Wasser. 100 % zufriedene Katzenkunden“</blockquote>
+                      <figcaption class="kvq-rfoot"><span class="kvq-rname">Christopher Kelly</span><span class="kvq-rdate">Jul 2026</span></figcaption>
+                    </figure>
+                  </li><li >
+                    <figure class="kvq-rcard">
+                      <span class="kvq-stars" role="img" aria-label="5 von 5 Sternen"><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span>
+                      <blockquote class="kvq-rquote">„Wir lieben den Kittyspout. Er funktioniert super, lässt sich sehr leicht nachfüllen, und die Filter sind leicht zu wechseln. Er ist leise, und die Katzen benutzen ihn tatsächlich! Ich war nicht sicher, ob sie das tun würden. Ich würde ihn auf jeden Fall empfehlen.“</blockquote>
+                      <figcaption class="kvq-rfoot"><span class="kvq-rname">Donna</span><span class="kvq-rdate">Sep 2026</span></figcaption>
+                    </figure>
+                  </li><li >
+                    <figure class="kvq-rcard">
+                      <span class="kvq-stars" role="img" aria-label="4 von 5 Sternen"><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star kvq-star--off"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span>
+                      <blockquote class="kvq-rquote">„Ich war nicht sicher, ob meine Katze umsteigen würde, da sie 16 Jahre alt ist, aber zum Glück hat sie es getan. Es hat etwa eine Woche gedauert, aber jetzt kann sie vom ständigen Wasserfall nicht genug bekommen. Etwas einschränkend ist, dass er eingesteckt sein muss, aber für den Preis und als Erstnutzer kommen wir zurecht. Ich weiß, dass er nachgefüllt werden muss, wenn das Wasser um den Auslauf herum blubbert. Reinigung und Filterwechsel sind beide einfach.“</blockquote>
+                      <figcaption class="kvq-rfoot"><span class="kvq-rname">Helen</span><span class="kvq-rdate">Sep 2026</span></figcaption>
+                    </figure>
+                  </li><li >
+                    <figure class="kvq-rcard">
+                      <span class="kvq-stars" role="img" aria-label="5 von 5 Sternen"><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span>
+                      <blockquote class="kvq-rquote">„Anfangs war ich etwas skeptisch, denn es vergingen mehrere Wochen, ohne dass meine Katzen aus dem Kittyspout tranken. Dann sah ich plötzlich eine Katze daraus trinken. Dann war ich ein paar Wochen weg, und meine andere Katze trank auch daraus. Er ist leicht zu reinigen und die Filter lassen sich leicht wechseln. Ich bin sehr zufrieden damit.“</blockquote>
+                      <figcaption class="kvq-rfoot"><span class="kvq-rname">Diane B</span><span class="kvq-rdate">Okt. 2026</span></figcaption>
+                    </figure>
+                  </li></ul>
+            <div class="kvq-nav">
+              <button type="button" class="kvq-navbtn" aria-label="Vorherige Bewertung" data-kvq-step="-1"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4l-6 6 6 6"/></svg></button><div class="kvq-dots" aria-hidden="true" data-kvq-dots></div><button type="button" class="kvq-navbtn" aria-label="Nächste Bewertung" data-kvq-step="1"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 4l6 6-6 6"/></svg></button>
+            </div>
+          </div><div class="kvq-tpline">
+              <span class="kvq-stars" role="img" aria-label="4 von 5 Sternen"><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kvq-star kvq-star--off"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span>
+              <p><a href="https://www.trustpilot.com/review/kittyspout.com" target="_blank" rel="noopener">4,3★ auf Trustpilot aus 11.216 Bewertungen</a></p>
+            </div></section><div id="buy" style="position: relative; top: -0px;"></div>
+        <section class="kvq-panel kvq-buyh" style="--bg-top: #F2E9D7; --bg: #F2E9D7; --bg-bottom: #F2E9D7; --fade-top: 0px; --fade-bottom: 0px; --pt-m: 60px; --pb-m: 20px; --pt-d: 96px; --pb-d: 44px; --bh-align-m: left; --bh-align-d: center;" data-kvq-buy >
+          <div class="kvq-wrap"><h2 class="kvq-h2">Halten Sie Ihre Katze mit KittySpout gut versorgt und gesund</h2></div>
+        </section></div>
+
+<script>
+  (function () {
+    var root = document.getElementById('kvq-template--28491937874140__lp3_top');
+    if (!root || root.dataset.kvqReady) return;
+    root.dataset.kvqReady = '1';
+
+    /* Carousels: arrows step one card, dots follow the scroll. */
+    root.querySelectorAll('[data-kvq-car]').forEach(function (panel) {
+      var track = panel.querySelector('[data-kvq-track]');
+      if (!track) return;
+      var items = track.children;
+      var dots = panel.querySelector('[data-kvq-dots]');
+      if (dots) {
+        for (var i = 0; i < items.length; i++) dots.appendChild(document.createElement('span'));
+      }
+      function step() {
+        var li = items[0];
+        if (!li) return track.clientWidth * 0.8;
+        var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+        return li.getBoundingClientRect().width + gap;
+      }
+      function current() {
+        var mid = track.getBoundingClientRect().left + track.clientWidth / 2, best = 0, bestD = Infinity;
+        for (var i = 0; i < items.length; i++) {
+          var r = items[i].getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - mid);
+          if (d < bestD) { bestD = d; best = i; }
+        }
+        return best;
+      }
+      function paint() {
+        if (!dots) return;
+        var c = current();
+        for (var i = 0; i < dots.children.length; i++) dots.children[i].classList.toggle('is-on', i === c);
+      }
+      panel.querySelectorAll('[data-kvq-step]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          track.scrollBy({ left: Number(btn.dataset.kvqStep) * step(), behavior: 'smooth' });
+        });
+      });
+      var t;
+      track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(paint, 60); }, { passive: true });
+      paint();
+    });
+
+    /* Videos: one plays at a time, the play button hides while playing. */
+    var vids = root.querySelectorAll('[data-kvq-video]');
+    vids.forEach(function (v) {
+      var media = v.closest('[data-kvq-media]');
+      var btn = media && media.querySelector('[data-kvq-play]');
+      if (btn) btn.addEventListener('click', function () { v.controls = true; v.play(); });
+      v.addEventListener('play', function () {
+        v.controls = true;
+        media && media.classList.add('is-playing');
+        vids.forEach(function (o) { if (o !== v && !o.paused) o.pause(); });
+      });
+      v.addEventListener('pause', function () { media && media.classList.remove('is-playing'); });
+      v.addEventListener('ended', function () { media && media.classList.remove('is-playing'); });
+    });
+
+    /* Sticky bar: shows after scrolling past the hero, hides while the buy box is on screen. */
+    var bar = root.querySelector('[data-kvq-sticky]');
+    if (bar) {
+      var after = Number(bar.dataset.showAfter) || 0;
+      var buy = document.querySelector('[data-kvq-buy]');
+      var buySec = buy ? buy.closest('.shopify-section') : null;
+      var buyNext = buySec ? buySec.nextElementSibling : null;
+      function inView(el) {
+        if (!el) return false;
+        var r = el.getBoundingClientRect();
+        return r.top < window.innerHeight && r.bottom > 0;
+      }
+      function tick() {
+        var on = window.scrollY > after && !inView(buy) && !inView(buyNext);
+        bar.classList.toggle('is-on', on);
+      }
+      window.addEventListener('scroll', tick, { passive: true });
+      window.addEventListener('resize', tick);
+      tick();
+    }
+  })();
+</script>
+
+
+</div>{% endraw %}

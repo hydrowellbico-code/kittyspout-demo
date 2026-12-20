@@ -1,0 +1,627 @@
+<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/blog">Blogs</a></li>
+
+      <li aria-current="page">How to Tell Why Your Cat Is Drinking So Much Water</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">How to Tell Why Your Cat Is Drinking So Much Water</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-12-03">3 Dec 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>11 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/F10-2-5L-jc-13.jpg"
+
+               srcset="/cdn/shop/articles/F10-2-5L-jc-13.jpg 700w, /cdn/shop/articles/F10-2-5L-jc-13.jpg 1100w, /cdn/shop/articles/F10-2-5L-jc-13.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="How to Tell Why Your Cat Is Drinking So Much Water"
+
+               width="1400" height="1043" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-what-your-cats-other-signs-say-about-the-cause-of-heavy-drinking-1">What Your Cat's Other Signs Say About the Cause of Heavy Drinking</a></li><li><a href="#sec-how-to-measure-the-drinking-then-book-the-vet-and-read-the-test-results-2">How to Measure the Drinking Then Book the Vet and Read the Test Results</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p><meta charset="utf-8"></p>
+<p dir="ltr"><span>You've seen your cat at the water bowl far more than usual. What else you notice at home usually points to why your cat is drinking so much water. Those same clues tell you how soon it needs a vet. Kidney disease and diabetes are usually the first fears, along with the sense that the early signs have already slipped past you.</span></p>
+<p dir="ltr"><span>Below, each likely cause sits next to a second sign you can spot at home, such as weight loss or bigger litter clumps. We'd look at the litter box and your cat's weight before the water bowl, because the second sign is what separates the causes. After that, a measured day of drinking turns the worry into numbers your vet can use.</span></p>
+<h2 id="sec-what-your-cats-other-signs-say-about-the-cause-of-heavy-drinking-1" dir="ltr"><span>What Your Cat's Other Signs Say About the Cause of Heavy Drinking</span></h2>
+<p dir="ltr"><span>Vets call heavy drinking polydipsia. It looks much the same whatever the cause, so the second sign that comes with it is what narrows the list. Find the row that matches your cat.</span></p>
+<!-- KittySpout branded table: thirst signs -->
+<style>
+  .ks-tbl-scroll {
+    font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 14px;
+    border: 1px solid #ece3d2;
+    box-shadow: 0 6px 24px rgba(221, 153, 51, 0.12);
+    margin: 24px 0;
+    background: #ffffff;
+  }
+  .ks-tbl {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    min-width: 640px;
+  }
+  .ks-tbl thead th {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 15px;
+    text-align: left;
+    padding: 16px 22px;
+    vertical-align: top;
+    line-height: 1.35;
+  }
+  .ks-tbl thead th.ks-spec-head { background: #c9b89a; color: #4a3a1d; }
+  .ks-tbl thead th.ks-brand-head { background: #dd9933; }
+  .ks-tbl tbody td {
+    padding: 15px 22px;
+    font-size: 14px;
+    color: #3f3a32;
+    border-bottom: 1px solid #f1ece1;
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  .ks-tbl tbody td.ks-spec { font-weight: 600; color: #6b5733; }
+  .ks-tbl tbody tr:nth-child(odd) td { background: #ffffff; }
+  .ks-tbl tbody tr:nth-child(even) td { background: #fdf7ec; }
+  .ks-tbl tbody tr:hover td { background: #f7ecd5; transition: background .18s ease; }
+  .ks-tbl tbody tr:last-child td { border-bottom: none; }
+  @media (max-width: 600px) {
+    .ks-tbl thead th, .ks-tbl tbody td { padding: 12px 16px; font-size: 13px; }
+  }
+</style>
+<div class="ks-tbl-scroll">
+<table class="ks-tbl">
+<thead>
+<tr>
+<th class="ks-spec-head">What it may point to</th>
+<th class="ks-brand-head">The sign that comes with the thirst</th>
+<th class="ks-brand-head">How soon to act</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="ks-spec">Diabetes</td>
+<td>Weight loss while your cat eats as well as ever, or better</td>
+<td>Book a vet visit within a few days</td>
+</tr>
+<tr>
+<td class="ks-spec">Kidney disease</td>
+<td>Bigger, heavier litter clumps in a middle-aged or older cat</td>
+<td>Book a vet visit within a few days</td>
+</tr>
+<tr>
+<td class="ks-spec">Overactive thyroid</td>
+<td>Weight loss on a big appetite in an older cat that is restless or yowls at night</td>
+<td>Book a vet visit within a few days</td>
+</tr>
+<tr>
+<td class="ks-spec">Cystitis or other bladder trouble alongside the thirst</td>
+<td>Many small pee spots and frequent trips to the litter box</td>
+<td>Call your vet the same day</td>
+</tr>
+<tr>
+<td class="ks-spec">A blocked bladder</td>
+<td>A male cat straining with little or no urine coming out</td>
+<td>Emergency vet straight away</td>
+</tr>
+<tr>
+<td class="ks-spec">Diabetes after a steroid course</td>
+<td>Thirst that carries on after the last steroid dose</td>
+<td>Ask your vet for a blood sugar test</td>
+</tr>
+<tr>
+<td class="ks-spec">Uterine infection (pyometra)</td>
+<td>An unspayed female who drinks more and seems unwell</td>
+<td>Call your vet the same day</td>
+</tr>
+<tr>
+<td class="ks-spec">Drier food, heat or a new medicine</td>
+<td>Thirst that began with the change in a cat that is otherwise well</td>
+<td>Measure it, and call your vet if it doesn't settle</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><meta charset="utf-8"></p>
+<p dir="ltr"><span>A heavy drinker that goes off its food, vomits or sinks into lethargy needs a vet straight away, whatever the cause looked like at first. A cat that suddenly stops drinking needs the same quick visit.</span></p>
+<h3 dir="ltr"><span>Drinking Well Over Your Cat's Daily Water Figure Counts as Too Much</span></h3>
+<p dir="ltr"><span>We'd judge heavy drinking against your own cat's habit first, because a change from it shows up before any number does. A cat that rarely visited the bowl and now turns up several times a day has changed, even if each visit looks small.</span></p>
+<p dir="ltr"><span>Weigh your cat in pounds and multiply by 1½, and you have the fluid ounces a day where vets start calling it too much: about 13 to 14 for a 9 lb cat, the same as 400 mL. Our guide to </span><a href="/blogs/blog/how-much-water-cat-drink"><span>how much water a cat should drink a day</span></a><span> works out your own cat's normal figure.</span></p>
+<h3 dir="ltr"><span>Thirst With Weight Loss Despite a Good Appetite Can Mean Diabetes</span></h3>
+<p dir="ltr"><span>A thirsty cat that keeps getting thinner while it eats as well as ever, or even begs for more, fits the diabetes pattern. Diabetes shows up most in overweight cats, and neutered males carry more risk than females of the same weight. In an older and restless cat, an overactive thyroid looks much the same.</span></p>
+<p dir="ltr"><span>Weight loss on a full appetite is the half of the pattern that's easy to miss, because a cat that clears its bowl looks healthy and its fur hides a thinning back. Run a hand along the spine and hips, and bones that feel sharper than they did a month ago are worth telling the vet about.</span></p>
+<p dir="ltr"><span>Book blood and urine tests within a few days, asking for a thyroid check alongside blood sugar, and keep a note of your cat's weight so any further loss shows. If the tests confirm diabetes, our </span><a href="/blogs/blog/cat-diabetes"><span>cat diabetes</span></a><span> guide explains the chances of remission.</span></p>
+<h3 dir="ltr"><span>Bigger Litter Clumps in an Older Cat Point to Kidney Disease</span></h3>
+<p dir="ltr"><span>In middle-aged and senior cats, the litter box often gives chronic kidney disease away before the water bowl does, because you scoop the box every day but rarely measure the bowl. Kidneys that are losing ground can't concentrate urine, so more water leaves the body and the cat drinks to put it back.</span></p>
+<p dir="ltr"><span>That extra urination shows up as bigger, heavier clumps and a box that fills faster than it used to. The change creeps in over months, too slowly to notice from one day to the next. Keep the same litter while you watch, since a new brand can clump differently. If two cats share the box, you can't tell whose clumps grew.</span></p>
+<p dir="ltr"><span>As the disease moves on, many cats also eat less and lose weight. That dull appetite is one difference from diabetes, where the cat stays hungry.</span></p>
+<p dir="ltr"><span>A heavier scoop in an older cat is a reason to book blood and urine tests for </span><a href="/blogs/blog/cat-kidney-disease"><span>cat kidney disease</span></a><span>, even if your pet still seems like itself.</span></p>
+<h3 dir="ltr"><span>Many Small Pee Spots in the Litter Box Can Mean Cystitis</span></h3>
+<p dir="ltr"><span>With cystitis, an irritated bladder makes the cat feel it has to go again and again, yet it passes only a little each time.</span></p>
+<p dir="ltr"><span>Watch the size of the clumps as well as how many there are, since many small spots point to the bladder and bigger, heavier clumps point back to thirst.</span></p>
+<p dir="ltr"><span>A male cat that keeps squatting in the box but leaves little or nothing behind may have a blocked urethra, where a plug stops urine leaving the bladder. That's an emergency, so take him to a vet straight away, or to an emergency clinic if your practice is closed.</span></p>
+<p dir="ltr"><span>A cat with small pee spots that also drinks heavily may have two problems at once. Bladder infections often come alongside kidney disease or diabetes.</span></p>
+<p dir="ltr"><span>In young cats, plain cystitis is more common than a true urinary tract infection. The two share signs, and our guide to </span><a href="/blogs/blog/cat-uti-symptoms"><span>cat UTI symptoms</span></a><span> lists them.</span></p>
+<h3 dir="ltr"><span>Thirst That Lasts After a Steroid Course Is a Reason to Test Blood Sugar</span></h3>
+<p dir="ltr"><span>A cat on a steroid such as prednisone or prednisolone can drink more while it takes the tablets, so it's natural to blame the medicine for the thirst.</span></p>
+<p dir="ltr"><span>Up to </span><a href="https://www.dvm360.com/view/study-links-older-age-to-early-mortality-and-treatment-gaps-in-feline-diabetes"><span>1 in 10 cats</span></a><span> on high-dose prednisone go on to develop diabetes, mostly within the first three months.</span></p>
+<p dir="ltr"><span>Keep the water log going after the last tablet, because a thirst that should be fading but isn't is the thing to catch. If it's still heavy weeks later, ask your vet for a blood sugar test. Bring the steroid's name and the dates of the course, since the vet will want to know when it ended.</span></p>
+<p dir="ltr"><span>If your cat is still on the course, keep giving the medication as prescribed and call the vet before changing anything.</span></p>
+<h2 id="sec-how-to-measure-the-drinking-then-book-the-vet-and-read-the-test-results-2" dir="ltr"><span>How to Measure the Drinking Then Book the Vet and Read the Test Results</span></h2>
+<p dir="ltr"><span>Measure for a few days using the steps below. If the daily average comes out over the too-much line for your cat's weight, book a vet visit within the next few days, because an average that high means the extra drinking is steady rather than a one-off.</span></p>
+<h3 dir="ltr"><span>Measure a Whole Day Because Cats Drink Most After Meals</span></h3>
+<p dir="ltr"><span>Cats do most of their drinking in the hours after they eat, whether the food is wet or dry.</span></p>
+<p dir="ltr"><span>A reading taken after dinner makes the day look heavy, and one taken overnight makes it look light.</span></p>
+<p dir="ltr"><span>Start just before a meal and read the bowls at the same time the next day, so every meal and the drinking after it falls inside the measure. Do it on a few days in a row and take the average, since a hot afternoon or a busy house can push one day off.</span></p>
+<h3 dir="ltr"><span>Count Every Bowl and Fountain in the House</span></h3>
+<p dir="ltr"><span>Fill every bowl and the fountain from a measuring cup, and note how much went into each. At the same time the next day, pour what's left in each bowl back into the cup. Top the fountain up to its fill line last, and note how much that took.</span></p>
+<p dir="ltr"><span>Here is a measured day for a 4 kg (9 lb) cat with two bowls and a fountain.</span></p>
+<!-- KittySpout branded table: water intake -->
+<style>
+  .ks-tbl-scroll {
+    font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 14px;
+    border: 1px solid #ece3d2;
+    box-shadow: 0 6px 24px rgba(221, 153, 51, 0.12);
+    margin: 24px 0;
+    background: #ffffff;
+  }
+  .ks-tbl {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    min-width: 600px;
+  }
+  .ks-tbl thead th {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 15px;
+    text-align: left;
+    padding: 16px 22px;
+    vertical-align: top;
+    line-height: 1.35;
+  }
+  .ks-tbl thead th.ks-spec-head { background: #c9b89a; color: #4a3a1d; }
+  .ks-tbl thead th.ks-brand-head { background: #dd9933; }
+  .ks-tbl tbody td {
+    padding: 15px 22px;
+    font-size: 14px;
+    color: #3f3a32;
+    border-bottom: 1px solid #f1ece1;
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  .ks-tbl tbody td.ks-spec { font-weight: 600; color: #6b5733; }
+  .ks-tbl tbody tr:nth-child(odd) td { background: #ffffff; }
+  .ks-tbl tbody tr:nth-child(even) td { background: #fdf7ec; }
+  .ks-tbl tbody tr:hover td { background: #f7ecd5; transition: background .18s ease; }
+  .ks-tbl tbody tr:last-child td { border-bottom: none; }
+  @media (max-width: 600px) {
+    .ks-tbl thead th, .ks-tbl tbody td { padding: 12px 16px; font-size: 13px; }
+  }
+</style>
+<div class="ks-tbl-scroll">
+<table class="ks-tbl">
+<thead>
+<tr>
+<th class="ks-spec-head">Water source</th>
+<th class="ks-brand-head">Poured in</th>
+<th class="ks-brand-head">Left after a full day</th>
+<th class="ks-brand-head">Drunk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="ks-spec">Kitchen bowl</td>
+<td>250 ml</td>
+<td>130 ml</td>
+<td>120 ml</td>
+</tr>
+<tr>
+<td class="ks-spec">Bedroom bowl</td>
+<td>200 ml</td>
+<td>160 ml</td>
+<td>40 ml</td>
+</tr>
+<tr>
+<td class="ks-spec">Fountain</td>
+<td>Filled to the line</td>
+<td>150 ml to refill</td>
+<td>150 ml</td>
+</tr>
+<tr>
+<td class="ks-spec">Day's total</td>
+<td></td>
+<td></td>
+<td><strong>310 ml (about 10.5 ounces)</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><meta charset="utf-8"></p>
+<p dir="ltr"><span>The total in the bottom row is your cat's water intake from the bowls and fountain for that day, and the figure for your log. Fountains lose a little to evaporation and splashing, so treat the fountain's share as a slight overestimate. If the total comes out well below your cat's normal figure instead, see our guide for when a </span><a href="/blogs/blog/cat-stops-drinking-water"><span>cat stops drinking water</span></a><span>.</span></p>
+<p dir="ltr"><span>Where two cats share the water, that total covers both, and a rising household total still tells you something has changed. Never take a source away to make counting easier, because a thirsty cat is replacing water it has already lost.</span></p>
+<h3 dir="ltr"><span>Keep the Food the Same While You Measure</span></h3>
+<p dir="ltr"><span>Canned food and pouches are mostly water, while dry kibble has very little. Going from cans to kibble pushes the bowl figure up, so readings from before and after a switch can't be compared. Even swapping one canned recipe for another can shift it, because recipes carry different amounts of water and salt.</span></p>
+<p dir="ltr"><span>For that reason, keep meals exactly as they are until your vet has seen the log, and make any diet change afterwards on their advice. New treats and salty table scraps count as changes too. If you've only just switched foods, wait a few days before you start measuring. A change of food can bring a short rise in drinking of its own for about a day, on top of any lasting shift.</span></p>
+<h3 dir="ltr"><span>Write the Daily Milliliters in a Dated Log Because Owners Stop Noticing Heavy Drinking</span></h3>
+<p dir="ltr"><span>A written log holds the comparison steady, because a number you wrote down last month can't drift the way your memory of the bowl does.</span></p>
+<p dir="ltr"><span>Give each day one line in a notebook or a phone note:</span></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>The date and the milliliters drunk, or ounces if your measuring cup only shows those.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>What your cat ate that day.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Anything unusual, such as a hot day or a skipped meal.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>The number of urine clumps, if only one cat uses the box.</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Reading each week against the last shows whether the drinking is climbing, holding steady or easing after treatment.</span></p>
+<h3 dir="ltr"><span>Long-Standing Thirst Is Still Worth Booking a Check</span></h3>
+<p dir="ltr"><span>A cat that has always seemed a big drinker, or whose thirst crept up over a year or two, is easy to write off as just being that way. Nobody measured its normal back then, so nothing shows the habit was ever healthy.</span></p>
+<p dir="ltr"><span>Some dry-fed cats do drink a lot all their lives, but only testing can tell that habit apart from kidneys that have slowly stopped holding water back. Cats whose kidney disease is caught at an earlier stage tend to do well for longer. We'd book the check while your cat still seems well, and bring the log for the vet to set beside the results.</span></p>
+<h3 dir="ltr"><span>Ask the Vet Before Collecting a Urine Sample at Home</span></h3>
+<p dir="ltr"><span>A urinalysis shows how concentrated the urine is and whether it carries sugar or signs of infection.</span></p>
+<p dir="ltr"><span>Home kits make collecting easier. You swap the usual litter for sand that soaks nothing up, and the urine sits on top where a pipette can draw it.</span></p>
+<p dir="ltr"><span>Call the practice before you collect anything, because a culture for infection is usually run on a sterile sample the veterinarian takes at the clinic. Collect a home sample only the way they ask, and bring it in fresh for the tests they can run the same day.</span></p>
+<h3 dir="ltr"><span>A Diabetes Result Can Mean an Oral Drug Instead of Insulin for Some Cats</span></h3>
+<p dir="ltr"><span>For a cat that is otherwise well and has never had insulin, a daily oral drug is an option in place of injections.</span></p>
+<p dir="ltr"><span>These drugs come from a group called SGLT2 inhibitors, and they make the kidneys pass the extra sugar out in the urine. Blood sugar comes down without insulin, and in most cats the heavy drinking eases once it does.</span></p>
+<p dir="ltr"><span>The trade-off is a risk of ketoacidosis, a serious problem that can appear even when blood sugar looks normal. That's why the first weeks need close checks.</span></p>
+<p dir="ltr"><span>If a cat on one of these drugs stops eating or starts vomiting, it needs a vet straight away.</span></p>
+<h3 dir="ltr"><span>Vets Stage Kidney Disease on the IRIS Scale</span></h3>
+<p dir="ltr"><span>If the tests show kidney disease, ask which stage your cat is at. The stage tells you how much kidney function is left and what the treatment plan aims for.</span></p>
+<p dir="ltr"><span>Your vet grades it from stage 1 to stage 4 on the chronic kidney disease (CKD) scale that the </span><a href="https://iris-kidney.com/iris-guidelines-1"><span>International Renal Interest Society</span></a><span> (IRIS) publishes. A higher number means less working kidney is left, which is why a cat at stage 1 can still seem completely well.</span></p>
+<p dir="ltr"><span>Within that framework, the stage rests mainly on two kidney values in the blood: creatinine, and a newer marker called SDMA that can rise sooner. Two sub-stages follow, one for protein in the urine and one for blood pressure. High blood pressure often comes with kidney disease and can be treated, so expect a pressure check as part of the workup.</span></p>
+<h3 dir="ltr"><span>Normal Blood Tests With Dilute Urine Mean Repeat Urine Tests on Different Days</span></h3>
+<p dir="ltr"><span>Clear blood results don't end the search, because early kidney trouble can make a cat drink and pee more before its blood values move at all.</span></p>
+<p dir="ltr"><span>First, the vet usually asks for a few more urine samples, taken on different days and at different times. Healthy kidneys should make strong, concentrated urine on at least one of them.</span></p>
+<p dir="ltr"><span>Another step follows if none of those samples is concentrated: your vet will usually suggest a kidney filtration test or an ultrasound.</span></p>
+<p dir="ltr"><span>If one of those samples is concentrated, kidney disease becomes less likely, and the vet looks again at the other causes in the table above.</span></p>
+<h3 dir="ltr"><span>A Water Level Window on the Fountain Shows When It Needs Refilling</span></h3>
+<p dir="ltr"><span>Our 2.2L Fountain has a water level indicator built in, so you can see at a glance when it's running low.</span></p>
+<p dir="ltr"><span>A full KittySpout 2.2L Fountain (74oz) typically lasts one cat 8 to 10 days, so note how long it usually lasts yours. If it starts running low well before its usual refill day, your cat may be drinking more, which is worth a line in your log and a call to your vet.</span></p>
+<p dir="ltr"><span>Pick up one of our </span><a href="/"><span>fountains made for cats</span></a><span> to keep that refill check running between measured days.</span></p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-what-your-cats-other-signs-say-about-the-cause-of-heavy-drinking-1">What Your Cat's Other Signs Say About the Cause of Heavy Drinking</a></li><li><a href="#sec-how-to-measure-the-drinking-then-book-the-vet-and-read-the-test-results-2">How to Measure the Drinking Then Book the Vet and Read the Test Results</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/ks-logo.gif" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "How to Tell Why Your Cat Is Drinking So Much Water",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/why-is-my-cat-drinking-so-much-water" },
+
+  "inLanguage": "en",
+
+  "description": "Find out why your cat is drinking so much water: the sign that points to each cause, how to measure the drinking at home, and how soon to see the vet.",
+
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/F10-2-5L-jc-13.jpg?v=1796312642\u0026width=1400" ],
+
+  "datePublished": "2026-12-03T09:45:18-06:00",
+
+  "dateModified": "2026-12-03T09:45:37-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "KittySpout Team",
+
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+
+  "name": "KittySpout",
+
+  "url": "https:\/\/www.kittyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

@@ -1,0 +1,424 @@
+<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/blog">Blogs</a></li>
+
+      <li aria-current="page">Signs A Cat Is Pregnant And What To Do Next</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Signs A Cat Is Pregnant And What To Do Next</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-09-29">29 Sep 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>9 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/pregnant_cat_sleeping_c97e8933-be13-4217-8957-cf778fdee789.jpg"
+
+               srcset="/cdn/shop/articles/pregnant_cat_sleeping_c97e8933-be13-4217-8957-cf778fdee789.jpg 700w, /cdn/shop/articles/pregnant_cat_sleeping_c97e8933-be13-4217-8957-cf778fdee789.jpg 1100w, /cdn/shop/articles/pregnant_cat_sleeping_c97e8933-be13-4217-8957-cf778fdee789.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="Signs A Cat Is Pregnant And What To Do Next"
+
+               width="1400" height="934" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-reliable-signs-your-cat-is-pregnant-1">Reliable Signs Your Cat Is Pregnant</a></li><li><a href="#sec-how-long-cat-pregnancy-lasts-2">How Long Cat Pregnancy Lasts</a></li><li><a href="#sec-the-belly-stage-by-stage-3">The Belly Stage By Stage</a></li><li><a href="#sec-caring-for-her-through-the-nine-weeks-4">Caring For Her Through The Nine Weeks</a></li><li><a href="#sec-confirming-the-pregnancy-5">Confirming The Pregnancy</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p dir="ltr"><span>Reliable signs a cat is pregnant show up in a fairly predictable order, and the first one you can see with your own eyes is her nipples. They turn pinker and stand out more from around day 16, weeks before her shape gives anything away. Most of what people watch for either shows up much later or means very little on its own.</span></p>
+<p dir="ltr"><span>‘Is my cat pregnant?’ is a question I get asked often. What follows is the handful of signs that tell you something, how long cat pregnancy lasts, and what to do while you wait for an answer.</span></p>
+<h2 id="sec-reliable-signs-your-cat-is-pregnant-1" dir="ltr"><span>Reliable Signs Your Cat Is Pregnant</span></h2>
+<div style="max-width: 340px; aspect-ratio: 9/16; margin: 0 auto;"><iframe src="https://www.youtube-nocookie.com/embed/gLVr2diXulA?rel=0&amp;playsinline=1" title="YouTube Shorts video" style="width: 100%; height: 100%; border: 0;">
+  </iframe></div>
+<p dir="ltr"><span>Owners often assume their cat can't possibly be pregnant because she's still a kitten herself, and International Cat Care puts sexual maturity at around four months of age. A cat who still looks and behaves like a kitten can be carrying a litter.</span></p>
+<p dir="ltr"><span>Below are the signs to catch.</span></p>
+<h3 dir="ltr"><span>Pinker Nipples From Day 16</span></h3>
+<p dir="ltr"><span>Her nipples are the earliest thing available to you. </span><a href="https://www.petmd.com/cat/conditions/reproductive/cat-pregnancy-and-kittens-complete-guide"><span>PetMD</span></a><span> notes that 'Early signs of cat pregnancy may include nipple changes', dating the shift to roughly days 16 to 20. Breeders call it pinking up.</span></p>
+<p dir="ltr"><span>That is not one source's opinion either, which matters here. International Cat Care describes the same change as one of the first things an owner notices, and two independent bodies landing on the same sign is worth taking seriously.</span></p>
+<p dir="ltr"><span>Behind both descriptions sits a simple mechanism. Blood flow to the mammary chain increases as her hormones shift, and that shows in the tissue long before anything shows in her outline.</span></p>
+<h3 dir="ltr"><span>Appetite And Sleep As Weak Evidence</span></h3>
+<p dir="ltr"><span>Set against that, the signs owners most often focus on prove the least. Sleeping more sits on almost every list of pregnant cat symptoms. CareCredit lists it on the grounds that pregnancy is taxing and raises her energy expenditure. That is still a strange thing to ask an owner to spot in an animal already asleep two thirds of the day.</span></p>
+<p dir="ltr"><span>Appetite has the same problem, though its timing is at least real. Arden Grange's breeder guidance is specific about when: 'Pregnant queens usually begin to exhibit weight gain and an increased appetite around the second week of gestation'. It's also a change a cat will make because she is cold or bored, or because she is being fed more generously than last month.</span></p>
+<p dir="ltr"><span>Increased affection belongs in the same bracket, and I would treat all three the same way. Any of them is a reason to go and look at her nipples. None of them is a reason to feel confident.</span></p>
+<h2 id="sec-how-long-cat-pregnancy-lasts-2" dir="ltr"><span>How Long Cat Pregnancy Lasts</span></h2>
+<p dir="ltr"><span>How long are cats pregnant is usually answered as 63 days, and that figure's a working average, and not a date you can plan around. In practice the cat gestation period is wider.</span></p>
+<p dir="ltr"><span>As </span><a href="https://vcahospitals.com/know-your-pet/feeding-the-pregnant-cat"><span>VCA Animal Hospitals</span></a><span> puts it, 'Cats are typically pregnant for 63-65 days, but pregnancy can range from 58 to 70 days'.</span></p>
+<h3 dir="ltr"><span>No Outward Change Through Week Three</span></h3>
+<p dir="ltr"><span>That timeline is worth taking seriously at the front end, because almost nothing happens in the first stretch that you can see. PetMD is blunt about the first trimester, describing little or nothing that most owners will see across those opening three weeks.</span></p>
+<p dir="ltr"><span>I mention it because of what owners do with it. Somebody checks their cat, sees a normal looking animal and concludes she can't be pregnant. A cat who looks completely unchanged at day 18 can still be carrying five kittens too small to alter her outline yet.</span></p>
+<h3 dir="ltr"><span>Weight Gain At Weeks Four And Five</span></h3>
+<p dir="ltr"><span>By about the halfway mark she starts to feel heavier in your hands and look rounder from above. This is usually the change an owner registers, and a fair point at which to stop wondering and start making arrangements.</span></p>
+<p dir="ltr"><span>Two things drive it. Fetal growth picks up sharply in the second half, and she is simultaneously laying down the body reserves that feeding a litter will draw down later.</span></p>
+<h3 dir="ltr"><span>A Countable Litter From Week Six</span></h3>
+<p dir="ltr"><span>From about six weeks the litter becomes countable, which is the first genuinely useful thing you can find out. </span><a href="https://www.carecredit.com/well-u/pet-care/cat-pregnancy-owners-guide/"><span>CareCredit</span></a><span> explains where that date comes from. An X-ray only works once the kittens' bones have mineralized, which happens around week six, and radiography is the best way to establish a number.</span></p>
+<p dir="ltr"><span>An ultrasound gets you an answer earlier but a different one. CareCredit's guidance is that 'Ultrasound can be used to confirm pregnancy as early as three to four weeks', though it will not hand you a dependable count.</span></p>
+<p dir="ltr"><span>Get the litter counted before the birth rather than after it. If the count says five and four kittens have arrived, you know the night isn't finished.</span></p>
+<h3 dir="ltr"><span>Nesting In The Final Fortnight</span></h3>
+<p dir="ltr"><span>Right at the end her behavior changes in a way that is hard to miss. She will start hunting out somewhere quiet and enclosed to give birth, usually somewhere you would not have picked yourself. Grooming of her belly and the area under her tail also steps up.</span></p>
+<p dir="ltr"><span>Owners frequently read nesting as an early clue that she might be expecting. It's the last thing to happen, so if she is nesting, the arithmetic has changed from weeks to days.</span></p>
+<h2 id="sec-the-belly-stage-by-stage-3" dir="ltr"><span>The Belly Stage By Stage</span></h2>
+<p style="text-align: center;"><span><iframe src="https://www.tiktok.com/player/v1/7324383096386637062?music_info=1&amp;description=1" width="325" height="580" title="TikTok video by @msmisca" style="border: 0;">
+</iframe></span></p>
+<p dir="ltr"><span>Her belly is what everybody watches, photographs and holds up against pictures found online. It's also the least dependable thing in the entire picture.</span></p>
+<h3 dir="ltr"><span>A Belly That Shows Late</span></h3>
+<p dir="ltr"><span>For roughly the first half of the pregnancy her abdomen stays unremarkable, and then it changes quickly. Most fetal growth is packed into the final third, so all the visible development is compressed into the last couple of weeks.</span></p>
+<p dir="ltr"><span>Judging an early cat pregnancy on her shape means judging it on the one thing that has not happened yet. The result is owners certain their cat can't be pregnant because she still looks completely normal at week three, and who are quite right that she does.</span></p>
+<h3 dir="ltr"><span>Litter Size Behind Belly Size</span></h3>
+<p dir="ltr"><span>Belly size is complicated by litter size as well. A swollen belly tracks the number of kittens at least as much as it tracks elapsed time, and litters vary enormously. </span><a href="https://www.agriapet.co.uk/guides-and-advice/how-many-kittens-can-cats-have/"><span>Agria</span></a><span> sets the range out plainly: 'On average, 4 to 6 kittens in a single litter is fairly typical. However, anywhere from 1 to 12 is not uncommon'. Agria adds that 'Younger cats, especially if they're having their first litters, often produce fewer kittens'.</span></p>
+<p dir="ltr"><span>CareCredit reports the same four to six range and the same note about first pregnancies. Put those together and a queen carrying three at week seven looks nothing like a queen carrying nine.</span></p>
+<p dir="ltr"><span>Litter size explains most of the confusion. First-time mothers carry smaller litters, and their owners become convinced the dates must be wrong because her belly is so much smaller than the photographs they have been comparing her against.</span></p>
+<p dir="ltr"><span>Belly size therefore can't be read as a due date. A modest belly doesn't mean an early pregnancy, and a huge one doesn't mean she's overdue; it usually just means more kittens.</span></p>
+<h2 id="sec-caring-for-her-through-the-nine-weeks-4" dir="ltr"><span>Caring For Her Through The Nine Weeks</span></h2>
+<p dir="ltr"><span>Assuming she is pregnant, most of what she needs over the nine weeks is unremarkable. The single strongest instinct most owners have is the one to resist.</span></p>
+<h3 dir="ltr"><span>No Food Increase In The First Two Trimesters</span></h3>
+<p dir="ltr"><span>Here is the correction owners most often need. VCA is unambiguous: 'During the first two trimesters of pregnancy, the mother's nutritional requirements are the same as those for a young adult cat'.</span></p>
+<p dir="ltr"><span>Feeding her up early doesn't help, and it can hurt. VCA is specific about the cost: 'Obesity can decrease the number of eggs released at ovulation, resulting in smaller litter sizes'.</span></p>
+<p dir="ltr"><span>Overfeeding late on raises the risk of a difficult labor too. Owners do it out of kindness, and they aim it at the wrong third of the pregnancy.</span></p>
+<p dir="ltr"><span>Save the increase for the end. Arden Grange advises that 'The amount of food received should be gradually increased as the pregnancy progresses', reaching roughly 25 to 50 percent above normal by the time she is due.</span></p>
+<h3 dir="ltr"><span>Rising Water Demand During Nursing</span></h3>
+<p dir="ltr"><span>Water works on the same delayed schedule, for a reason worth knowing. Arden Grange states it directly: 'Fluid intake is also vital for a sufficient volume of milk (which is 78% water)'.</span></p>
+<p dir="ltr"><span>Her demand lands late, then. As VCA notes, 'Peak milk production occurs at 3-4 weeks of lactation', which is well past the point most owners are still watching closely. Our guide to </span><a href="/blogs/blog/cat-stops-drinking-water"><span>what to do when a cat stops drinking water</span></a><span> covers the warning signs if her intake drops off.</span></p>
+<p dir="ltr"><span>The constraint here is not how much she drinks but where the water sits. A nursing queen won't leave a litter of newborns to cross a house, so a bowl in the kitchen is effectively a bowl she doesn't have. Whatever she is drinking from, bowl or </span><a href="/"><span>drinking fountain for cats</span></a><span>, wants moving into the nesting room while she is still willing to walk to it. The consequences of getting that wrong are covered in our piece on </span><a href="/blogs/blog/how-long-without-water"><span>how long a cat can go without water</span></a><span>.</span></p>
+<h3 dir="ltr"><span>One Quiet Observable Retreat</span></h3>
+<p dir="ltr"><span>Where she gives birth is worth deciding before she decides it for you. Queens seek out somewhere secluded as the birth approaches, which is exactly why a cat left to her own devices ends up behind a wardrobe or under a shed.</span></p>
+<p dir="ltr"><span>A cardboard box lined with old towels, in a room nobody walks through, does the job. The two requirements sit slightly at odds, because it has to feel private to her while staying somewhere you can reach. Settling her somewhere she feels safe follows the same logic as </span><a href="/blogs/blog/indoor-happy"><span>keeping an indoor cat comfortable</span></a><span>.</span></p>
+<h3 dir="ltr"><span>Blood Or Discharge Before The Birth</span></h3>
+<p dir="ltr"><span>One thing here doesn't wait for a booked appointment. PetMD is unequivocal that discharge, and blood especially, is abnormal at every stage of gestation and needs seeing the same day. Straining or obvious discomfort deserves the same urgency, and our piece on </span><a href="/blogs/blog/cat-uti-symptoms"><span>urinary symptoms in cats</span></a><span> explains why.</span></p>
+<p dir="ltr"><span>Everything else here can be worked through over a few days at your own pace. That one is a phone call today.</span></p>
+<h2 id="sec-confirming-the-pregnancy-5" dir="ltr"><span>Confirming The Pregnancy</span></h2>
+<p dir="ltr"><span>Watching her carefully has a ceiling, and it is lower than most people expect. At some stage you need somebody to tell you outright, because the signs a cat is pregnant are difficult to read in the first month.</span></p>
+<h3 dir="ltr"><span>The Earliest A Vet Can Tell You Anything</span></h3>
+<p dir="ltr"><span>Book too early and you waste the visit. Palpation comes first, and it means what it sounds like. PetMD puts palpation at about two and a half weeks in. Kitten heartbeats show on ultrasound from three to four weeks.</span></p>
+<p dir="ltr"><span>Before those dates there's nothing at all for either method to find. The fetuses are too small to feel and there's no heartbeat yet to detect, so timing the appointment matters nearly as much as making it.</span></p>
+<h3 dir="ltr"><span>A Home Check Cannot Confirm A Pregnancy</span></h3>
+<p dir="ltr"><span>There's no home test for this. A home check of your own is suggestive rather than conclusive, however carefully you do it. Every sign you can observe from the outside is also produced by ordinary weight gain, which is why studying her harder won't get you closer to an answer.</span></p>
+<p dir="ltr"><span>I would far rather an owner rang their vet and described what they were seeing than spent another fortnight watching. Your vet can feel her, scan her, and eventually give you a number. An article can neither feel her nor scan her.</span></p>
+<p dir="ltr"><span>A home check is worth doing, and worth not trusting. Knowing the signs a cat is pregnant gets you as far as booking the appointment, and a single visit settles what weeks of home checks cannot. She will need carrying there, and </span><a href="/blogs/blog/traveling-with-cats"><span>our advice on car journeys</span></a><span> applies doubly to a pregnant queen.</span></p>
+<p dir="ltr"><span>If the check and the vet both point the same way, you've a few weeks to get organized, and our </span><a href="/blogs/blog/new-kitten-checklist"><span>new kitten checklist</span></a><span> covers what you will need once they arrive.</span></p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-reliable-signs-your-cat-is-pregnant-1">Reliable Signs Your Cat Is Pregnant</a></li><li><a href="#sec-how-long-cat-pregnancy-lasts-2">How Long Cat Pregnancy Lasts</a></li><li><a href="#sec-the-belly-stage-by-stage-3">The Belly Stage By Stage</a></li><li><a href="#sec-caring-for-her-through-the-nine-weeks-4">Caring For Her Through The Nine Weeks</a></li><li><a href="#sec-confirming-the-pregnancy-5">Confirming The Pregnancy</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/ks-logo.gif" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "Signs A Cat Is Pregnant And What To Do Next",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/cat-pregnancy" },
+
+  "inLanguage": "en",
+
+  "description": "Belly size is the least reliable pregnancy clue. Learn the signs that count, the gestation timeline, when a vet can confirm it and how to care for her.",
+
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/pregnant_cat_sleeping_c97e8933-be13-4217-8957-cf778fdee789.jpg?v=1790719710\u0026width=1400" ],
+
+  "datePublished": "2026-09-29T15:57:03-06:00",
+
+  "dateModified": "2026-09-29T16:08:30-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "KittySpout Team",
+
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+
+  "name": "KittySpout",
+
+  "url": "https:\/\/www.kittyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

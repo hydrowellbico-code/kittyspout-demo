@@ -1,0 +1,1629 @@
+<div id="shopify-section-template--22931747143900__health_timeline_rAUjkn" class="shopify-section">
+
+
+
+<style data-shopify>
+
+  .health-timeline--template--22931747143900__health_timeline_rAUjkn {
+
+    --bg-color: #f2e9d7;
+
+    --accent-color: #dd9933;
+
+    --text-color: #000000;
+
+    --heading-color: #000000;
+
+
+
+    background-color: var(--bg-color);
+
+    padding: 60px 20px;
+
+    font-family: inherit;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+  }
+
+
+
+  .health-timeline--template--22931747143900__health_timeline_rAUjkn
+
+  *
+
+  , .health-timeline--template--22931747143900__health_timeline_rAUjkn
+
+  *::before
+
+  , .health-timeline--template--22931747143900__health_timeline_rAUjkn
+
+  *::after {
+
+    box-sizing: inherit;
+
+  }
+
+
+
+  .health-timeline__wrapper {
+
+    max-width: 1500px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+  }
+
+
+
+  .health-timeline__header {
+
+    text-align: center;
+
+    margin-bottom: 50px;
+
+  }
+
+
+
+  .health-timeline__title {
+
+    color: var(--heading-color);
+
+    font-size: 32px;
+
+    font-style: normal;
+
+    font-weight: 700;
+
+    line-height: 44.2px;
+
+    margin: 0 0 12px;
+
+  }
+
+
+
+  .health-timeline__subtitle {
+
+    color: var(--text-color);
+
+    font-size: 14px;
+
+    font-style: normal;
+
+    font-weight: 400;
+
+    line-height: 22px;
+
+    margin: 0;
+
+  }
+
+
+
+  .health-timeline__track-container {
+
+    position: relative;
+
+    max-width: 900px;
+
+    width: 100%;
+
+  }
+
+
+
+
+
+  /*
+
+
+
+   ========================================================= 
+
+   TIMELINE ITEMS & CONNECTING LINES 
+
+   Instead of one main line, items draw line segments. 
+
+   ========================================================= 
+
+*/
+
+  .health-timeline__item {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    margin-bottom: 40px;
+
+  }
+
+
+
+  .health-timeline__item:last-child {
+
+    margin-bottom: 0;
+
+  }
+
+
+
+  .health-timeline__item::before {
+
+    content: '';
+
+    position: absolute;
+
+    /* Default for all middle items: connect to the midpoints of the 40px top/bottom gaps */
+
+    top: -20px;
+
+    bottom: -20px;
+
+    width: 3px;
+
+    background-color: var(--accent-color);
+
+    z-index: 1;
+
+  }
+
+
+
+  /* The line starts exactly at the vertical center of the first item's marker */
+
+  .health-timeline__item:first-child::before {
+
+    top: 50%;
+
+  }
+
+
+
+  /* The line stops exactly at the vertical center of the last item's marker */
+
+  .health-timeline__item:last-child::before {
+
+    bottom: 50%;
+
+  }
+
+
+
+  /* Hide the line completely if there is only 1 block */
+
+  .health-timeline__item:first-child:last-child::before {
+
+    display: none;
+
+  }
+
+
+
+  .health-timeline__marker {
+
+    position: absolute;
+
+    top: 50%;
+
+    width: 28px;
+
+    height: 28px;
+
+    background-color: #ffffff;
+
+    border: 7px solid var(--accent-color);
+
+    border-radius: 50%;
+
+    z-index: 2;
+
+  }
+
+
+
+  .health-timeline__date-wrapper {
+
+    display: flex;
+
+    align-items: center;
+
+  }
+
+
+
+  .health-timeline__date-wrapper--desktop {
+
+    display: none;
+
+  }
+
+
+
+  .health-timeline__date {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    font-size: 24px;
+
+    font-style: normal;
+
+    font-weight: 600;
+
+    line-height: 33.4px;
+
+    text-transform: capitalize;
+
+    color: var(--heading-color);
+
+  }
+
+
+
+  .health-timeline__date svg {
+
+    width: 32px;
+
+    height: 32px;
+
+    stroke: var(--accent-color);
+
+  }
+
+
+
+  .health-timeline__card-wrapper {
+
+    width: 100%;
+
+    max-width: 246px;
+
+  }
+
+
+
+  .health-timeline__card {
+
+    position: relative;
+
+    border-radius: 12px;
+
+    background: #FFFBF5;
+
+    border: 2px solid var(--accent-color);
+
+    padding: 10px 15px;
+
+    z-index: 2;
+
+  }
+
+
+
+  .health-timeline__card::before {
+
+    content: '';
+
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 0;
+
+    height: 0;
+
+    border-style: solid;
+
+    background-color: transparent;
+
+    box-sizing: content-box;
+
+  }
+
+
+
+  .health-timeline__date--mobile {
+
+    margin-bottom: 12px;
+
+  }
+
+
+
+  .health-timeline__text {
+
+    margin: 0;
+
+    color: #2C2C2C;
+
+    font-size: 15.2px;
+
+    font-style: normal;
+
+    font-weight: 400;
+
+    line-height: 21.28px;
+
+    letter-spacing: 0.4px;
+
+  }
+
+
+
+
+
+  /*
+
+
+
+   ========================================================= 
+
+   MOBILE LAYOUT 
+
+   ========================================================= 
+
+*/
+
+  @media screen and (max-width: 767px) {
+
+    .health-timeline--template--22931747143900__health_timeline_rAUjkn {
+
+      padding: 32px 20px;
+
+    }
+
+
+
+    .health-timeline__header {
+
+      margin-bottom: 28px;
+
+    }
+
+
+
+    .health-timeline__item::before {
+
+      left: 18px;
+
+      /* Aligned precisely with the center of the marker */
+
+      transform: translateX(-50%);
+
+    }
+
+
+
+    .health-timeline__item {
+
+      padding-left: 56px;
+
+    }
+
+
+
+    .health-timeline__marker {
+
+      left: 18px;
+
+      transform: translate(-50%, -50%);
+
+    }
+
+
+
+    .health-timeline__card::before {
+
+      left: -12px;
+
+      right: auto;
+
+      border-width: 10px 12px 10px 0;
+
+      border-color: transparent var(--accent-color) transparent transparent;
+
+    }
+
+  }
+
+
+
+
+
+  /*
+
+
+
+   ========================================================= 
+
+   DESKTOP LAYOUT 
+
+   ========================================================= 
+
+*/
+
+  @media screen and (min-width: 768px) {
+
+    .health-timeline__title {
+
+      font-size: 42px;
+
+      line-height: 54px;
+
+    }
+
+
+
+    .health-timeline__subtitle {
+
+      font-size: 16px;
+
+      line-height: 26px;
+
+    }
+
+
+
+    .health-timeline__item::before {
+
+      left: 50%;
+
+      transform: translateX(-50%);
+
+    }
+
+
+
+    .health-timeline__item {
+
+      justify-content: space-between;
+
+      padding-left: 0;
+
+    }
+
+
+
+    .health-timeline__marker {
+
+      left: 50%;
+
+      transform: translate(-50%, -50%);
+
+    }
+
+
+
+    .health-timeline__card-wrapper,
+
+    .health-timeline__date-wrapper {
+
+      width: 44%;
+
+      max-width: 344px;
+
+    }
+
+
+
+    .health-timeline__date-wrapper--desktop {
+
+      display: flex;
+
+    }
+
+
+
+    .health-timeline__date--mobile {
+
+      display: none;
+
+    }
+
+
+
+    /* ODD ITEMS */
+
+    .health-timeline__item:nth-child(odd) {
+
+      flex-direction: row;
+
+    }
+
+
+
+    .health-timeline__item:nth-child(odd) .health-timeline__date-wrapper {
+
+      justify-content: flex-end;
+
+    }
+
+
+
+    .health-timeline__item:nth-child(odd) .health-timeline__card::before {
+
+      left: -12px;
+
+      right: auto;
+
+      border-width: 10px 12px 10px 0;
+
+      border-color: transparent var(--accent-color) transparent transparent;
+
+    }
+
+
+
+    /* EVEN ITEMS */
+
+    .health-timeline__item:nth-child(even) {
+
+      flex-direction: row-reverse;
+
+    }
+
+
+
+    .health-timeline__item:nth-child(even) .health-timeline__date-wrapper {
+
+      justify-content: flex-start;
+
+    }
+
+
+
+    .health-timeline__item:nth-child(even) .health-timeline__card::before {
+
+      right: -12px;
+
+      left: auto;
+
+      border-width: 10px 0 10px 12px;
+
+      border-color: transparent transparent transparent var(--accent-color);
+
+    }
+
+  }
+
+</style>
+
+
+
+<section class="health-timeline health-timeline--template--22931747143900__health_timeline_rAUjkn">
+
+  <div class="health-timeline__wrapper">
+
+
+
+    
+
+      <header class="health-timeline__header">
+
+        
+
+          <h2 class="health-timeline__title">Daily KittySpout Bladder Chews Support Your Cat's Health</h2>
+
+        
+
+        
+
+          <p class="health-timeline__subtitle">The Easiest Path To Urinary & Kidney Support, One Chew At A Time.</p>
+
+        
+
+      </header>
+
+    
+
+
+
+    <div class="health-timeline__track-container">
+
+      
+
+
+
+      
+
+        <div class="health-timeline__item" >
+
+          <div class="health-timeline__marker"></div>
+
+
+
+          <div class="health-timeline__date-wrapper health-timeline__date-wrapper--desktop">
+
+            <div class="health-timeline__date">
+
+              <svg
+
+                xmlns="http://www.w3.org/2000/svg"
+
+                viewBox="0 0 24 24"
+
+                fill="none"
+
+                stroke-width="2"
+
+                stroke-linecap="round"
+
+                stroke-linejoin="round">
+
+                <rect
+
+                  x="3"
+
+                  y="4"
+
+                  width="18"
+
+                  height="18"
+
+                  rx="2"
+
+                  ry="2"></rect>
+
+                <line
+
+                  x1="16"
+
+                  y1="2"
+
+                  x2="16"
+
+                  y2="6"></line>
+
+                <line
+
+                  x1="8"
+
+                  y1="2"
+
+                  x2="8"
+
+                  y2="6"></line>
+
+                <line
+
+                  x1="3"
+
+                  y1="10"
+
+                  x2="21"
+
+                  y2="10"></line>
+
+              </svg>
+
+              <span>1 Week</span>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="health-timeline__card-wrapper">
+
+            <div class="health-timeline__card">
+
+              <div class="health-timeline__date health-timeline__date--mobile">
+
+                <svg
+
+                  xmlns="http://www.w3.org/2000/svg"
+
+                  viewBox="0 0 24 24"
+
+                  fill="none"
+
+                  stroke-width="2"
+
+                  stroke-linecap="round"
+
+                  stroke-linejoin="round">
+
+                  <rect
+
+                    x="3"
+
+                    y="4"
+
+                    width="18"
+
+                    height="18"
+
+                    rx="2"
+
+                    ry="2"></rect>
+
+                  <line
+
+                    x1="16"
+
+                    y1="2"
+
+                    x2="16"
+
+                    y2="6"></line>
+
+                  <line
+
+                    x1="8"
+
+                    y1="2"
+
+                    x2="8"
+
+                    y2="6"></line>
+
+                  <line
+
+                    x1="3"
+
+                    y1="10"
+
+                    x2="21"
+
+                    y2="10"></line>
+
+                </svg>
+
+                <span>1 Week</span>
+
+              </div>
+
+
+
+              <p class="health-timeline__text">The active botanicals go to work. Cranberry's proanthocyanidins and D-Mannose begin supporting the urinary tract from the very first chews.</p>
+
+            </div>
+
+          </div>
+
+
+
+        </div>
+
+      
+
+        <div class="health-timeline__item" >
+
+          <div class="health-timeline__marker"></div>
+
+
+
+          <div class="health-timeline__date-wrapper health-timeline__date-wrapper--desktop">
+
+            <div class="health-timeline__date">
+
+              <svg
+
+                xmlns="http://www.w3.org/2000/svg"
+
+                viewBox="0 0 24 24"
+
+                fill="none"
+
+                stroke-width="2"
+
+                stroke-linecap="round"
+
+                stroke-linejoin="round">
+
+                <rect
+
+                  x="3"
+
+                  y="4"
+
+                  width="18"
+
+                  height="18"
+
+                  rx="2"
+
+                  ry="2"></rect>
+
+                <line
+
+                  x1="16"
+
+                  y1="2"
+
+                  x2="16"
+
+                  y2="6"></line>
+
+                <line
+
+                  x1="8"
+
+                  y1="2"
+
+                  x2="8"
+
+                  y2="6"></line>
+
+                <line
+
+                  x1="3"
+
+                  y1="10"
+
+                  x2="21"
+
+                  y2="10"></line>
+
+              </svg>
+
+              <span>2 Weeks</span>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="health-timeline__card-wrapper">
+
+            <div class="health-timeline__card">
+
+              <div class="health-timeline__date health-timeline__date--mobile">
+
+                <svg
+
+                  xmlns="http://www.w3.org/2000/svg"
+
+                  viewBox="0 0 24 24"
+
+                  fill="none"
+
+                  stroke-width="2"
+
+                  stroke-linecap="round"
+
+                  stroke-linejoin="round">
+
+                  <rect
+
+                    x="3"
+
+                    y="4"
+
+                    width="18"
+
+                    height="18"
+
+                    rx="2"
+
+                    ry="2"></rect>
+
+                  <line
+
+                    x1="16"
+
+                    y1="2"
+
+                    x2="16"
+
+                    y2="6"></line>
+
+                  <line
+
+                    x1="8"
+
+                    y1="2"
+
+                    x2="8"
+
+                    y2="6"></line>
+
+                  <line
+
+                    x1="3"
+
+                    y1="10"
+
+                    x2="21"
+
+                    y2="10"></line>
+
+                </svg>
+
+                <span>2 Weeks</span>
+
+              </div>
+
+
+
+              <p class="health-timeline__text">Consistency kicks in. With daily chews, active ingredient levels build and stay steady — the foundation for ongoing urinary support.</p>
+
+            </div>
+
+          </div>
+
+
+
+        </div>
+
+      
+
+        <div class="health-timeline__item" >
+
+          <div class="health-timeline__marker"></div>
+
+
+
+          <div class="health-timeline__date-wrapper health-timeline__date-wrapper--desktop">
+
+            <div class="health-timeline__date">
+
+              <svg
+
+                xmlns="http://www.w3.org/2000/svg"
+
+                viewBox="0 0 24 24"
+
+                fill="none"
+
+                stroke-width="2"
+
+                stroke-linecap="round"
+
+                stroke-linejoin="round">
+
+                <rect
+
+                  x="3"
+
+                  y="4"
+
+                  width="18"
+
+                  height="18"
+
+                  rx="2"
+
+                  ry="2"></rect>
+
+                <line
+
+                  x1="16"
+
+                  y1="2"
+
+                  x2="16"
+
+                  y2="6"></line>
+
+                <line
+
+                  x1="8"
+
+                  y1="2"
+
+                  x2="8"
+
+                  y2="6"></line>
+
+                <line
+
+                  x1="3"
+
+                  y1="10"
+
+                  x2="21"
+
+                  y2="10"></line>
+
+              </svg>
+
+              <span>1 Month</span>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="health-timeline__card-wrapper">
+
+            <div class="health-timeline__card">
+
+              <div class="health-timeline__date health-timeline__date--mobile">
+
+                <svg
+
+                  xmlns="http://www.w3.org/2000/svg"
+
+                  viewBox="0 0 24 24"
+
+                  fill="none"
+
+                  stroke-width="2"
+
+                  stroke-linecap="round"
+
+                  stroke-linejoin="round">
+
+                  <rect
+
+                    x="3"
+
+                    y="4"
+
+                    width="18"
+
+                    height="18"
+
+                    rx="2"
+
+                    ry="2"></rect>
+
+                  <line
+
+                    x1="16"
+
+                    y1="2"
+
+                    x2="16"
+
+                    y2="6"></line>
+
+                  <line
+
+                    x1="8"
+
+                    y1="2"
+
+                    x2="8"
+
+                    y2="6"></line>
+
+                  <line
+
+                    x1="3"
+
+                    y1="10"
+
+                    x2="21"
+
+                    y2="10"></line>
+
+                </svg>
+
+                <span>1 Month</span>
+
+              </div>
+
+
+
+              <p class="health-timeline__text">Full-formula support. Cranberry and D-Mannose maintain the urinary tract while nettle backs normal kidney function — all four actives now working together.</p>
+
+            </div>
+
+          </div>
+
+
+
+        </div>
+
+      
+
+        <div class="health-timeline__item" >
+
+          <div class="health-timeline__marker"></div>
+
+
+
+          <div class="health-timeline__date-wrapper health-timeline__date-wrapper--desktop">
+
+            <div class="health-timeline__date">
+
+              <svg
+
+                xmlns="http://www.w3.org/2000/svg"
+
+                viewBox="0 0 24 24"
+
+                fill="none"
+
+                stroke-width="2"
+
+                stroke-linecap="round"
+
+                stroke-linejoin="round">
+
+                <rect
+
+                  x="3"
+
+                  y="4"
+
+                  width="18"
+
+                  height="18"
+
+                  rx="2"
+
+                  ry="2"></rect>
+
+                <line
+
+                  x1="16"
+
+                  y1="2"
+
+                  x2="16"
+
+                  y2="6"></line>
+
+                <line
+
+                  x1="8"
+
+                  y1="2"
+
+                  x2="8"
+
+                  y2="6"></line>
+
+                <line
+
+                  x1="3"
+
+                  y1="10"
+
+                  x2="21"
+
+                  y2="10"></line>
+
+              </svg>
+
+              <span>2 Months</span>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="health-timeline__card-wrapper">
+
+            <div class="health-timeline__card">
+
+              <div class="health-timeline__date health-timeline__date--mobile">
+
+                <svg
+
+                  xmlns="http://www.w3.org/2000/svg"
+
+                  viewBox="0 0 24 24"
+
+                  fill="none"
+
+                  stroke-width="2"
+
+                  stroke-linecap="round"
+
+                  stroke-linejoin="round">
+
+                  <rect
+
+                    x="3"
+
+                    y="4"
+
+                    width="18"
+
+                    height="18"
+
+                    rx="2"
+
+                    ry="2"></rect>
+
+                  <line
+
+                    x1="16"
+
+                    y1="2"
+
+                    x2="16"
+
+                    y2="6"></line>
+
+                  <line
+
+                    x1="8"
+
+                    y1="2"
+
+                    x2="8"
+
+                    y2="6"></line>
+
+                  <line
+
+                    x1="3"
+
+                    y1="10"
+
+                    x2="21"
+
+                    y2="10"></line>
+
+                </svg>
+
+                <span>2 Months</span>
+
+              </div>
+
+
+
+              <p class="health-timeline__text">Whole-system wellness. Astragalus adds immune support to the urinary and kidney foundation, backing your cat's overall resilience.</p>
+
+            </div>
+
+          </div>
+
+
+
+        </div>
+
+      
+
+        <div class="health-timeline__item" >
+
+          <div class="health-timeline__marker"></div>
+
+
+
+          <div class="health-timeline__date-wrapper health-timeline__date-wrapper--desktop">
+
+            <div class="health-timeline__date">
+
+              <svg
+
+                xmlns="http://www.w3.org/2000/svg"
+
+                viewBox="0 0 24 24"
+
+                fill="none"
+
+                stroke-width="2"
+
+                stroke-linecap="round"
+
+                stroke-linejoin="round">
+
+                <rect
+
+                  x="3"
+
+                  y="4"
+
+                  width="18"
+
+                  height="18"
+
+                  rx="2"
+
+                  ry="2"></rect>
+
+                <line
+
+                  x1="16"
+
+                  y1="2"
+
+                  x2="16"
+
+                  y2="6"></line>
+
+                <line
+
+                  x1="8"
+
+                  y1="2"
+
+                  x2="8"
+
+                  y2="6"></line>
+
+                <line
+
+                  x1="3"
+
+                  y1="10"
+
+                  x2="21"
+
+                  y2="10"></line>
+
+              </svg>
+
+              <span>3 Months</span>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="health-timeline__card-wrapper">
+
+            <div class="health-timeline__card">
+
+              <div class="health-timeline__date health-timeline__date--mobile">
+
+                <svg
+
+                  xmlns="http://www.w3.org/2000/svg"
+
+                  viewBox="0 0 24 24"
+
+                  fill="none"
+
+                  stroke-width="2"
+
+                  stroke-linecap="round"
+
+                  stroke-linejoin="round">
+
+                  <rect
+
+                    x="3"
+
+                    y="4"
+
+                    width="18"
+
+                    height="18"
+
+                    rx="2"
+
+                    ry="2"></rect>
+
+                  <line
+
+                    x1="16"
+
+                    y1="2"
+
+                    x2="16"
+
+                    y2="6"></line>
+
+                  <line
+
+                    x1="8"
+
+                    y1="2"
+
+                    x2="8"
+
+                    y2="6"></line>
+
+                  <line
+
+                    x1="3"
+
+                    y1="10"
+
+                    x2="21"
+
+                    y2="10"></line>
+
+                </svg>
+
+                <span>3 Months</span>
+
+              </div>
+
+
+
+              <p class="health-timeline__text">A settled routine. Sustained daily support has become part of your cat's normal wellness rhythm, reinforcing urinary comfort.</p>
+
+            </div>
+
+          </div>
+
+
+
+        </div>
+
+      
+
+        <div class="health-timeline__item" >
+
+          <div class="health-timeline__marker"></div>
+
+
+
+          <div class="health-timeline__date-wrapper health-timeline__date-wrapper--desktop">
+
+            <div class="health-timeline__date">
+
+              <svg
+
+                xmlns="http://www.w3.org/2000/svg"
+
+                viewBox="0 0 24 24"
+
+                fill="none"
+
+                stroke-width="2"
+
+                stroke-linecap="round"
+
+                stroke-linejoin="round">
+
+                <rect
+
+                  x="3"
+
+                  y="4"
+
+                  width="18"
+
+                  height="18"
+
+                  rx="2"
+
+                  ry="2"></rect>
+
+                <line
+
+                  x1="16"
+
+                  y1="2"
+
+                  x2="16"
+
+                  y2="6"></line>
+
+                <line
+
+                  x1="8"
+
+                  y1="2"
+
+                  x2="8"
+
+                  y2="6"></line>
+
+                <line
+
+                  x1="3"
+
+                  y1="10"
+
+                  x2="21"
+
+                  y2="10"></line>
+
+              </svg>
+
+              <span>6 Months</span>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="health-timeline__card-wrapper">
+
+            <div class="health-timeline__card">
+
+              <div class="health-timeline__date health-timeline__date--mobile">
+
+                <svg
+
+                  xmlns="http://www.w3.org/2000/svg"
+
+                  viewBox="0 0 24 24"
+
+                  fill="none"
+
+                  stroke-width="2"
+
+                  stroke-linecap="round"
+
+                  stroke-linejoin="round">
+
+                  <rect
+
+                    x="3"
+
+                    y="4"
+
+                    width="18"
+
+                    height="18"
+
+                    rx="2"
+
+                    ry="2"></rect>
+
+                  <line
+
+                    x1="16"
+
+                    y1="2"
+
+                    x2="16"
+
+                    y2="6"></line>
+
+                  <line
+
+                    x1="8"
+
+                    y1="2"
+
+                    x2="8"
+
+                    y2="6"></line>
+
+                  <line
+
+                    x1="3"
+
+                    y1="10"
+
+                    x2="21"
+
+                    y2="10"></line>
+
+                </svg>
+
+                <span>6 Months</span>
+
+              </div>
+
+
+
+              <p class="health-timeline__text">Long-term support locked in. Consistent daily use means your cat's urinary tract, kidneys, and immune system get ongoing support — from a chew they actually look forward to.</p>
+
+            </div>
+
+          </div>
+
+
+
+        </div>
+
+      
+
+
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+</div>

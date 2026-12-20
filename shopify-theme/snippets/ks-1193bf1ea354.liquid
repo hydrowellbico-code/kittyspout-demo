@@ -1,0 +1,374 @@
+{% raw %}<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+  .ks-article *{box-sizing:border-box;}
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+  .ks-a__header{max-width:var(--ks-max);}
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+  .ks-a__meta>span{white-space:nowrap;}
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+  .ks-a__body p{margin:0 0 1.15em;}
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+  .ks-a__body li{margin:.4em 0;}
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+  .ks-a__toc li{margin:0 0 9px;}
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+  .ks-a__byline:hover{color:var(--ks-accent);}
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+  .ks-a__ab-bio p{margin:0 0 10px;}
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+  @media (max-width:989px){
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+    .ks-a__sidebar{display:none;}
+    .ks-a__body{font-size:16px;}
+    .ks-a__meta{row-gap:4px;}
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+    .ks-a__ab-media{flex:none;}
+  }
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+</style>
+
+<article class="ks-article">
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Startseite</a></li>
+      <li><a href="/blogs/blog">Blogs</a></li>
+      <li aria-current="page">Nassfutter schlägt Trockenfutter für die meisten Katzen</li>
+    </ol>
+  </nav>
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Nassfutter schlägt Trockenfutter für die meisten Katzen</h1>
+    <p class="ks-a__meta">
+      <span>Von <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Veröffentlicht am <time datetime="2026-10-22">22. Okt. 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>9 Min. Lesezeit</span>
+    </p>
+  </header>
+
+  <div class="ks-a__grid">
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+          <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/cat-eating_shutterstock_africa-studio-1701795521371_600x_b8ecca3d-c116-42f5-a8a9.webp?v=1797175510"
+               srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/cat-eating_shutterstock_africa-studio-1701795521371_600x_b8ecca3d-c116-42f5-a8a9.webp?v=1797175510 600w"
+               sizes="(min-width: 990px) 760px, 100vw"
+               alt="Nassfutter schlägt Trockenfutter für die meisten Katzen"
+               width="1400" height="933" fetchpriority="high">
+        </figure><details class="ks-a__toc-mobile">
+          <summary>Auf dieser Seite</summary>
+          <nav aria-label="Auf dieser Seite (mobil)"><ol><li><a href="#sec-why-wet-food-is-the-right-choice-for-most-cats-1">Warum Nassfutter für die meisten Katzen die richtige Wahl ist</a></li><li><a href="#sec-how-much-water-each-diet-actually-gives-your-cat-2">Wie viel Wasser jede Ernährungsform Ihrer Katze tatsächlich liefert</a></li><li><a href="#sec-how-your-cats-health-changes-the-split-3">Wie die Gesundheit Ihrer Katze die Aufteilung verändert</a></li><li><a href="#sec-how-to-move-your-cat-onto-a-wet-and-dry-mix-4">Wie Sie Ihre Katze auf eine Mischung aus Nass- und Trockenfutter umstellen</a></li><li><a href="#sec-topping-up-the-water-a-dry-share-leaves-behind-5">Das Wasser ausgleichen, das ein Trockenfutteranteil schuldig bleibt</a></li></ol></nav>
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+        <p dir="ltr"><span>Für die meisten Katzen schlägt Nassfutter Trockenfutter, vor allem wegen des Wassers, das es mitbringt. Eine Katze mit Dosenfutter nimmt täglich mehr Wasser auf als eine Katze mit Trockenfutter, obwohl sie weniger aus dem Napf trinkt.</span></p>
+<p dir="ltr"><span>Trockenfutter hat trotzdem seinen Platz. Es kostet weit weniger, und es gibt keine guten Belege, dass Trockenfutter einer gesunden Katze schadet. Für die meisten Katzen würden wir eine Mischung wählen, bei der mindestens die Hälfte der täglichen Kalorien aus Nassfutter stammt.</span></p>
+<p dir="ltr"><span>Dieser Ratgeber zeigt, wie viel Wasser jede Ernährungsform Ihrer Katze wirklich liefert und wie Sie eine wählerische Katze auf eine Mischung umstellen, ohne ihre Gesundheit zu gefährden. Katzen mit Blasen- oder Nierenproblemen brauchen eine Aufteilung, die noch stärker zum Nassfutter tendiert.</span></p>
+<h2 id="sec-why-wet-food-is-the-right-choice-for-most-cats-1" dir="ltr"><span>Warum Nassfutter für die meisten Katzen die richtige Wahl ist</span></h2>
+<p dir="ltr"><span>Geben Sie mindestens die Hälfte der täglichen Kalorien einer gesunden erwachsenen Katze aus der Dose und bemessen Sie das Trockenfutter nach dem Budget. Das ist die Aufteilung, die wir nutzen, und bei Blasen-, Gewichts- oder Nierenfällen verschieben wir sie in Richtung reines Dosenfutter.</span></p>
+<p dir="ltr"><span>Der echte Vorteil von Trockenfutter ist der Preis, und </span><a href="https://sites.tufts.edu/petfoodology/2022/05/17/comparing-cat-food-costs/"><span>das klinische Ernährungsteam der Tufts University</span></a><span> stellte fest, dass selbst der teuerste Beutel weniger kostete als die günstigste Dose, bei Tageskosten von 23 Cent bis fast 6 $. Wir würden das Geld zuerst für die Dose ausgeben und den Rest mit dem Beutel auffüllen, denn die Dose ist der Teil des Napfs, der das Wasser mitbringt.</span></p>
+<style>
+  .ks-foodcmp-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 32px 0;
+    padding: 4px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .ks-foodcmp {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff;
+    color: #2A2118;
+    font-size: 16px;
+    line-height: 1.55;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px -12px rgba(217, 154, 62, 0.25), 0 4px 12px -6px rgba(0,0,0,0.06);
+  }
+  .ks-foodcmp thead th {
+    background: linear-gradient(135deg, #E3A648 0%, #D08A2C 100%);
+    color: #fff;
+    font-weight: 700;
+    text-align: left;
+    padding: 18px 20px;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    vertical-align: middle;
+    border: 0;
+  }
+  .ks-foodcmp thead th:not(:last-child) {
+    border-right: 1px solid rgba(255,255,255,0.18);
+  }
+  .ks-foodcmp thead th:first-child {
+    background: linear-gradient(135deg, #C8872A 0%, #B5751F 100%);
+    width: 22%;
+  }
+  .ks-foodcmp tbody td {
+    padding: 18px 20px;
+    border-bottom: 1px solid #F2E6D1;
+    vertical-align: top;
+  }
+  .ks-foodcmp tbody td:not(:last-child) {
+    border-right: 1px solid #F7EEDC;
+  }
+  .ks-foodcmp tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  .ks-foodcmp tbody tr:nth-child(even) td {
+    background: #FDF8EE;
+  }
+  .ks-foodcmp tbody tr:hover td {
+    background: #FBF0D9;
+    transition: background 0.2s ease;
+  }
+  .ks-foodcmp tbody td:first-child {
+    font-weight: 700;
+    color: #1A1410;
+    background: #FBF5E9;
+    font-size: 15px;
+    letter-spacing: 0.01em;
+  }
+  .ks-foodcmp tbody tr:nth-child(even) td:first-child {
+    background: #F7EEDC;
+  }
+  .ks-foodcmp__footer {
+    padding: 16px 20px;
+    background: #FBF5E9;
+    color: #6B5B47;
+    font-style: italic;
+    font-size: 14px;
+    text-align: center;
+    border-radius: 0 0 18px 18px;
+    margin-top: -4px;
+  }
+  @media (max-width: 560px) {
+    .ks-foodcmp { font-size: 15px; }
+    .ks-foodcmp thead th { padding: 14px 16px; font-size: 12px; }
+    .ks-foodcmp tbody td { padding: 14px 16px; }
+    .ks-foodcmp tbody td:first-child { font-size: 14px; }
+    .ks-foodcmp__footer { font-size: 13px; padding: 14px 16px; }
+  }
+</style>
+<div class="ks-foodcmp-wrap">
+<table class="ks-foodcmp">
+<thead>
+<tr>
+<th>Was Sie abwägen</th>
+<th>Nassfutter <span style="font-weight: 400; text-transform: none; letter-spacing: 0; opacity: 0.85;">(Dose oder Beutel)</span>
+</th>
+<th>Trockenfutter <span style="font-weight: 400; text-transform: none; letter-spacing: 0; opacity: 0.85;">(Kroketten)</span>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wasser</td>
+<td>Das meiste Wasser des Tages kommt mit der Mahlzeit</td>
+<td>Der Napf muss fast alles liefern</td>
+</tr>
+<tr>
+<td>Kalorien</td>
+<td>Weniger pro Bissen, weil Wasser Volumen schafft</td>
+<td>Konzentriert, eine kleine Portion reicht weit</td>
+</tr>
+<tr>
+<td>Kosten pro Tag</td>
+<td>Höher bei gleichen Kalorien</td>
+<td>Niedriger, selbst bei Premiummarken</td>
+</tr>
+<tr>
+<td>Bequemlichkeit</td>
+<td>Als Mahlzeit serviert und danach weggeräumt</td>
+<td>Leicht abzumessen und kann im Futterautomaten warten</td>
+</tr>
+<tr>
+<td>Haltbarkeit</td>
+<td>Geöffnetes Futter kommt in den Kühlschrank oder den Müll</td>
+<td>Hält sich in einem verschlossenen Beutel bei Raumtemperatur</td>
+</tr>
+<tr>
+<td>Am besten geeignet für</td>
+<td>Die Hauptnahrung der meisten erwachsenen Katzen und fast unverzichtbar bei Blasen-, Gewichts- und Nierenfällen</td>
+<td>Einen kleineren Tagesanteil aus Budget- und Bequemlichkeitsgründen, als zeitgesteuerte Mahlzeiten gegeben</td>
+</tr>
+</tbody>
+</table>
+<div class="ks-foodcmp__footer">Wie Nass- und Trockenfutter bei den im Alltag wichtigsten Punkten abschneiden.</div>
+</div>
+<h2 id="sec-how-much-water-each-diet-actually-gives-your-cat-2" dir="ltr"><span>Wie viel Wasser jede Ernährungsform Ihrer Katze tatsächlich liefert</span></h2>
+<p dir="ltr"><span>Vergleichen Sie Nass- und Trockenfutter anhand des gesamten Tageswassers, Futter plus Napf. So gemessen zeigt sich der Unterschied zwischen beiden Ernährungsformen in Millilitern, und der Napf allein ist ein irreführender Maßstab: Die trocken gefütterten Katzen, die am meisten trinken, beenden den Tag mit dem wenigsten.</span></p>
+<h3 dir="ltr"><span>Trocken gefütterte Katzen trinken mehr, kommen aber trotzdem zu kurz</span></h3>
+<p dir="ltr"><span>Eine Heimstudie vom Juli 2026 im </span><a href="https://academic.oup.com/jas/article/doi/10.1093/jas/skag201/8723505"><span>Journal of Animal Science</span></a><span> zeigt die Lücke. Die Autoren ließen zwölf Koloniekatzen und zehn Hauskatzen alle drei Ernährungsformen durchlaufen und erfassten jeden Trinkbesuch im Verhältnis zu den Mahlzeiten, und zu Hause nahmen die Hauskatzen mit Nassfutter 169 ml pro Tag auf, mit Trockenfutter 104 ml.</span></p>
+<p dir="ltr"><span>In derselben Heimstudie war das frei getrunkene Wasser bei Trockenfutter am höchsten: etwa 98 ml pro Tag aus dem Napf, gegenüber 37 ml bei Nassfutter, mit weit mehr Gängen zum Napf.</span></p>
+<p dir="ltr"><span>Einen leeren Napf bei Trockenfutter würden wir als Katze lesen, die trinkt, was gut ist. Er sagt Ihnen aber nichts darüber, ob die Gesamtmenge gereicht hat, und unser Ratgeber zu </span><a href="/blogs/blog/cat-stops-drinking-water"><span>Katzen, die nicht trinken</span></a><span> listet die Anzeichen, dass sie es nicht tat.</span></p>
+<p dir="ltr"><span>Dieses Defizit liegt am Durst, nicht an der Willenskraft: Der Durst einer Katze ist ein schwaches Signal, stark genug, um sie nach einer trockenen Mahlzeit zurück zum Napf zu schicken, und zu schwach, um alles auszugleichen, was die Mahlzeit schuldig blieb.</span></p>
+<h3 dir="ltr"><span>Wasser über Trockenfutter hilft weniger, als es scheint</span></h3>
+<p dir="ltr"><span>Ein Schuss Wasser über Trockenfutter verändert die Gesamtmenge kaum. In </span><a href="https://cambridge.org/core/journals/british-journal-of-nutrition/article/effect-of-dietary-water-intake-on-urinary-output-specific-gravity-and-relative-supersaturation-for-calcium-oxalate-and-struvite-in-the-cat/7FF71DDA2706FDCDA3BA961C3D8DB46F"><span>einem kontrollierten Fütterungsversuch</span></a><span> blieb das Gesamtwasser bei einer halbfeuchten Version des Futters gleich und stieg erst bei 73 % Feuchtigkeit, so feucht wie eine Dose.</span></p>
+<p dir="ltr"><span>Wenn Sie Trockenfutter einweichen, dann bis zu einem weichen Brei, etwa so feucht wie Dosenfutter, und nehmen Sie den Napf weg, sobald Ihre Katze geht. Eine Pastete mit etwas Wasser zu zerdrücken ist oft der einfachere Weg.</span></p>
+<h3 dir="ltr"><span>Schon eine Nassmahlzeit am Tag verändert die Zahlen</span></h3>
+<p dir="ltr"><span>Ersetzen Sie eine von zwei täglichen Trockenfuttermahlzeiten durch eine Dose, und Ihre Katze bekommt halb Nass-, halb Trockenfutter.</span></p>
+<p dir="ltr"><span>In derselben Heimstudie steigerte diese Ernährung die Wasseraufnahme gegenüber reinem Trockenfutter um etwa ein Drittel, während die Katzen etwa ein Viertel weniger tranken.</span></p>
+<p><img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/cat_wet_Food_graphic.png?v=1797175995" alt=""></p>
+<h2 id="sec-how-your-cats-health-changes-the-split-3" dir="ltr"><span>Wie die Gesundheit Ihrer Katze die Aufteilung verändert</span></h2>
+<h3 dir="ltr"><span>Eine Blasenvorgeschichte verlangt den größten Nassanteil</span></h3>
+<p dir="ltr"><span>Eine </span><a href="https://mro.massey.ac.nz/handle/10179/72857"><span>systematische Übersichtsarbeit</span></a><span> von 22 Studien stellte eine feuchtere Ernährung neben Harnwegsdiätfutter als Hauptbehandlung wiederkehrender Blasenentzündung bei Katzen. Sie stellte auch fest, wie wenige hochwertige Studien es gibt.</span></p>
+<p dir="ltr"><span>Mehr Wasser bedeutet mehr und verdünnteren Urin, in dem sich </span><a href="/blogs/blog/cat-urine-crystals"><span>Harnkristalle</span></a><span> seltener bilden und die Blasenschleimhaut weniger Reizstoffe hat. Selbst zwischen zwei Harnwegsdiäten liefert die Dosenversion mehr Wasser und verdünnteren Urin als die Trockenversion derselben Rezeptur. Tierärzte messen diese Verdünnung als spezifisches Gewicht des Urins, bitten Sie Ihren also, es einige Wochen nach der Umstellung erneut zu prüfen.</span></p>
+<p dir="ltr"><span>Ein Kater, der im Katzenklo presst und bei dem wenig oder nichts kommt, muss noch am selben Tag zum Tierarzt, egal was Sie füttern.</span></p>
+<p dir="ltr"><span>Achten Sie auch auf die langsameren Anzeichen, etwa zusätzliche Gänge zum Katzenklo oder Urinieren neben das Klo; unser Ratgeber zu </span><a href="/blogs/blog/cat-uti-symptoms"><span>Harnwegssymptomen bei Katzen</span></a><span> listet sie für die Wochen der Umstellung auf.</span></p>
+<h3 dir="ltr"><span>Feuchtere Mahlzeiten helfen einer übergewichtigen Katze, weniger Kalorien zu fressen</span></h3>
+<p dir="ltr"><span>Bei einer übergewichtigen Katze übernimmt die Dose einen Teil der Portionierung, die ein Messbecher beim Trockenfutter übernimmt: Mit dem enthaltenen Wasser bringt jeder Bissen weniger Kalorien als ein Bissen Trockenfutter.</span></p>
+<p dir="ltr"><span>Ein den ganzen Tag gefüllter Napf Trockenfutter wirkt umgekehrt, denn schon ein paar kleine Handvoll decken die Tageskalorien einer Wohnungskatze, die sich kaum bewegt.</span></p>
+<p dir="ltr"><span>Die Diabetes-Sorge bei Trockenfutter ist schwächer als ihr Ruf. Wo sich ein Zusammenhang zeigt, verläuft er eher über kalorienreiches Futter zur freien Verfügung und die folgende Gewichtszunahme als über die Kohlenhydrate selbst. Auf die Gewichtszunahme sollten Sie achten, und unser Ratgeber zum </span><a href="/blogs/blog/healthy-cat-weight"><span>gesunden Katzengewicht</span></a><span> zeigt, wie Sie die Figur Ihrer Katze zu Hause beurteilen.</span></p>
+<h3 dir="ltr"><span>Nassfutter ist am wichtigsten, sobald eine Nierenerkrankung diagnostiziert ist</span></h3>
+<p dir="ltr"><span>Nach der Diagnose würden wir der Dose die Führung überlassen: Geschädigte Nieren verlieren Wasser, das die Katze früher behalten hat, und die Mahlzeit ist der einfachste Ort, es zurückzugeben, ohne auf den Durst angewiesen zu sein.</span></p>
+<p dir="ltr"><span>Vor einer Diagnose ist nicht erwiesen, dass das Futter der Schuldige ist. Eine Übersichtsarbeit in </span><a href="https://production.veterinaryevidence.org/index.php/ve/article/download/130/195?inline=1"><span>Veterinary Evidence</span></a><span> wertete die Studien zu Ernährung und Nierenerkrankung aus und fand keine guten Belege in die eine oder andere Richtung. In einer großen US-Studie aus der Allgemeinpraxis, die sie untersuchte, fraßen 64 % der Katzen mit Nierenerkrankung Trockenfutter, gegenüber 66 % der Katzen ohne. Unser Ratgeber zur </span><a href="/blogs/blog/cat-kidney-disease"><span>Nierenerkrankung bei Katzen</span></a><span> behandelt, was Sie nach einer Diagnose füttern sollten.</span></p>
+<h3 dir="ltr"><span>Zähne sind ein schwacher Grund, weiter Trockenfutter zu geben</span></h3>
+<p dir="ltr"><span>Ein Hinweis „reinigt die Zähne“ auf einem gewöhnlichen Beutel Trockenfutter braucht keinen Beleg, und der Kaueffekt ist gering. Katzen knacken ein Stück einmal oder schlucken es ganz. So oder so schabt es nie lange genug am Zahn entlang, um Plaque zu entfernen.</span></p>
+<p dir="ltr"><span>Futter mit nachgewiesenem Nutzen trägt das Siegel des </span><a href="https://vohc.org/accepted-products/"><span>Veterinary Oral Health Council</span></a><span>, das nur eine Handvoll Katzenfutter führt, allesamt speziell entwickelte Zahnpflegerezepturen.</span></p>
+<p dir="ltr"><span>Die Umstellung auf Dosen schützt das Zahnfleisch auch nicht, denn Zahnfleischentzündungen sind häufig, egal was eine Katze frisst.</span></p>
+<p dir="ltr"><span>Wenn Zähne Ihre Sorge sind, putzen oder wischen Sie die Zähne Ihrer Katze und nutzen Sie ein Zahnpflegefutter oder einen Kausnack mit VOHC-Siegel. Entscheiden Sie zwischen Dose und Trockenfutter nach Wasser und Gewicht, und behandeln Sie Zahnstein und Zahnfleischentzündung als eigene Aufgabe.</span></p>
+<h2 id="sec-how-to-move-your-cat-onto-a-wet-and-dry-mix-4" dir="ltr"><span>Wie Sie Ihre Katze auf eine Mischung aus Nass- und Trockenfutter umstellen</span></h2>
+<h3 dir="ltr"><span>Warmes Futter und ein langsamer Wechsel überzeugen Verweigerer</span></h3>
+<p dir="ltr"><span>Bei einer verweigernden Katze beginnen Sie den langsamen Wechsel, indem Sie das Nassfutter anwärmen und in einem eigenen Napf neben das gewohnte Trockenfutter stellen. Warmes Futter riecht stärker. Eine Katze, die einen kalten Löffel aus dem Kühlschrank ignoriert, frisst dasselbe Futter oft auf Körpertemperatur. Prüfen Sie es zuerst an Ihrem Handgelenk, damit es warm und niemals heiß ist.</span></p>
+<p dir="ltr"><span>Sobald das neue Futter vertraut ist, meist nach ein bis zwei Tagen, reduzieren Sie das alte Futter täglich um etwa ein Viertel. So ist </span><a href="https://indoorpet.osu.edu/sites/default/files/imce/Diet%20and%20Feeding%20Management.pdf"><span>ein langsamer Wechsel</span></a><span> meist in etwa einer Woche abgeschlossen.</span></p>
+<p dir="ltr"><span>Eine Katze, die den ersten Löffel verweigert, braucht vielleicht nur eine andere Konsistenz, denn glatte Pastete passt zu manchen Trockenfutterkatzen, andere nehmen nur Stückchen oder Fasern an.</span></p>
+<p dir="ltr"><span>Eine wählerische Katze, die mit Trockenfutter aufgewachsen ist, kann Wochen oder Monate brauchen. Katzen, denen als Kätzchen nie Nassfutter angeboten wurde, sind oft am langsamsten, und eine ältere Katze mit festen Gewohnheiten kann noch langsamer sein.</span></p>
+<h3 dir="ltr"><span>Zwei Tage ohne Futter sind bereits ein Risiko</span></h3>
+<p dir="ltr"><span>In dokumentierten Fällen gingen </span><a href="https://www.ivis.org/library/veterinary-focus/topics-feline-medicine-veterinary-focus-vol-332-aug-2023/feline-hepatic-lipidosis"><span>schon zwei Tage ohne Futter</span></a><span> einer Diagnose von hepatischer Lipidose, der Fettleber, voraus.</span></p>
+<p dir="ltr"><span>Eine längere Phase, in der zu wenig gefressen wird, kommt immer zuerst, und ein neues Futter mit schlechter Akzeptanz ist eine der bekannten Ursachen, ein erzwungener Wechsel erzeugt also genau diese Phase.</span></p>
+<p dir="ltr"><span>Vergeht ein ganzer Tag ohne Futter, geben Sie das alte Trockenfutter zurück und rufen Sie Ihren Tierarzt an; der langsame Wechsel kann neu beginnen, sobald Ihre Katze wieder frisst.</span></p>
+<h3 dir="ltr"><span>Lesen Sie die Kalorienangabe auf beiden Etiketten</span></h3>
+<p dir="ltr"><span>Auf einem US-Katzenfutteretikett muss die Kalorienangabe unter der </span><a href="https://www.aafco.org/consumers/understanding-pet-food/reading-labels/"><span>Überschrift „Calorie Content“</span></a><span> stehen. Sie nennt Kilokalorien pro Kilogramm Futter und pro Dose oder Becher, die beiden Zahlen, die Sie brauchen, um Nass- und Trockenfutter Ihrer Katze auszubalancieren.</span></p>
+<p dir="ltr"><span>Gehen Sie vom täglichen Kalorienziel aus, das Ihr Tierarzt Ihnen nennt, und rechnen Sie dann. Angenommen, das Ziel liegt bei 200 kcal, die Dose hat 80 kcal pro Dose und der Trockenfutterbeutel 400 kcal pro Becher. Zwei Dosen decken 160 kcal, deutlich mehr als die Hälfte des Tages, und die letzten 40 kcal sind ein Zehntel Becher Trockenfutter, etwa anderthalb gestrichene Esslöffel.</span></p>
+<p dir="ltr"><span>Ignorieren Sie die Protein- und Fettprozente, wenn Sie eine Dose mit einem Beutel vergleichen. Die Dose besteht größtenteils aus Wasser, ihre Zahlen wirken also niedrig, bis das Wasser herausgerechnet ist, wie unser Ratgeber zum </span><a href="/blogs/blog/decoding-cat-food-labels-a-guide-to-feline-nutrition"><span>Entschlüsseln von Katzenfutteretiketten</span></a><span> erklärt.</span></p>
+<p dir="ltr"><span>Prüfen Sie auch, dass auf dem Nassfutter „Alleinfuttermittel“ steht, denn manche Dosen sind nur als gelegentliche Ergänzung gedacht.</span></p>
+<h3 dir="ltr"><span>Zwei oder drei Mahlzeiten schlagen einen Napf, der nie leer wird</span></h3>
+<p dir="ltr"><span>Servieren Sie das Tagesfutter als zwei oder drei feste Mahlzeiten und räumen Sie das Trockenfutter dazwischen weg. Eine Katze, die an einem vollen Napf nascht, hat ihre Kalorien erreicht, bevor die Nassmahlzeit serviert wird. Sie hat keinen Grund, die Dose zu probieren, und die Tagesmenge steigt schleichend.</span></p>
+<p dir="ltr"><span>Diese Struktur funktioniert auch, wenn Sie den ganzen Tag weg sind. Geben Sie den Trockenanteil als kleine zeitgesteuerte Portionen aus einem Futterautomaten oder Fummelbrett, sodass Ihre Katze mehrere kleine Mahlzeiten und nie einen vollen Napf zum Naschen bekommt. Portionieren Sie das Nassfutter ebenso sorgfältig wie das Trockenfutter, denn großzügige Nassportionen lassen eine Katze ebenfalls zunehmen.</span></p>
+<p dir="ltr"><span>Werfen Sie übrig gebliebenes Nassfutter weg oder decken Sie es ab und kühlen Sie es bei </span><a href="https://www.fda.gov/animal-veterinary/animal-health-literacy/tips-safe-handling-pet-food-and-treats"><span>4 °C oder darunter</span></a><span>, und lassen Sie es nie den ganzen Tag im Napf stehen, wie es bei Trockenfutter oft der Fall ist. Feste Mahlzeiten zeigen Ihnen außerdem, was gefressen wurde.</span></p>
+<h2 id="sec-topping-up-the-water-a-dry-share-leaves-behind-5" dir="ltr"><span>Das Wasser ausgleichen, das ein Trockenfutteranteil schuldig bleibt</span></h2>
+<p><span><img loading="lazy" decoding="async" src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/F10-2-5L-jc-07.png?v=1797176155" alt="KittySpout kabelloser Trinkbrunnen 2.0 (2,5 l)" width="502" height="502" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p dir="ltr"><span>Wie auch immer Sie die Mahlzeiten Ihrer Katze aufteilen, der Trockenfutteranteil bringt fast kein Wasser mit, und eine 4-Liter-Füllung des KittySpout kabellosen Trinkbrunnens 2.0 gleicht diesen Anteil fast zwei Wochen lang aus, ganz ohne Kabel.</span></p>
+<p dir="ltr"><span>Behalten Sie so viele Dosen, wie das Budget erlaubt, denn jede Dose, die Sie streichen, verschiebt etwa eine Dose Wasser auf den Napf. Für das verbleibende Trockenfutter holen Sie sich den kabellosen Trinkbrunnen 2.0, einen unserer </span><a href="/"><span>Trinkbrunnen, die das Trinkwasser einer Katze in Bewegung halten</span></a><span>.</span></p>
+<p dir="ltr"><span>Unser </span><a href="/products/the-kittyfeeder"><span>KittyFeeder</span></a><span> kann dann die Fütterungszeiten und Portionen für dieses Trockenfutter festlegen.</span></p>
+<p dir="ltr"><span>Zur Frage, wer diesen Ratgeber geschrieben hat: Wir sind das KittySpout Team, Katzenbesitzer, die Trinkbrunnen herstellen. Jede externe Zahl darin verlinkt auf ihre Quelle, damit Sie sie prüfen können.</span></p>
+<p> </p>
+      </div>
+
+    </div><aside class="ks-a__sidebar" aria-label="Quellen zum Artikel">
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+              <p class="ks-a__toc-title" id="ksTocTitle">Auf dieser Seite</p>
+              <ol><li><a href="#sec-why-wet-food-is-the-right-choice-for-most-cats-1">Warum Nassfutter für die meisten Katzen die richtige Wahl ist</a></li><li><a href="#sec-how-much-water-each-diet-actually-gives-your-cat-2">Wie viel Wasser jede Ernährungsform Ihrer Katze tatsächlich liefert</a></li><li><a href="#sec-how-your-cats-health-changes-the-split-3">Wie die Gesundheit Ihrer Katze die Aufteilung verändert</a></li><li><a href="#sec-how-to-move-your-cat-onto-a-wet-and-dry-mix-4">Wie Sie Ihre Katze auf eine Mischung aus Nass- und Trockenfutter umstellen</a></li><li><a href="#sec-topping-up-the-water-a-dry-share-leaves-behind-5">Das Wasser ausgleichen, das ein Trockenfutteranteil schuldig bleibt</a></li></ol>
+            </nav></div>
+      </aside></div>
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+    <div class="ks-a__ab-media">
+      <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/ks-logo.gif?v=1797176460" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+    </div>
+    <div class="ks-a__ab-body">
+      <p class="ks-a__ab-kicker">Über den Autor</p>
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+      <div class="ks-a__ab-bio"><p>Alle, die für diesen Blog schreiben, teilen ihr Zuhause mit Katzen, daher sind die Fragen, die wir behandeln, oft solche, vor denen wir selbst standen. Durch den Verkauf von mehr als 1.100.000 Trinkbrunnen stehen wir außerdem mit sehr vielen Besitzern in Kontakt, und was sie uns über ihre eigenen Katzen erzählen, prägt die Themen, die wir wählen. Zusätzlich zu dieser Erfahrung arbeiten wir mit Tiermedizinern zusammen und recherchieren unsere Ratgeber anhand tiermedizinischer und wissenschaftlicher Quellen.</p></div><a class="ks-a__ab-link" href="/pages/about">Unsere Geschichte lesen</a>
+    </div>
+  </aside>
+</article><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Nassfutter schlägt Trockenfutter für die meisten Katzen",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/wet-food" },
+  "inLanguage": "de",
+  "description": "Is wet food the right choice for your cat? Read our guide to plan the most effective meal plan for your kitty to keep them happy and healthy.",
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/cat-eating_shutterstock_africa-studio-1701795521371_600x_b8ecca3d-c116-42f5-a8a9-3acef9c165f8.webp?v=1792681423\u0026width=1400" ],
+  "datePublished": "2026-10-22T09:03:42-06:00",
+  "dateModified": "2026-10-22T09:18:32-06:00",
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+  "author": {
+    "@type": "Organization",
+    "name": "KittySpout Team",
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+  },
+  "publisher": {
+  "@type": "Organization",
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+  "name": "KittySpout",
+  "url": "https:\/\/www.kittyspout.com",
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+}
+}
+</script><script>
+(function(){
+  var nav = document.getElementById('ksTocDesktop');
+  if(!nav || !('IntersectionObserver' in window)) return;
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+  links.forEach(function(a){
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+    if(h){ map[id] = a; heads.push(h); }
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting && map[e.target.id]){
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+        map[e.target.id].classList.add('is-active');
+      }
+    });
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+  heads.forEach(function(h){ io.observe(h); });
+})();
+</script>
+</section>{% endraw %}

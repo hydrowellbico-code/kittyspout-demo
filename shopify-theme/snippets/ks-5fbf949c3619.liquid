@@ -1,0 +1,182 @@
+{% raw %}<div id="shopify-section-template--22421641199836__advertorial_hero_kLKQwt" class="shopify-section"><div
+  id="adv-hero-template--22421641199836__advertorial_hero_kLKQwt"
+  class="adv-hero"
+  style="
+  --bg-color: #f2e9d7;
+  
+    --bg-image-desktop: url('https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Statics_2.png?v=1797176842');
+  
+  
+    --bg-image-mobile: url('https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Media_2-386A07DB-BD2C-42A6-9724-18BBCDC92F42.jpg?v=1797176621');
+  
+">
+  <div class="adv-hero__container">
+
+    <div class="adv-hero__content">
+      
+        <h1 class="adv-hero__title">Wie ein Trinkbrunnen Katzen hilft, gesünder zu bleiben</h1>
+      
+
+      
+        <p class="adv-hero__subtitle">Fließendes Wasser bringt Katzen dazu, mehr zu trinken – und Tierärzte sind sich einig, dass sich die gesundheitlichen Vorteile schnell einstellen.</p>
+      
+
+      
+        <div class="adv-hero__meta">
+          <svg
+            class="adv-hero__icon"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round">
+            <circle
+              cx="12"
+              cy="12"
+              r="10" />
+            <polyline points="12 6 12 12 15 15" />
+          </svg>
+          <span>Lesezeit: 3 Minuten</span>
+        </div>
+      
+    </div>
+
+  </div>
+</div>
+
+<style>
+
+  .header-sticky-wrapper, .site-footer{
+  display: none; 
+}
+  /* Container Principal */
+  #adv-hero-template--22421641199836__advertorial_hero_kLKQwt {
+    position: relative;
+    width: 100%;
+    background-color: var(--bg-color);
+    font-family: Poppins
+    , sans-serif;
+    overflow: hidden;
+  }
+
+  /* A Imagem de Fundo (Desktop por padrão) */
+  #adv-hero-template--22421641199836__advertorial_hero_kLKQwt::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: var(--bg-image-desktop);
+    background-position: right center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 1;
+  }
+
+  .adv-hero__container {
+    position: relative;
+    z-index: 3;
+    margin: 0 auto;
+    padding: 60px 20px;
+    display: flex;
+    align-items: center;
+    min-height: 480px;
+    width: 80%;
+  }
+
+  /* --- TIPOGRAFIA E TEXTOS --- */
+  .adv-hero__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 730px;
+  }
+
+  .adv-hero__title {
+    color: #000;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 16px;
+  }
+
+  .adv-hero__subtitle {
+    color: #000;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 0 0 24px;
+    max-width: 90%;
+  }
+
+  .adv-hero__meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #000;
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .adv-hero__icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  /* --- MOBILE --- */
+  /* --- MOBILE --- */
+  @media (max-width: 899px) {
+
+    /* Altera a imagem para a versão mobile e ajusta o posicionamento */
+    #adv-hero-template--22421641199836__advertorial_hero_kLKQwt::before {
+      background-image: var(--bg-image-mobile);
+      background-position: top center;
+      background-size: 100% auto;
+    }
+
+    /* Ajuste no degradê para uma transição mais perfeita com o fundo */
+    #adv-hero-template--22421641199836__advertorial_hero_kLKQwt::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to bottom, transparent 50%, var(--bg-color) 60%, var(--bg-color) 100%);
+      z-index: 2;
+    }
+
+    .adv-hero__container {
+      /* Correção do clamp: Mínimo 320px, ideal 90vw (baseado na largura da tela), máximo 500px */
+      padding-top: clamp(550px, 90vw, 700px);
+      padding-bottom: 50px;
+      justify-content: center;
+      min-height: auto;
+      width: 100%;
+    }
+
+    .adv-hero__content {
+      max-width: 100%;
+      align-items: center;
+      text-align: center;
+    }
+
+    .adv-hero__title {
+      font-size: 32px;
+    }
+
+    .adv-hero__subtitle {
+      max-width: 100%;
+      margin-bottom: 16px;
+    }
+
+    .adv-hero__meta {
+      justify-content: center;
+    }
+  }
+</style>
+
+</div>{% endraw %}

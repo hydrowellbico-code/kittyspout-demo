@@ -1,0 +1,401 @@
+<section id="shopify-section-template--22421642313948__viasox_hero_jxVmCP" class="shopify-section landing-page-section"><style>
+  #shopify-section-header,#shopify-section-announcement-bar,#shopify-section-announcement,.shopify-section-header,.announcement-bar-section,header.site-header,.site-header,.header-wrapper,#header,.header,.header-section,.section-header,[data-section-type="header"],#shopify-section-sections--header,.shopify-section-group-header-group,sticky-header,.header__wrapper{display:none!important}
+  #shopify-section-footer,#shopify-section-sections--footer,.shopify-section-footer,.shopify-section-group-footer-group,footer.footer,footer.site-footer,.site-footer,.footer-section,.section-footer,[data-section-type="footer"],footer#footer,.footer__wrapper,.footer{display:none!important}
+  #shopify-section-footer,#shopify-section-sections--footer,.shopify-section-footer,.shopify-section-group-footer-group,footer.footer,footer.site-footer,.site-footer,.footer-section,.section-footer,[data-section-type="footer"],footer#footer,.footer__wrapper,.footer{display:none!important}
+</style><style>
+  /* ===== LANDING PAGE V4 — MOVABLE SECTIONS ===== */
+  .lp {
+    --lp-primary: #dd9933;
+    --lp-primary-hover: #b5781e;
+    --lp-btn-bg: #dd9933;
+    --lp-btn-bg-hover: #b5781e;
+    --lp-btn-text: #ffffff;
+    --lp-text: #1a1a1a;
+    --lp-heading: #111111;
+    --lp-body: #555555;
+    --lp-light-bg: #f7f7f7;
+    --lp-dark-bg: #ffe2b6;
+    --lp-dark-text: #ffffff;
+    --lp-accent: #dd9933;
+    --lp-star: #f5a623;
+    --lp-urgency-bg: #dd9933;
+    --lp-urgency-text: #ffffff;
+    --lp-white: #ffffff;
+    --lp-border: #e5e7eb;
+    --lp-max: 1200px;
+    --lp-r: 10px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--lp-text);
+    line-height: 1.6;
+  }
+  .lp *, .lp *::before, .lp *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  .lp-con { max-width: var(--lp-max); margin: 0 auto; padding: 0 24px; }
+
+  /* ===== BUTTONS ===== */
+  .lp-btn {
+    display: inline-block; background: var(--lp-btn-bg); color: var(--lp-btn-text);
+    padding: 16px 44px; border-radius: 8px; text-decoration: none;
+    font-size: 16px; font-weight: 700; letter-spacing: 0.3px;
+    transition: all 0.3s ease; border: none; cursor: pointer;
+    text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  .lp-btn:hover { background: var(--lp-btn-bg-hover); color: var(--lp-btn-text); transform: translateY(-2px); box-shadow: 0 4px 16px rgba(0,0,0,0.15); text-decoration: none; }
+  .lp-btn--dark { background: var(--lp-white); color: var(--lp-dark-bg); }
+  .lp-btn--dark:hover { background: #f0f0f0; color: var(--lp-dark-bg); }
+
+  /* ===== SOCIAL PROOF BAR ===== */
+  .lp-proof { display: flex; align-items: center; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+  .lp-proof__stars { color: var(--lp-star); font-size: 16px; letter-spacing: 1px; line-height: 1; }
+  .lp-proof__rating { font-size: 14px; font-weight: 800; color: var(--lp-heading); }
+  .lp-proof__count { font-size: 13px; color: var(--lp-body); }
+  .lp-proof__sep { color: var(--lp-border); font-size: 18px; line-height: 1; }
+  .lp-proof__avatars { display: flex; margin-left: 4px; }
+  .lp-proof__avatars span {
+    width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--lp-white);
+    margin-left: -8px; display: inline-flex; align-items: center; justify-content: center;
+    font-size: 11px; font-weight: 700; color: var(--lp-white); overflow: hidden; background: var(--lp-primary);
+  }
+  .lp-proof__avatars span:first-child { margin-left: 0; }
+  .lp-proof__avatars span img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* ===== URGENCY BAR ===== */
+  .lp-urgency {
+    background: var(--lp-urgency-bg); color: var(--lp-urgency-text);
+    padding: 12px 24px; text-align: center; font-size: 14px; font-weight: 600;
+    letter-spacing: 0.3px; line-height: 1.4;
+  }
+  .lp-urgency__emoji { margin: 0 4px; }
+
+  /* ===== HERO ===== */
+  .lp-hero { padding: 50px 0 60px; background: var(--lp-white); }
+  .lp-hero__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+  .lp-hero__image img { width: 100%; height: auto; border-radius: var(--lp-r); }
+  .lp-hero__content h1 { font-size: 36px; font-weight: 800; line-height: 1.2; margin-bottom: 22px; color: var(--lp-heading); }
+  .lp-hero__bullets { list-style: none; margin-bottom: 28px; }
+  .lp-hero__bullets li { position: relative; padding-left: 28px; margin-bottom: 14px; font-size: 16px; line-height: 1.5; color: var(--lp-body); }
+  .lp-hero__bullets li::before { content: '✓'; position: absolute; left: 0; color: var(--lp-accent); font-weight: 800; font-size: 17px; }
+
+  /* ===== LOGO BAR ===== */
+  .lp-logos {
+    padding: 32px 0; background: var(--lp-white);
+    border-top: 1px solid var(--lp-border); border-bottom: 1px solid var(--lp-border);
+  }
+  .lp-logos__label { text-align: center; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--lp-body); opacity: 0.6; margin-bottom: 18px; }
+  .lp-logos__grid { display: flex; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap; }
+  .lp-logos__grid img { height: 28px; width: auto; opacity: 0.45; filter: grayscale(100%); transition: all 0.3s ease; }
+  .lp-logos__grid img:hover { opacity: 0.8; filter: grayscale(0%); }
+
+  /* ===== CONTENT BLOCKS ===== */
+  .lp-cb { padding: 70px 0; }
+  .lp-cb--light { background: var(--lp-light-bg); }
+  .lp-cb--white { background: var(--lp-white); }
+  .lp-cb--dark { background: var(--lp-dark-bg); color: var(--lp-dark-text); }
+  .lp-cb--dark h2, .lp-cb--dark p, .lp-cb--dark li, .lp-cb--dark h6, .lp-cb--dark .lp-proof__rating, .lp-cb--dark .lp-proof__count { color: var(--lp-dark-text); }
+  .lp-cb__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+  .lp-cb__grid--rev .lp-cb__media { order: 2; }
+  .lp-cb__grid--rev .lp-cb__content { order: 1; }
+  .lp-cb__media { border-radius: var(--lp-r); overflow: hidden; background: #f0f0f0; aspect-ratio: 16/10; position: relative; }
+  .lp-cb__media img, .lp-cb__media video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .lp-cb__content h2 { font-size: 30px; font-weight: 800; line-height: 1.25; margin-bottom: 18px; color: var(--lp-heading); }
+  .lp-cb__content p { font-size: 16px; line-height: 1.7; margin-bottom: 24px; color: var(--lp-body); }
+
+  /* ===== CHECKLIST ===== */
+  .lp-cl__h { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 16px; color: var(--lp-heading); }
+  .lp-cl { list-style: none; margin-bottom: 28px; }
+  .lp-cl li { position: relative; padding-left: 28px; margin-bottom: 11px; font-size: 15px; line-height: 1.5; color: var(--lp-body); }
+  .lp-cl li::before { content: '✓'; position: absolute; left: 0; color: var(--lp-accent); font-weight: 800; font-size: 16px; }
+  .lp-cb--dark .lp-cl li::before { color: var(--lp-star); }
+
+  /* ===== STATS BAR ===== */
+  .lp-stats { padding: 48px 0; background: var(--lp-primary); color: var(--lp-white); }
+  .lp-stats__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; }
+  .lp-stats__num { font-size: 36px; font-weight: 800; line-height: 1.1; margin-bottom: 6px; }
+  .lp-stats__label { font-size: 13px; font-weight: 600; opacity: 0.85; letter-spacing: 0.3px; }
+
+  /* ===== TRUST BADGES ===== */
+  .lp-trust { padding: 44px 0; background: var(--lp-light-bg); border-top: 1px solid var(--lp-border); border-bottom: 1px solid var(--lp-border); }
+  .lp-trust__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; }
+  .lp-trust__item { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .lp-trust__icon { width: 52px; height: 52px; }
+  .lp-trust__icon img { width: 100%; height: 100%; object-fit: contain; }
+  .lp-trust__icon svg { width: 42px; height: 42px; color: var(--lp-primary); }
+  .lp-trust__item span { font-size: 13px; font-weight: 700; color: var(--lp-heading); line-height: 1.3; }
+
+  /* ===== TESTIMONIALS ===== */
+  .lp-test { padding: 70px 0; background: var(--lp-light-bg); }
+  .lp-test--white { background: var(--lp-white); }
+  .lp-test__title { font-size: 30px; font-weight: 800; text-align: center; margin-bottom: 8px; color: var(--lp-heading); }
+  .lp-test__sub { font-size: 16px; text-align: center; margin-bottom: 40px; color: var(--lp-body); }
+  .lp-test__scroll { overflow: visible; }
+  .lp-test__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .lp-tc {
+    background: var(--lp-white); border-radius: var(--lp-r); padding: 28px;
+    border: 1px solid var(--lp-border); display: flex; flex-direction: column;
+    transition: box-shadow 0.3s ease, transform 0.2s ease;
+  }
+  .lp-tc:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.08); transform: translateY(-2px); }
+  .lp-tc__stars { color: var(--lp-star); font-size: 18px; letter-spacing: 2px; margin-bottom: 14px; }
+  .lp-tc__title { font-size: 15px; font-weight: 700; margin-bottom: 10px; color: var(--lp-heading); line-height: 1.3; }
+  .lp-tc__text { font-size: 14px; line-height: 1.65; color: var(--lp-body); margin-bottom: 18px; flex: 1; font-style: italic; }
+  .lp-tc__author { display: flex; align-items: center; gap: 12px; padding-top: 16px; border-top: 1px solid var(--lp-border); }
+  .lp-tc__avatar { width: 44px; height: 44px; border-radius: 50%; overflow: hidden; background: var(--lp-light-bg); flex-shrink: 0; }
+  .lp-tc__avatar img { width: 100%; height: 100%; object-fit: cover; }
+  .lp-tc__name { font-size: 14px; font-weight: 700; color: var(--lp-heading); }
+  .lp-tc__loc { font-size: 12px; color: var(--lp-body); opacity: 0.7; }
+  .lp-tc__ver { font-size: 11px; color: var(--lp-accent); font-weight: 600; }
+
+  /* ===== PRODUCT GRID ===== */
+  .lp-prod { padding: 70px 0; background: var(--lp-white); }
+  .lp-prod--light { background: var(--lp-light-bg); }
+  .lp-prod__title { font-size: 30px; font-weight: 800; text-align: center; margin-bottom: 8px; color: var(--lp-heading); }
+  .lp-prod__sub { font-size: 16px; text-align: center; margin-bottom: 40px; color: var(--lp-body); }
+  .lp-prod__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .lp-pc { background: var(--lp-white); border-radius: var(--lp-r); overflow: hidden; text-decoration: none; color: var(--lp-text); transition: box-shadow 0.3s ease, transform 0.2s ease; border: 1px solid var(--lp-border); }
+  .lp-pc:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.1); transform: translateY(-3px); text-decoration: none; color: var(--lp-text); }
+  .lp-pc__img { aspect-ratio: 1; overflow: hidden; background: #f8f8f8; position: relative; display: block; }
+  .lp-pc__img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+  .lp-pc:hover .lp-pc__img img { transform: scale(1.05); }
+  .lp-pc__badge { position: absolute; top: 10px; left: 10px; background: var(--lp-accent); color: var(--lp-white); font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .lp-pc__info { padding: 14px 16px 8px; }
+  .lp-pc__name { font-size: 14px; font-weight: 600; margin-bottom: 6px; line-height: 1.3; color: var(--lp-heading); }
+  .lp-pc__price { font-size: 14px; color: var(--lp-body); margin-bottom: 2px; }
+  .lp-pc__price s { opacity: 0.5; }
+  .lp-pc__sale { color: var(--lp-accent); font-weight: 700; }
+  .lp-pc__offer { font-size: 13px; font-weight: 700; color: var(--lp-accent); margin-top: 4px; }
+  .lp-pc__atc { display: block; width: calc(100% - 32px); margin: 10px 16px 16px; padding: 11px; background: var(--lp-btn-bg); color: var(--lp-btn-text); border: none; border-radius: 8px; font-size: 13px; font-weight: 700; cursor: pointer; text-align: center; text-decoration: none; transition: all 0.3s ease; }
+  .lp-pc__atc:hover { background: var(--lp-btn-bg-hover); color: var(--lp-btn-text); text-decoration: none; }
+
+  /* ===== GUARANTEE ===== */
+  .lp-guar { padding: 70px 0; background: var(--lp-white); }
+  .lp-guar--light { background: var(--lp-light-bg); }
+  .lp-guar__title { font-size: 30px; font-weight: 800; text-align: center; margin-bottom: 8px; color: var(--lp-heading); }
+  .lp-guar__sub { font-size: 16px; text-align: center; margin-bottom: 40px; color: var(--lp-body); }
+  .lp-guar__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .lp-guar__card {
+    text-align: center; padding: 28px 20px; border-radius: var(--lp-r);
+    border: 1px solid var(--lp-border); background: var(--lp-light-bg);
+    transition: box-shadow 0.3s ease, transform 0.2s ease;
+  }
+  .lp-guar--light .lp-guar__card { background: var(--lp-white); }
+  .lp-guar__card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.06); transform: translateY(-2px); }
+  .lp-guar__icon { width: 56px; height: 56px; margin: 0 auto 14px; }
+  .lp-guar__icon img { width: 100%; height: 100%; object-fit: contain; }
+  .lp-guar__icon svg { width: 48px; height: 48px; color: var(--lp-primary); }
+  .lp-guar__card h3 { font-size: 15px; font-weight: 700; color: var(--lp-heading); margin-bottom: 8px; line-height: 1.3; }
+  .lp-guar__card p { font-size: 13px; color: var(--lp-body); line-height: 1.5; }
+
+  /* ===== BANNER ===== */
+  .lp-banner { width: 100%; overflow: hidden; }
+  .lp-banner img { width: 100%; height: auto; display: block; }
+
+  /* ===== FAQ ===== */
+  .lp-faq { padding: 70px 0; background: var(--lp-white); }
+  .lp-faq--light { background: var(--lp-light-bg); }
+  .lp-faq__title { font-size: 30px; font-weight: 800; text-align: center; margin-bottom: 40px; color: var(--lp-heading); }
+  .lp-faq__list { max-width: 800px; margin: 0 auto; }
+  .lp-faq__item { border-bottom: 1px solid var(--lp-border); }
+  .lp-faq__q { width: 100%; background: none; border: none; padding: 22px 44px 22px 0; font-size: 16px; font-weight: 600; text-align: left; cursor: pointer; color: var(--lp-heading); position: relative; line-height: 1.4; font-family: inherit; transition: color 0.2s ease; }
+  .lp-faq__q:hover { color: var(--lp-primary); }
+  .lp-faq__q::after { content: '+'; position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-size: 24px; font-weight: 300; color: #999; }
+  .lp-faq__item.active .lp-faq__q::after { content: '−'; }
+  .lp-faq__a { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; }
+  .lp-faq__item.active .lp-faq__a { max-height: 400px; padding-bottom: 22px; }
+  .lp-faq__a p { font-size: 15px; line-height: 1.7; color: var(--lp-body); }
+
+  /* ===== STICKY MOBILE CTA ===== */
+  .lp-sticky {
+    display: none; position: fixed; bottom: 0; left: 0; right: 0;
+    background: var(--lp-white); padding: 12px 16px;
+    box-shadow: 0 -4px 20px rgba(0,0,0,0.12); z-index: 999;
+    border-top: 1px solid var(--lp-border);
+  }
+  .lp-sticky__inner { display: flex; align-items: center; gap: 12px; max-width: 600px; margin: 0 auto; }
+  .lp-sticky__text { flex: 1; font-size: 13px; font-weight: 700; color: var(--lp-heading); line-height: 1.2; }
+  .lp-sticky__text small { display: block; font-size: 11px; font-weight: 400; color: var(--lp-body); margin-top: 2px; }
+  .lp-sticky__btn { background: var(--lp-btn-bg); color: var(--lp-btn-text); padding: 12px 28px; border-radius: 8px; font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap; transition: all 0.3s ease; }
+  .lp-sticky__btn:hover { background: var(--lp-btn-bg-hover); color: var(--lp-btn-text); text-decoration: none; }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 992px) {
+    .lp-prod__grid { grid-template-columns: repeat(3, 1fr); }
+    .lp-test__grid { grid-template-columns: repeat(2, 1fr); }
+    .lp-guar__grid { grid-template-columns: repeat(2, 1fr); }
+    .lp-stats__grid { grid-template-columns: repeat(2, 1fr); gap: 28px; }
+  }
+  @media (max-width: 768px) {
+    .lp-hero__grid, .lp-cb__grid { grid-template-columns: 1fr; gap: 30px; }
+    .lp-cb__grid--rev .lp-cb__media { order: -1; }
+    .lp-cb__grid--rev .lp-cb__content { order: 2; }
+    .lp-hero__content h1 { font-size: 28px; }
+    .lp-cb__content h2 { font-size: 24px; }
+    .lp-test__title, .lp-prod__title, .lp-faq__title, .lp-guar__title { font-size: 26px; }
+    .lp-trust__grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .lp-prod__grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .lp-test__scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -24px; padding: 0 24px; scroll-snap-type: x mandatory; scrollbar-width: none; -ms-overflow-style: none; }
+    .lp-test__scroll::-webkit-scrollbar { display: none; }
+    .lp-test__grid { display: flex; gap: 16px; }
+    .lp-test__grid .lp-tc { min-width: 300px; max-width: 320px; flex-shrink: 0; scroll-snap-align: start; }
+    .lp-hero, .lp-cb, .lp-test, .lp-prod, .lp-faq, .lp-guar { padding: 48px 0; }
+    .lp-trust, .lp-stats { padding: 32px 0; }
+    .lp-stats__num { font-size: 28px; }
+    .lp-logos__grid { gap: 24px; }
+    .lp-logos__grid img { height: 22px; }}
+  @media (max-width: 480px) {
+    .lp-prod__grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .lp-pc__info { padding: 10px 12px 6px; }
+    .lp-pc__atc { width: calc(100% - 24px); margin: 8px 12px 12px; font-size: 12px; padding: 9px; }
+    .lp-hero__content h1 { font-size: 24px; }
+    .lp-guar__grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+    .lp-guar__card { padding: 20px 14px; }
+  }
+</style><div class="lp"><div class="lp-urgency"><span class="lp-urgency__emoji">😸</span>EARLY SPRING: 50% OFF + 5 GIFTS
+<span class="lp-urgency__emoji">😸</span></div><section class="lp-hero" >
+      <div class="lp-con">
+        <div class="lp-hero__grid">
+          <div class="lp-hero__image"><img src="/cdn/shop/files/Untitled_design_2_6b3d37af-7839-4f63-a8b4-2ba6bff31368.png" alt="The #1 Vet-Recommended Cat Fountain In America" width="800" loading="eager"></div>
+          <div class="lp-hero__content">
+            <h1>The #1 Vet-Recommended Cat Fountain In America</h1>
+            <ul class="lp-hero__bullets"><li>#1 vet-recommended cat fountain in the U.S.</li><li>100% stainless steel — no plastic, no slime, no bacteria</li><li>Super quiet & easy to clean in under 60 seconds</li><li>365-day guarantee — your cat loves it or full refund</li></ul>
+            <a href="/products/wireless-spout" class="lp-btn">SHOP NOW — 50% OFF + FREE GIFTS</a><div class="lp-proof">
+  <span class="lp-proof__stars">★★★★★</span>
+  <span class="lp-proof__rating">4.9/5</span>
+  <span class="lp-proof__sep">|</span>
+  <span class="lp-proof__count">from 12,006 reviews</span><span class="lp-proof__sep">|</span>
+  <div class="lp-proof__avatars"><span><img src="/cdn/shop/files/rv-profile-img5.png" alt="Customer" loading="lazy"></span><span><img src="/cdn/shop/files/rv-profile-img4.png" alt="Customer" loading="lazy"></span><span><img src="/cdn/shop/files/rv-profile-img3.png" alt="Customer" loading="lazy"></span><span><img src="/cdn/shop/files/rv-profile-img2.png" alt="Customer" loading="lazy"></span></div></div></div>
+        </div>
+      </div>
+    </section><section class="lp-logos" >
+      <div class="lp-con"><div class="lp-logos__label">As Featured In</div><div class="lp-logos__grid"><img src="/cdn/shop/files/Screenshot_2026-02-26_at_14.44.35.png" alt="SheKnows" loading="lazy"><img src="/cdn/shop/files/Screenshot_2026-02-26_at_14.43.44.png" alt="KateCouric" loading="lazy"><img src="/cdn/shop/files/Screenshot_2026-02-26_at_14.44.05.png" alt="Publication" loading="lazy"><img src="/cdn/shop/files/usa_today.png" alt="Publication" loading="lazy"><img src="/cdn/shop/files/Screenshot_2026-02-26_at_14.47.12.png" alt="Publication" loading="lazy"></div>
+      </div>
+    </section><section class="lp-cb lp-cb--light" >
+      <div class="lp-con">
+        <div class="lp-cb__grid">
+          <div class="lp-cb__media"><img src="/cdn/shop/files/Rectangle_240648487_c9873de0-95de-445b-9c74-dff9a0c8efba.png" alt="Your Cat Deserves The Best — Not Another Cheap Fountain" loading="lazy"></div>
+          <div class="lp-cb__content">
+            <h2>Your Cat Deserves The Best — Not Another Cheap Fountain</h2><p>There's hundreds of cat fountains on the market. Most are made of plastic that breeds bacteria, have pumps that die in months, and are a nightmare to clean. The KittySpout is different — designed by vets, built from 100% stainless steel, and backed by a 365-day guarantee.</p><h6 class="lp-cl__h">The KittySpout also helps with:</h6><ul class="lp-cl"><li>Preventing kidney disease through proper hydration</li><li>Getting picky cats to drink more water every day</li><li>Eliminating bacteria, slime, and mold from your cat's water</li><li>Keeping water fresh and clean 24/7 with double filtration</li></ul><a href="/products/wireless-spout" class="lp-btn">GET YOUR KITTYSPOUT — 50% OFF</a><div class="lp-proof">
+  <span class="lp-proof__stars">★★★★★</span>
+  <span class="lp-proof__rating">4.9/5</span>
+  <span class="lp-proof__sep">|</span>
+  <span class="lp-proof__count">from 12,006 reviews</span><span class="lp-proof__sep">|</span>
+  <div class="lp-proof__avatars"><span><img src="/cdn/shop/files/rv-profile-img5.png" alt="Customer" loading="lazy"></span><span><img src="/cdn/shop/files/rv-profile-img4.png" alt="Customer" loading="lazy"></span><span><img src="/cdn/shop/files/rv-profile-img3.png" alt="Customer" loading="lazy"></span><span><img src="/cdn/shop/files/rv-profile-img2.png" alt="Customer" loading="lazy"></span></div></div></div>
+        </div>
+      </div>
+    </section><section class="lp-stats" >
+      <div class="lp-con">
+        <div class="lp-stats__grid"><div><div class="lp-stats__num">1,100,000+</div><div class="lp-stats__label">Happy Cat Owners</div></div><div><div class="lp-stats__num">96%</div><div class="lp-stats__label">Cats Drink More Water</div></div><div><div class="lp-stats__num">4.9/5</div><div class="lp-stats__label">Average Rating</div></div><div><div class="lp-stats__num">365</div><div class="lp-stats__label">Day Guarantee</div></div></div>
+      </div>
+    </section><section class="lp-cb lp-cb--white" >
+      <div class="lp-con">
+        <div class="lp-cb__grid lp-cb__grid--rev">
+          <div class="lp-cb__media"><img src="/cdn/shop/files/Hike_Adv_Photos_6.png" alt="Why 1,100,000+ Cat Owners Chose KittySpout" loading="lazy"></div>
+          <div class="lp-cb__content">
+            <h2>Why 1,100,000+ Cat Owners Chose KittySpout</h2><h6 class="lp-cl__h">Your cat will thank you for this</h6><ul class="lp-cl"><li>#1 recommended cat fountain — designed, tested, and approved by U.S. veterinarians</li><li>Super quiet & takes less than 60 seconds to clean — only 3 main parts</li><li>Double filtration removes 99% of impurities — fresh, clean water 24/7</li><li>100% stainless steel — 10x better than plastic at preventing bacteria</li><li>Designed to last for years — not months like cheap plastic fountains</li></ul><a href="/products/wireless-spout" class="lp-btn">CLAIM 50% DISCOUNT</a></div>
+        </div>
+      </div>
+    </section><section class="lp-test" >
+      <div class="lp-con"><h2 class="lp-test__title">1,100,000+ Cat Owners Worldwide</h2><p class="lp-test__sub">Don't just take our word for it</p><div class="lp-test__scroll">
+          <div class="lp-test__grid"><div class="lp-tc">
+                <div class="lp-tc__stars">★★★★★</div><div class="lp-tc__title">My Cat Drinks More Than Ever</div><div class="lp-tc__text">"I was skeptical at first but my 15yo furbaby needs to stay hydrated to keep healthy, so I took the risk. Within 48 hours, he was using it instead of his old water bowl. My cat is drinking more, more often. Amazing product."</div>
+                <div class="lp-tc__author"><div>
+                    <div class="lp-tc__name">Diana L.</div><div class="lp-tc__loc">Verified Buyer</div><div class="lp-tc__ver">✓ Verified Buyer</div>
+                  </div>
+                </div>
+              </div><div class="lp-tc">
+                <div class="lp-tc__stars">★★★★★</div><div class="lp-tc__title">Great Quality, Wish I Found It Sooner</div><div class="lp-tc__text">"The company uses great, quality material. The pump is very quiet and the double filter is a plus. I chose the large capacity and my cats love it. I only wish I would've found this KittySpout sooner. Highly recommend."</div>
+                <div class="lp-tc__author"><div>
+                    <div class="lp-tc__name">Raymond M.</div><div class="lp-tc__loc">Verified Buyer</div><div class="lp-tc__ver">✓ Verified Buyer</div>
+                  </div>
+                </div>
+              </div><div class="lp-tc">
+                <div class="lp-tc__stars">★★★★★</div><div class="lp-tc__title">Both Cats Took To It Immediately</div><div class="lp-tc__text">"I was afraid it might take my two kitties a while to adjust to having a fountain, but they took right to it and both love it! I feel like they drink more water now than they ever have before. Never going back to a bowl."</div>
+                <div class="lp-tc__author"><div>
+                    <div class="lp-tc__name">Sarah M.</div><div class="lp-tc__loc">Verified Buyer</div><div class="lp-tc__ver">✓ Verified Buyer</div>
+                  </div>
+                </div>
+              </div><div class="lp-tc">
+                <div class="lp-tc__stars">★★★★★</div><div class="lp-tc__title">A Joy For Both My Cats</div><div class="lp-tc__text">"This water fountain is a joy! My two cats both drink from it at the same time and drink much more water than they ever have. The stainless steel is so easy to clean compared to our old plastic one. Worth every penny."</div>
+                <div class="lp-tc__author"><div>
+                    <div class="lp-tc__name">James T.</div><div class="lp-tc__loc">Verified Buyer</div><div class="lp-tc__ver">✓ Verified Buyer</div>
+                  </div>
+                </div>
+              </div></div>
+        </div>
+      </div>
+    </section><section class="lp-cb lp-cb--white" >
+      <div class="lp-con">
+        <div class="lp-cb__grid">
+          <div class="lp-cb__media"><img src="/cdn/shop/files/Hike_Adv_Photos_4.png" alt="Why Cats Love The KittySpout" loading="lazy"></div>
+          <div class="lp-cb__content">
+            <h2>Why Cats Love The KittySpout</h2><p>Most cat fountains produce weak trickles or bubbles — nothing like the running water cats instinctively prefer. The KittySpout replicates the faucet stream your cat naturally gravitates toward. Combined with 100% food-grade stainless steel, a whisper-quiet pump, and double filtration — it's everything your cat needs in one fountain. That's why 96% of cats drink more water within the first week.</p><a href="/products/wireless-spout" class="lp-btn">CLAIM 50% OFF & GIFTS</a><div class="lp-proof">
+  <span class="lp-proof__stars">★★★★★</span>
+  <span class="lp-proof__rating">4.9/5</span>
+  <span class="lp-proof__sep">|</span>
+  <span class="lp-proof__count">from 12,006 reviews</span><span class="lp-proof__sep">|</span>
+  <div class="lp-proof__avatars"><span><img src="/cdn/shop/files/rv-profile-img5.png" alt="Customer" loading="lazy"></span><span><img src="/cdn/shop/files/rv-profile-img4.png" alt="Customer" loading="lazy"></span><span><img src="/cdn/shop/files/rv-profile-img3.png" alt="Customer" loading="lazy"></span><span><img src="/cdn/shop/files/rv-profile-img2.png" alt="Customer" loading="lazy"></span></div></div></div>
+        </div>
+      </div>
+    </section><section class="lp-guar" >
+      <div class="lp-con"><h2 class="lp-guar__title">Our Promise To You</h2><p class="lp-guar__sub">Shop with complete confidence</p><div class="lp-guar__grid"><div class="lp-guar__card">
+              <div class="lp-guar__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+              <h3>Free Shipping</h3>
+              <p>Free shipping on orders over $110. Regardless of order size, we offer worldwide shipping on all orders.</p>
+            </div><div class="lp-guar__card">
+              <div class="lp-guar__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+              <h3>365-Day Satisfaction Guarantee</h3>
+              <p>30 min or 365 days from now — if you're not satisfied, we’ll fix it, swap it, or refund it within 45 days.</p>
+            </div><div class="lp-guar__card">
+              <div class="lp-guar__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+              <h3>Vet Tested & Recommended</h3>
+              <p>Our products have been tested, approved, and recommended by USA veterinarians.</p>
+            </div><div class="lp-guar__card">
+              <div class="lp-guar__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></div>
+              <h3>100% Cat-Safe</h3>
+              <p>Food-grade 304 stainless steel. BPA-free. FDA compliant. Zero plastic touches the water.</p>
+            </div></div>
+      </div>
+    </section><section class="lp-cb lp-cb--light" >
+      <div class="lp-con">
+        <div class="lp-cb__grid">
+          <div class="lp-cb__media"><img src="/cdn/shop/files/6_5496236b-640b-4fbe-b927-78e456d9acaa.png" alt="Get The #1 Recommended Cat Fountain Today" loading="lazy"></div>
+          <div class="lp-cb__content">
+            <h2>Get The #1 Recommended Cat Fountain Today</h2><p>There's hundreds of cat fountain options on the market. After months of testing and refining, we are confident we have made the most functional and useful design on the market.</p><a href="/products/wireless-spout" class="lp-btn">CLAIM 50% DISCOUNT</a><div class="lp-proof">
+  <span class="lp-proof__stars">★★★★★</span>
+  <span class="lp-proof__rating">4.9/5</span>
+  <span class="lp-proof__sep">|</span>
+  <span class="lp-proof__count">from 12,006 reviews</span><span class="lp-proof__sep">|</span>
+  <div class="lp-proof__avatars"><span><img src="/cdn/shop/files/rv-profile-img5.png" alt="Customer" loading="lazy"></span><span><img src="/cdn/shop/files/rv-profile-img4.png" alt="Customer" loading="lazy"></span><span><img src="/cdn/shop/files/rv-profile-img3.png" alt="Customer" loading="lazy"></span><span><img src="/cdn/shop/files/rv-profile-img2.png" alt="Customer" loading="lazy"></span></div></div></div>
+        </div>
+      </div>
+    </section><section class="lp-faq" >
+      <div class="lp-con"><h2 class="lp-faq__title">Frequently Asked Questions</h2><div class="lp-faq__list"><div class="lp-faq__item">
+              <button class="lp-faq__q" aria-expanded="false">Will my picky cat actually use this?</button>
+              <div class="lp-faq__a"><p>96% of cats drink more water with the KittySpout. The stream replicates running faucet water — the kind cats instinctively prefer over still bowls. Plus, our 365-day guarantee means if your cat doesn't love it, you get a full refund. Zero risk.</p></div>
+            </div><div class="lp-faq__item">
+              <button class="lp-faq__q" aria-expanded="false">How easy is it to clean?</button>
+              <div class="lp-faq__a"><p>Only 3 main parts — no hard-to-reach crevices where bacteria hides. Most owners clean it in under 60 seconds. The stainless steel naturally resists slime and biofilm that plagues plastic fountains. Dishwasher safe too.</p></div>
+            </div><div class="lp-faq__item">
+              <button class="lp-faq__q" aria-expanded="false">Is it really that quiet?</button>
+              <div class="lp-faq__a"><p>Yes. The KittySpout is equipped with an ultra-quiet pump — you won't hear a thing. Many customers say they can't even tell it's running. No buzzing, no humming, no motor noise.</p></div>
+            </div><div class="lp-faq__item">
+              <button class="lp-faq__q" aria-expanded="false">Why stainless steel instead of plastic?</button>
+              <div class="lp-faq__a"><p>Studies show stainless steel is 10x better than plastic at preventing bacteria. No mold or slime can form on stainless steel, which prevents common issues like feline acne. Plus, zero BPA leaching into your cat's water.</p></div>
+            </div><div class="lp-faq__item">
+              <button class="lp-faq__q" aria-expanded="false">What if my cat doesn't like it?</button>
+              <div class="lp-faq__a"><p>We have a 365-day satisfaction guarantee — no questions asked. We are so confident your cat will love it that we give you a full year to decide. If it's not right, full refund.</p></div>
+            </div></div>
+      </div>
+    </section></div><script>
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.lp-faq__q').forEach(function(b) {
+      b.addEventListener('click', function() {
+        var i = this.closest('.lp-faq__item'), a = i.classList.contains('active');
+        i.closest('.lp-faq__list').querySelectorAll('.lp-faq__item').forEach(function(e) { e.classList.remove('active'); e.querySelector('.lp-faq__q').setAttribute('aria-expanded','false'); });
+        if (!a) { i.classList.add('active'); this.setAttribute('aria-expanded','true'); }
+      });
+    });
+  });
+</script>
+
+
+
+</section>

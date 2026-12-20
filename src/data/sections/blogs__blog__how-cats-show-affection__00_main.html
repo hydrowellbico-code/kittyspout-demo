@@ -1,0 +1,545 @@
+<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/blog">Blogs</a></li>
+
+      <li aria-current="page">How Cats Show Affection Through the Day</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">How Cats Show Affection Through the Day</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-10-22">22 Oct 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>8 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/img_6.png"
+
+               srcset="/cdn/shop/articles/img_6.png 700w, /cdn/shop/articles/img_6.png 1100w, /cdn/shop/articles/img_6.png 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="How Cats Show Affection Through the Day"
+
+               width="1400" height="1199" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-how-affection-shows-up-through-your-cats-day-1">How Affection Shows Up Through Your Cat's Day</a></li><li><a href="#sec-quiet-cats-show-affection-in-smaller-ways-2">Quiet Cats Show Affection in Smaller Ways</a></li><li><a href="#sec-when-a-change-in-affection-needs-a-vet-3">When a Change in Affection Needs a Vet</a></li><li><a href="#sec-a-fresh-water-source-in-the-rooms-your-cat-shares-with-you-4">A Fresh Water Source in the Rooms Your Cat Shares With You</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p dir="ltr"><span>Cats show affection in small ways that are easy to miss, and most of it happens in passing. A tail held straight up as your cat trots over to you is affection. So is a slow blink from across the room.</span></p>
+<p dir="ltr"><span>A cat can greet you at the door, then spend its evening out of reach, and still be deeply attached to you. Quieter cats show it in smaller ways.</span></p>
+<p dir="ltr"><span>We've put the signs in the order of a typical day, and each one comes with a way to answer it that your cat understands.</span></p>
+<h2 id="sec-how-affection-shows-up-through-your-cats-day-1" dir="ltr">
+<span>How Affection Shows Up Through Your Cat's Day</span><span></span>
+</h2>
+<p dir="ltr"><span>Cats tell their own person apart from visitors, and many are securely attached, checking in with that person when a stranger or an unfamiliar box appears.</span></p>
+<h3 dir="ltr"><span>The Tail-Up Greeting at the Door</span></h3>
+<p dir="ltr"><span>Held straight like a flag as your cat trots over to meet you, a tail up is the friendliest greeting a cat has. That raised tail also goes to other felines it likes, and it usually travels with a rub against your legs. The pair belong together as the friendly half of a homecoming.</span></p>
+<p dir="ltr"><span>A cat that shakes itself off or grooms frantically at your door is working through nerves.</span></p>
+<p dir="ltr"><span>Plenty add a chirp or a trill to that greeting. If yours talks a great deal at other times too, our guide on </span><a href="/blogs/blog/cat-vocal"><span>why your cat is so vocal</span></a><span> covers what all that meowing usually means.</span></p>
+<p dir="ltr"><span>Because the greeting is an invitation, it deserves an answer. Crouch to your cat's level, say its name and offer a hand to sniff before you head for the kettle.</span></p>
+<h3 dir="ltr"><span>Head Bunts and Cheek Rubs When You Sit Down</span></h3>
+<p dir="ltr"><span>When you sit down and your cat shoves its forehead into your palm, the timing and the pressure are entirely its call. Owners call that push a headbutt, and it also goes by head bunting. With our own cats, the bunt tends to land the moment a laptop lid opens, which says a lot about what it is competing with.</span></p>
+<p dir="ltr"><span>That makes the bunt the touch your cat wants, so let it lead. Contact on its terms seems to matter physically as well: in a small 2026 study of twenty pet cats, </span><a href="https://journals.sagepub.com/doi/10.1177/1098612X261478281"><span>passive, cat-led contact was linked to</span></a><span> higher oxytocin and lower cortisol, while forced handling showed the opposite pattern.</span></p>
+<p dir="ltr"><span>Answer a bunt by holding your hand still and letting your cat steer its own cheek along your fingers, the cheek rubs it wants most. Petting guidelines from cat behavior expert Lauren Finka suggest you </span><a href="https://www.sciencefocus.com/nature/how-to-stroke-a-cat/"><span>pause every 3 to 5 seconds</span></a><span> so your cat can show whether it wants more.</span></p>
+<p><img loading="lazy" decoding="async" src="/cdn/shop/files/image1_c6696b17-28d9-4de4-a01f-3d65010d8e7a.png" alt=""></p>
+<p dir="ltr"><span>Orange zones on the diagram mark scent glands. Rubs on a cheek or chin land far better there than a pat on the back. Strokes near the base of the tail draw a far worse reaction.</span></p>
+<p dir="ltr"><span>In our homes the stroking rule is three or four strokes, then a pause, and the cat decides whether a fifth happens. Slapping the cushion with its tail is a firm no, and pushing on earns the nip owners call love bites. Vets file it under petting-induced aggression, and our post on </span><a href="/blogs/blog/cat-bites"><span>why your cat bites you</span></a><span> goes deeper.</span></p>
+<h3 dir="ltr"><span>Following You From Room to Room</span></h3>
+<p dir="ltr"><span>Drifting after you from kitchen to bathroom, or settling in whichever room you choose, is how your cat keeps close to someone who matters to it. Your cat keeps a mental map of where you are in the home, even out of sight.</span></p>
+<p dir="ltr"><span>This is affection that wants nothing back. Your cat prefers to be near you, which is why it turns up on a bathroom mat or desk chair moments after you leave it. Following you around can look needy. In a confident cat it is attachment, plain and simple.</span></p>
+<p dir="ltr"><span>Nothing about this sign needs a reply beyond letting it happen.</span></p>
+<h3 dir="ltr"><span>A Slow Blink From Across the Room</span></h3>
+<p dir="ltr"><span>Catch your cat's eye from across the room and you may see the lids droop, hold for a beat and lift again. That lazy half-close is trust aimed squarely at you, because a wary cat keeps watching anything it is unsure of.</span></p>
+<p dir="ltr"><span>You can send it back. Narrow your eyes slowly at your cat and </span><a href="https://www.nature.com/articles/s41598-020-73426-0"><span>it becomes more likely</span></a><span> to blink back and wander over. At home, a slow blink across the sofa often gets one straight back.</span></p>
+<h3 dir="ltr"><span>A Belly Roll Shows Trust</span></h3>
+<p dir="ltr"><span>Lying belly up beside you is about as relaxed as a cat gets in company. In our homes it happens most on a warm patch of floor, usually within arm's reach of whoever they like best.</span></p>
+<p dir="ltr"><span>We take it as a compliment and keep our hands at head height. Ears rotating sideways or a tail starting to thump are the body language to watch from there, and even trained eyes misread them.</span></p>
+<p dir="ltr"><span>Any hand that strays to the tummy often gets grabbed by all four paws, a swat owners call the belly trap. Some really do enjoy the attention and stay put to prove it.</span></p>
+<p dir="ltr"><span>Swats like that rarely come out of nowhere, and reading one as spite tends to push owners toward a sharper reaction that makes the next swat more likely.</span></p>
+<h3 dir="ltr"><span>Purring and Kneading at Bedtime</span></h3>
+<p dir="ltr"><span>After a weekend away, expect a clingier first night home: cats often seek more contact when their person comes back after time apart. Many show it on the bed, sometimes by sleeping on you. Kneading often comes first, and we trace that habit back in </span><a href="/blogs/blog/knead"><span>why cats knead</span></a><span>.</span></p>
+<p dir="ltr"><span>Grooming can follow too, with licking aimed at your hand or hair the way it would groom a companion, with purring running underneath.</span></p>
+<p dir="ltr"><span>One caveat travels with every purr. Purring also happens when they hurt, so a purring cat that has started hiding, skipping meals or breaking its routine belongs in the vet section below.</span></p>
+<h2 id="sec-quiet-cats-show-affection-in-smaller-ways-2" dir="ltr"><span>Quiet Cats Show Affection in Smaller Ways</span></h2>
+<p><span><img loading="lazy" decoding="async" src="/cdn/shop/files/pregnant_cat_sleeping.jpg" alt="" width="559" height="373" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<h3 dir="ltr"><span>Temperament Decides How Much Touch a Cat Wants</span></h3>
+<p dir="ltr"><span>Quieter cats show affection in a lower key: one wants a lap for an hour, and others want you in the room and nothing more. Carly Moody heads the Animal Welfare Epidemiology Lab at UC Davis, and in a </span><a href="https://gizmodo.com/do-cats-really-love-us-2000817878"><span>feature on 8 October 2026</span></a><span> she put it plainly: "Cats differ widely in how social they are, both towards people and other cats."</span></p>
+<p dir="ltr"><span>Even with company on offer the spread holds. In a room full of willing people, plenty of them spend long stretches interacting with nobody at all, and that is normal for them. One that swivels an ear toward you when you speak, without opening its eyes, still knows exactly whose voice that is.</span></p>
+<p dir="ltr"><span>It is answering you without getting up.</span></p>
+<p dir="ltr"><span>A cat that watches the room from the top of a bookcase is following normal feline caution, and that perch still keeps you in view.</span></p>
+<h3 dir="ltr"><span>Let Your Cat Decide How Close to Sit</span></h3>
+<p dir="ltr"><span>Napping a few feet away is a cat choosing closeness on terms it finds comfortable. Proximity on its own counts as affiliative behavior, the friendly kind. A cat on the far arm of your sofa is still keeping you company.</span></p>
+<p dir="ltr"><span>Scooping a quiet cat onto your knee usually earns you a cat that leaves the room. Less cuddly individuals cope worse with handling they did not choose, so leave a blanket on the arm of the sofa and let yours work up to it.</span></p>
+<p dir="ltr"><span>Patience like that is itself a way of showing love. If you want to show your cat you love them in other ways, our post on </span><a href="/blogs/blog/do-cats-like-and-understand-kisses"><span>whether cats understand kisses</span></a><span> covers which gestures land and which are only tolerated.</span></p>
+<h3 dir="ltr"><span>The Calmest Person in the House Often Wins</span></h3>
+<p dir="ltr"><span>Many cats attach most to whoever is calmest and least demanding at home, and in plenty of households that turns out not to be the person who handles feeding and vet trips.</span></p>
+<p dir="ltr"><span>Your cat having a favorite person who is not you says nothing bad about your care, and its strongest bond may still be with you. Our guide to </span><a href="/blogs/blog/how-cats-choose-their-favorite-person"><span>how cats choose their favorite person</span></a><span> explains why quiet, predictable people tend to win.</span></p>
+<h2 id="sec-when-a-change-in-affection-needs-a-vet-3" dir="ltr"><span>When a Change in Affection Needs a Vet</span></h2>
+<p dir="ltr"><span>You already know your cat's normal: the chair it greets you from, whether it follows to bed and how long it tolerates a stroke. A change in how your cat shows affection, especially in a senior cat, is often the first clue to an illness they are good at hiding.</span></p>
+<p dir="ltr"><span>If the jump to your lap now happens in two stages, chair first and then you, your cat may be sore rather than distant. In a July 2026 YouGov survey for Zoetis Australia, </span><a href="https://newshub.medianet.com.au/2026/07/hidden-pain-epidemic-most-aussie-cat-owners-unaware-their-cats-can-suffer-from-osteoarthritis-new-research-shows/161686/"><span>51% of owners</span></a><span> did not know cats can get osteoarthritis, and a quarter put signs like slowing down to plain old age.</span></p>
+<style>
+  .ks-behchg-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 32px 0;
+    padding: 4px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .ks-behchg {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff;
+    color: #2A2118;
+    font-size: 16px;
+    line-height: 1.55;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px -12px rgba(217, 154, 62, 0.25), 0 4px 12px -6px rgba(0,0,0,0.06);
+  }
+  .ks-behchg thead th {
+    background: linear-gradient(135deg, #E3A648 0%, #D08A2C 100%);
+    color: #fff;
+    font-weight: 700;
+    text-align: left;
+    padding: 18px 20px;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    vertical-align: middle;
+    border: 0;
+  }
+  .ks-behchg thead th:not(:last-child) {
+    border-right: 1px solid rgba(255,255,255,0.18);
+  }
+  .ks-behchg tbody td {
+    padding: 18px 20px;
+    border-bottom: 1px solid #F2E6D1;
+    vertical-align: top;
+  }
+  .ks-behchg tbody td:not(:last-child) {
+    border-right: 1px solid #F7EEDC;
+  }
+  .ks-behchg tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  .ks-behchg tbody tr:nth-child(even) td {
+    background: #FDF8EE;
+  }
+  .ks-behchg tbody tr:hover td {
+    background: #FBF0D9;
+    transition: background 0.2s ease;
+  }
+  .ks-behchg tbody td:first-child {
+    font-weight: 600;
+    color: #1A1410;
+  }
+  .ks-behchg__cause {
+    color: #4A3F31;
+  }
+  .ks-behchg__link {
+    color: #B5751F;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+  }
+  .ks-behchg__link:hover {
+    color: #8A5A14;
+  }
+  .ks-behchg__action {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    background: #FBF5E9;
+    border-left: 3px solid #D99A3E;
+    color: #2A2118;
+  }
+  .ks-behchg__action--urgent {
+    background: #FBF0D9;
+    border-left-color: #B85C2E;
+  }
+  @media (max-width: 560px) {
+    .ks-behchg { font-size: 15px; }
+    .ks-behchg thead th { padding: 14px 16px; font-size: 12px; }
+    .ks-behchg tbody td { padding: 14px 16px; }
+    .ks-behchg__action { font-size: 13px; padding: 7px 12px; }
+  }
+</style>
+<div class="ks-behchg-wrap">
+<table class="ks-behchg">
+<thead>
+<tr>
+<th>Change you notice</th>
+<th>What it can point to</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A former lap cat stops jumping up and avoids being stroked</td>
+<td class="ks-behchg__cause">Joint pain such as osteoarthritis</td>
+<td><span class="ks-behchg__action">Book a vet check and mention the change in petting</span></td>
+</tr>
+<tr>
+<td>Suddenly clingy, louder, restless at night</td>
+<td class="ks-behchg__cause">Hyperthyroidism or <a href="#" class="ks-behchg__link">cognitive dysfunction</a>
+</td>
+<td><span class="ks-behchg__action">Book a vet check, especially if your cat is over ten</span></td>
+</tr>
+<tr>
+<td>Hiding, swatting when touched, purring while withdrawn</td>
+<td class="ks-behchg__cause">Pain from an injury or illness</td>
+<td><span class="ks-behchg__action ks-behchg__action--urgent">See your vet promptly</span></td>
+</tr>
+<tr>
+<td>Less interested in you, drinking or urinating more</td>
+<td class="ks-behchg__cause">
+<a href="#" class="ks-behchg__link">Kidney disease</a>, common in older cats</td>
+<td><span class="ks-behchg__action ks-behchg__action--urgent">See your vet and ask about blood and urine tests</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Sudden, constant demand for your company is easy to enjoy and easy to overlook. AAHA's senior care guidelines list </span><a href="https://www.aaha.org/trends-magazine/february-2023/gl-senior-care-feb23/"><span>increased interaction</span></a><span> among the early changes vets look for in older cats, so mention it at the next check-up.</span></p>
+<p dir="ltr"><span>Film thirty seconds of the new habit on your phone. On the exam table, a frozen cat cannot show your vet what it does on your sofa.</span></p>
+<h2 id="sec-a-fresh-water-source-in-the-rooms-your-cat-shares-with-you-4" dir="ltr"><span>A Fresh Water Source in the Rooms Your Cat Shares With You</span></h2>
+<p dir="ltr"><span>If your cat naps on your desk chair while you work and moves to the sofa when you do, a bowl left in the kitchen spends most of its day out of reach. That holds for a lap cat and a loner alike. Water a few feet from where it already dozes gets visited more, and a cat that drinks a little and often is a better-hydrated cat, which matters more with every birthday.</span></p>
+<p dir="ltr"><span>With no cord to trail, a wireless model like ours can sit by your reading chair or under the desk, a few feet from the food bowl. Its wide bowl keeps whiskers off the sides, and sensor mode runs the water only when your cat walks up.</span></p>
+<p dir="ltr"><span>Put it beside the cushion your cat naps on most afternoons. Try the Wireless Fountain 2.0 from our range of </span><a href="/"><span>wire-free fountains that keep a cat's water moving</span></a><span>.</span></p>
+<p> </p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-how-affection-shows-up-through-your-cats-day-1">How Affection Shows Up Through Your Cat's Day</a></li><li><a href="#sec-quiet-cats-show-affection-in-smaller-ways-2">Quiet Cats Show Affection in Smaller Ways</a></li><li><a href="#sec-when-a-change-in-affection-needs-a-vet-3">When a Change in Affection Needs a Vet</a></li><li><a href="#sec-a-fresh-water-source-in-the-rooms-your-cat-shares-with-you-4">A Fresh Water Source in the Rooms Your Cat Shares With You</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/ks-logo.gif" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "How Cats Show Affection Through the Day",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/how-cats-show-affection" },
+
+  "inLanguage": "en",
+
+  "description": "The signs your cat is showing affection, from the tail-up greeting to the slow blink, what each one means and how to answer it in a way your cat understands.",
+
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/img_6.png?v=1792682900\u0026width=1400" ],
+
+  "datePublished": "2026-10-22T09:28:23-06:00",
+
+  "dateModified": "2026-10-22T09:28:23-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "KittySpout Team",
+
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+
+  "name": "KittySpout",
+
+  "url": "https:\/\/www.kittyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

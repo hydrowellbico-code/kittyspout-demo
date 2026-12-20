@@ -1,0 +1,448 @@
+<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/blog">Blogs</a></li>
+
+      <li aria-current="page">Signs Your Cat Is Accepting the New Kitten (and How to Help If They're Not)</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Signs Your Cat Is Accepting the New Kitten (and How to Help If They're Not)</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-09-29">29 Sep 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>8 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/cats-environmental-control-1701698037211_600x_c99d1a90-b8d2-4f8d-b2c0-c6be5c0097d6.webp"
+
+               srcset="/cdn/shop/articles/cats-environmental-control-1701698037211_600x_c99d1a90-b8d2-4f8d-b2c0-c6be5c0097d6.webp 700w, /cdn/shop/articles/cats-environmental-control-1701698037211_600x_c99d1a90-b8d2-4f8d-b2c0-c6be5c0097d6.webp 1100w, /cdn/shop/articles/cats-environmental-control-1701698037211_600x_c99d1a90-b8d2-4f8d-b2c0-c6be5c0097d6.webp 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="Signs Your Cat Is Accepting the New Kitten (and How to Help If They&#39;re Not)"
+
+               width="1400" height="1120" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-six-signs-your-resident-cat-has-accepted-the-kitten-1">Six Signs Your Resident Cat Has Accepted the Kitten</a></li><li><a href="#sec-the-signs-theyre-not-getting-on-2">The Signs They're Not Getting On</a></li><li><a href="#sec-how-to-introduce-two-cats-the-right-way-3">How to Introduce Two Cats the Right Way</a></li><li><a href="#sec-how-long-acceptance-takes-and-when-to-get-help-4">How Long Acceptance Takes, and When to Get Help</a></li><li><a href="#sec-a-second-water-station-that-wont-unsettle-either-cat-5">A Second Water Station That Won't Unsettle Either Cat</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p dir="ltr"><span>You love being a cat parent so much you’ve decided to get another one, congratulations! Fast forward to bringing the new kitten home and your existing cat isn’t being as welcoming as you’d hoped.</span></p>
+<p dir="ltr"><span>Firstly, don’t panic this is totally normal. Applied Animal Behaviour Science published a study in which </span><a href="https://www.researchgate.net/publication/336652653_Conflict_and_affiliative_behavior_frequency_between_cats_in_multi-cat_households_a_survey-based_study"><span>73.3% of surveyed</span></a><span> multi-cat owners reported signs of conflict from the very beginning of the introduction.</span></p>
+<p dir="ltr"><span>In this guide I’ll explain how to spot the signs your cat is accepting the new kitten, and provide guidance on how to integrate them both into the same household.</span></p>
+<h2 id="sec-six-signs-your-resident-cat-has-accepted-the-kitten-1" dir="ltr"><span>Six Signs Your Resident Cat Has Accepted the Kitten</span></h2>
+<p style="text-align: center;"><span><iframe src="https://www.tiktok.com/player/v1/7520671291150437655?music_info=1&amp;description=1" width="325" height="580" title="TikTok video by @karenscatcommunity" style="border: 0;">
+</iframe></span></p>
+<p dir="ltr"><span>Read signs your cat is accepting the new kitten as a set. Any one of them alone means very little, whereas three or four together tell you where you stand.</span></p>
+<h3 dir="ltr"><span>1. Grooming Isn't Automatically a Good Sign, So Check Whether Both Postures Match</span></h3>
+<p dir="ltr"><span>A common misconception is that cats that mutually groom means they’re friends, which is only a half truth.</span></p>
+<p dir="ltr"><span>Researchers at Ghent University, recruited 53 households with two cats for a citizen science project in 2026. They found </span><a href="https://phys.org/news/2026-06-cats-groom-friendly.html"><span>allogrooming happens in two opposite settings</span></a><span>: one is bonding, the other is tension.</span></p>
+<p dir="ltr"><span>Since both look identical, you need to examine their posture to tell if it's bonding or tension.</span></p>
+<p dir="ltr"><span>When cats synchronise their posture, for example both lying down or both sitting, this indicates a positive and welcoming setting.</span></p>
+<h3 dir="ltr"><span>2. Your Cats Eat in the Same Room Without Watching Each Other</span></h3>
+<p dir="ltr"><span>Shared mealtimes are the earliest thing you can observe, and they count even while your kitten is still behind a door or inside a pen.</span></p>
+<p dir="ltr"><span>Keep your eye on whether either cat keeps watch while she eats, because a resident cat who lifts her head between mouthfuls has not relaxed yet, however close she is sitting.</span></p>
+<h3 dir="ltr"><span>3. Your Cats Sleep Close Enough to Be Caught Off Guard</span></h3>
+<p dir="ltr"><span>A sleeping cat is a defenceless cat, and no animal makes itself defenceless near something it distrusts.</span></p>
+<p dir="ltr"><span>How far apart they settle tells you where you are. Across a room is progress, a shared sofa is more, and curling up together is a bonus that plenty of perfectly happy pairs never get round to.</span></p>
+<h3 dir="ltr"><span>4. The Chirp at the Kitten Is a Greeting, Not a Hunt</span></h3>
+<p dir="ltr"><span>Owners notice this one all the time and almost always read it backwards.</span></p>
+<p dir="ltr"><span>Your cat makes a trill, somewhere between a meow and a purr, and it sounds uncannily like the noise she makes at birds through a window. That resemblance is what does the damage. It sounds predatory, and owners step in to stop it.</span></p>
+<p dir="ltr"><span>Trilling is </span><a href="https://www.catster.com/cat-behavior/cat-trilling/"><span>a friendly, high-pitched sound</span></a><span> that combines a meow with a purr, and cats use it to greet known cats. A resident cat trilling at your kitten is saying hello.</span></p>
+<h3 dir="ltr"><span>5. Chasing That Swaps Directions Is Play, Not Pursuit</span></h3>
+<p dir="ltr"><span>Watch who runs, because in play those roles keep reversing and whoever was chased takes a turn as chaser.</span></p>
+<p dir="ltr"><span>Where one cat always runs and the other never surrenders that position, you are no longer looking at a game. Catch it early, because a kitten under sustained pressure stops using whole rooms altogether, and unpicking an avoidance habit takes far longer than heading one off.</span></p>
+<h3 dir="ltr"><span>6. Your Cats Share the Water and Litter Without Queuing</span></h3>
+<p dir="ltr"><span>Watch for waiting and patience. Two cats using one water station and one tray, neither hovering until whoever got there first has finished, tells you your resident cat has stopped treating those places as contested territory.</span></p>
+<h2 id="sec-the-signs-theyre-not-getting-on-2" dir="ltr"><span>The Signs They're Not Getting On</span></h2>
+<h3 dir="ltr"><span>Blocking a Doorway Is Aggression</span></h3>
+<p dir="ltr"><span>Vets score inter-cat aggression on a validated scale of twelve behaviours, and blocking sits on that list alongside staring, stalking and hiding.</span></p>
+<h3 dir="ltr"><span>A Cat Can Be Under Real Stress Without Looking Stressed</span></h3>
+<p dir="ltr"><span>Cats frequently show no outward sign of stress whatsoever.</span></p>
+<p dir="ltr"><span>The environmental needs guidelines note that even stoic cats can carry raised stress hormones while appearing entirely settled.</span></p>
+<p dir="ltr"><span>That gap matters more during an introduction than at any other time. Your resident cat can be coping visibly and struggling physiologically at once, and the first hard evidence you get is often a litter tray or a bald patch. Judge the fortnight, never the afternoon.</span></p>
+<h3 dir="ltr"><span>House Soiling and Over-Grooming Are the Multi-Cat Warning Signs, Not Fighting</span></h3>
+<p dir="ltr"><span>A 2026 survey of 462 Dutch cat owners found that owners of multiple cats more often reported </span><a href="https://sciencedirect.com/science/article/pii/S0168159126001498"><span>house soiling, spraying, excessive grooming and fear</span></a><span>. The survey asked owners whether their cats had displayed each of 31 behaviours in the previous 12 months.</span></p>
+<p dir="ltr"><span>Urinating outside their tray or grooming a patch bare is your signal to act.</span></p>
+<h3 dir="ltr"><span>If Your Resident Cat Stops Eating</span></h3>
+<p dir="ltr"><span>The introduction of a new pet is a recognised trigger for hepatic lipidosis, a serious liver condition that can follow 48 to 72 hours without food.</span></p>
+<p dir="ltr"><span>Overweight cats carry the highest risk, which catches owners out because a well-covered cat looks healthy.</span></p>
+<p dir="ltr"><span>Count days from the kitten's arrival. If your existing cat skips eating for over 24 hours, then you need to act.</span></p>
+<h3 dir="ltr"><span>Grooming That Ends in a Swipe Was Tension All Along</span></h3>
+<p dir="ltr"><span>Think back to those postures. Mismatched shapes, and ears flattening on the cat being groomed, mean a swipe at the end was never a sudden change of mood. Tense allogrooming is associated with paw swiping, scratching and biting. It also travelled with a set of stress signals worth knowing:</span></p>
+<ul>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>head-shaking</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>ear-scratching</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>yawning</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>lip-licking</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Those small self-directed movements are a cat relieving her own discomfort.</span></p>
+<h2 id="sec-how-to-introduce-two-cats-the-right-way-3" dir="ltr"><span>How to Introduce Two Cats the Right Way</span></h2>
+<h3 dir="ltr"><span>Feed Both Cats at Once Through a Shut Door</span></h3>
+<p dir="ltr"><span>Both cats eat at once, on opposite sides of a shut door. Neither can reach the other, so the association builds with no chance of a bad first meeting.</span></p>
+<p dir="ltr"><span>Your resident cat comes to connect that kitten's scent with the best part of her day, and </span><a href="https://www.jacksongalaxy.com/blogs/news/cat-introductions-part-3-dinner-time"><span>Jackson Galaxy's feeding ritual</span></a><span> is built on this step. It only works if you move your resident cat off grazing and onto set mealtimes first.</span></p>
+<p dir="ltr"><span>Worth knowing before you start: around half of owners let their cats meet immediately and around half used a gradual introduction, and no clear pattern was seen between the two. If you rushed the first meeting, that is not the reason things are going badly.</span></p>
+<h3 dir="ltr"><span>Rotate Who Has the Run of the House Each Day</span></h3>
+<p dir="ltr"><span>Once a day, swap them over. Your kitten moves into whichever space your resident cat has been using, and she gets a free run of his room.</span></p>
+<p dir="ltr"><span>Each investigates thoroughly with no possibility of being confronted mid-sniff, and taking ambush out of the equation is what persuades a wary resident cat to have a proper look. Our </span><a href="/blogs/blog/new-kitten-checklist"><span>new kitten checklist</span></a><span> covers how to set up a base room for this.</span></p>
+<h3 dir="ltr"><span>Every Key Resource Needs a Duplicate Somewhere Else</span></h3>
+<p dir="ltr"><span>A second bowl beside your first is not a second resource, because both cats still approach one spot. Choice per resource in separate locations is the veterinary standard: a minimum of two resting areas, two feeding areas and two litter trays. Every one of them belongs in </span><a href="https://journals.sagepub.com/doi/10.1177/1098612X13477537"><span>its own place</span></a><span>, and safe hiding places should at least match how many cats you have.</span></p>
+<h3 dir="ltr"><span>Water Belongs Away From the Food Bowl</span></h3>
+<p dir="ltr"><span>This is the one owners most often get wrong. Those guidelines separate drinking from feeding and ask you to site the two apart. Owners hear a preference. What it describes is territory: a bowl beside food falls inside whichever cat currently controls mealtimes, so her housemate stops going there and nobody sees it happen.</span></p>
+<p dir="ltr"><span>Map the two routes before you move anything. Stand in the doorway your resident cat uses, and ask whether she can reach water without passing a spot the kitten has claimed. If the honest answer is no, </span><a href="/blogs/blog/cat-stops-drinking-water"><span>a cat quietly giving up on a source</span></a><span> is the outcome you are heading for. Knowing </span><a href="/blogs/blog/top-tips-on-how-to-get-cat-to-drink-water"><span>how to get a cat drinking more</span></a><span> also helps you tell a dip from a habit.</span></p>
+<h3 dir="ltr"><span>A Vet Trip Can Undo Weeks of Progress</span></h3>
+<p dir="ltr"><span>Nobody warns owners about this and I wish somebody would. Your kitten comes home from vaccinations carrying the smell of a clinic.</span></p>
+<p dir="ltr"><span>To a resident cat, that can read as a stranger walking in. Losing ground the week of an appointment is almost always why, and going back a step for a few days puts it right.</span></p>
+<p dir="ltr"><span>None of this is unusual, incidentally. Writing in Topics in Companion Animal Medicine, Dr Mikel Delgado reports a retrospective survey of people who had recently adopted a new cat, which found that up to 50% of introductions between the newcomer and a resident involved some incidents of biting and scratching.</span></p>
+<h2 id="sec-how-long-acceptance-takes-and-when-to-get-help-4" dir="ltr"><span>How Long Acceptance Takes, and When to Get Help</span></h2>
+<h3 dir="ltr"><span>Most Pairs Settle Inside a Month</span></h3>
+<p dir="ltr"><span>Among people who had recently adopted a cat, over half reported that their new cat was accepted by the resident in less than one month. That beats the usual answer of days to months. The odds are better than you might assume for your particular pairing too, because it is generally easier for adult cats to accept kittens rather than other adult cats.</span></p>
+<h3 dir="ltr"><span>Progress Reverses for No Reason You Can Find</span></h3>
+<p dir="ltr"><span>Progress here is not a line. Good fortnights get followed by bad weeks for no reason you can identify, and watching signs your cat is accepting the new kitten disappear for a fortnight is alarming if nobody has warned you it happens.</span></p>
+<p dir="ltr"><span>A setback is not evidence your pairing has failed. It is what this process looks like from the inside.</span></p>
+<h3 dir="ltr"><span>Some Cats Never Bond, and That's Still a Success</span></h3>
+<p dir="ltr"><span>If you remember one thing from this article, make it this.</span></p>
+<p dir="ltr"><span>Two cats sharing a home peacefully, without ever grooming or sleeping curled together, is a complete result.</span></p>
+<p dir="ltr"><span>Cuddling is a bonus some pairs hand you and others never will. Judge yourself against a calm house instead, because two cats who can share a corridor, eat in peace and sleep undisturbed are both getting what they need from the arrangement.</span></p>
+<h3 dir="ltr"><span>Refused Food, Injuries, or No Change After a Month Needs a Professional</span></h3>
+<p dir="ltr"><span>Any of these three ends the waiting: food refused for more than a day or two, an injury from a fight, or hostility that has not shifted at all after a month.</span></p>
+<p dir="ltr"><span>Call your vet or a qualified behaviourist at that stage. Bring dates: when the kitten arrived, when eating changed, when the last fight was. A behaviour history built from a calendar is worth more in the consult room than any description of temperament.</span></p>
+<h2 id="sec-a-second-water-station-that-wont-unsettle-either-cat-5" dir="ltr"><span>A Second Water Station That Won't Unsettle Either Cat</span></h2>
+<p dir="ltr"><span>Separating resources is a geometry problem before it is a shopping one. Your second </span><a href="/"><span>pet water fountain</span></a><span> has to sit where your resident cat can reach it without crossing the kitten's territory, and in most homes that rules out every spot with a socket in it.</span></p>
+<p dir="ltr"><span>That constraint is why I point two-cat households at the KittySpout Wireless Fountain 2.0. It is 100% wireless with a battery lasting up to 30 days, so it can be placed anywhere along the route she already takes.</span></p>
+<p dir="ltr"><span>It runs at under 25 decibels, quieter than a whisper, so even skittish or sensitive cats are not disturbed. In a house where one cat is already braced for the next change, that decides whether she treats a new object as a resource or as one more thing to avoid.</span></p>
+<p dir="ltr"><span>We have written separately on </span><a href="/blogs/blog/where-you-put-your-kittyspout-matters"><span>where you put a fountain</span></a><span>.</span></p>
+<p dir="ltr"><span>Every KittySpout product is backed by a 365-day money-back guarantee, so a second station costs you nothing if your cats ignore it. When you are ready, </span><a href="/products/kittyspout-colored-wf"><span>try the KittySpout Wireless Fountain 2.0</span></a><span> at the far end of that safe route and watch whether both cats use it.</span></p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-six-signs-your-resident-cat-has-accepted-the-kitten-1">Six Signs Your Resident Cat Has Accepted the Kitten</a></li><li><a href="#sec-the-signs-theyre-not-getting-on-2">The Signs They're Not Getting On</a></li><li><a href="#sec-how-to-introduce-two-cats-the-right-way-3">How to Introduce Two Cats the Right Way</a></li><li><a href="#sec-how-long-acceptance-takes-and-when-to-get-help-4">How Long Acceptance Takes, and When to Get Help</a></li><li><a href="#sec-a-second-water-station-that-wont-unsettle-either-cat-5">A Second Water Station That Won't Unsettle Either Cat</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/ks-logo.gif" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "Signs Your Cat Is Accepting the New Kitten (and How to Help If They're Not)",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/accepting-new-kitten" },
+
+  "inLanguage": "en",
+
+  "description": "Grooming can mean bonding or tension. Learn the six real acceptance signs, the warning signs to act on, and how to introduce a kitten step by step.",
+
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/cats-environmental-control-1701698037211_600x_c99d1a90-b8d2-4f8d-b2c0-c6be5c0097d6.webp?v=1790718853\u0026width=1400" ],
+
+  "datePublished": "2026-09-29T15:54:12-06:00",
+
+  "dateModified": "2026-09-29T15:54:13-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "KittySpout Team",
+
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+
+  "name": "KittySpout",
+
+  "url": "https:\/\/www.kittyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

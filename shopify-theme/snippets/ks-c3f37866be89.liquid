@@ -1,0 +1,110 @@
+{% raw %}<!-- END sections: footer-group -->
+
+    <ul hidden>
+      <li id="a11y-refresh-page-message">Eine Auswahl führt zu einer vollständigen Aktualisierung der Seite.</li>
+      <li id="a11y-new-window-message">Öffnet in einem neuen Fenster.</li>
+    </ul>
+
+    <script>
+      window.shopUrl = 'https://kittyspout-store.myshopify.com';
+      window.routes = {
+        cart_add_url: '/cart/add',
+        cart_change_url: '/cart/change',
+        cart_update_url: '/cart/update',
+        cart_url: '/cart',
+        predictive_search_url: '/search/suggest',
+      };
+
+      window.cartStrings = {
+        error: `Beim Aktualisieren Ihres Warenkorbs ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.`,
+        quantityError: `Sie können nur [quantity] Stück dieses Artikels in den Warenkorb legen.`,
+      };
+
+      window.variantStrings = {
+        addToCart: `In den Warenkorb`,
+        soldOut: `Ausverkauft`,
+        unavailable: `Nicht verfügbar`,
+        unavailable_with_option: `[value] - Nicht verfügbar`,
+      };
+
+      window.accessibilityStrings = {
+        imageAvailable: `Bild [index] ist jetzt in der Galerieansicht verfügbar`,
+        shareSuccess: `Link in die Zwischenablage kopiert`,
+        pauseSlideshow: `Pause slideshow`,
+        playSlideshow: `Play slideshow`,
+      };
+    </script><script src="{% endraw %}{{ 'ks-predictive-search.js' | asset_url }}{% raw %}" defer="defer"></script><script>
+      $('.testSlider').slick({
+        dots: false,
+        arrows: true,
+        infinite: false,
+        speed: 300,
+        slidesToShow: 3,
+        slidesToScroll: 1,
+        responsive: [
+          {
+            breakpoint: 1024,
+            settings: {
+              slidesToShow: 3,
+              slidesToScroll: 1,
+              infinite: true,
+              dots: false
+            }
+          },
+          {
+            breakpoint: 992,
+            settings: {
+              slidesToShow: 2,
+              slidesToScroll: 1
+            }
+          },
+          {
+            breakpoint: 768,
+            settings: {
+              slidesToShow: 1,
+              slidesToScroll: 1
+            }
+          }
+        ]
+      });
+    </script>
+    
+  <style> #ProductSection-template--17664041746652__main-8360186151132 .scm-reviews-rate,#ProductSection-template--17395781337308__main-8369671045340 .scm-reviews-rate {margin-bottom: -20px !important;} </style>
+<div id="shopify-block-AVElYbHJnemxjbVVrN__10840395464443086010" class="shopify-block shopify-app-block">
+
+
+<script>
+  console.log("[Alia app extension] v1.0.5");
+
+  const BACKEND_URL = "/alia";
+
+  window.ALIA_SHOPIFY_EXTENSION_INFO = {
+    customerID: "",
+    country: "DE",
+    market: "eurozone",
+    language: "de"
+  }
+
+  if (document.readyState !== "loading") {
+    initAlia();
+  } else {
+    document.addEventListener("DOMContentLoaded", () => initAlia(), { once: true });
+  }
+
+  async function initAlia() {
+    const url = BACKEND_URL + "/public/launcher/officialkittyfountain.myshopify.com.js";
+    const script = document.createElement("script");
+    script.src = url;
+    script.async = true;
+    script.referrerPolicy = "strict-origin";
+    document.head.appendChild(script);
+  }
+</script>
+
+</div><div id="shopify-block-AbmR4ZVhWZXJvS2NJQ__2786716548061469553" class="shopify-block shopify-app-block">
+
+
+
+
+</div>
+{% endraw %}

@@ -1,0 +1,271 @@
+{% raw %}<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+  .ks-article *{box-sizing:border-box;}
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+  .ks-a__header{max-width:var(--ks-max);}
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+  .ks-a__meta>span{white-space:nowrap;}
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+  .ks-a__body p{margin:0 0 1.15em;}
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+  .ks-a__body li{margin:.4em 0;}
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+  .ks-a__toc li{margin:0 0 9px;}
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+  .ks-a__byline:hover{color:var(--ks-accent);}
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+  .ks-a__ab-bio p{margin:0 0 10px;}
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+  @media (max-width:989px){
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+    .ks-a__sidebar{display:none;}
+    .ks-a__body{font-size:16px;}
+    .ks-a__meta{row-gap:4px;}
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+    .ks-a__ab-media{flex:none;}
+  }
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+</style>
+
+<article class="ks-article">
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Startseite</a></li>
+      <li><a href="/blogs/blog">Blogs</a></li>
+      <li aria-current="page">Anzeichen, dass Ihre Katze das neue Kätzchen akzeptiert (und wie Sie helfen, wenn nicht)</li>
+    </ol>
+  </nav>
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Anzeichen, dass Ihre Katze das neue Kätzchen akzeptiert (und wie Sie helfen, wenn nicht)</h1>
+    <p class="ks-a__meta">
+      <span>Von <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Veröffentlicht am <time datetime="2026-09-29">29. Sep. 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>8 Min. Lesezeit</span>
+    </p>
+  </header>
+
+  <div class="ks-a__grid">
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+          <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/cats-environmental-control-1701698037211_600x_c99d1a90-b8d2-4f8d-b2c0-c6be5c0097.webp?v=1797175510"
+               srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/cats-environmental-control-1701698037211_600x_c99d1a90-b8d2-4f8d-b2c0-c6be5c0097.webp?v=1797175510 600w"
+               sizes="(min-width: 990px) 760px, 100vw"
+               alt="Anzeichen, dass Ihre Katze das neue Kätzchen akzeptiert (und wie Sie helfen, wenn nicht)"
+               width="1400" height="1120" fetchpriority="high">
+        </figure><details class="ks-a__toc-mobile">
+          <summary>Auf dieser Seite</summary>
+          <nav aria-label="Auf dieser Seite (mobil)"><ol><li><a href="#sec-six-signs-your-resident-cat-has-accepted-the-kitten-1">Sechs Anzeichen, dass Ihre Erstkatze das Kätzchen akzeptiert hat</a></li><li><a href="#sec-the-signs-theyre-not-getting-on-2">Die Anzeichen, dass sie sich nicht verstehen</a></li><li><a href="#sec-how-to-introduce-two-cats-the-right-way-3">Wie Sie zwei Katzen richtig zusammenführen</a></li><li><a href="#sec-how-long-acceptance-takes-and-when-to-get-help-4">Wie lange die Akzeptanz dauert und wann Sie Hilfe holen sollten</a></li><li><a href="#sec-a-second-water-station-that-wont-unsettle-either-cat-5">Eine zweite Wasserstelle, die keine der beiden Katzen verunsichert</a></li></ol></nav>
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+        <p dir="ltr"><span>Sie lieben es so sehr, Katzenmama oder -papa zu sein, dass Sie sich eine zweite Katze zulegen – herzlichen Glückwunsch! Doch kaum ist das neue Kätzchen zu Hause, ist Ihre Erstkatze nicht so gastfreundlich, wie Sie gehofft hatten.</span></p>
+<p dir="ltr"><span>Zunächst einmal: Keine Panik, das ist völlig normal. Applied Animal Behaviour Science veröffentlichte eine Studie, in der </span><a href="https://www.researchgate.net/publication/336652653_Conflict_and_affiliative_behavior_frequency_between_cats_in_multi-cat_households_a_survey-based_study"><span>73,3 % der befragten</span></a><span> Mehrkatzenhalter von Anfang an Anzeichen von Konflikten bei der Zusammenführung berichteten.</span></p>
+<p dir="ltr"><span>In diesem Ratgeber erkläre ich, woran Sie erkennen, dass Ihre Katze das neue Kätzchen akzeptiert, und wie Sie beide im selben Haushalt zusammenbringen.</span></p>
+<h2 id="sec-six-signs-your-resident-cat-has-accepted-the-kitten-1" dir="ltr"><span>Sechs Anzeichen, dass Ihre Erstkatze das Kätzchen akzeptiert hat</span></h2>
+<p style="text-align: center;"><span><iframe src="https://www.tiktok.com/player/v1/7520671291150437655?music_info=1&amp;description=1" width="325" height="580" title="TikTok-Video von @karenscatcommunity" style="border: 0;">
+</iframe></span></p>
+<p dir="ltr"><span>Lesen Sie die Anzeichen, dass Ihre Katze das neue Kätzchen akzeptiert, immer im Zusammenhang. Ein einzelnes bedeutet für sich genommen sehr wenig, drei oder vier zusammen zeigen Ihnen dagegen, wo Sie stehen.</span></p>
+<h3 dir="ltr"><span>1. Putzen ist nicht automatisch ein gutes Zeichen – prüfen Sie, ob beide Körperhaltungen zusammenpassen</span></h3>
+<p dir="ltr"><span>Ein weit verbreiteter Irrtum ist, dass Katzen, die sich gegenseitig putzen, befreundet sind – das ist nur die halbe Wahrheit.</span></p>
+<p dir="ltr"><span>Forscher der Universität Gent rekrutierten 2026 für ein Citizen-Science-Projekt 53 Haushalte mit zwei Katzen. Sie stellten fest, dass </span><a href="https://phys.org/news/2026-06-cats-groom-friendly.html"><span>gegenseitiges Putzen in zwei gegensätzlichen Situationen vorkommt</span></a><span>: einmal als Bindung, einmal als Anspannung.</span></p>
+<p dir="ltr"><span>Da beides gleich aussieht, müssen Sie die Körperhaltung betrachten, um Bindung von Anspannung zu unterscheiden.</span></p>
+<p dir="ltr"><span>Wenn Katzen ihre Haltung angleichen, zum Beispiel beide liegen oder beide sitzen, deutet das auf eine positive und freundliche Situation hin.</span></p>
+<h3 dir="ltr"><span>2. Ihre Katzen fressen im selben Raum, ohne einander zu beobachten</span></h3>
+<p dir="ltr"><span>Gemeinsame Mahlzeiten sind das Erste, was Sie beobachten können, und sie zählen sogar, solange Ihr Kätzchen noch hinter einer Tür oder in einem Gehege ist.</span></p>
+<p dir="ltr"><span>Achten Sie darauf, ob eine der Katzen beim Fressen Wache hält: Eine Erstkatze, die zwischen den Bissen den Kopf hebt, hat sich noch nicht entspannt, egal wie nah sie sitzt.</span></p>
+<h3 dir="ltr"><span>3. Ihre Katzen schlafen nah genug beieinander, um überrascht werden zu können</span></h3>
+<p dir="ltr"><span>Eine schlafende Katze ist eine wehrlose Katze, und kein Tier macht sich in der Nähe von etwas wehrlos, dem es misstraut.</span></p>
+<p dir="ltr"><span>Wie weit voneinander entfernt sie sich niederlassen, zeigt Ihnen, wo Sie stehen. Quer durch den Raum ist ein Fortschritt, ein gemeinsames Sofa noch mehr, und zusammengekuschelt zu schlafen ist ein Bonus, zu dem es viele vollkommen glückliche Paare nie kommen lassen.</span></p>
+<h3 dir="ltr"><span>4. Das Gurren zum Kätzchen ist eine Begrüßung, keine Jagd</span></h3>
+<p dir="ltr"><span>Dieses Verhalten bemerken Besitzer ständig und deuten es fast immer falsch herum.</span></p>
+<p dir="ltr"><span>Ihre Katze gibt einen Triller von sich, irgendwo zwischen Miauen und Schnurren, und er klingt verblüffend wie das Geräusch, das sie durchs Fenster Vögeln zuruft. Genau diese Ähnlichkeit richtet den Schaden an. Es klingt räuberisch, und die Besitzer schreiten ein, um es zu unterbinden.</span></p>
+<p dir="ltr"><span>Trillern ist </span><a href="https://www.catster.com/cat-behavior/cat-trilling/"><span>ein freundlicher, hoher Laut</span></a><span>, der ein Miauen mit einem Schnurren verbindet, und Katzen begrüßen damit bekannte Katzen. Eine Erstkatze, die Ihr Kätzchen antrillert, sagt Hallo.</span></p>
+<h3 dir="ltr"><span>5. Jagen mit wechselnden Rollen ist Spiel, keine Verfolgung</span></h3>
+<p dir="ltr"><span>Achten Sie darauf, wer rennt: Beim Spiel wechseln die Rollen ständig, und wer gejagt wurde, ist auch mal der Jäger.</span></p>
+<p dir="ltr"><span>Wenn eine Katze immer rennt und die andere diese Position nie abgibt, sehen Sie kein Spiel mehr. Greifen Sie früh ein, denn ein Kätzchen unter anhaltendem Druck meidet bald ganze Räume, und eine Vermeidungsgewohnheit aufzulösen dauert weit länger, als ihr vorzubeugen.</span></p>
+<h3 dir="ltr"><span>6. Ihre Katzen teilen Wasser und Katzenklo, ohne anzustehen</span></h3>
+<p dir="ltr"><span>Achten Sie auf Warten und Geduld. Zwei Katzen, die eine Wasserstelle und ein Katzenklo nutzen, ohne dass eine herumlungert, bis die andere fertig ist, zeigen Ihnen, dass Ihre Erstkatze diese Orte nicht mehr als umkämpftes Revier betrachtet.</span></p>
+<h2 id="sec-the-signs-theyre-not-getting-on-2" dir="ltr"><span>Die Anzeichen, dass sie sich nicht verstehen</span></h2>
+<h3 dir="ltr"><span>Einen Durchgang zu blockieren ist Aggression</span></h3>
+<p dir="ltr"><span>Tierärzte bewerten Aggression zwischen Katzen anhand einer validierten Skala von zwölf Verhaltensweisen, und Blockieren steht auf dieser Liste neben Anstarren, Anschleichen und Verstecken.</span></p>
+<h3 dir="ltr"><span>Eine Katze kann unter echtem Stress stehen, ohne gestresst auszusehen</span></h3>
+<p dir="ltr"><span>Katzen zeigen häufig überhaupt keine äußeren Anzeichen von Stress.</span></p>
+<p dir="ltr"><span>Die Leitlinien zu den Umweltbedürfnissen weisen darauf hin, dass selbst gelassene Katzen erhöhte Stresshormone haben können, während sie völlig entspannt wirken.</span></p>
+<p dir="ltr"><span>Diese Lücke ist während einer Zusammenführung wichtiger als zu jedem anderen Zeitpunkt. Ihre Erstkatze kann sichtbar zurechtkommen und gleichzeitig körperlich kämpfen, und der erste harte Beweis ist oft ein Katzenklo oder eine kahle Stelle. Beurteilen Sie die zwei Wochen, niemals den einzelnen Nachmittag.</span></p>
+<h3 dir="ltr"><span>Unsauberkeit und übermäßiges Putzen sind die Warnzeichen in Mehrkatzenhaushalten, nicht Kämpfe</span></h3>
+<p dir="ltr"><span>Eine Umfrage unter 462 niederländischen Katzenbesitzern aus dem Jahr 2026 ergab, dass Halter mehrerer Katzen häufiger </span><a href="https://sciencedirect.com/science/article/pii/S0168159126001498"><span>Unsauberkeit, Markieren, übermäßiges Putzen und Angst</span></a><span> berichteten. In der Umfrage wurden die Besitzer gefragt, ob ihre Katzen in den letzten 12 Monaten jede von 31 Verhaltensweisen gezeigt hatten.</span></p>
+<p dir="ltr"><span>Urinieren außerhalb des Katzenklos oder eine kahl geputzte Stelle sind Ihr Signal zum Handeln.</span></p>
+<h3 dir="ltr"><span>Wenn Ihre Erstkatze aufhört zu fressen</span></h3>
+<p dir="ltr"><span>Die Ankunft eines neuen Haustiers ist ein bekannter Auslöser für hepatische Lipidose, eine ernste Lebererkrankung, die nach 48 bis 72 Stunden ohne Futter auftreten kann.</span></p>
+<p dir="ltr"><span>Übergewichtige Katzen tragen das höchste Risiko, was Besitzer überrascht, weil eine gut genährte Katze gesund aussieht.</span></p>
+<p dir="ltr"><span>Zählen Sie die Tage ab der Ankunft des Kätzchens. Wenn Ihre Erstkatze länger als 24 Stunden nicht frisst, müssen Sie handeln.</span></p>
+<h3 dir="ltr"><span>Putzen, das mit einem Prankenhieb endet, war von Anfang an Anspannung</span></h3>
+<p dir="ltr"><span>Denken Sie an die Körperhaltungen zurück. Unpassende Haltungen und angelegte Ohren bei der geputzten Katze bedeuten, dass ein Hieb am Ende nie ein plötzlicher Stimmungswechsel war. Angespanntes gegenseitiges Putzen geht mit Pfotenhieben, Kratzen und Beißen einher. Es trat auch zusammen mit einer Reihe von Stresssignalen auf, die Sie kennen sollten:</span></p>
+<ul>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Kopfschütteln</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Ohrenkratzen</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>yawning</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Lippenlecken</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Diese kleinen, auf sich selbst gerichteten Bewegungen sind eine Katze, die ihr eigenes Unbehagen lindert.</span></p>
+<h2 id="sec-how-to-introduce-two-cats-the-right-way-3" dir="ltr"><span>Wie Sie zwei Katzen richtig zusammenführen</span></h2>
+<h3 dir="ltr"><span>Füttern Sie beide Katzen gleichzeitig durch eine geschlossene Tür</span></h3>
+<p dir="ltr"><span>Beide Katzen fressen gleichzeitig, auf gegenüberliegenden Seiten einer geschlossenen Tür. Keine kann die andere erreichen, sodass die Verknüpfung entsteht, ohne Risiko einer schlechten ersten Begegnung.</span></p>
+<p dir="ltr"><span>Ihre Erstkatze verbindet den Geruch des Kätzchens mit dem schönsten Teil ihres Tages, und </span><a href="https://www.jacksongalaxy.com/blogs/news/cat-introductions-part-3-dinner-time"><span>Jackson Galaxys Fütterungsritual</span></a><span> baut auf diesem Schritt auf. Es funktioniert nur, wenn Sie Ihre Erstkatze zuerst vom freien Fressen auf feste Mahlzeiten umstellen.</span></p>
+<p dir="ltr"><span>Gut zu wissen, bevor Sie beginnen: Etwa die Hälfte der Besitzer ließ ihre Katzen sofort aufeinandertreffen, die andere Hälfte führte sie schrittweise zusammen, und zwischen beiden zeigte sich kein klares Muster. Wenn Sie das erste Treffen überstürzt haben, ist das nicht der Grund, warum es schlecht läuft.</span></p>
+<h3 dir="ltr"><span>Wechseln Sie täglich, wer das Haus für sich hat</span></h3>
+<p dir="ltr"><span>Tauschen Sie sie einmal am Tag. Ihr Kätzchen zieht in den Bereich, den Ihre Erstkatze genutzt hat, und sie darf sein Zimmer frei erkunden.</span></p>
+<p dir="ltr"><span>Jede erkundet gründlich, ohne mitten im Schnüffeln konfrontiert werden zu können, und genau das Ausschalten eines Hinterhalts bringt eine vorsichtige Erstkatze dazu, sich richtig umzusehen. Unsere </span><a href="/blogs/blog/new-kitten-checklist"><span>Checkliste für neue Kätzchen</span></a><span> zeigt, wie Sie dafür ein Basiszimmer einrichten.</span></p>
+<h3 dir="ltr"><span>Jede wichtige Ressource braucht ein Duplikat an einem anderen Ort</span></h3>
+<p dir="ltr"><span>Ein zweiter Napf neben dem ersten ist keine zweite Ressource, weil beide Katzen immer noch eine Stelle ansteuern. Wahlmöglichkeiten pro Ressource an getrennten Orten sind der tierärztliche Standard: mindestens zwei Ruheplätze, zwei Futterplätze und zwei Katzenklos. Jeder davon gehört an </span><a href="https://journals.sagepub.com/doi/10.1177/1098612X13477537"><span>einen eigenen Ort</span></a><span>, und sichere Verstecke sollten mindestens der Anzahl Ihrer Katzen entsprechen.</span></p>
+<h3 dir="ltr"><span>Wasser gehört weg vom Futternapf</span></h3>
+<p dir="ltr"><span>Hier liegen Besitzer am häufigsten falsch. Diese Leitlinien trennen Trinken vom Fressen und empfehlen, beides getrennt aufzustellen. Besitzer verstehen das als Vorliebe. Gemeint ist aber Revier: Ein Napf neben dem Futter liegt im Bereich der Katze, die gerade die Mahlzeiten kontrolliert, also geht ihre Mitbewohnerin nicht mehr hin, und niemand bemerkt es.</span></p>
+<p dir="ltr"><span>Zeichnen Sie die beiden Wege auf, bevor Sie etwas umstellen. Stellen Sie sich in den Durchgang, den Ihre Erstkatze nutzt, und fragen Sie sich, ob sie Wasser erreichen kann, ohne an einer Stelle vorbeizukommen, die das Kätzchen beansprucht. Wenn die ehrliche Antwort Nein lautet, steuern Sie auf </span><a href="/blogs/blog/cat-stops-drinking-water"><span>eine Katze, die still eine Wasserquelle aufgibt</span></a><span>, zu. Zu wissen, </span><a href="/blogs/blog/top-tips-on-how-to-get-cat-to-drink-water"><span>wie man eine Katze zum Mehrtrinken bringt</span></a><span>, hilft Ihnen außerdem, einen Einbruch von einer Gewohnheit zu unterscheiden.</span></p>
+<h3 dir="ltr"><span>Ein Tierarztbesuch kann wochenlange Fortschritte zunichtemachen</span></h3>
+<p dir="ltr"><span>Niemand warnt Besitzer davor, und ich wünschte, es täte jemand. Ihr Kätzchen kommt von der Impfung nach Hause und riecht nach Tierarztpraxis.</span></p>
+<p dir="ltr"><span>Für eine Erstkatze kann das wirken, als käme ein Fremder herein. Ein Rückschritt in der Woche eines Termins hat fast immer diesen Grund, und ein paar Tage einen Schritt zurückzugehen bringt es wieder in Ordnung.</span></p>
+<p dir="ltr"><span>Nichts davon ist übrigens ungewöhnlich. In Topics in Companion Animal Medicine berichtet Dr. Mikel Delgado von einer rückblickenden Umfrage unter Menschen, die kürzlich eine neue Katze adoptiert hatten: Bei bis zu 50 % der Zusammenführungen zwischen Neuankömmling und Erstkatze kam es zu Beißen und Kratzen.</span></p>
+<h2 id="sec-how-long-acceptance-takes-and-when-to-get-help-4" dir="ltr"><span>Wie lange die Akzeptanz dauert und wann Sie Hilfe holen sollten</span></h2>
+<h3 dir="ltr"><span>Die meisten Paare kommen innerhalb eines Monats zur Ruhe</span></h3>
+<p dir="ltr"><span>Unter Menschen, die kürzlich eine Katze adoptiert hatten, berichtete über die Hälfte, dass die neue Katze in weniger als einem Monat von der Erstkatze akzeptiert wurde. Das ist besser als die übliche Antwort von Tagen bis Monaten. Auch für Ihr Paar stehen die Chancen besser, als Sie vielleicht denken, denn erwachsene Katzen akzeptieren Kätzchen in der Regel leichter als andere erwachsene Katzen.</span></p>
+<h3 dir="ltr"><span>Fortschritte kehren sich ohne erkennbaren Grund um</span></h3>
+<p dir="ltr"><span>Fortschritt verläuft hier nicht geradlinig. Auf gute zwei Wochen folgen schlechte Wochen, ohne dass Sie einen Grund erkennen, und es ist beunruhigend zu sehen, wie die Anzeichen der Akzeptanz zwei Wochen lang verschwinden, wenn Sie niemand gewarnt hat.</span></p>
+<p dir="ltr"><span>Ein Rückschlag ist kein Beweis, dass Ihr Paar gescheitert ist. So sieht dieser Prozess von innen aus.</span></p>
+<h3 dir="ltr"><span>Manche Katzen freunden sich nie an, und das ist trotzdem ein Erfolg</span></h3>
+<p dir="ltr"><span>Wenn Sie sich nur eines aus diesem Artikel merken, dann das.</span></p>
+<p dir="ltr"><span>Zwei Katzen, die friedlich ein Zuhause teilen, ohne sich je zu putzen oder zusammengekuschelt zu schlafen, sind ein vollständiges Ergebnis.</span></p>
+<p dir="ltr"><span>Kuscheln ist ein Bonus, den manche Paare Ihnen schenken und andere nie. Messen Sie sich stattdessen an einem ruhigen Zuhause, denn zwei Katzen, die einen Flur teilen, in Ruhe fressen und ungestört schlafen können, bekommen beide, was sie brauchen.</span></p>
+<h3 dir="ltr"><span>Verweigertes Futter, Verletzungen oder keine Veränderung nach einem Monat erfordern einen Fachmann</span></h3>
+<p dir="ltr"><span>Jeder dieser drei Punkte beendet das Abwarten: länger als ein oder zwei Tage verweigertes Futter, eine Verletzung durch einen Kampf oder Feindseligkeit, die sich nach einem Monat überhaupt nicht verändert hat.</span></p>
+<p dir="ltr"><span>Rufen Sie dann Ihren Tierarzt oder einen qualifizierten Verhaltensberater an. Bringen Sie Daten mit: wann das Kätzchen kam, wann sich das Fressen änderte, wann der letzte Kampf war. Eine Verhaltensgeschichte nach Kalender ist im Behandlungszimmer mehr wert als jede Beschreibung des Temperaments.</span></p>
+<h2 id="sec-a-second-water-station-that-wont-unsettle-either-cat-5" dir="ltr"><span>Eine zweite Wasserstelle, die keine der beiden Katzen verunsichert</span></h2>
+<p dir="ltr"><span>Ressourcen zu trennen ist ein Geometrieproblem, bevor es ein Einkaufsproblem ist. Ihr zweiter </span><a href="/"><span>Trinkbrunnen für Haustiere</span></a><span> muss dort stehen, wo Ihre Erstkatze ihn erreicht, ohne das Revier des Kätzchens zu durchqueren, und in den meisten Wohnungen schließt das jede Stelle mit Steckdose aus.</span></p>
+<p dir="ltr"><span>Genau wegen dieser Einschränkung empfehle ich Zwei-Katzen-Haushalten den KittySpout kabellosen Trinkbrunnen 2.0. Er ist 100 % kabellos, der Akku hält bis zu 30 Tage, sodass er überall entlang des Weges stehen kann, den sie ohnehin nimmt.</span></p>
+<p dir="ltr"><span>Er läuft mit unter 25 Dezibel, leiser als ein Flüstern, sodass selbst scheue oder empfindliche Katzen nicht gestört werden. In einem Haushalt, in dem eine Katze sich schon auf die nächste Veränderung gefasst macht, entscheidet das, ob sie einen neuen Gegenstand als Ressource oder als weitere Sache zum Meiden betrachtet.</span></p>
+<p dir="ltr"><span>Wir haben gesondert darüber geschrieben, </span><a href="/blogs/blog/where-you-put-your-kittyspout-matters"><span>wo Sie einen Trinkbrunnen aufstellen</span></a><span>.</span></p>
+<p dir="ltr"><span>Jedes KittySpout-Produkt hat eine 365-Tage-Geld-zurück-Garantie, sodass eine zweite Wasserstelle Sie nichts kostet, falls Ihre Katzen sie ignorieren. Wenn Sie bereit sind, </span><a href="/products/kittyspout-colored-wf"><span>testen Sie den KittySpout kabellosen Trinkbrunnen 2.0</span></a><span> am hinteren Ende dieses sicheren Weges und beobachten Sie, ob beide Katzen ihn nutzen.</span></p>
+      </div>
+
+    </div><aside class="ks-a__sidebar" aria-label="Quellen zum Artikel">
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+              <p class="ks-a__toc-title" id="ksTocTitle">Auf dieser Seite</p>
+              <ol><li><a href="#sec-six-signs-your-resident-cat-has-accepted-the-kitten-1">Sechs Anzeichen, dass Ihre Erstkatze das Kätzchen akzeptiert hat</a></li><li><a href="#sec-the-signs-theyre-not-getting-on-2">Die Anzeichen, dass sie sich nicht verstehen</a></li><li><a href="#sec-how-to-introduce-two-cats-the-right-way-3">Wie Sie zwei Katzen richtig zusammenführen</a></li><li><a href="#sec-how-long-acceptance-takes-and-when-to-get-help-4">Wie lange die Akzeptanz dauert und wann Sie Hilfe holen sollten</a></li><li><a href="#sec-a-second-water-station-that-wont-unsettle-either-cat-5">Eine zweite Wasserstelle, die keine der beiden Katzen verunsichert</a></li></ol>
+            </nav></div>
+      </aside></div>
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+    <div class="ks-a__ab-media">
+      <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/ks-logo.gif?v=1797176460" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+    </div>
+    <div class="ks-a__ab-body">
+      <p class="ks-a__ab-kicker">Über den Autor</p>
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+      <div class="ks-a__ab-bio"><p>Alle, die für diesen Blog schreiben, teilen ihr Zuhause mit Katzen, daher sind die Fragen, die wir behandeln, oft solche, vor denen wir selbst standen. Durch den Verkauf von mehr als 1.100.000 Trinkbrunnen stehen wir außerdem mit sehr vielen Besitzern in Kontakt, und was sie uns über ihre eigenen Katzen erzählen, prägt die Themen, die wir wählen. Zusätzlich zu dieser Erfahrung arbeiten wir mit Tiermedizinern zusammen und recherchieren unsere Ratgeber anhand tiermedizinischer und wissenschaftlicher Quellen.</p></div><a class="ks-a__ab-link" href="/pages/about">Unsere Geschichte lesen</a>
+    </div>
+  </aside>
+</article><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Anzeichen, dass Ihre Katze das neue Kätzchen akzeptiert (und wie Sie helfen, wenn nicht) Not)",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/accepting-new-kitten" },
+  "inLanguage": "de",
+  "description": "Grooming can mean bonding or tension. Learn the six real acceptance signs, the warning signs to act on, and how to introduce a kitten step by step.",
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/cats-environmental-control-1701698037211_600x_c99d1a90-b8d2-4f8d-b2c0-c6be5c0097d6.webp?v=1790718853\u0026width=1400" ],
+  "datePublished": "2026-09-29T15:54:12-06:00",
+  "dateModified": "2026-09-29T15:54:13-06:00",
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+  "author": {
+    "@type": "Organization",
+    "name": "KittySpout Team",
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+  },
+  "publisher": {
+  "@type": "Organization",
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+  "name": "KittySpout",
+  "url": "https:\/\/www.kittyspout.com",
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+}
+}
+</script><script>
+(function(){
+  var nav = document.getElementById('ksTocDesktop');
+  if(!nav || !('IntersectionObserver' in window)) return;
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+  links.forEach(function(a){
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+    if(h){ map[id] = a; heads.push(h); }
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting && map[e.target.id]){
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+        map[e.target.id].classList.add('is-active');
+      }
+    });
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+  heads.forEach(function(h){ io.observe(h); });
+})();
+</script>
+</section>{% endraw %}

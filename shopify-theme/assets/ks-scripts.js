@@ -1,0 +1,2 @@
+(function(){var __sections__={};(function(){for(var i=0,s=document.getElementById("sections-script").getAttribute("data-sections").split(",");i<s.length;i++)__sections__[s[i]]=!0})(),(function(){if(!(!__sections__.FAQs&&!Shopify.designMode))try{$(document).on("click",".faq-titlees",function(){$(this).closest(".faq-wrapss").toggleClass("faqss-active"),$(this).next(".faq-bodys").slideToggle()})}catch(e){console.error(e)}})()})();
+//# sourceMappingURL=/s/files/1/0541/4132/1390/t/185/compiled_assets/scripts.js.map

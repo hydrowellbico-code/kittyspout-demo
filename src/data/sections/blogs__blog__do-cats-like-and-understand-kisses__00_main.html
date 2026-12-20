@@ -1,0 +1,425 @@
+<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/blog">Blogs</a></li>
+
+      <li aria-current="page">What Cats Understand When You Kiss Them</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">What Cats Understand When You Kiss Them</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-10-22">22 Oct 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>8 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/kissing-cat-compressed-1-1673229283812_97b800bf-a93c-48c9-9571-3b0aeec8db86.webp"
+
+               srcset="/cdn/shop/articles/kissing-cat-compressed-1-1673229283812_97b800bf-a93c-48c9-9571-3b0aeec8db86.webp 700w, /cdn/shop/articles/kissing-cat-compressed-1-1673229283812_97b800bf-a93c-48c9-9571-3b0aeec8db86.webp 1100w, /cdn/shop/articles/kissing-cat-compressed-1-1673229283812_97b800bf-a93c-48c9-9571-3b0aeec8db86.webp 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="Kissing a kitty"
+
+               width="1400" height="700" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-cats-understand-kisses-through-scent-and-grooming-1">Cats Understand Kisses Through Scent And Grooming</a></li><li><a href="#sec-whether-your-cat-likes-being-kissed-depends-on-who-closes-the-gap-2">Whether Your Cat Likes Being Kissed Depends On Who Closes The Gap</a></li><li><a href="#sec-keep-kisses-on-the-head-and-off-the-lips-3">Keep Kisses On The Head And Off The Lips</a></li><li><a href="#sec-the-slow-blink-is-the-kiss-your-cat-understands-4">The Slow Blink Is The Kiss Your Cat Understands</a></li><li><a href="#sec-whisker-friendly-drinking-for-a-face-this-sensitive-5">Whisker-Friendly Drinking For A Face This Sensitive</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p dir="ltr"><span>Your cat doesn't know what a kiss is, because cats have no kiss of their own. When you kiss your cat on the head, it reads your kiss through things it already understands, like rubbing faces and grooming.</span></p>
+<p dir="ltr"><span>That's why the same kiss can earn a lean-in one day and a walk-off the next. Who's giving it matters too. Many cats welcome a kiss from their own person and dodge one from a guest, and your tone of voice plays a big part.</span></p>
+<p dir="ltr"><span>This guide explains how to tell when your cat is enjoying a kiss and where on the head to aim. For a gesture your cat understands far better than any kiss, try the slow blink that cats use with each other.</span></p>
+<h2 id="sec-cats-understand-kisses-through-scent-and-grooming-1" dir="ltr"><span>Cats Understand Kisses Through Scent And Grooming</span></h2>
+<p dir="ltr"><span>A kiss isn't in a cat's vocabulary, so your cat files it under the closest things it does know. That translation is why a kiss lands so differently from one cat to the next.</span></p>
+<h3 dir="ltr"><span>A Kiss Reads To Your Cat Like A Head Bunt Or A Lick</span></h3>
+<p dir="ltr"><span>Watch two cats that get along and you'll see them rub faces and groom each other.</span></p>
+<p dir="ltr"><span>Your lips land on the same part of the head, so a kiss reads to your cat as a head bunt or a friendly lick.</span></p>
+<p dir="ltr"><span>Head bunting works through scent glands on the cheeks and temples. Some owners call it head-butting. Each rub mixes the two cats' smells into one shared group scent.</span></p>
+<p dir="ltr"><span>Licking is the other half of that bond. Friendly cats groom each other where they can't reach themselves, mostly the head and neck.</span></p>
+<h3 dir="ltr"><span>Your Cat Learns That A Kiss Comes With Love</span></h3>
+<p dir="ltr"><span>Your voice does more of the work here than your lips: cats know a kiss is friendly mostly from how you sound while you give it. In a study published in </span><a href="https://link.springer.com/article/10.1007/s10071-022-01674-w"><span>Animal Cognition</span></a><span>, cats reacted to speech aimed at them when their own person spoke, and showed no such difference when a stranger said the same words.</span></p>
+<p dir="ltr"><span>Beyond your voice, many cats treat their person as a safe base, which is why the same kiss can go down well from you and badly from a guest.</span></p>
+<p dir="ltr"><span>What your cat recognizes is you, and a kiss gets its meaning from that. Keep your voice low and soft, and follow it with a slow stroke along the cheek.</span></p>
+<h3 dir="ltr"><span>Kittens Learn It From Whoever Handles Them Early</span></h3>
+<p dir="ltr"><span>How readily a cat accepts a face up close is set early in life. Kittens handled gently by several different people in their first couple of months tend to grow into cats that seek out human contact.</span></p>
+<p dir="ltr"><span>A kitten handled by one person often bonds hard to that person and stays wary of other people. Our guide to </span><a href="/blogs/blog/accepting-new-kitten"><span>signs your cat is accepting the new kitten</span></a><span> shows how that same early wariness plays out between cats.</span></p>
+<p dir="ltr"><span>If you're wondering whether kittens understand kisses, they're still learning what a face that close means. Short, gentle moments now shape your adult cat, and our </span><a href="/blogs/blog/cat-years"><span>cat years</span></a><span> guide shows how quickly that kitten stage passes in human terms.</span></p>
+<p dir="ltr"><span>An adult cat that missed out on early handling can still learn. It just takes longer, so let your cat set the pace.</span></p>
+<p dir="ltr"><span>We've seen shy adult cats start offering their heads for a kiss once they trust that nothing grabs them afterwards.</span></p>
+<h3 dir="ltr"><span>A Kissing Noise Works Because It Brings Attention</span></h3>
+<p dir="ltr"><span>Make a kissing noise across a room and plenty of cats come trotting over.</span></p>
+<p dir="ltr"><span>That sound is high and sharp, which a cat hears easily, and it usually comes right before a fuss or a treat.</span></p>
+<p dir="ltr"><span>Your cat learns that kissing noises mean attention is on its way, much as it learns what a rattling treat bag means. A cat whose owner never follows the sound with anything soon stops answering it.</span></p>
+<p dir="ltr"><span>To your cat, the call and the kiss are separate things. The smack works across a room, but up close that same sharp sound lands right beside an ear, so we keep our kisses quiet when we're face to face.</span></p>
+<h2 id="sec-whether-your-cat-likes-being-kissed-depends-on-who-closes-the-gap-2" dir="ltr"><span>Whether Your Cat Likes Being Kissed Depends On Who Closes The Gap</span></h2>
+<p><span><img loading="lazy" decoding="async" src="/cdn/shop/files/kittyspout_website_-_Earn_18_commission._Give_your_audience_15_off._11.png" alt="" width="564" height="846" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p dir="ltr"><span>Some cats love kissing and some only put up with it. Which one you live with depends on how a kiss happens as much as on your cat.</span></p>
+<h3 dir="ltr"><span>Leaning In Or Bunting Back Means Yes</span></h3>
+<p dir="ltr"><span>A yes usually starts before you reach your cat. A tail held straight up as it walks over and a chin raised toward you both say it's happy to be close.</span></p>
+<p dir="ltr"><span>Up close, a cat that wants the kiss pushes its head back into your face. That bunt is the clearest yes you'll get, and with our own cats the giveaway is a cat that comes back for a second one.</span></p>
+<p dir="ltr"><span>Purring helps but can't settle it alone, because cats also purr when they're unsettled, so read it alongside the rest of its body language. A short chirp as you lean in is usually friendly, and our guide to </span><a href="/blogs/blog/cat-vocal"><span>why your cat is so vocal</span></a><span> explains its other sounds.</span></p>
+<h3 dir="ltr"><span>A Turned Head Or Flicking Tail Means Not Now</span></h3>
+<p dir="ltr"><span>Quiet signals carry a cat's no. It turns its head away while you're still leaning in.</span></p>
+<p dir="ltr"><span>Keep going and you'll see flattened ears, with tail flicking close behind.</span></p>
+<p dir="ltr"><span>Those signals are easy to miss, because cats rarely make a fuss about mild discomfort. In our experience owners pick up a cat's no far more reliably once they know to watch the ears and tail during the kiss itself.</span></p>
+<p dir="ltr"><span>Holding perfectly still can mean your cat is simply coping. Animals that only tolerate handling can be under more strain than ones that walk away, so stillness on its own is no yes.</span></p>
+<p dir="ltr"><span>Respecting those boundaries keeps a kiss safe for both of you. A cat pushed past them may swat or nip, and our guide to </span><a href="/blogs/blog/cat-bites"><span>cat bites</span></a><span> explains that warning bite in full.</span></p>
+<h3 dir="ltr"><span>Let Your Cat Close The Last Few Inches</span></h3>
+<p dir="ltr"><span>Offer your face and stop a hand's width short.</span></p>
+<p dir="ltr"><span>Wait a few seconds and let your cat decide whether to close that gap with a sniff or a rub.</span></p>
+<p dir="ltr"><span>Coming in fast pushes your face into its whiskers, often with a long stare. Both feel intense to a cat, even from a person it loves, and both crowd its personal space.</span></p>
+<p dir="ltr"><span>That pause matters to your cat's body chemistry. A </span><a href="https://europepmc.org/article/MED/42557850"><span>2026 study of 20 pet cats</span></a><span> sampled their saliva before and after four kinds of contact at home with their owners.</span></p>
+<p dir="ltr"><span>When owners stayed passive and let each cat come to them, oxytocin rose and the stress hormone cortisol fell.</span></p>
+<p dir="ltr"><span>Contact pushed on a cat produced the reverse.</span></p>
+<p dir="ltr"><span>When your cat steps in, one light kiss on top of the head is plenty. A hesitant cat gets the same message from gentle petting under the chin, with no face in its space.</span></p>
+<p dir="ltr"><span>Hugs break that rule, because they close the gap for your cat. Being held tight can feel like restraint to an animal that is both hunter and hunted, so let a cat that dislikes hugs come and sit with you instead.</span></p>
+<h3 dir="ltr"><span>A Cat That Suddenly Pulls Away May Be In Pain</span></h3>
+<p dir="ltr"><span>Sometimes a cat that has always taken kisses starts pulling away.</span></p>
+<p dir="ltr"><span>A change in how a friendly cat responds to touch is often one of the first signs that something hurts.</span></p>
+<p dir="ltr"><span>Pain around the head is easy to overlook, even for attentive owners. Gum disease is common in adult cats, an infected ear makes one side of the face sore, and a stiff neck can make a cat dodge a hand reaching for it.</span></p>
+<p dir="ltr"><span>Watch for pawing at the mouth or head shaking, or a cat that chews on one side. If any of that comes with a new dislike of kisses, book a check with your vet and don't put it down to mood.</span></p>
+<p dir="ltr"><span>We work closely with our in-house vets, and a sudden change in how a cat handles touch is something they'd want looked at promptly. Your own vet can examine mouth and ears in a way no article can.</span></p>
+<h2 id="sec-keep-kisses-on-the-head-and-off-the-lips-3" dir="ltr"><span>Keep Kisses On The Head And Off The Lips</span></h2>
+<p dir="ltr"><span>Away from the crown, cheeks and the strip between eye and ear are where most cats welcome a face. Keep your hands well away from its tail base, which is far more likely to earn a glare.</span></p>
+<p><img loading="lazy" decoding="async" src="/cdn/shop/files/image1.png" alt="" width="503" height="333" style="display: block; margin-left: auto; margin-right: auto;"></p>
+<p dir="ltr"><span>Where cats welcome contact: temples, cheeks and chin, and the tail base to avoid</span></p>
+<p dir="ltr"><span>Lips are a different story. Cats carry bacteria in their mouths that can make people ill if saliva reaches an open cut or sore, although most people who live with cats never have a problem.</span></p>
+<p dir="ltr"><span>Skip kisses when either of you is unwell, and wash your hands after a lick. Take extra care around kittens or a cat that hunts, and if your immune system is weakened, keep licks away from your face altogether.</span></p>
+<p dir="ltr"><span>Whatever is on your skin matters too, because your cat grooms off anything that lands on its fur. In August 2026 a </span><a href="https://www.vettimes.com/clinical/small-animal/minoxidil-toxicosis-in-felines"><span>review of minoxidil poisoning</span></a><span> in cats and dogs listed licking an owner's freshly treated scalp or beard among the ways pets are exposed, and tiny amounts of this hair-loss treatment can be dangerous.</span></p>
+<p dir="ltr"><span>Medicated creams call for the same caution, so keep treated skin away from your cat until the product has dried or been washed off.</span></p>
+<h2 id="sec-the-slow-blink-is-the-kiss-your-cat-understands-4" dir="ltr"><span>The Slow Blink Is The Kiss Your Cat Understands</span></h2>
+<p dir="ltr"><span>Cats know a slow blink far better than a kiss, because a slow blink is a gesture they use themselves. Between cats a long, hard stare reads as a challenge, and a slow blink breaks it as a sign of trust and affection.</span></p>
+<p dir="ltr"><span>Answering your cat in its own language is simpler than it sounds. Researcher </span><a href="https://www.sciencedaily.com/releases/2020/10/201007123031.htm"><span>Karen McComb</span></a><span>'s method is to narrow your eyes “as you would in a relaxed smile, followed by closing your eyes for a couple of seconds”.</span></p>
+<p dir="ltr"><span>In those experiments cats answered with eye narrowing of their own and were more willing to approach a person who had blinked at them. Try it when your cat is settled on a chair across from you, and if it blinks back, you've had the closest thing to a kiss your cat can give.</span></p>
+<p dir="ltr"><span>Lying pressed against your leg is one of those signals, the same way a cat would settle against another friendly cat to show it's completely relaxed. Kneading on your lap belongs to that same family. Our guide to </span><a href="/blogs/blog/knead"><span>why cats knead</span></a><span> explains that one in more detail.</span></p>
+<h2 id="sec-whisker-friendly-drinking-for-a-face-this-sensitive-5" dir="ltr"><span>Whisker-Friendly Drinking For A Face This Sensitive</span></h2>
+<p><span><img loading="lazy" decoding="async" src="/cdn/shop/files/listicle_images_27.png" alt=""></span></p>
+<p dir="ltr"><span>A water bowl meets your cat's face several times a day, and a cat that's comfortable there drinks more.</span></p>
+<p dir="ltr"><span>The KittySpout Wireless Fountain 2.0 answers that with a wide, whisker-friendly bowl, so the face you kiss never has to squeeze in to drink. Its pump runs under 25 decibels, far quieter than a smacking kiss beside the ear.</span></p>
+<p dir="ltr"><span>Reading your cat's face is the whole skill behind a welcome kiss and it works at the water bowl too, so notice whether yours drinks without hesitating. See how yours takes to the Wireless Fountain 2.0 from our </span><a href="/"><span>wide-bowl water fountains for cats</span></a><span>.</span></p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-cats-understand-kisses-through-scent-and-grooming-1">Cats Understand Kisses Through Scent And Grooming</a></li><li><a href="#sec-whether-your-cat-likes-being-kissed-depends-on-who-closes-the-gap-2">Whether Your Cat Likes Being Kissed Depends On Who Closes The Gap</a></li><li><a href="#sec-keep-kisses-on-the-head-and-off-the-lips-3">Keep Kisses On The Head And Off The Lips</a></li><li><a href="#sec-the-slow-blink-is-the-kiss-your-cat-understands-4">The Slow Blink Is The Kiss Your Cat Understands</a></li><li><a href="#sec-whisker-friendly-drinking-for-a-face-this-sensitive-5">Whisker-Friendly Drinking For A Face This Sensitive</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/ks-logo.gif" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "What Cats Understand When You Kiss Them",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/do-cats-like-and-understand-kisses" },
+
+  "inLanguage": "en",
+
+  "description": "Cats have no kiss of their own, but they read yours through scent and grooming. How to tell if your cat likes it, kiss it safely, and say it the cat way.",
+
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/kissing-cat-compressed-1-1673229283812_97b800bf-a93c-48c9-9571-3b0aeec8db86.webp?v=1673231435\u0026width=1400" ],
+
+  "datePublished": "2026-10-22T00:00:00-06:00",
+
+  "dateModified": "2026-10-22T09:17:38-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "KittySpout Team",
+
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+
+  "name": "KittySpout",
+
+  "url": "https:\/\/www.kittyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

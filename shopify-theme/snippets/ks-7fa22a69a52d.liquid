@@ -1,0 +1,349 @@
+{% raw %}<section id="shopify-section-template--28284233482460__whisker" class="shopify-section ks-whisker-adv"><link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&family=Lora:ital,wght@0,600;1,500&family=Source+Sans+3:wght@400;700&display=swap" rel="stylesheet"><style>
+  
+    #shopify-section-announcement-bar, .announcement-bar, .announcement-bar-section,
+    #shopify-section-announcement, .header-promo, .announcement_bar,
+    .shopify-section-group-header-group .announcement-bar { display: none !important; }
+  
+  
+    header.site-header, .site-header, .header-wrapper, .section-header,
+    .shopify-section-group-header-group .section-header,
+    .shopify-section-group-header-group sticky-header,
+    .shopify-section-group-header-group .header-wrapper,
+    [id*="shopify-section"][id*="__header"] { display: none !important; }
+    .main-content { padding-top: 0 !important; margin-top: 0 !important; }
+  
+  
+    footer.site-footer, .site-footer, .footer-wrapper,
+    body > .shopify-section-group-footer-group,
+    .shopify-section-group-footer-group { display: none !important; }
+  
+  /* A hidden store popup can still lock scrolling (SOP §17.6). */
+  html, body { overflow: visible !important; position: static !important; inset: auto !important; }
+
+  #wr-template--28284233482460__whisker {
+    --wr-page: #ffffff; --wr-mast-bg: #7a1f2b; --wr-mast-text: #ffffff;
+    --wr-heading: #1d1a1b; --wr-body: #262224; --wr-muted: #5c5458; --wr-link: #0f6e63;
+    --wr-pull-bg: #fbefea; --wr-pull-rule: #7a1f2b; --wr-pull-text: #4d3a3f;
+    --wr-cta-bg: #0f6e63; --wr-cta-text: #ffffff;
+    --wr-rev-bg: #f3f1f0; --wr-rev-border: #2a2627; --wr-rev-text: #4d4d4d; --wr-star: #00b67a;
+    --wr-card-border: #1d1a1b; --wr-card-bg: #ffffff; --wr-guar-bg: #1d1a1b; --wr-guar-text: #ffffff;
+    --wr-card-btn-bg: #7a1f2b; --wr-card-btn-text: #ffffff;
+    --wr-bar-bg: #0f6e63; --wr-bar-text: #ffffff;
+
+    --wr-container: 1200px; --wr-article: 748px; --wr-card: 388px;
+    --wr-gutter: 20px; --wr-pt: 31px; --wr-pb: 48px;
+    --wr-sticky-top: 32px;
+    --wr-para: 25px; --wr-block: 30px; --wr-img-r: 25px;
+    --wr-lh: 1.3;
+    --wr-card-r: 25px; --wr-card-bw: 1px;
+    --wr-logo-h: 46px; --wr-tp-scale: 0.84;
+    --wr-card-btn-h: 70px;
+    --wr-bar-w: 1000px; --wr-bar-off: 40px; --wr-bar-h: 54px; --wr-bar-r: 5px;
+    --wr-mast-pad: 13px;
+
+    --fs-mast: 27px; --fs-h1: 33px; --fs-date: 16px; --fs-pull: 16px;
+    --fs-sub: 26px; --fs-subsm: 20px; --fs-body: 19px;
+    --fs-card-h: 23px; --fs-card-p: 16px; --fs-card-btn: 23px;
+    --fs-bar: 16px; --fs-footer: 14px;
+
+    --f-head: "Libre Franklin", Arial, Helvetica, sans-serif;
+    --f-serif: "Lora", Georgia, "Times New Roman", serif;
+    --f-body: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+    background: var(--wr-page); color: var(--wr-body); font-family: var(--f-body);
+  }
+  @media screen and (max-width: 767px) {
+    #wr-template--28284233482460__whisker {
+      --wr-gutter: 20px; --wr-pt: 25px; --wr-pb: 30px;
+      --wr-para: 23px; --wr-block: 20px; --wr-img-r: 16px;
+      --wr-tp-scale: 0.76; --wr-card-btn-h: 58px;
+      --wr-bar-h: 67px; --wr-mast-pad: 12px;
+      --fs-mast: 22px; --fs-h1: 23px; --fs-date: 14px; --fs-pull: 14px;
+      --fs-sub: 20px; --fs-subsm: 20px; --fs-body: 18px;
+      --fs-card-h: 20px; --fs-card-p: 14px; --fs-card-btn: 20px;
+      --fs-bar: 14px; --fs-footer: 13px;
+    }
+  }
+
+  #wr-template--28284233482460__whisker, #wr-template--28284233482460__whisker * { box-sizing: border-box; }
+  #wr-template--28284233482460__whisker img { max-width: 100%; display: block; }
+  #wr-template--28284233482460__whisker a { color: inherit; }
+
+  #wr-template--28284233482460__whisker .wr-mast { background: var(--wr-mast-bg); color: var(--wr-mast-text); }
+  #wr-template--28284233482460__whisker .wr-mast-in { max-width: calc(var(--wr-container) + var(--wr-gutter) * 2); margin: 0 auto; padding: var(--wr-mast-pad) var(--wr-gutter); display: flex; align-items: baseline; gap: 14px; }
+  #wr-template--28284233482460__whisker .wr-mast-name { font-family: var(--f-serif); font-weight: 600; font-size: var(--fs-mast); line-height: 1.33; letter-spacing: .2px; }
+  #wr-template--28284233482460__whisker .wr-mast-name i { font-style: italic; font-weight: 500; }
+  #wr-template--28284233482460__whisker .wr-mast-sec { font-family: var(--f-head); font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; opacity: .82; border-left: 1px solid currentColor; padding-left: 14px; }
+
+  #wr-template--28284233482460__whisker .wr-wrap { max-width: calc(var(--wr-container) + var(--wr-gutter) * 2); margin: 0 auto; padding: var(--wr-pt) var(--wr-gutter) var(--wr-pb);
+    display: grid; grid-template-columns: minmax(0, var(--wr-article)) var(--wr-card); justify-content: space-between; align-items: start; }
+  #wr-template--28284233482460__whisker .wr-article { min-width: 0; }
+  #wr-template--28284233482460__whisker .wr-h1 { font-family: var(--f-head); font-weight: 700; font-size: var(--fs-h1); line-height: 1.3; color: var(--wr-heading); margin: 0; text-wrap: balance; }
+  #wr-template--28284233482460__whisker .wr-date { font-family: var(--f-head); font-size: var(--fs-date); line-height: 1.8; color: var(--wr-heading); margin: 0; }
+  #wr-template--28284233482460__whisker .wr-share { display: flex; gap: 6px; height: 33px; align-items: center; margin: 0 0 22px; }
+  #wr-template--28284233482460__whisker .wr-share span { width: 22px; height: 22px; border-radius: 3px; display: grid; place-items: center; font: 700 10px/1 var(--f-head); color: #fff; }
+  #wr-template--28284233482460__whisker .wr-share .s0 { background: #fff; color: #444; border: 1px solid #ddd; }
+  #wr-template--28284233482460__whisker .wr-share .s1 { background: #3b5998; } #wr-template--28284233482460__whisker .wr-share .s2 { background: #1d9bf0; }
+  #wr-template--28284233482460__whisker .wr-share .s3 { background: #c8232c; } #wr-template--28284233482460__whisker .wr-share .s4, #wr-template--28284233482460__whisker .wr-share .s5 { background: #222; }
+  #wr-template--28284233482460__whisker .wr-pull { background: var(--wr-pull-bg); border-left: 4px solid var(--wr-pull-rule); padding: 10px 14px 10px 12px; margin: 0 0 var(--wr-block);
+    font-family: var(--f-serif); font-style: italic; font-weight: 500; font-size: var(--fs-pull); line-height: 1.8; color: var(--wr-pull-text); }
+
+  #wr-template--28284233482460__whisker .wr-blk { margin: 0 0 var(--wr-block); }
+  #wr-template--28284233482460__whisker .wr-sub { font-family: var(--f-serif); font-weight: 600; font-size: var(--fs-sub); line-height: 1.3; color: var(--wr-heading); text-wrap: balance; }
+  #wr-template--28284233482460__whisker .wr-sub.is-small { font-size: var(--fs-subsm); }
+  #wr-template--28284233482460__whisker .wr-media { border-radius: var(--wr-img-r); overflow: hidden; }
+  #wr-template--28284233482460__whisker .wr-media img { width: 100%; height: auto; }
+  #wr-template--28284233482460__whisker .wr-media.is-contain { background: #fff; }
+  #wr-template--28284233482460__whisker .wr-copy { margin-bottom: calc(var(--wr-block) - var(--wr-para)); }
+  #wr-template--28284233482460__whisker .wr-copy p, #wr-template--28284233482460__whisker .wr-copy ul, #wr-template--28284233482460__whisker .wr-copy ol {
+    font-family: var(--f-body); font-size: var(--fs-body); line-height: var(--wr-lh); color: var(--wr-body); margin: 0 0 var(--wr-para); }
+  #wr-template--28284233482460__whisker .wr-copy ul, #wr-template--28284233482460__whisker .wr-copy ol { padding-left: 1.1em; }
+  #wr-template--28284233482460__whisker .wr-copy li + li { margin-top: calc(var(--wr-para) * 0.4); }
+  #wr-template--28284233482460__whisker .wr-copy a { color: var(--wr-link); font-weight: 700; }
+
+  #wr-template--28284233482460__whisker .wr-cta { display: flex; align-items: center; justify-content: center; width: 100%; min-height: var(--cta-h); padding: 8px 16px; background: var(--wr-cta-bg); color: var(--wr-cta-text);
+    text-align: center; text-decoration: none; font: 700 var(--cta-fs)/1.6 var(--f-head); letter-spacing: .4px; text-transform: uppercase; }
+  #wr-template--28284233482460__whisker .wr-cta-note { font-family: var(--f-head); font-weight: 600; font-size: 15px; line-height: 1.6; color: var(--wr-muted); text-align: center; margin: 10px 0 var(--wr-block); }
+
+  #wr-template--28284233482460__whisker .wr-reviews { display: flex; flex-direction: column; gap: 21px; }
+  #wr-template--28284233482460__whisker .wr-rev { border: 1px solid var(--wr-rev-border); border-radius: 8px; }
+  #wr-template--28284233482460__whisker .wr-rev-in { background: var(--wr-rev-bg); border-radius: 8px; padding: 12px; }
+  #wr-template--28284233482460__whisker .wr-rev p { font-family: var(--f-body); font-size: var(--rev-fs); line-height: 1.8; color: var(--wr-rev-text); margin: 0; }
+  #wr-template--28284233482460__whisker .wr-rev .who { display: flex; align-items: center; gap: 8px; margin-top: 6px; font: 700 14px/1.2 var(--f-head); color: var(--wr-heading); }
+  #wr-template--28284233482460__whisker .wr-rev .src { font-weight: 400; color: var(--wr-muted); }
+  #wr-template--28284233482460__whisker .wr-stars { display: inline-flex; gap: 2px; }
+  #wr-template--28284233482460__whisker .wr-stars i { width: 14px; height: 14px; background: var(--wr-star); display: inline-grid; place-items: center; }
+  #wr-template--28284233482460__whisker .wr-stars i::after { content: "\2605"; color: #fff; font-size: 10px; font-style: normal; line-height: 1; }
+
+  #wr-template--28284233482460__whisker .wr-card-col { position: sticky; top: var(--wr-sticky-top); }
+  #wr-template--28284233482460__whisker .wr-card { border: var(--wr-card-bw) solid var(--wr-card-border); border-radius: var(--wr-card-r); overflow: hidden; background: var(--wr-card-bg); }
+  #wr-template--28284233482460__whisker .wr-card-top { min-height: 168px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 14px 12px 10px; }
+  #wr-template--28284233482460__whisker .wr-logo { height: var(--wr-logo-h); width: auto; max-width: 80%; object-fit: contain; }
+  #wr-template--28284233482460__whisker .wr-tp { width: 420px; display: flex; justify-content: center; transform: scale(var(--wr-tp-scale)); transform-origin: center center;
+    margin: calc(-12px * (1 - var(--wr-tp-scale))) calc(-210px * (1 - var(--wr-tp-scale))); }
+  #wr-template--28284233482460__whisker .wr-tp .tp-reviews-bar { justify-content: center !important; margin: 0 !important; width: auto !important; }
+  #wr-template--28284233482460__whisker .wr-guar { background: var(--wr-guar-bg); color: var(--wr-guar-text); border-radius: 4px; padding: 5px 10px; font: 800 12px/1 var(--f-head); letter-spacing: .6px; text-transform: uppercase; }
+  #wr-template--28284233482460__whisker .wr-card-h { font-family: var(--f-head); font-weight: 700; font-size: var(--fs-card-h); line-height: 1.3; color: var(--wr-heading); text-align: center; margin: 22px 22px 22px; text-wrap: balance; }
+  #wr-template--28284233482460__whisker .wr-card-img { aspect-ratio: 1 / 1; background: #fff; }
+  #wr-template--28284233482460__whisker .wr-card-img img { width: 100%; height: 100%; object-fit: cover; }
+  #wr-template--28284233482460__whisker .wr-card-p { font-family: var(--f-head); font-weight: 700; font-size: var(--fs-card-p); line-height: 1.8; color: var(--wr-body); text-align: center; margin: 22px 26px 24px; }
+  #wr-template--28284233482460__whisker .wr-card-btn { display: flex; align-items: center; justify-content: center; min-height: var(--wr-card-btn-h); padding: 12px 20px; background: var(--wr-card-btn-bg); color: var(--wr-card-btn-text);
+    text-decoration: none; font: 700 var(--fs-card-btn)/1.3 var(--f-head); border-radius: 0 0 calc(var(--wr-card-r) - var(--wr-card-bw)) calc(var(--wr-card-r) - var(--wr-card-bw)); }
+  #wr-template--28284233482460__whisker .wr-card-btn:hover, #wr-template--28284233482460__whisker .wr-cta:hover, #wr-template--28284233482460__whisker .wr-bar a:hover { filter: brightness(1.08); }
+
+  #wr-template--28284233482460__whisker .wr-foot { text-align: center; font-family: var(--f-head); font-size: var(--fs-footer); line-height: 2; color: var(--wr-muted); padding: 0 var(--wr-gutter) 90px; }
+  #wr-template--28284233482460__whisker .wr-foot a { text-decoration: underline; margin-left: 4px; }
+
+  #wr-template--28284233482460__whisker .wr-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: flex; justify-content: center; padding: 0 var(--wr-gutter) var(--wr-bar-off);
+    pointer-events: none; opacity: 0; transform: translateY(12px); transition: opacity .25s, transform .25s; }
+  #wr-template--28284233482460__whisker .wr-bar.is-on { opacity: 1; transform: none; pointer-events: auto; }
+  #wr-template--28284233482460__whisker .wr-bar a { display: flex; align-items: center; justify-content: center; width: var(--wr-bar-w); max-width: 100%; min-height: var(--wr-bar-h); padding: 10px;
+    border-radius: var(--wr-bar-r); background: var(--wr-bar-bg); color: var(--wr-bar-text); text-decoration: none; font: 800 var(--fs-bar)/1.6 var(--f-head); letter-spacing: .6px; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
+  @media (prefers-reduced-motion: reduce) { #wr-template--28284233482460__whisker .wr-bar { transition: none; } }
+
+  @media screen and (max-width: 767px) {
+    #wr-template--28284233482460__whisker .wr-mast-sec { display: none; }
+    #wr-template--28284233482460__whisker .wr-wrap { grid-template-columns: minmax(0, 1fr); row-gap: 42px; }
+    #wr-template--28284233482460__whisker .wr-h1 { margin-bottom: 6px; }
+    #wr-template--28284233482460__whisker .wr-pull { margin-bottom: 30px; }
+    #wr-template--28284233482460__whisker .wr-reviews { padding: 0 13px; gap: 46px; }
+    #wr-template--28284233482460__whisker .wr-card-col { position: static; }
+    #wr-template--28284233482460__whisker .wr-card-top { min-height: 0; padding: 16px 12px 12px; }
+    #wr-template--28284233482460__whisker .wr-card-h { margin: 20px 16px; }
+    #wr-template--28284233482460__whisker .wr-card-p { margin: 20px 22px; }
+    #wr-template--28284233482460__whisker .wr-bar { padding: 0; }
+    #wr-template--28284233482460__whisker .wr-bar a { width: 100%; border-radius: 0; }
+  }
+</style>
+
+<div id="wr-template--28284233482460__whisker" class="wr-root">
+  <header class="wr-mast"><div class="wr-mast-in">
+    <div class="wr-mast-name">The Whisker <i>Report</i></div><div class="wr-mast-sec">Katzengesundheit &amp; Wohlbefinden</div></div></header>
+
+  <div class="wr-wrap">
+    <article class="wr-article">
+      <h1 class="wr-h1">Tierärztin warnt: „Den Wassernapf Ihrer Katze täglich zu schrubben, treibt sie still und leise in Richtung Nierenerkrankung“</h1>
+      <p class="wr-date" data-wr-date data-auto="true" data-time="um 9:17 Uhr EST">7. Nov. 2026 um 9:17 Uhr EST</p><div class="wr-share" aria-hidden="true"><span class="s0">&lt;</span><span class="s1">f</span><span class="s2">x</span><span class="s3">p</span><span class="s4">@</span><span class="s5">&#9113;</span></div><p class="wr-pull">„Jeder Katzenbesitzer, der den Napf täglich schrubbt, glaubt, ihn sauber zu halten. In Wahrheit verschlimmert er das unsichtbare Problem.“ —Dr. Katie, DVM</p><div class="wr-media wr-blk" ><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-bowl-scrub-hero.jpg?v=1797177022" alt="Hände schrubben einen Katzenwassernapf an der Spüle, während eine Tigerkatze zusieht, mit vergrößerter Ansicht von Biofilm-Bakterien" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-bowl-scrub-hero.jpg?v=1797177022 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk" >Sie schrubben den Wassernapf Ihrer Katze jeden Tag. Genau das ist das Problem.</h2><div class="wr-copy" ><p>Wenn Sie den Wassernapf Ihrer Katze jeden einzelnen Tag spülen …</p><p>… dann tun Sie bereits mehr als die meisten Katzenbesitzer. Und trotzdem funktioniert es nicht.</p><p>Denn Schrubben macht einen Katzennapf nicht sauber.</p><p>Der Schleim, den Sie nicht vollständig sehen können, heißt Biofilm, und er bildet sich innerhalb weniger Stunden nach jeder Wäsche neu.</p><p>Schlimmer noch: Das Schrubben ist mit ein Grund, warum er immer wiederkommt.</p><p>Also kommt Ihre Katze, nimmt zwei Schlucke und geht wieder. Sie denken, sie ist wählerisch. In Wahrheit meidet sie das Wasser.</p><p>Sie riecht, was im Inneren dieses Napfs lebt, selbst wenn er für Sie blitzsauber aussieht.</p><p>Ich sehe das nicht bei nachlässigen Besitzern. Die saubersten Haushalte, die ich kenne, haben es auch.</p><p>Es liegt daran, was Schrubben mit einem Napf macht, und warum Katzen mit einem vollen, frisch gespülten Wassernapf trotzdem nicht genug trinken.</p><p>Zu geringe Wasseraufnahme hängt mit Nierenerkrankungen, Blasensteinen und Harnwegsinfekten zusammen.</p><p>Und wenn es bei einer Untersuchung auffällt, ist der Schaden an den Nieren oft schon entstanden.</p><p>Hier ist, was in diesem Napf wirklich vor sich geht, und der eine Test, der es in fünf Sekunden beweist.</p></div><div class="wr-media wr-blk" ><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-vet-exam-table.jpg?v=1797177022" alt="Eine erschöpfte Katze liegt auf dem Untersuchungstisch, während die Tierärztin den Kopf in die Hände stützt" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-vet-exam-table.jpg?v=1797177022 1500w" width="1500" height="1500" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk" >Warum Schrubben den Napf Ihrer Katze nicht sauber macht</h2><div class="wr-copy" ><p>Ich bin Dr. Katie. Ich bin Tierärztin, und über die Flüssigkeitsversorgung von Katzen spreche ich häufiger als über alles andere.</p><p>Es beginnt immer gleich. Ein Besitzer bringt eine Katze, deren Urin zu konzentriert ist oder deren Nierenwerte langsam steigen.</p><p>„Ich verstehe das nicht“, sagen sie mir. „Ich schrubbe ihren Napf jeden Abend. Heißes Wasser, Spülmittel, das volle Programm!“</p><p>Dann bitte ich sie, nach Hause zu gehen und am nächsten Morgen mit dem Finger über die Innenseite des Napfs zu fahren.</p><p>Sie rufen mich immer zurück. Ein glitschiger Belag an den Wänden. Ein rosa oder orangefarbener Ring genau an der Wasserlinie. Weniger als einen Tag nach dem Schrubben.</p></div><div class="wr-media wr-blk" ><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-bowl-finger-test.jpg?v=1797177022" alt="Eine Fingerspitze mit einem leichten rosa Fleck über einem gespülten Katzenwassernapf mit einer dünnen rosa Linie an der Wasserlinie" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-bowl-finger-test.jpg?v=1797177022 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><div class="wr-copy" ><p>Und zwar aus folgendem Grund.</p><p>Jedes Mal, wenn Sie einen Plastiknapf schrubben, hinterlässt Ihr Schwamm winzige Kratzer. Ebenso die raue Zunge Ihrer Katze bei jedem Trinken.</p><p>Jeder Kratzer ist ein Ort, an dem sich Bakterien festsetzen können, wo Ihr Schwamm nicht hinkommt.</p><p>Schrubben entfernt die oberste Schicht. Die Bakterien in den Kratzern überleben, und der Film bildet sich innerhalb weniger Stunden nach jeder Wäsche neu.</p><p>Keramiknäpfe wirken glatter, aber der Film bildet sich trotzdem auf der Glasur, und eine abgeplatzte Glasur hält ihn noch besser fest.</p><p>Der Schwamm, mit dem Sie schrubben, ist noch schlimmer. In der NSF-Keimstudie, die ich Ihnen unten zeige, war der Spülschwamm der keimreichste aller abgestrichenen Gegenstände.</p><p>Je fester Sie also schrubben, desto mehr Verstecke geben Sie ihm.</p></div><div class="wr-media wr-blk" ><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-bowl-sponge-scratches.jpg?v=1797177022" alt="Ein frisch geschrubbter Plastiknapf voller Schwammkratzer mit rosa Film darin, mit vergrößerter Ansicht von Bakterien in einem Kratzer" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-bowl-sponge-scratches.jpg?v=1797177022 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk" >Was wirklich im „sauberen“ Napf Ihrer Katze wächst</h2><div class="wr-copy" ><p>Ich erkläre es Ihnen Schritt für Schritt.</p><p>Bakterien sind überall. Sie gelangen mit dem Speichel Ihrer Katze hinein, mit Futterkrümeln aus ihren Schnurrhaaren und mit Staub aus der Luft.</p><p>Im offenen Wasser treiben sie für sich allein. Wissenschaftler nennen sie planktonische Bakterien, und allein lassen sie sich leicht wegspülen.</p><p>Doch sobald sie sich an der Wand eines Napfs niederlassen, verändern sie sich.</p><p>Das passiert dabei:</p><ul><li>Sie verankern sich an der Oberfläche, bei einem Plastiknapf tief in den Kratzern, und treiben nicht mehr umher</li><li>Sie beginnen, einen klebrigen Schleim zu bilden, die sogenannte extrazelluläre polymere Substanz oder EPS</li><li>Sie verständigen sich über chemische Botenstoffe, ein Vorgang namens Quorum Sensing, und bauen die Kolonie gemeinsam auf</li><li>Der Schleim wächst zu einem geschichteten Film, der die Bakterien darin vor Wasser und Seife schützt</li></ul></div><div class="wr-media wr-blk" ><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-bowl-biofilm-closeup.jpg?v=1797177022" alt="Eine dreifarbige Katze trinkt aus einem kleinen Keramiknapf mit rosa Filmring, mit vergrößerter Ansicht von Biofilm-Bakterien" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-bowl-biofilm-closeup.jpg?v=1797177022 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><div class="wr-copy" ><p>Dieser Film heißt Biofilm. Es ist der glitschige Belag, den Sie am Morgen nach dem Schrubben spüren.</p><p>Der rosa Ring an der Wasserlinie ist ein Bakterium namens Serratia marcescens. Es taucht überall auf, wo Wasser steht und das Chlor aus dem Leitungswasser verflogen ist. Allein schadet es Ihrer Katze nicht. Es ist der Teil des Biofilms, den Sie tatsächlich sehen können.</p><p>Seife und Schwamm wischen die Oberfläche ab. Die EPS hält die Kolonie darunter fest. Deshalb kommt er wieder, egal wie fest Sie schrubben.</p></div><div class="wr-media wr-blk" ><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-bowl-lab-swab.jpg?v=1797177022" alt="Eine Hand mit Handschuh nimmt einen Abstrich von einem Wassernapf neben Petrischalen mit wachsenden Bakterien und Schimmel" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-bowl-lab-swab.jpg?v=1797177022 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk" >Was Forscher in Futternäpfen fanden</h2><div class="wr-copy" ><p>Sie müssen sich nicht auf mein Wort verlassen.</p><p>2011 hat NSF International, die Organisation für öffentliche Gesundheit und Sicherheit, 30 Alltagsgegenstände in 22 freiwilligen Haushalten abgestrichen, um zu sehen, wo sich Keime verstecken.</p><p>Futternäpfe landeten auf Platz vier. Nur der Spülschwamm, die Küchenspüle und der Zahnbürstenhalter hatten mehr.</p><p>Der durchschnittliche Futternapf trug 1.476.612 Mikroorganismen pro 10 Quadratzentimeter.</p><p>Und in diesen Haushalten hatten die Futternäpfe:</p><ul><li>E. coli in 9 % der Haushalte</li><li>Staphylokokken in 14 %</li><li>Coliforme Bakterien, die Gruppe, zu der Darmbakterien gehören, in 18 %</li><li>Hefen und Schimmel in 45 %</li></ul><p>Das sind Näpfe, die gespült werden. So etwas sammelt sich in einem Napf, aus dem Ihre Katze jeden Tag trinkt.</p><p>Katzen stammen von Wüstentieren ab. Ihr Durstgefühl ist von Natur aus schwach, weshalb so viele von selbst nicht genug trinken. Füttern Sie eine Katze mit Trockenfutter, wird die Lücke größer.</p><p>Mit der Zeit hängt chronisch geringe Wasseraufnahme mit Nierenerkrankungen, Blasensteinen und Harnwegsinfekten zusammen, drei der häufigsten Probleme, die ich behandle.</p><p>Wenn also die einzige Wasserquelle im Haus komisch riecht, beschwert sich Ihre Katze nicht. Sie trinkt einfach weniger.</p></div><div class="wr-media wr-blk" ><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-bowl-still-water.jpg?v=1797177022" alt="Ein einen Tag alter Katzenwassernapf mit Krümeln, Partikeln und einem leichten rosa Ring, während eine Katze weggeht" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-bowl-still-water.jpg?v=1797177022 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk" >Warum stehendes Wasser es schlimmer macht</h2><div class="wr-copy" ><p>Selbst ein perfekt geschrubbter Napf hat ein zweites Problem: Das Wasser steht einfach nur da.</p><p>Mit jeder Stunde setzen sich Speichel, Futterkrümel und Staub darin ab, und die am Napf verbliebenen Bakterien haben alles, was sie brauchen.</p><p>Leitungswasser enthält Chlor, Sedimente und Mineralien und in manchen Haushalten Spuren von Schwermetallen. Katzen schmecken und riechen, was wir nicht bemerken.</p><p>Nachfüllen hilft nicht. Ausgießen und neu füllen hilft nicht. Der Napf selbst ist das Problem.</p><p>Also hören Sie auf, fester zu schrubben. Hören Sie auf, Ihrer Katze Wasser in einem Napf zu geben.</p></div><div class="wr-media wr-blk" ><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-bowl-plastic-vs-steel.jpg?v=1797177022" alt="Ein zerkratzter, schleimiger Plastiknapf neben dem glatten Edelstahlbecken eines Trinkbrunnens mit klarem Wasser" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-bowl-plastic-vs-steel.jpg?v=1797177022 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk" >Was eine sichere Wasserversorgung wirklich braucht</h2><div class="wr-copy" ><p>Die Wasserversorgung einer Katze braucht drei Dinge, die zusammenwirken: eine Oberfläche ohne Kratzer, in denen sich Biofilm verankern kann, einen Filter, der entfernt, was Katzen nicht mögen, und fließendes Wasser, das sie immer wieder anlockt.</p><p>Edelstahl erfüllt den ersten Punkt. Er ist porenfrei, Bakterien haben also nichts, woran sie haften, und nichts, worin sie sich verstecken können, selbst zwischen den Reinigungen. Es ist dasselbe Material, dem Sie bei Ihrem eigenen Kochgeschirr vertrauen.</p><p>Nach Jahren, in denen ich Edelstahl empfehle, gibt es einen Trinkbrunnen, auf den ich jeden Besitzer verweise: <a href="/products/2-2l-fountain" title="KittySpout 2.2L">KittySpout</a>.</p></div><div class="wr-media wr-blk" ><a href="/products/2-2l-fountain"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-2-2l-grey-cat-drinks-779c1e.jpg?v=1797177022" alt="Eine grau-weiße Katze trinkt aus dem KittySpout 2,2L Trinkbrunnen" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-2-2l-grey-cat-drinks-779c1e.jpg?v=1797177022 1500w" width="1500" height="1006" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</a></div><h2 class="wr-sub wr-blk" >Der Trinkbrunnen, den ich Katzenbesitzern empfehle</h2><div class="wr-copy" ><p>Der KittySpout 2,2L ist um ein Becken und einen Auslauf aus Edelstahl gebaut, es gibt also keinen zerkratzten Plastiknapf, in dem sich Biofilm verankern kann. Das Wasser bleibt in Bewegung und läuft durch eine dreischichtige Filterung, die 99 % der Verunreinigungen herausfiltert.</p><p>Er ist kompakt genug für eine Wohnung oder einen Einkatzenhaushalt, leise genug für das Schlafzimmer, und das ganze Becken kommt in die Spülmaschine. Kein abendliches Napfschrubben mehr.</p><p>Was mir Besitzer als Erstes erzählen, ist immer dasselbe: Ihre Katze ist direkt hingegangen und hat angefangen zu trinken. Katzen, die zwei Schlucke aus ihrem Napf nahmen und gingen, kommen den ganzen Tag zurück.</p></div><div class="wr-media wr-blk" ><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-cat-drinks-2-2l-living-room.jpg?v=1797177022" alt="Eine Tigerkatze trinkt im Wohnzimmer aus dem KittySpout 2,2L Trinkbrunnen" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-cat-drinks-2-2l-living-room.jpg?v=1797177022 1500w" width="1500" height="1500" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk" >Was Katzenbesitzer nach dem Wechsel bemerkt haben</h2><div class="wr-copy" ><p>Ich bin nicht die Einzige, die das gesehen hat. Das sind echte KittySpout-Bewertungen von Katzenbesitzern, die den Wassernapf gegen einen Trinkbrunnen getauscht haben.</p><p>„Dieses Produkt hat die Gesundheit unseres Katers gerettet. Er hat plötzlich nicht mehr aus seinem Napf getrunken. Jetzt trinkt er fröhlich aus dem Katzenbrunnen. Ausgezeichnet.“ —Rachel B., Trustpilot</p><p>„Meine zwei Katzen tranken am liebsten Wasser aus einem Plastikbecher im Waschbecken(!). Ich habe den KittySpout gekauft, um ihnen das abzugewöhnen, und es scheint zu funktionieren. Beide trinken jetzt fast nur noch aus dem Trinkbrunnen und betteln nicht mehr, dass ich den Becher ins Waschbecken stelle. Hurra!“ —ELeslie, Trustpilot</p><p>„Die Katzen trinken jetzt nicht mehr aus einem Wassernapf, nur noch aus dem Trinkbrunnen.“ —Woody F., Trustpilot</p></div><div class="wr-media wr-blk" ><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-2-2l-bengal-real.jpg?v=1797177022" alt="Eine Bengalkatze sitzt neben dem KittySpout 2,2L Trinkbrunnen" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-2-2l-bengal-real.jpg?v=1797177022 1500w" width="1500" height="1001" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk is-small" >Was macht den KittySpout 2,2L anders?</h2><div class="wr-copy" ><p>Nach Jahren der Empfehlung und den Rückmeldungen der Besitzer ist es das, was KittySpout auszeichnet:</p><ul><li><strong>Becken und Auslauf aus Edelstahl</strong>, porenfrei, sodass Bakterien nichts haben, woran sie haften können</li><li><strong>Fließendes, gefiltertes Wasser</strong> mit dreischichtiger Filterung, die 99 % der Verunreinigungen herausfiltert, darunter Haare, Schmutz und Chlor</li><li><strong>Leise Pumpe</strong> mit unter 25 dB, damit scheue Katzen nicht erschrecken</li><li><strong>Spülmaschinenfest</strong>, die Reinigung dauert also Minuten statt einer abendlichen Schrubbsession</li><li><strong>LED-Wasserstandsfenster</strong>, damit Sie sehen, wann nachgefüllt werden muss</li><li><strong>365-Tage-Zufriedenheitsgarantie</strong>, falls Ihre Katze ihn nicht annimmt</li></ul></div><div class="wr-media wr-blk" ><a href="/products/2-2l-fountain"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/image_1_03bc2f66-23de-4f60-8abe-21642b1c9dbc.png?v=1797176257" alt="Der KittySpout 2,2L mit seinen Gratis-Geschenken: Versand, Reinigungsset, Katzenspielzeug und Überraschungsgeschenk" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/image_1_03bc2f66-23de-4f60-8abe-21642b1c9dbc.png?v=1797176257 1080w" width="1500" height="1500" loading="lazy" sizes="(max-width: 767px) 100vw, 748px" style="object-position:79.395% 39.258%;">
+</a></div><h2 class="wr-sub wr-blk" >Wo bekomme ich den KittySpout 2,2L?</h2><div class="wr-copy" ><p>Wenn Sie Ihrer Katze helfen möchten, mehr zu trinken, und ihr Risiko für Nierenerkrankungen, Blasensteine und Harnwegsinfekte senken wollen … ohne jeden einzelnen Abend einen Wassernapf zu schrubben … dann sollten Sie sich das Angebot unten ansehen.</p><p>Gerade gibt es bei KittySpout 50 % Rabatt auf den 2,2L, mit Gratis-Geschenken und kostenlosem Versand bei jeder Bestellung.</p><p>Solche Angebote halten nicht lange, und die beliebtesten Trinkbrunnen sind schnell ausverkauft.</p><p>Wenn Sie diese Seite verlassen, ohne nachzusehen, gibt es keine Garantie, dass der Rabatt noch da ist, wenn Sie zurückkommen.</p></div><h2 class="wr-sub wr-blk" >Abgesichert durch eine 365-Tage-Zufriedenheitsgarantie</h2><div class="wr-copy" ><p>KittySpout gibt auf jeden Trinkbrunnen eine 365-Tage-Zufriedenheitsgarantie. Wenn Ihre Katze ihn nicht annimmt, reparieren, tauschen oder erstatten wir ihn innerhalb von 45 Tagen.</p><p>Bei Tausenden Bewertungen von Katzenbesitzern stehen die Chancen gut, dass Ihre Katze ihn lieben wird. Und falls nicht, haben Sie ein ganzes Jahr Zeit zu entscheiden.</p></div><div class="wr-media wr-blk" ><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-xray-bladder-stones.jpg?v=1797177022" alt="Ein Katzen-Röntgenbild mit rot eingekreisten Blasensteinen" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-xray-bladder-stones.jpg?v=1797177022 1500w" width="1500" height="837" loading="lazy" sizes="(max-width: 767px) 100vw, 748px">
+</div><h2 class="wr-sub wr-blk" >Wie lange wollen Sie diesen Napf noch schrubben?</h2><div class="wr-copy" ><p>Katzen, die Tag für Tag nicht genug trinken, haben ein höheres Risiko für:</p><ul><li>Nierenerkrankung</li><li>Blasensteine und Harnwegsverschlüsse</li><li>Harnwegsinfekte</li></ul><p>Das bedeutet viel Leid für Ihre Katze … und hohe Tierarztrechnungen.</p><p>Fahren Sie heute Abend mit dem Finger über die Innenseite des Napfs Ihrer Katze. Spüren Sie, was dort seit der letzten Wäsche gewachsen ist.</p><p>Warten Sie nicht, bis sich zuerst Anzeichen zeigen.</p><p>Warten Sie nicht auf diesen nächtlichen Notfallbesuch.</p><p>Sauberes, fließendes Wasser in einem Edelstahlbrunnen ist eines der einfachsten Dinge, mit denen Sie Ihrer Katze helfen können, jeden einzelnen Tag mehr zu trinken.</p><p>Für einen Bruchteil dessen, was ein einziger Notfallbesuch kostet, können Sie Ihrer Katze Wasser geben, das sie wirklich trinken möchte.</p><p>Sie haben die Wahl: weiter den Napf schrubben und auf das Beste hoffen, oder aufhören, Ihrer Katze Wasser in einem Napf zu geben.</p><p><a href="/products/2-2l-fountain" title="KittySpout 2.2L">Klicken Sie auf die Schaltfläche unten, um zu prüfen, ob der KittySpout 2,2L noch mit 50 % Rabatt erhältlich ist!</a></p><p>Ich wünschte, jeder Katzenbesitzer wüsste das, bevor er seinen ersten Wassernapf schrubbt.</p><p><strong>Warten Sie mit dem Wechsel nicht auf einen Tierarztbesuch. Die Gesundheit Ihrer Katze und Ihre Seelenruhe hängen von der Entscheidung ab, die Sie jetzt treffen.</strong></p></div><div  style="--cta-h: 46px; --cta-fs: 16px;" class="wr-cta-wrap" data-cta-m-h="68" data-cta-m-fs="14">
+              <a class="wr-cta" href="/products/2-2l-fountain">Rabatt anwenden und Verfügbarkeit prüfen</a><p class="wr-cta-note">Klicken Sie auf die Schaltfläche oben, um zu sehen, ob KittySpout noch 50 % Rabatt und kostenlosen Versand anbietet</p></div>
+            <style>@media screen and (max-width: 767px) { #wr-template--28284233482460__whisker [data-cta-m-h="68"][data-cta-m-fs="14"] { --cta-h: 68px; --cta-fs: 14px; } }</style><div class="wr-reviews"><div class="wr-rev"  style="--rev-fs: 16px;" data-rev-m="14"><div class="wr-rev-in">
+              <p>„Meine Katze hatte Verdauungsprobleme, und mir fiel auf, dass sie nicht aus ihrem Napf trank, sondern aus meinem Wasserglas. Sie bevorzugt den Trinkbrunnen (eigentlich 2) bei Weitem. Der Brunnen ist pflegeleicht. Einmal pro Woche reinige ich die Brunnen, und sie springt hoch und trinkt sich satt. Ich empfehle Ihren Trinkbrunnen jedem Katzenbesitzer. Wir beide lieben Ihre Trinkbrunnen.“</p>
+              <div class="who">Henry E. <span class="wr-stars"><i></i><i></i><i></i><i></i><i></i></span> <span class="src">Trustpilot</span></div>
+            </div></div>
+            <style>@media screen and (max-width: 767px) { #wr-template--28284233482460__whisker [data-rev-m="14"] { --rev-fs: 14px; } }</style><div class="wr-rev"  style="--rev-fs: 16px;" data-rev-m="14"><div class="wr-rev-in">
+              <p>„Meine beiden Katzen trinken so viel mehr Wasser. Aus ihrem normalen Napf sah ich sie nur selten trinken, sie tranken lieber aus einer Pfütze im Garten. Seit ich den Kitty-Brunnen gekauft habe, trinken sie nicht mehr aus schmutzigen Pfützen, sie trinken offenbar gern aus dem Brunnen und spielen auch mit dem Wasser. 100 % zufriedene Katzenkunden“</p>
+              <div class="who">Christopher K. <span class="wr-stars"><i></i><i></i><i></i><i></i><i></i></span> <span class="src">Trustpilot</span></div>
+            </div></div>
+            <style>@media screen and (max-width: 767px) { #wr-template--28284233482460__whisker [data-rev-m="14"] { --rev-fs: 14px; } }</style><div class="wr-rev"  style="--rev-fs: 16px;" data-rev-m="14"><div class="wr-rev-in">
+              <p>„Ich habe 4 Wohnungskatzen, die gern aus dem Kittyspout-Brunnen trinken. Die 8 Monate alte Katze taucht gern ihre Vorderpfoten ins Wasser. Natürlich muss ich ihn öfter reinigen, aber das ist nicht schwer. Wegen eines Pumpendefekts waren sie etwa 1 Monat ohne den Brunnen und tranken widerwillig aus einem Napf, den ich zweimal täglich füllen musste. Sie umkreisten mich, während ich den Brunnen reparierte. Sobald ich den Kittyspout mit den neuen Teilen aufgebaut hatte, stürzten sich alle 4 darauf. Das ist eine hygienische und einfache Möglichkeit, Ihren Haustieren frisches Wasser zu bieten.“</p>
+              <div class="who">Martha C. <span class="wr-stars"><i></i><i></i><i></i><i></i><i></i></span> <span class="src">Trustpilot</span></div>
+            </div></div>
+            <style>@media screen and (max-width: 767px) { #wr-template--28284233482460__whisker [data-rev-m="14"] { --rev-fs: 14px; } }</style></div></article>
+
+    <aside class="wr-card-col">
+      <div class="wr-card">
+        <div class="wr-card-top"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-kittyspout-logo.png?v=1797177022" alt="KittySpout" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/wr26-kittyspout-logo.png?v=1797177022 700w" width="600" height="122" class="wr-logo">
+<div class="wr-tp"><div class="tp-reviews-bar tpb-dynamic-center-24-24-0-0" data-tp-style="dynamic"><div
+        class="trustpilot-widget"
+        data-locale="de-DE"
+        data-template-id="5419b6ffb0d04a076446a9af"
+        data-businessunit-id="612696f3a34a67001d2748e7"
+        data-style-height="24px"
+        data-style-width="420px"
+        data-theme="light"
+        data-text-color="#191919"
+      >
+        <a href="https://www.trustpilot.com/review/kittyspout.com?utm_medium=trustbox&utm_source=MicroCombo" target="_blank" rel="noopener noreferrer">Trustpilot</a>
+      </div>
+      <script>
+        /* Load the TrustBox bootstrap once per page, then init any widgets rendered after load */
+        (function () {
+          function initAll() {
+            if (!window.Trustpilot) return;
+            document.querySelectorAll('.tp-reviews-bar .trustpilot-widget').forEach(function (el) {
+              if (!el.dataset.tpLoaded) {
+                el.dataset.tpLoaded = '1';
+                window.Trustpilot.loadFromElement(el, true);
+              }
+            });
+          }
+          if (window.__tpBootstrapRequested) { initAll(); return; }
+          window.__tpBootstrapRequested = true;
+          var s = document.createElement('script');
+          s.src = '{% endraw %}{{ 'ks-bootstrap.js' | asset_url }}{% raw %}';
+          s.async = true;
+          s.onload = initAll;
+          document.head.appendChild(s );
+        })();
+      </script></div>
+
+<style>
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    
+    margin-top: 0px;
+    margin-bottom: 0px;
+    /* Crop-proofing: never let a parent clip or shrink the widget */
+    overflow: visible !important;
+    flex-shrink: 0;
+  }
+  
+  /* Snug mode: sections wrap this snippet in their own spacer divs
+     (e.g. the hero's .review-row has margin-bottom:15px). Collapse those
+     so the "Space below" slider is the ONLY gap between the bar and the
+     headline — same tight look in every section. */
+  .review-row:has(> .tp-reviews-bar.tpb-dynamic-center-24-24-0-0),
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-center-24-24-0-0) {
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .trustpilot-widget {
+    width: 420px;
+    max-width: 100%;
+    height: 24px;
+    flex-shrink: 0;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .trustpilot-widget iframe {
+    /* The TrustBox sets its own inline size; guard against theme CSS
+       that squeezes iframes (e.g. iframe { max-width:100% } on a
+       narrower parent would crop/center the widget content) */
+    min-width: 100%;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-static-link {
+    display: inline-flex;
+    align-items: center;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-static-img {
+    display: block;
+    height: 24px;
+    width: auto;
+    max-width: none;
+    mix-blend-mode: multiply;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-gold-stars { display: flex; }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-gold-stars svg {
+    width: 16px;
+    height: 16px;
+    fill: #f5a623;
+  }
+  .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-gold-text p {
+    margin: 0;
+    font-size: 16px;
+    line-height: normal;
+    font-family: inherit;
+  }
+  @media screen and (max-width: 768px) {
+    .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .tp-static-img {
+      height: 24px;
+    }
+    /* MOBILE FIX — keep the full desktop widget (stars + "4,562 reviews
+       on Trustpilot") and scale it down proportionally, anchored LEFT.
+       Shrinking the iframe width instead (old behavior) makes the widget
+       drop the review count and center itself. */
+    .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .trustpilot-widget {
+      width: 420px;
+      max-width: none;
+      height: 24px;
+      transform: scale(calc(24 / 24));
+      transform-origin: left center;
+      /* remove the layout gap left behind by the scale-down */
+      margin-right: calc(-420px * (1 - (24 / 24)));
+      margin-top: calc(-24px * (1 - (24 / 24)) / 2);
+      margin-bottom: calc(-24px * (1 - (24 / 24)) / 2);
+    }
+    
+    .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .trustpilot-widget { transform-origin: center center; margin-right: 0; }
+    
+  }
+  /* Small phones (e.g. 360px): the scaled widget is ~350px wide and ran ~7px past the screen edge.
+     Scale it 5% further there so it fits (2026-10-07). */
+  @media screen and (max-width: 374px) {
+    .tp-reviews-bar.tpb-dynamic-center-24-24-0-0 .trustpilot-widget {
+      transform: scale(calc(24 / 24 * 0.95));
+      
+    }
+  }
+</style></div><div class="wr-guar">365-Tage-Zufriedenheitsgarantie</div></div><h2 class="wr-card-h">Helfen Sie Ihrer Katze mit KittySpout, jeden Tag mehr zu trinken</h2><div class="wr-card-img"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/image_1_03bc2f66-23de-4f60-8abe-21642b1c9dbc.png?v=1797176257" alt="Der KittySpout 2,2L Trinkbrunnen mit seinen Gratis-Geschenken" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/image_1_03bc2f66-23de-4f60-8abe-21642b1c9dbc.png?v=1797176257 1080w" width="800" height="800" loading="lazy" style="object-position:79.395% 39.258%;"></div><p class="wr-card-p">Holen Sie sich den von Tierärzten meistempfohlenen Katzenbrunnen Amerikas für saubereres Wasser und bessere Flüssigkeitsversorgung</p><a class="wr-card-btn" href="/products/2-2l-fountain">Verfügbarkeit prüfen ›</a>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="wr-foot">
+    <div>© 2026 The Whisker Report. Alle Rechte vorbehalten. <a href="/policies/privacy-policy">Datenschutzerklärung</a> <a href="/policies/terms-of-service">Nutzungsbedingungen</a></div><div>DIES IST EINE WERBUNG UND KEIN ECHTER NACHRICHTENARTIKEL, BLOG ODER VERBRAUCHERSCHUTZHINWEIS</div></footer><div class="wr-bar" data-wr-bar data-reveal="60"><a href="/products/2-2l-fountain">JETZT 50% RABATT SICHERN!</a></div></div>
+
+<script>
+  (function () {
+    var root = document.getElementById('wr-template--28284233482460__whisker');
+    if (!root) return;
+    var d = root.querySelector('[data-wr-date]');
+    if (d && d.getAttribute('data-auto') === 'true') {
+      var m = ['Jan.','Feb.','März','Apr.','Mai','Juni','Juli','Aug.','Sept.','Okt.','Nov.','Dez.'], n = new Date();
+      d.textContent = n.getDate() + '. ' + m[n.getMonth()] + ' ' + n.getFullYear() + ' ' + (d.getAttribute('data-time') || '');
+    }
+    var bar = root.querySelector('[data-wr-bar]');
+    if (bar) {
+      var pct = parseFloat(bar.getAttribute('data-reveal')) || 0;
+      var t = function () { bar.classList.toggle('is-on', window.scrollY > window.innerHeight * pct / 100); };
+      window.addEventListener('scroll', t, { passive: true }); t();
+    }
+  })();
+</script>
+
+
+</section>{% endraw %}

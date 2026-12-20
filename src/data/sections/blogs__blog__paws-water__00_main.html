@@ -1,0 +1,535 @@
+<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/blog">Blogs</a></li>
+
+      <li aria-current="page">Evidence That Explains Why Your Cat Paws At Water</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Evidence That Explains Why Your Cat Paws At Water</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-10-22">22 Oct 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>7 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/Week_4_-_2.png"
+
+               srcset="/cdn/shop/articles/Week_4_-_2.png 700w, /cdn/shop/articles/Week_4_-_2.png 1100w, /cdn/shop/articles/Week_4_-_2.png 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="Evidence That Explains Why Your Cat Paws At Water"
+
+               width="1400" height="1750" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-the-proven-and-unproven-reasons-cats-dip-their-paws-in-water-1">The Proven and Unproven Reasons Cats Dip Their Paws in Water</a></li><li><a href="#sec-how-to-stop-your-cat-pawing-at-the-water-bowl-2">How to Stop Your Cat Pawing at the Water Bowl</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p dir="ltr"><span>Cats find still water surprisingly hard to see up close. Their eyes are built for spotting movement in dim light, and they can't focus well on anything a few inches from their face. A cat that paws at its water before drinking may be checking where the surface is.</span></p>
+<p dir="ltr"><span>Nobody has studied the habit directly, and the eyesight explanation is the best-supported guess. Some cats also seem to prefer moving water, and a paw is how they get it. We see the habit in our own cats too, and in most cats it's harmless.</span></p>
+<p dir="ltr"><span>Sudden pawing in an older cat is the version worth taking to the vet, because it can point to mouth pain or increased thirst. Below, we rank the likely reasons from best supported to weakest, with a few changes at the bowl that help if you'd rather keep paws out of the water.</span></p>
+<style>
+  .ks-pawing-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 32px 0;
+    padding: 4px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .ks-pawing {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff;
+    color: #2A2118;
+    font-size: 16px;
+    line-height: 1.55;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px -12px rgba(217, 154, 62, 0.25), 0 4px 12px -6px rgba(0,0,0,0.06);
+  }
+  .ks-pawing thead th {
+    background: linear-gradient(135deg, #E3A648 0%, #D08A2C 100%);
+    color: #fff;
+    font-weight: 700;
+    text-align: left;
+    padding: 18px 20px;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    vertical-align: middle;
+    border: 0;
+  }
+  .ks-pawing thead th:not(:last-child) {
+    border-right: 1px solid rgba(255,255,255,0.18);
+  }
+  .ks-pawing tbody td {
+    padding: 18px 20px;
+    border-bottom: 1px solid #F2E6D1;
+    vertical-align: top;
+  }
+  .ks-pawing tbody td:not(:last-child) {
+    border-right: 1px solid #F7EEDC;
+  }
+  .ks-pawing tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  .ks-pawing tbody tr:nth-child(even) td {
+    background: #FDF8EE;
+  }
+  .ks-pawing tbody tr:hover td {
+    background: #FBF0D9;
+    transition: background 0.2s ease;
+  }
+  .ks-pawing tbody td:first-child {
+    font-weight: 600;
+    color: #1A1410;
+  }
+  .ks-pawing__reason {
+    color: #6B5B47;
+    font-style: italic;
+  }
+  .ks-pawing__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.3;
+    background: #FBF0D9;
+    color: #8A5A14;
+    border: 1px solid #F2C97A;
+  }
+  .ks-pawing__link::after {
+    content: "→";
+    font-size: 14px;
+    line-height: 1;
+    opacity: 0.7;
+  }
+  @media (max-width: 560px) {
+    .ks-pawing { font-size: 15px; }
+    .ks-pawing thead th { padding: 14px 16px; font-size: 12px; }
+    .ks-pawing tbody td { padding: 14px 16px; }
+    .ks-pawing__link { font-size: 12px; padding: 5px 10px; }
+  }
+</style>
+<div class="ks-pawing-wrap">
+<table class="ks-pawing">
+<thead>
+<tr>
+<th>What your cat does</th>
+<th>The likely reason</th>
+<th>Where we cover it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Paws every time you refill the bowl</td>
+<td class="ks-pawing__reason">Checking where the new water line sits</td>
+<td><span class="ks-pawing__link">Still water is hard to see</span></td>
+</tr>
+<tr>
+<td>Drinks off the paw instead of lapping</td>
+<td class="ks-pawing__reason">A preference for one kind of water, or a habit learned young</td>
+<td><span class="ks-pawing__link">Water source preference, bowl habits</span></td>
+</tr>
+<tr>
+<td>Keeps splashing water onto the floor</td>
+<td class="ks-pawing__reason">Trying to make still water move</td>
+<td><span class="ks-pawing__link">Our fountain section</span></td>
+</tr>
+<tr>
+<td>Digs or scratches beside the bowl</td>
+<td class="ks-pawing__reason">A bowl too close to food or a wall</td>
+<td><span class="ks-pawing__link">Moving the bowl</span></td>
+</tr>
+<tr>
+<td>Has done it since kittenhood</td>
+<td class="ks-pawing__reason">A learned habit</td>
+<td><span class="ks-pawing__link">Bowl habits</span></td>
+</tr>
+<tr>
+<td>Started recently and is over ten</td>
+<td class="ks-pawing__reason">Pain, failing sight or thirst</td>
+<td><span class="ks-pawing__link">Sudden pawing in an older cat</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="sec-the-proven-and-unproven-reasons-cats-dip-their-paws-in-water-1" dir="ltr"><span>The Proven and Unproven Reasons Cats Dip Their Paws in Water</span></h2>
+<p dir="ltr"><span>We'll start with the five everyday reasons, beginning with the one the evidence backs best, and finish with the one that needs a vet.</span></p>
+<h3 dir="ltr"><span>Cats Struggle to See Still Water Up Close</span></h3>
+<p dir="ltr"><span>A cat's eyes are built for movement and dim light, at the cost of close focus. A veterinary eye specialist at the Koret School of Veterinary Medicine in Jerusalem puts a cat's focusing power at </span><a href="https://www.vin.com/doc/?id=3866640"><span>3 to 4 diopters</span></a><span>, against about 15 in a human teenager.</span></p>
+<p dir="ltr"><span>So a flat sheet of clear water a few inches from the face is very hard for a cat to judge.</span></p>
+<p dir="ltr"><span>Refills are when it shows. Right after you top the bowl up, or late in the day when the level has sunk, the paw goes in first and the face follows.</span></p>
+<p dir="ltr"><span>Watch the few seconds after the paw comes out, because they tell you which reason you're dealing with. A cat that keeps drinking off its paw fits the preference and habit sections better. One that dips, withdraws and laps normally is checking the surface.</span></p>
+<p dir="ltr"><span>Checking protects the way cats drink. A lapping cat touches only the tip of its tongue to the surface and pulls up a column of water while its chin stays dry. Misjudge the surface and the cat gets a wet nose.</span></p>
+<p dir="ltr"><span>Of all the explanations, this is the one we'd put first. The science on feline vision is solid, even though nobody has filmed cats at bowls to confirm the link.</span></p>
+<h3 dir="ltr"><span>Some Cats Strongly Prefer One Type of Water Source</span></h3>
+<p dir="ltr"><span>Moving water suits some cats far more than others. A </span><a href="https://doi.org/10.1177/1098612X18803753"><span>feeding trial with 14 cats</span></a><span> rotated them through still, circulating and free-falling bowls. Averaged across the group, intake barely moved, but 3 of those cats had a clear favorite, and the three didn't agree on which.</span></p>
+<p dir="ltr"><span>All 14 lived in a lab on dry food, so a pet at home may behave differently. What we take from it is that a preference belongs to the individual cat, and a paw dipper may simply be the one in your house with an opinion.</span></p>
+<p dir="ltr"><span>A week at home settles it. Put a wide ceramic mug upstairs and keep the usual dish downstairs, then make a pencil mark on each every evening. Whichever line drops faster is your cat's answer. If you want a wider choice, there are more </span><a href="/blogs/blog/top-tips-on-how-to-get-cat-to-drink-water"><span>drinking spots worth adding</span></a><span>.</span></p>
+<h3 dir="ltr"><span>Whiskers Touching the Bowl Did Not Put Cats Off Eating</span></h3>
+<p dir="ltr"><span>When </span><a href="https://www.bostonmagazine.com/news/2017/06/07/new-york-times-cat-trend/"><span>Boston Magazine</span></a><span> asked Boston's Angell Animal Medical Center about the bowl-and-whisker theory, the hospital polled its vets and answered that "this is not a thing." A </span><a href="https://journals.sagepub.com/doi/10.1177/1098612X20930190"><span>whisker stress study</span></a><span> later put the theory to 40 cats, serving their food from an ordinary bowl and from a broad, flat dish. Neither the time spent eating nor the food left over changed.</span></p>
+<p dir="ltr"><span>Whiskers are sensitive, as our look at </span><a href="/blogs/blog/cat-whiskers-unveiled-exploring-the-magic-and-charm-of-feline-whiskers"><span>how cat whiskers work</span></a><span> explains. Given a free choice, the cats still tended to pick the broad dish. Offer one if you like as a comfort upgrade, but don't expect it to end the pawing.</span></p>
+<h3 dir="ltr"><span>Kittens Learn Bowl Habits by Watching Older Cats</span></h3>
+<p dir="ltr"><span>Kittens copy adult cats, and the way they drink is one of the things they pick up. An older cat with an instinct for water play can pass the habit on to a new kitten whose curiosity draws it to the ripples.</span></p>
+<p dir="ltr"><span>Former strays and ferals carry their own version. A cat that grew up drinking from puddles and narrow containers may dip and wait for minutes before it laps, years after it moved indoors.</span></p>
+<p dir="ltr"><span>For a lifelong dipper, habit is usually the answer and rarely points to a health problem, so a cat like that is fine to leave alone.</span></p>
+<h3 dir="ltr"><span>Scent Glands in the Paws Are a Weak Explanation</span></h3>
+<p dir="ltr"><span>Cats do carry scent glands between their toes, which matter most when a cat scratches a post or the floor. Nobody has tested whether a cat marks its water bowl the same way, so we'd put this last on the list.</span></p>
+<p dir="ltr"><span>A cat that scratches around the bowl is more likely reacting to where the bowl sits, which we come back to when we cover placement.</span></p>
+<h3 dir="ltr"><span>Sudden Pawing in an Older Cat Can Signal Pain or Thirst</span></h3>
+<p dir="ltr"><span>A cat that starts to paw at its water out of nowhere after about age ten deserves a different reading, because pain, failing sight and rising thirst can each change how a cat uses its bowl.</span></p>
+<p dir="ltr"><span>Mouth pain is the easiest of the three to miss, and we'd rule it out first in a cat that has swapped lapping for its paw. In July 2026 the </span><a href="https://avdc.org/wp-content/uploads/2026/07/FCGS-Statement-July-2026.pdf"><span>American Veterinary Dental College</span></a><span> described how the severe mouth pain of chronic gingivostomatitis, a long-running inflammation of the gums and mouth lining, leads to reduced appetite, poor grooming and less social behavior.</span></p>
+<p dir="ltr"><span>Chin bumps on the rim, or a paw that suddenly misses the bowl, can mean failing sight. High blood pressure is one cause vets check for, often alongside </span><a href="/blogs/blog/cat-kidney-disease"><span>cat kidney disease</span></a><span>. A stiff crouch tells a different story, and a slightly raised bowl takes the strain off sore joints.</span></p>
+<p dir="ltr"><span>Thirst is also easy to measure at home. Vets call drinking more than </span><a href="https://bioone.org/journals/journal-of-feline-medicine-and-surgery-open-reports/volume-11/issue-1/20551169241311680/Primary-polydipsia-in-a-cat/10.1177/20551169241311680.full"><span>100 ml per kilogram a day</span></a><span> polydipsia, which works out at about 1.5 fluid ounces per pound. Mark a kitchen jug, top the bowl up from it at the same time each day and note how much it takes. Our guide to a </span><a href="/blogs/blog/healthy-cat-weight"><span>healthy cat weight</span></a><span> helps with the weight side of that sum.</span></p>
+<p dir="ltr"><span>Your vet will want that number at a kidney check. The feline kidney guidelines </span><a href="https://www.dvm360.com/view/new-icatcare-guidelines-update-feline-chronic-kidney-disease-care"><span>updated in September 2026</span></a><span> recommend screening from age 7, then twice a year after 10 with a blood pressure check. If the pawing came on suddenly, book that visit with your veterinarian before you change anything at the bowl.</span></p>
+<h2 id="sec-how-to-stop-your-cat-pawing-at-the-water-bowl-2" dir="ltr"><span>How to Stop Your Cat Pawing at the Water Bowl</span></h2>
+<p dir="ltr"><span>For a lifelong dipper, the three changes below are worth a try if you'd rather keep paws out of the bowl.</span></p>
+<h3 dir="ltr"><span>Make the Water Easier to See</span></h3>
+<p dir="ltr"><span>A water line that sits higher one day and lower the next gives a checker a fresh reason to dip its paw every time, so the first fix is a level that never moves. A strip of tape on the outside of the bowl marks where it should sit, and we bring ours back to that mark every morning with fresh water.</span></p>
+<p dir="ltr"><span>For a cat that still checks, an ice cube drifting on the surface gives its eyes something to fix on.</span></p>
+<p dir="ltr"><span>Watch the tape mark for three evenings after any change. A level that barely drops means the new setup has put your cat off, and our </span><a href="/blogs/blog/cat-stops-drinking-water"><span>steps for a cat that's suddenly drinking less</span></a><span> are the place to go next.</span></p>
+<h3 dir="ltr"><span>Move the Bowl Away From the Wall and the Food Bowl</span></h3>
+<p dir="ltr"><span>Get down beside the dish at your cat's eye level and look ahead. A view of a baseboard or a cupboard door means the room is behind your cat. A scooping paw lets it drink with its head up and an eye on the room.</span></p>
+<p dir="ltr"><span>Pull the bowl out so your cat faces the doorway instead.</span></p>
+<p dir="ltr"><span>The food bowl is the other thing to move, because the </span><a href="https://catvets.com/wp-content/uploads/2024/01/EnvironmentalNeedsGLS.pdf"><span>feline environmental needs guidelines</span></a><span> want water kept apart from food in every home. With several cats they also warn against cats having to eat and drink in close proximity to one another. That crowding can be the stress a paw dipper in a busy household is managing.</span></p>
+<p dir="ltr"><span>That stress shows in a drinker scooping from the edge of a shared bowl with its head up. A second bowl on another floor, turned toward the doorway, takes the pressure off.</span></p>
+<h3 dir="ltr"><span>A Fountain for Cats That Prefer Moving Water</span></h3>
+<p><span><img loading="lazy" decoding="async" src="/cdn/shop/files/F10-2-5L-jc-13.png" alt=""></span></p>
+<p dir="ltr"><span>On our Wireless Fountain 2.0, sensor mode switches the stream on as your cat walks up. By the time your cat would paw at the water, it is already moving.</span></p>
+<p dir="ltr"><span>Timed and continuous modes cover the cats that like to drink on their own schedule, and the faucet-style spout lets a splasher drink straight from the falling water. Our </span><a href="/blogs/blog/fountain-bowl"><span>fountain versus bowl comparison</span></a><span> weighs up the switch in more detail.</span></p>
+<p dir="ltr"><span>A splash mat comes in the box with every KittySpout water fountain and catches the splashing while a cat gets used to the new setup. We'd start a paw dipper on sensor mode and move to timed or continuous flow later if it prefers. Try the Wireless Fountain 2.0 from our </span><a href="/"><span>fountains that give cats a falling stream</span></a><span>.</span></p>
+<p> </p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-the-proven-and-unproven-reasons-cats-dip-their-paws-in-water-1">The Proven and Unproven Reasons Cats Dip Their Paws in Water</a></li><li><a href="#sec-how-to-stop-your-cat-pawing-at-the-water-bowl-2">How to Stop Your Cat Pawing at the Water Bowl</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/ks-logo.gif" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "Evidence That Explains Why Your Cat Paws At Water",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/paws-water" },
+
+  "inLanguage": "en",
+
+  "description": "Why cats paw at water, graded by the evidence: what is proven, what is a guess, when it signals pain or thirst, and the bowl changes that help.",
+
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/Week_4_-_2.png?v=1792681641\u0026width=1400" ],
+
+  "datePublished": "2026-10-22T09:10:01-06:00",
+
+  "dateModified": "2026-10-22T09:18:52-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "KittySpout Team",
+
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+
+  "name": "KittySpout",
+
+  "url": "https:\/\/www.kittyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

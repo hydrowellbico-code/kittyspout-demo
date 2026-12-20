@@ -1,0 +1,398 @@
+<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/blog">Blogs</a></li>
+
+      <li aria-current="page">How to Get Your Cat to Drink More Water Starting With Food</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">How to Get Your Cat to Drink More Water Starting With Food</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-12-03">3 Dec 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>5 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/cat-water.jpg"
+
+               srcset="/cdn/shop/articles/cat-water.jpg 700w, /cdn/shop/articles/cat-water.jpg 1100w, /cdn/shop/articles/cat-water.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="cat drinking from water bowl"
+
+               width="1400" height="785" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-six-ways-to-raise-your-cats-water-intake-in-order-1">Six Ways to Raise Your Cat's Water Intake in Order</a></li><li><a href="#sec-how-much-water-your-cat-needs-and-how-to-measure-it-2">How Much Water Your Cat Needs and How to Measure It</a></li><li><a href="#sec-signs-your-cat-needs-a-vet-before-you-change-anything-3">Signs Your Cat Needs a Vet Before You Change Anything</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p> </p>
+<p dir="ltr"><span>A full water bowl your cat strolls past every day is a fair reason to worry. To get your cat to drink more water, start with the food bowl: wetter meals add more water than any change to the drinking bowl, and the changes below follow that order.</span></p>
+<p dir="ltr"><span>We work on cat hydration every day, and owners tell us which changes their cats accept and which ones they walk straight past. </span></p>
+<p dir="ltr"><span>Scroll down to read how the team at KittySpout gets their cats to intake more water, and how much is normal for your feline friend. </span></p>
+<h2 id="sec-six-ways-to-raise-your-cats-water-intake-in-order-1" dir="ltr"><span>Six Ways to Raise Your Cat's Water Intake in Order</span></h2>
+<h3 dir="ltr"><span>Move Toward Wet Food and Wetter Meals</span></h3>
+<p dir="ltr"><span>Kibble is almost dry, while a pouch or can is mostly water, which makes moving some or all of a kibble eater's meals over to </span><a href="/blogs/blog/wet-food"><span>wet food</span></a><span> the biggest single change you can make.</span></p>
+<p dir="ltr"><span>When </span><a href="https://www.eurekalert.org/news-releases/498916"><span>researchers at the WALTHAM Centre for Pet Nutrition</span></a><span> mixed water into dry food, urine only became clearly more dilute once the meal was between about 53% and 73% water. Dilute urine gives minerals less chance to form crystals in a cat's urinary tract. A quick splash over kibble falls far short of that range.</span></p>
+<p> </p>
+<p dir="ltr"><span>For a cat that refuses wet meals, warm water stirred into kibble still adds some. Start with one teaspoon per meal, poured on a few minutes before serving so the pieces soften. Build up gradually, adding another teaspoon every few days until your cat starts leaving food behind, then hold at the last amount it finished.</span></p>
+<p dir="ltr"><span>Call your vet if your cat refuses food for a full day. A cat that stops eating can become seriously ill.</span></p>
+<h3 dir="ltr"><span>Fresh Water and a Scrubbed Bowl Every Day</span></h3>
+<p><span><img loading="lazy" decoding="async" src="/cdn/shop/files/wr26-bowl-biofilm-closeup.jpg" alt="Calico cat drinking from a small bowl with a pink ring" width="611" height="410" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p dir="ltr"><span>Run a finger around the inside of a bowl that has only been topped up for a few days and it feels slick. That slickness is bacteria. They anchor to the bowl and wrap themselves in a coating of their own making, so a quick rinse slides over them and new water lands straight on the colony.</span></p>
+<p dir="ltr"><span>Empty the bowl and scrub it every day with a brush in hot soapy water, which lifts that coating off, then refill it with fresh water. A stainless steel or ceramic bowl is easier to keep clean than plastic, which scratches and gives the bacteria somewhere to cling.</span></p>
+<h3 dir="ltr"><span>Keep Water Away From Food and the Litter Box</span></h3>
+<p dir="ltr"><span>Cats seem to drink more readily where they neither eat nor toilet, so give at least one bowl a spot away from both the food dish and the litter box. A bowl pushed against the food dish collects crumbs and smells of dinner.</span></p>
+<h3 dir="ltr"><span>Give Every Cat Its Own Water Station in a Multi-Cat Home</span></h3>
+<p dir="ltr"><span>One bowl shared between cats can run dry or get blocked by whichever cat sits beside it.</span></p>
+<p dir="ltr"><span>Several bowls lined up in one corner are still one spot that a single cat can guard, so spread the stations across different rooms. Put one near wherever your shyest cat sleeps, where it can drink without crossing a bolder housemate's path.</span></p>
+<h3 dir="ltr"><span>Moving Water for Cats That Prefer It</span></h3>
+<p dir="ltr"><span>Many cats lean toward a stream over a still bowl, though some never seem to care either way, so test a fountain while you keep up the wetter meals.</span></p>
+<p dir="ltr"><span>Park the water fountain right beside the old bowl and leave the bowl where it is. The familiar spot makes the new object easier to accept, and two weeks side by side gives your cat time to choose.</span></p>
+<p dir="ltr"><span>Leaving the fountain switched off as a plain dish for the first few days lets your cat get used to its shape before it hears the pump.</span></p>
+<h4 dir="ltr"><span>A KittySpout Fountain as Your Second Water Station</span></h4>
+<p dir="ltr"><span>Our KittySpout Wireless Fountain 2.0 runs on a battery, so it can go in a quiet spot with no outlet nearby. Its pump runs under 25 decibels, quieter than a whisper.</span></p>
+<p dir="ltr"><span>If your cat ends up ignoring it, you can return it to us for a refund within 45 days. A cat that already laps from a dripping faucet is the likeliest taker, so try one of our </span><a href="/"><span>fountains built for cats who like running water</span></a><span>.</span></p>
+<p dir="ltr"><span><img loading="lazy" decoding="async" src="/cdn/shop/files/19_7edd30ed-eccd-4c80-8c0b-fa0a9b415a32.png" alt="The KittySpout Filter Kit - Wireless 2.0 &amp; 2.2L fountain in use 3" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<h3 dir="ltr"><span>Flavor and Temperature to Test on Your Own Cat</span></h3>
+<p dir="ltr"><span>Test flavor with two identical bowls filled to the same mark, side by side: one plain and one with a teaspoon of tuna juice from a can packed in spring water or the cooled liquid from poaching plain chicken. The lower bowl after a few hours is your answer, and the plain one stays because some cats refuse flavored water outright. Pour the flavored water away by evening so it never spoils.</span></p>
+<p dir="ltr"><span>Store-bought chicken broth is riskier than either of those, because some brands add onion or garlic, which can poison a cat. Even a low-sodium broth can still be too salty, so stick with the two above.</span></p>
+<p dir="ltr"><span>Fill two identical bowls to the same mark, one with water straight from the fridge and one at room temperature, and set them side by side. Do it straight after a meal, when many cats take a drink. An hour later, before the cold one warms up, the lower bowl shows which your cat preferred. Repeat after several meals over a few days before you decide.</span></p>
+<h2 id="sec-how-much-water-your-cat-needs-and-how-to-measure-it-2" dir="ltr"><span>How Much Water Your Cat Needs and How to Measure It</span></h2>
+<h3 dir="ltr"><span>A Daily Target That Counts the Water in Food</span></h3>
+<p dir="ltr"><span>On dry food the bowl has to supply nearly all of a cat's daily water, about 4 ounces per 5 pounds of healthy weight; our chart of </span><a href="/blogs/blog/how-much-water-cat-drink"><span>how much water a cat should drink a day</span></a><span> breaks it down by weight. On wet food it supplies far less, so a low bowl reading there is no cause for worry on its own.</span></p>
+<p dir="ltr"><span>To work out the bowl's share, take the food's water off that daily total. Multiply the day's food weight in grams by the moisture percentage on the label; the answer is roughly the milliliters of water the food carries, at about 30 ml to the ounce.</span></p>
+<h3 dir="ltr"><span>Checking Intake at Home Over a Week</span></h3>
+<p dir="ltr"><span>Each morning for a week, fill every bowl and the fountain with a measured amount and measure what's left the next morning, since the water level shows drinking you'd never see.</span></p>
+<p dir="ltr"><span>Set a spare bowl of water out of your cat's reach as well and take off what it loses, because every bowl loses some water to the air, more of it in a warm room.</span></p>
+<p dir="ltr"><span>Then make one change, give it a week or two to settle, and log a second week the same way.</span></p>
+<p dir="ltr"><span>If the second week's water intake is higher, keep the change and try the next of the six ways above. If a new bowl spot or fountain makes no clear difference after two weeks, move on to the next one, but keep scrubbing the bowl daily whatever the reading.</span></p>
+<h2 id="sec-signs-your-cat-needs-a-vet-before-you-change-anything-3" dir="ltr"><span>Signs Your Cat Needs a Vet Before You Change Anything</span></h2>
+<p dir="ltr"><span>Straining with little urine can mean a blocked urethra: call your veterinarian now. A total intake of more than double the daily target can mean kidney disease, diabetes or an overactive thyroid, so see a vet. Phone your vet today if your </span><a href="/blogs/blog/cat-stops-drinking-water"><span>cat stops drinking water</span></a><span> on a dry diet or its gums feel tacky, as it may already be dehydrated.</span></p>
+<p> </p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-six-ways-to-raise-your-cats-water-intake-in-order-1">Six Ways to Raise Your Cat's Water Intake in Order</a></li><li><a href="#sec-how-much-water-your-cat-needs-and-how-to-measure-it-2">How Much Water Your Cat Needs and How to Measure It</a></li><li><a href="#sec-signs-your-cat-needs-a-vet-before-you-change-anything-3">Signs Your Cat Needs a Vet Before You Change Anything</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/ks-logo.gif" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "How to Get Your Cat to Drink More Water Starting With Food",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/top-tips-on-how-to-get-cat-to-drink-water" },
+
+  "inLanguage": "en",
+
+  "description": "Six changes in the order to make them, how to introduce them so your cat accepts them, and how to check your cat is drinking more.",
+
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/cat-water.jpg?v=1796313706\u0026width=1400" ],
+
+  "datePublished": "2026-12-03T09:54:00-06:00",
+
+  "dateModified": "2026-12-03T10:02:13-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "KittySpout Team",
+
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+
+  "name": "KittySpout",
+
+  "url": "https:\/\/www.kittyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

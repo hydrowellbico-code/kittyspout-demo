@@ -1,0 +1,530 @@
+<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/blog">Blogs</a></li>
+
+      <li aria-current="page">A Guide To Cat Panting In Every Scenario</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">A Guide To Cat Panting In Every Scenario</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-09-29">29 Sep 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>7 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/cat_panting_e74e4708-c0b9-47ed-99dd-7169ff626904.jpg"
+
+               srcset="/cdn/shop/articles/cat_panting_e74e4708-c0b9-47ed-99dd-7169ff626904.jpg 700w, /cdn/shop/articles/cat_panting_e74e4708-c0b9-47ed-99dd-7169ff626904.jpg 1100w, /cdn/shop/articles/cat_panting_e74e4708-c0b9-47ed-99dd-7169ff626904.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="A Guide To Cat Panting In Every Scenario"
+
+               width="1400" height="934" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-panting-after-play-1">Panting After Play</a></li><li><a href="#sec-panting-in-hot-weather-2">Panting In Hot Weather</a></li><li><a href="#sec-panting-in-the-car-3">Panting In The Car</a></li><li><a href="#sec-call-the-vet-if-your-cat-is-struggling-to-breathe-4">Call The Vet If Your Cat Is Struggling To Breathe</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p dir="ltr"><span>Struggling to breathe is not a wait-and-see symptom in a cat. If that is what you are looking at, it needs veterinary attention now, before you read any further.</span></p>
+<p dir="ltr"><span>Everything else about cat panting is worth understanding properly, because it works differently from the way most owners assume. A dog pants to cool down. A cat sheds heat mainly by grooming itself and letting saliva evaporate off its coat, and by widening blood vessels near its skin so warmth radiates away.</span></p>
+<div style="max-width: 340px; aspect-ratio: 9/16; margin: 0 auto;"><iframe src="https://www.youtube-nocookie.com/embed/gWKGB8HWyMQ?rel=0&amp;playsinline=1" title="YouTube Shorts video" style="width: 100%; height: 100%; border: 0;">
+  </iframe></div>
+<p dir="ltr"><span>Panting only starts once those routes have run out of room. That matters more than it sounds. Because panting appears at the end of that sequence, a panting cat is always telling you it has hit a limit.</span></p>
+<p dir="ltr"><span>Which limit is the only question worth asking. There are three ordinary answers and one that needs a phone call, and I'll take them in the order you are most likely to be meeting them.</span></p>
+<h2 id="sec-panting-after-play-1" dir="ltr"><span>Panting After Play</span></h2>
+<p dir="ltr"><span>After a hard play session, what you are watching is your cat paying back oxygen it borrowed. It sprinted, its muscles ran ahead of what its lungs could supply, and now breathing catches up. In a healthy cat that settles within a minute or two of the game stopping.</span></p>
+<p dir="ltr"><span>Heavy breathing that clears this quickly is the version I am least worried about. The reason it happens so easily is that felines are not built for sustained running, a point International Cat Care makes plainly in </span><a href="https://icatcare.org/articles/playing-with-your-cat"><span>its guidance on play</span></a><span>:</span></p>
+<blockquote>
+<p dir="ltr"><span>Cats are sprinters rather than marathon runners... one minute of frenzied activity is a good result.</span></p>
+</blockquote>
+<p dir="ltr"><span>Take that seriously. One minute is a whole session by their standard, and it reframes most worries about panting after play.</span></p>
+<p dir="ltr"><span>So if your cat panted after twenty minutes with a wand toy, it was not unfit. It was run twenty times past the length it is designed for. Kittens in particular will play until they drop; their appetite for the game outlasts their body.</span></p>
+<p dir="ltr"><span>Your cat did not stop because the toy never let it finish. A hunt ends when something gets caught, and a laser dot never can be, so the chase runs on with no signal that it is over.</span></p>
+<p dir="ltr"><span>That is not a guess. 618 responses were analysed in an online cross-sectional survey by Lori Kogan and Emma Grigg, who found laser play </span><a href="https://www.mdpi.com/2076-2615/11/8/2178"><span>associated with compulsive-type repetitive behaviors</span></a><span>. Their explanation was the missing ending:</span></p>
+<blockquote>
+<p dir="ltr"><span>Laser light play alone, however, does not allow cats to complete the hunting sequence.</span></p>
+</blockquote>
+<p dir="ltr"><span>In the same survey, indoor-only cats and young cats aged one to two years showed a higher likelihood of those behaviors. That profile matches most of the cats whose owners go looking for answers about panting.</span></p>
+<p dir="ltr"><span>Nor can you rely on catching the moment your cat has had enough. Julia Henning's team at the University of Adelaide </span><a href="https://doi.org/10.1080/08927936.2026.2708478"><span>studied eleven videos</span></a><span> of people playing with cats that were visibly dissenting, reading the first hundred comments on each. Supportive comments ran from 75 percent on one video to 93 percent on another. Viewers were watching a cat say no and reading it as a cat enjoying itself.</span></p>
+<p dir="ltr"><span>All of which gives you a fix, and it is one that costs you nothing at all.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Do this</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Time one session before you change anything</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">You need your own cat's threshold, not an average</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Stop a minute short of it</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Panting marks the limit</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Finish on a toy your cat can catch</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">It ends the hunt, so the chase has somewhere to stop</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Run a laser if your cat loves it, then drop a physical toy into that beam at the end so your cat finishes by catching something real. If four minutes gets your cat panting, play for three.</span></p>
+<h2 id="sec-panting-in-hot-weather-2" dir="ltr"><span>Panting In Hot Weather</span></h2>
+<p dir="ltr"><span>Heat is the second limit, and it is the one with a hard line attached to it.</span></p>
+<p dir="ltr"><span>A cat cools itself by evaporation, since it has almost no sweat glands to work with. Hot weather attacks that one route. Once air is warm enough that saliva stops evaporating efficiently, there is nowhere for body heat to go, and overheating follows quickly.</span></p>
+<p dir="ltr"><span>That is why body temperature decides whether this stays uncomfortable or becomes an emergency, and the figures are worth memorizing. Dr Lisa Goldstein sets them out in </span><a href="https://www.preventivevet.com/pets/heatstroke-in-dogs-and-cats"><span>Preventive Vet's guidance on heatstroke</span></a><span>, and one is far tighter than people expect.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">What you are measuring</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">The figure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Normal body temperature for a cat</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">99 to 102 degrees Fahrenheit</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Heatstroke begins above</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">104 degrees Fahrenheit</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Open-mouth breathing that may already be early heat exhaustion</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Longer than 10 to 30 seconds at a stretch</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Ten to thirty seconds is a short window, shorter still for two groups worth worrying about first.</span></p>
+<p dir="ltr"><span>Flat-faced breeds move less air with every breath, and they are the cats to watch most closely in warm weather. A 2026 study in the journal Animals measured breathing in 43 pet cats inside a sealed chamber, which is how you get an accurate reading. Brachycephalic cats, meaning the flat-faced breeds, shifted significantly less air for their body weight than cats with ordinary muzzles.</span></p>
+<p dir="ltr"><span>Weight is the other one. Extra fat insulates a cat already struggling to shed warmth, and it adds to the work of moving. Overweight cats reach that panting point noticeably sooner.</span></p>
+<p dir="ltr"><span>That means the sequence on a warm day is short:</span></p>
+<ul>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Move it somewhere cooler with air passing through</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Offer water from a bowl or one of your </span><a href="/"><span>water fountains for cats</span></a></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Let it settle without being handled</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Those steps matter more than they sound. Do not plunge a hot cat into cold water: that makes surface blood vessels clamp shut and traps heat inside. Cool moving air does the job your cat is already attempting. A cat that has </span><a href="/blogs/blog/cat-stops-drinking-water"><span>stopped drinking</span></a><span> has less saliva to spare for it.</span></p>
+<h2 id="sec-panting-in-the-car-3" dir="ltr"><span>Panting In The Car</span></h2>
+<p dir="ltr"><span>Heat and exertion both leave obvious traces behind them. Stress leaves none. That is how a car journey catches owners out.</span></p>
+<p dir="ltr"><span>What helps you here is that stress panting starts without any exertion at all. Nothing has been chased and the room is cool, yet you are watching rapid breathing with the mouth open, and it will not settle on rest because your cat is already resting.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 620px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Trigger</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">What starts it</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">What ends it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Play</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">A sprint the cat could not stop</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">A minute or two of rest</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Heat</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Evaporation failing to shift enough warmth</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Cooler air, sometimes a vet</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Stress</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Nothing physical at all</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Getting home</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Anxiety drives heart rate up, and a heart working harder needs more oxygen delivered faster. Open-mouth breathing is one of the few ways a cat has to move more air quickly. In a carrier that mechanism is the same one operating after a sprint.</span></p>
+<p dir="ltr"><span>Carrier panting usually resolves on arrival. A longer journey is worth </span><a href="/blogs/blog/traveling-with-cats"><span>preparing for properly</span></a><span> in advance. Here the danger is arithmetic. A stressed cat is already breathing hard, and a parked car heats faster than anyone expects.</span></p>
+<p dir="ltr"><span>Do not underestimate how quickly that happens. Parking in shade with the windows down is not enough on its own.</span></p>
+<p dir="ltr"><span>Two cats sharing one carrier also restrict each other's airflow, so give each of them their own. And I would never leave a cat in a stationary car, even briefly, even in shade.</span></p>
+<h2 id="sec-call-the-vet-if-your-cat-is-struggling-to-breathe-4" dir="ltr"><span>Call The Vet If Your Cat Is Struggling To Breathe</span></h2>
+<p dir="ltr"><span>Rule out those three and one case is left. There has been no sprint and no heat, nothing has frightened your cat, and the mouth is still open. That combination is the one your vet needs to hear about the same day.</span></p>
+<p dir="ltr"><span>That is not panting any more, and once you know what you are looking at, the difference is visible from across a room.</span></p>
+<p dir="ltr"><span>Panting is fast and shallow, and your cat looks otherwise relaxed. Labored breathing pulls the whole body into it. You will see:</span></p>
+<ul>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>An abdomen pushing on every breath</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>A stretched-out neck, with elbows held away from the chest</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Your cat sitting upright, because lying down makes it worse</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Blue or pale gums put it beyond doubt. Treat that as an emergency.</span></p>
+<p dir="ltr"><span>Before you ring, spend fifteen seconds getting a number, because "breathing funny" is not something anyone can act on over the phone. This method comes from </span><a href="https://vcahospitals.com/know-your-pet/home-breathing-rate-evaluation"><span>VCA's home breathing rate guidance</span></a><span>. The PDSA gives owners this instruction: wait until your pet is relaxed and resting, or sleeping (but not dreaming). Count for fifteen seconds and multiply the answer by four.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">What to do</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">The detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">When to count</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">While your cat is asleep or resting quietly, and definitely not purring</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">How to count</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">One breath is the chest going out and back in. Count for 15 seconds, then multiply by four</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Normal</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Between 15 and 30 breaths per minute</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Call the vet</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Consistently above 30</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Cardiologists rely on that respiratory rate. A figure that has crept up is one of the earliest signs a heart is struggling.</span></p>
+<p dir="ltr"><span>Two diagnoses account for most owners' fears. Asthma is the first. Confirmed cases cluster in middle age, so a hallway-sprinting kitten sits well outside the usual signalment.</span></p>
+<p dir="ltr"><span>Heart disease is the second, and that one deserves to be taken more seriously. The CatScan study </span><a href="https://www.sciencedirect.com/science/article/abs/pii/S1760273415000685"><span>screened 780 apparently healthy cats in rehoming centres</span></a><span> and found hypertrophic cardiomyopathy in 14.7 percent of them. Around one cat in seven. The worry is not irrational.</span></p>
+<p dir="ltr"><span>Film it too. This never happens in the consulting room, and thirty seconds of video tells your vet more than five minutes of description.</span></p>
+<p dir="ltr"><span>Bring that video and your count. Anything else that has changed lately is worth mentioning. That includes </span><a href="/blogs/blog/how-long-without-water"><span>how long it has been since your cat drank</span></a>.</p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-panting-after-play-1">Panting After Play</a></li><li><a href="#sec-panting-in-hot-weather-2">Panting In Hot Weather</a></li><li><a href="#sec-panting-in-the-car-3">Panting In The Car</a></li><li><a href="#sec-call-the-vet-if-your-cat-is-struggling-to-breathe-4">Call The Vet If Your Cat Is Struggling To Breathe</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/ks-logo.gif" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "A Guide To Cat Panting In Every Scenario",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/cat-panting" },
+
+  "inLanguage": "en",
+
+  "description": "Why cats pant after play, in hot weather and in the car, how to count your cat's resting breathing rate, and the signs that need a vet the same day.",
+
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/cat_panting_e74e4708-c0b9-47ed-99dd-7169ff626904.jpg?v=1790720135\u0026width=1400" ],
+
+  "datePublished": "2026-09-29T16:15:34-06:00",
+
+  "dateModified": "2026-09-29T16:15:35-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "KittySpout Team",
+
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+
+  "name": "KittySpout",
+
+  "url": "https:\/\/www.kittyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

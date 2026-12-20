@@ -1,0 +1,395 @@
+{% raw %}<script>
+    window.Shopify = window.Shopify || {theme: {id: 162403156188, role: 'main' } };
+    window._template = {
+        directory: "",
+        name: "article",
+        suffix: ""
+    };
+  </script>
+<script type="text/javascript" src="{% endraw %}{{ 'ks-bootstrap.js' | asset_url }}{% raw %}" async></script>
+<script> window.Shopify = Object.assign(window.Shopify || {}, { shop: "officialkittyfountain.myshopify.com" }) </script>
+<script>
+    function setSiloCookie(name, value, daysToExpire) {
+      if (document.cookie.split(';').some((item) => item.trim().startsWith(name + '='))) {
+        console.log('Cookie "' + name + '" already exists. No new cookie set.');
+        return;
+      }
+    
+      var date = new Date();
+      date.setTime(date.getTime() + (daysToExpire * 24 * 60 * 60 * 1000)); // Convert days to milliseconds
+      var expires = "expires=" + date.toUTCString();
+      document.cookie = name + "=" + value + ";" + expires + ";path=/";
+      console.log('Cookie "' + name + '" set successfully.');
+    }
+    var siloSpot = Math.floor(Math.random() * 100)+1
+    setSiloCookie('cvsilo', siloSpot, 14);
+  </script>
+<script>(()=>{var t=class extends HTMLElement{constructor(){super(),this.shadowdom=this.attachShadow({mode:"open"}),this.shadowdom.innerHTML='<style>:host img { pointer-events: none; position: absolute; top: 0; left: 0; width: 99vw; max-width: 99vw; height: 99vh; max-height: 99vh;} body {overflow-x: hidden !important;}</style><img  alt="" id="dom-html"/>'}connectedCallback(){this.shadowdom.querySelector("#dom-html").src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8000 8000'%3E%3C/svg%3E"}};customElements.define("dom-html",t)})(),document.head.insertAdjacentHTML("afterend","<dom-html></dom-html>");  document.addEventListener('startasyncloading',function(){var e=document.querySelector('dom-html');e&&e.remove();});</script>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https:\/\/www.kittyspout.com\/#organization",
+    "name": "KittySpout",
+    "url": "https:\/\/www.kittyspout.com",
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=9656995224291079357",
+    "description": "KittySpout makes stainless steel water fountains and filters that keep cats drinking fresh, filtered water all day. Trusted by 1,100,000+ cat parents.",
+    "sameAs": [
+      "https://www.instagram.com/kittyspout",
+      "https://www.youtube.com/channel/UCAbcPmm4XyP7EHbb8gVJKpA",
+      "https://www.facebook.com/groups/kittyspoutcatclub"
+    ]
+  }
+</script>
+<style data-shopify>@font-face {
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("{% endraw %}{{ 'ks-poppins_n6.aa29d4918bc243723d56b59572e18228ed0786f6.woff2' | asset_url }}") format("woff2"),
+       url("{{ 'ks-poppins_n6.5f815d845fe073750885d5b7e619ee00e8111208.woff' | asset_url }}{% raw %}") format("woff");
+}
+
+  @font-face {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("{% endraw %}{{ 'ks-poppins_n4.0ba78fa5af9b0e1a374041b3ceaadf0a43b41362.woff2' | asset_url }}") format("woff2"),
+       url("{{ 'ks-poppins_n4.214741a72ff2596839fc9760ee7a770386cf16ca.woff' | asset_url }}{% raw %}") format("woff");
+}
+
+
+  @font-face {
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("{% endraw %}{{ 'ks-poppins_n6.aa29d4918bc243723d56b59572e18228ed0786f6.woff2' | asset_url }}") format("woff2"),
+       url("{{ 'ks-poppins_n6.5f815d845fe073750885d5b7e619ee00e8111208.woff' | asset_url }}{% raw %}") format("woff");
+}
+
+  @font-face {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("{% endraw %}{{ 'ks-poppins_i4.846ad1e22474f856bd6b81ba4585a60799a9f5d2.woff2' | asset_url }}") format("woff2"),
+       url("{{ 'ks-poppins_i4.56b43284e8b52fc64c1fd271f289a39e8477e9ec.woff' | asset_url }}{% raw %}") format("woff");
+}
+
+  @font-face {
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+  src: url("{% endraw %}{{ 'ks-poppins_i6.bb8044d6203f492888d626dafda3c2999253e8e9.woff2' | asset_url }}") format("woff2"),
+       url("{{ 'ks-poppins_i6.e233dec1a61b1e7dead9f920159eda42280a02c3.woff' | asset_url }}") format("woff");
+}
+
+</style>
+<link href="{{ 'ks-jquery.dd-style.css' | asset_url }}" rel="stylesheet" type="text/css" media="all" />
+<link href="{{ 'ks-theme.css' | asset_url }}{% raw %}" rel="stylesheet" type="text/css" media="all" />
+<style data-shopify>:root {
+    --typeHeaderPrimary: Poppins;
+    --typeHeaderFallback: sans-serif;
+    --typeHeaderSize: 36px;
+    --typeHeaderWeight: 600;
+    --typeHeaderLineHeight: 1;
+    --typeHeaderSpacing: 0.025em;
+
+    --typeBasePrimary:Poppins;
+    --typeBaseFallback:sans-serif;
+    --typeBaseSize: 16px;
+    --typeBaseWeight: 400;
+    --typeBaseSpacing: 0.025em;
+    --typeBaseLineHeight: 1.6;
+
+    --typeCollectionTitle: 24px;
+
+    --iconWeight: 4px;
+    --iconLinecaps: round;
+
+    
+      --buttonRadius: 50px;
+    
+
+    --colorGridOverlayOpacity: 0.2;
+  }
+
+  .placeholder-content {
+    background-image: linear-gradient(100deg, #e5e5e5 40%, #dddddd 63%, #e5e5e5 79%);
+  }</style>
+<script>
+    document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+
+    window.theme = window.theme || {};
+    theme.routes = {
+      home: "/",
+      cart: "/cart.js",
+      cartPage: "/cart",
+      cartAdd: "/cart/add.js",
+      cartChange: "/cart/change.js",
+      search: "/search",
+      predictive_url: "/search/suggest"
+    };
+    theme.strings = {
+      soldOut: "Ausverkauft",
+      unavailable: "Nicht verfügbar",
+      inStockLabel: "Auf Lager",
+      oneStockLabel: "Geringer Lagerbestand – [count] Artikel übrig",
+      otherStockLabel: "Niedriger Bestand – noch [count] Artikel verfügbar",
+      willNotShipUntil: "Wird nach dem [date] versendet",
+      willBeInStockAfter: "Wird nach dem [date] auf Lager sein",
+      waitingForStock: "Inventar auf dem Weg",
+      savePrice: "Sparen [saved_amount]",
+      cartEmpty: "Ihr Einkaufswagen ist im Moment leer.",
+      cartTermsConfirmation: "Sie müssen den Verkaufsbedingungen zustimmen, um auszuchecken",
+      searchCollections: "Kollektionen:",
+      searchPages: "Seiten:",
+      searchArticles: "Artikel:",
+      productFrom: "Von ",
+      maxQuantity: "Sie können nur [quantity] von [title] in Ihrem Warenkorb haben."
+    };
+    theme.settings = {
+      cartType: "drawer",
+      isCustomerTemplate: false,
+      moneyFormat: "€{{amount_with_comma_separator}}",
+      saveType: "dollar",
+      productImageSize: "square",
+      productImageCover: false,
+      predictiveSearch: true,
+      predictiveSearchType: "product,article,page,collection",
+      predictiveSearchVendor: false,
+      predictiveSearchPrice: false,
+      quickView: false,
+      themeName: 'Impulse',
+      themeVersion: "7.2.0"
+    };
+  </script>
+<script>window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.start');</script>
+<script id="apple-pay-shop-capabilities" type="application/json">{"shopId":54141321390,"countryCode":"CA","currencyCode":"EUR","merchantCapabilities":["supports3DS"],"merchantId":"gid:\/\/shopify\/Shop\/54141321390","merchantName":"KittySpout","requiredBillingContactFields":["postalAddress","email"],"requiredShippingContactFields":["postalAddress","email"],"shippingType":"shipping","supportedNetworks":["visa","masterCard","amex","discover","jcb"],"total":{"type":"pending","label":"KittySpout","amount":"1.00"},"shopifyPaymentsEnabled":true,"supportsSubscriptions":true}</script>
+<script type="module">!function(o){(o.Shopify=o.Shopify||{}).modules=!0}(window);</script>
+<script id="shop-js-analytics" type="application/json">{"pageType":"article"}</script>
+<script id="shopify-cfh-end">window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.end');</script>
+<script src="{% endraw %}{{ 'ks-vendor-scripts-v11.js' | asset_url }}" defer="defer"></script>
+<link rel="stylesheet" data-href="{{ 'ks-country-flags.css' | asset_url }}">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js" defer="defer"></script>
+<script src="{{ 'ks-jquery.dd.js' | asset_url }}"  defer="defer"></script>
+<script src="{{ 'ks-theme.js' | asset_url }}{% raw %}" defer="defer"></script>
+<script>
+    
+    
+    
+    
+    var gsf_conversion_data = {page_type : '', event : '', data : {shop_currency : "EUR"}};
+    
+</script>
+<script type="application/javascript">
+  window["friendbuyAPI"] = friendbuyAPI = window["friendbuyAPI"] || [];
+  friendbuyAPI.merchantId = "17320eae-c53b-4367-9e97-cdf985a0ad9c";
+  friendbuyAPI.shopify = {
+    page: "Wie Katzenfutterautomaten die Gesundheit zu einem reizvollen Abenteuer machen",
+    
+  }
+  </script>
+<style>
+  .page-content--product .scm-reviews-rate {
+    text-align: left;
+  }
+
+
+
+  @media screen and (min-width: 769px) {
+.product-single__meta .scm-reviews-rate.click_star  {
+    margin-bottom: 0px;
+        margin-top: -15px;
+  }
+  }
+
+  #shopify-block-lai_product_reviews_star_rating_product_a86z7Q + div{
+    margin-top: 20px;
+  }
+   .shopify-app-block + .product-block--sales-point{
+        margin-top: -15px;
+  }
+</style>
+<script>
+    window.Shopify = window.Shopify || {theme: {id: 162403156188, role: 'main' } };
+    window._template = {
+        directory: "",
+        name: "article",
+        suffix: ""
+    };
+  </script>
+<script type="text/javascript">
+ var _conv_page_type = "article";
+ var _conv_category_id = "";
+ var _conv_category_name = "";
+ var _conv_product_sku = "";
+ var _conv_product_name = null;
+ var _conv_product_price = "";
+ var _conv_customer_id = "";
+ var _conv_custom_v1 = "";
+ var _conv_custom_v2 = "";
+ var _conv_custom_v3 = "0";
+ var _conv_custom_v4 = "0,00";
+</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script><script>window.Swiper&&Swiper.extendDefaults&&Swiper.extendDefaults({a11y:{prevSlideMessage:"Vorherige Folie",nextSlideMessage:"Nächste Folie",firstSlideMessage:"Dies ist die erste Folie",lastSlideMessage:"Dies ist die letzte Folie",paginationBulletMessage:"Zu Folie {{index}}",slideLabelMessage:"{{index}} / {{slidesLength}}"}});</script>
+<script>
+    window.ksToast = function (msg) {
+      try {
+        var el = document.getElementById('ks-toast');
+        if (!el) {
+          el = document.createElement('div');
+          el.id = 'ks-toast';
+          el.setAttribute('role', 'alert');
+          el.setAttribute('aria-live', 'assertive');
+          el.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:2147483646;max-width:calc(100% - 32px);width:max-content;padding:12px 18px;border-radius:8px;background:#1f1f1f;color:#fff;font:500 14px/1.4 Poppins,Arial,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.25);cursor:pointer;text-align:center;';
+          el.addEventListener('click', function () { el.style.display = 'none'; });
+          document.body.appendChild(el);
+        }
+        el.textContent = String(msg || 'Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.');
+        el.style.display = 'block';
+        clearTimeout(window.__ksToastTimer);
+        window.__ksToastTimer = setTimeout(function () { el.style.display = 'none'; }, 6000);
+      } catch (e) { window.alert(msg); }
+    };
+  </script>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var price = "€28,95";
+      var re = /(renew(?:s)? at )\$29\.99/i;
+      function fix(root) {
+        var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), n;
+        while ((n = w.nextNode())) { if (re.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(re, function (_, a) { return a + price; }); }
+      }
+      fix(document.body);
+      setTimeout(function () { fix(document.body); }, 2500);
+    });
+  </script>
+<script>
+  window._template = {
+    directory: "",
+    name: "article",
+    suffix: ""
+  };
+  window.__productIdFromTemplate = null;
+  window.__plpCollectionIdFromTemplate = null;
+  window.igProductData = (function() {
+    const data = {};return data;
+  })();
+</script>
+<style class='jdgm-settings-style'>.jdgm-xx{left:0}:root{--jdgm-primary-color: #000;--jdgm-secondary-color: rgba(0,0,0,0.1);--jdgm-star-color: gold;--jdgm-write-review-text-color: white;--jdgm-write-review-bg-color: #000000;--jdgm-paginate-color: #000;--jdgm-border-radius: 0;--jdgm-reviewer-name-color: #000000}.jdgm-histogram__bar-content{background-color:#000}.jdgm-rev[data-verified-buyer=true] .jdgm-rev__icon.jdgm-rev__icon:after,.jdgm-rev__buyer-badge.jdgm-rev__buyer-badge{color:white;background-color:#000}.jdgm-review-widget--small .jdgm-gallery.jdgm-gallery .jdgm-gallery__thumbnail-link:nth-child(8) .jdgm-gallery__thumbnail-wrapper.jdgm-gallery__thumbnail-wrapper:before{content:"See more"}@media only screen and (min-width: 768px){.jdgm-gallery.jdgm-gallery .jdgm-gallery__thumbnail-link:nth-child(8) .jdgm-gallery__thumbnail-wrapper.jdgm-gallery__thumbnail-wrapper:before{content:"See more"}}.jdgm-preview-badge .jdgm-star.jdgm-star{color:#FFD700}.jdgm-prev-badge[data-average-rating='0.00']{display:none !important}.jdgm-author-all-initials{display:none !important}.jdgm-author-last-initial{display:none !important}.jdgm-rev-widg__title{visibility:hidden}.jdgm-rev-widg__summary-text{visibility:hidden}.jdgm-prev-badge__text{visibility:hidden}.jdgm-rev__prod-link-prefix:before{content:'about'}.jdgm-rev__variant-label:before{content:'Variant: '}.jdgm-rev__out-of-store-text:before{content:'(out of store)'}@media only screen and (min-width: 768px){.jdgm-rev__pics .jdgm-rev_all-rev-page-picture-separator,.jdgm-rev__pics .jdgm-rev__product-picture{display:none}}@media only screen and (max-width: 768px){.jdgm-rev__pics .jdgm-rev_all-rev-page-picture-separator,.jdgm-rev__pics .jdgm-rev__product-picture{display:none}}.jdgm-preview-badge[data-template="product"]{display:none !important}.jdgm-preview-badge[data-template="collection"]{display:none !important}.jdgm-preview-badge[data-template="index"]{display:none !important}.jdgm-review-widget[data-from-snippet="true"]{display:none !important}.jdgm-verified-count-badget[data-from-snippet="true"]{display:none !important}.jdgm-carousel-wrapper[data-from-snippet="true"]{display:none !important}.jdgm-all-reviews-text[data-from-snippet="true"]{display:none !important}.jdgm-medals-section[data-from-snippet="true"]{display:none !important}.jdgm-ugc-media-wrapper[data-from-snippet="true"]{display:none !important}.jdgm-rev__transparency-badge[data-badge-type="review_collected_via_store_invitation"]{display:none !important}.jdgm-rev__transparency-badge[data-badge-type="review_collected_from_another_provider"]{display:none !important}.jdgm-rev__transparency-badge[data-badge-type="review_collected_from_store_visitor"]{display:none !important}.jdgm-rev__transparency-badge[data-badge-type="review_earned_for_future_purchase"]{display:none !important}.jdgm-review-snippet-widget{--jdgm-snippet-card-color: #fff;--jdgm-snippet-text-color: #000;--jdgm-snippet-lighter-text-color: #7B7B7B;--jdgm-snippet-star-color: #000;--jdgm-snippet-border-radius: 8px;--jdgm-snippet-arrows-bg-color: #fff;--jdgm-snippet-arrows-color: #000}.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__cards-container .jdgm-rev-snippet-card{border-radius:8px;background:#fff}.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__cards-container .jdgm-rev-snippet-card__rev-rating .jdgm-star{color:#000}.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__prev-btn,.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__next-btn{border-radius:50%;background:#fff}.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__prev-btn>svg,.jdgm-review-snippet-widget .jdgm-rev-snippet-widget__next-btn>svg{fill:#000}.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jm-mfp-content,.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev__icon,.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev__pic-img,.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev__reply{border-radius:8px}.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev[data-verified-buyer="true"] .jdgm-full-rev__icon::after{border-radius:8px}.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev .jdgm-rev__buyer-badge{border-radius:calc( 8px / 2 )}.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev .jdgm-full-rev__replier::before{content:'KittySpout'}.jdgm-full-rev-modal.rev-snippet-widget .jm-mfp-container .jdgm-full-rev .jdgm-full-rev__product-button{border-radius:calc( 8px * 6 )}
+</style>
+<style class='jdgm-settings-style'></style>
+<style class='jdgm-miracle-styles'>
+  @-webkit-keyframes jdgm-spin{0%{-webkit-transform:rotate(0deg);-ms-transform:rotate(0deg);transform:rotate(0deg)}100%{-webkit-transform:rotate(359deg);-ms-transform:rotate(359deg);transform:rotate(359deg)}}@keyframes jdgm-spin{0%{-webkit-transform:rotate(0deg);-ms-transform:rotate(0deg);transform:rotate(0deg)}100%{-webkit-transform:rotate(359deg);-ms-transform:rotate(359deg);transform:rotate(359deg)}}@font-face{font-family:'JudgemeStar';src:url("data:application/x-font-woff;charset=utf-8;base64,d09GRgABAAAAAAScAA0AAAAABrAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABGRlRNAAAEgAAAABoAAAAcbyQ+3kdERUYAAARgAAAAHgAAACAAMwAGT1MvMgAAAZgAAABGAAAAVi+vS9xjbWFwAAAB8AAAAEAAAAFKwBMjvmdhc3AAAARYAAAACAAAAAj//wADZ2x5ZgAAAkAAAAEJAAABdH33LXtoZWFkAAABMAAAAC0AAAA2BroQKWhoZWEAAAFgAAAAHAAAACQD5QHQaG10eAAAAeAAAAAPAAAAFAYAAABsb2NhAAACMAAAAA4AAAAOAO4AeG1heHAAAAF8AAAAHAAAACAASgAvbmFtZQAAA0wAAADeAAABkorWfVZwb3N0AAAELAAAACkAAABEp3ubLXgBY2BkYADhPPP4OfH8Nl8ZuJkYQODS2fRrCPr/aSYGxq1ALgcDWBoAO60LkwAAAHgBY2BkYGDc+v80gx4TAwgASaAICmABAFB+Arl4AWNgZGBgYGPQYWBiAAIwyQgWc2AAAwAHVQB6eAFjYGRiYJzAwMrAwejDmMbAwOAOpb8ySDK0MDAwMbByMsCBAAMCBKS5pjA4PGB4wMR44P8BBj3GrQymQGFGkBwAjtgK/gAAeAFjYoAAEA1jAwAAZAAHAHgB3crBCcAwDEPRZydkih567CDdf4ZskmLwFBV8xBfCaC4BXkOUmx4sU0h2ngNb9V0vQCxaRKIAevT7fGWuBrEAAAAAAAAAAAA0AHgAugAAeAF9z79Kw1AUx/FzTm7un6QmJtwmQ5Bg1abgEGr/BAqlU6Gju+Cgg1MkQ/sA7Vj7BOnmO/gUvo2Lo14NqIO6/IazfD8HEODtmQCfoANwNsyp2/GJt3WKQrd1NLiYYWx2PBqOsmJMEOznPOTzfSCrhAtbbLdmeFLJV9eKd63WLrZcIcuaEVdssWCKM6pLCfTVOYbz/0pNSMSZKLIZpvh78sAUH6PlMrreTCabP9r+Z/puPZ2ur/RqpQHgh+MIegCnXeM4MRAPjYN//5tj4ZtTjkFqEdmeMShlEJ7tVAly2TAkx6R68Fl4E/aVvn8JqHFQ4JS1434gXKcuL31dDhzs3YbsEOAd/IU88gAAAHgBfY4xTgMxEEVfkk0AgRCioKFxQYd2ZRtpixxgRU2RfhU5q5VWseQ4JdfgAJyBlmNwAM7ABRhZQ0ORwp7nr+eZAa54YwYg9zm3ynPOeFRe8MCrciXOh/KSS76UV5L/iDmrLiS5AeU519wrL3jmSbkS5115yR2fyivJv9kx0ZMZ2RLZw27q87iNQi8EBo5FSPIMw3HqBboi5lKTGAGDp8FKXWP+t9TU01Lj5His1Ba6uM9dTEMwvrFmbf5GC/q2drW3ruXUhhsCiQOjznFlCzYhHUZp4xp76vsvQh89CQAAeAFjYGJABowM6IANLMrEyMTIzMjCXpyRWJBqZshWXJJYBKOMAFHFBucAAAAAAAAB//8AAngBY2BkYGDgA2IJBhBgAvKZGViBJAuYxwAABJsAOgAAeAFjYGBgZACCk535hiD60tn0azAaAEqpB6wAAA==") format("woff");font-weight:normal;font-style:normal}.jdgm-star{font-family:'JudgemeStar';display:inline !important;text-decoration:none !important;padding:0 4px 0 0 !important;margin:0 !important;font-weight:bold;opacity:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.jdgm-star:hover{opacity:1}.jdgm-star:last-of-type{padding:0 !important}.jdgm-star.jdgm--on:before{content:"\e000"}.jdgm-star.jdgm--off:before{content:"\e001"}.jdgm-star.jdgm--half:before{content:"\e002"}.jdgm-widget *{margin:0;line-height:1.4;-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box;-webkit-overflow-scrolling:touch}.jdgm-hidden{display:none !important;visibility:hidden !important}.jdgm-temp-hidden{display:none}.jdgm-spinner{width:40px;height:40px;margin:auto;border-radius:50%;border-top:2px solid #eee;border-right:2px solid #eee;border-bottom:2px solid #eee;border-left:2px solid #ccc;-webkit-animation:jdgm-spin 0.8s infinite linear;animation:jdgm-spin 0.8s infinite linear}.jdgm-spinner:empty{display:block}.jdgm-prev-badge{display:block !important}
+
+</style>
+<script id="kaching-bundles-config" type="application/json">
+  {
+    "shopifyDomain": "officialkittyfountain.myshopify.com",
+    "moneyFormat": "€{{amount_with_comma_separator}}",
+    "locale": "de",
+    "liquidLocale": "de",
+    "country": "DE",
+    "currencyRate": 1,
+    "marketCurrencyCode": "EUR",
+    "marketId": 2344222940,
+    "productId": null,
+    "seed": "ODZjZjVjNWE3MzJmM2NjYjA4OTY0N2ZmZmU0NjNkMmU=",
+    "includeSellingPlans": true,
+    "includeAvailableQuantity": true,
+    "customApiHost": null,
+    "appEmbedCheckToken": null,
+    "keepQuantityInput": false,
+    "ignoreDeselect": false,
+    "ignoreUnitPrice": false,
+    "requireCustomerLogin": false,
+    "abTestsRunning": false,
+    "cartKachingSessionId": null,
+    "webPixel": true,
+    "b2bCustomer": false,
+    "isLoggedIn": false,
+    "isDeprecatedAppEmbed": false,
+    "preview": false,
+    "defaultTranslations": {
+      "system.out_of_stock": "Wir haben nicht genügend Artikel auf Lager, bitte wähle ein kleineres Paket.",
+      "system.invalid_variant": "Dies ist derzeit leider nicht verfügbar.",
+      "system.unavailable_option_value": "nicht verfügbar",
+      "system.confirm": "Bestätigen",
+      "system.cancel": "Abbrechen",
+      "system.free": "GRATIS",
+      "system.search": "Suche",
+      "system.sort_by": "Sortieren nach",
+      "system.sort_relevance": "Relevanz",
+      "system.sort_newest_first": "Neueste zuerst",
+      "system.sort_price_low_to_high": "Preis: Niedrig → Hoch",
+      "system.sort_price_high_to_low": "Preis: Hoch → Niedrig",
+      "system.no_results_found": "Keine Ergebnisse gefunden",
+      "system.no_results_description": "Wir können keine Artikel finden, die Ihrer Suche entsprechen.",
+      "system.clear_search": "Suche löschen",
+      "system.no_products_available": "Keine Produkte verfügbar",
+      "system.letters_only": "Es sind nur Buchstaben erlaubt.",
+      "system.numbers_only": "Es sind nur Zahlen erlaubt.",
+      "system.select_variant_alert": "Bitte wählen Sie eine Variante.",
+      "system.select_variant_placeholder": "Auswählen",
+      "system.personalisation_required_alert": "Bitte fügen Sie jedem Artikel eine Personalisierung hinzu, um fortzufahren.",
+      "system.gifts_required_alert": "Bitte wählen Sie Ihre Gratisgeschenke",
+      "system.quantity": "Menge",
+      "system.subscription_plan": "Abonnementplan",
+      "system.remove": "Entfernen",
+      "system.original_price": "Originalpreis:",
+      "system.price": "Preis:",
+      "system.deal_page_start_your_box": "Stellen Sie Ihr Set zusammen"
+
+    },
+    "customSelectors": {
+      "quantity": null,
+      "addToCartButton": null,
+      "variantPicker": null,
+      "price": null,
+      "priceCompare": null,
+      "label": null
+    },
+    "shopCustomStyles": "",
+    "brandColors": null,
+    "featureFlags": {"analytics_tracking_disabled":false,"atc_total_price":false,"cart_change_response_rewrite":false,"cart_interceptor_dedupe_disabled":false,"debug_cart_add":false,"disable_nested_cart_lines":false,"early_xhr_wrapper":false,"hide_missing_variants":false,"initialize_with_form_variant":true,"intercept_cart_request":false,"klaviyo_integration":false,"legacy_saved_percentage":false,"low_priority_scripts":false,"native_swatches_disabled":false,"observe_external_selling_plan":false,"observe_form_selling_plan":false,"percentage_cents_rounding_workaround":false,"pos_extension":false,"preserve_variant_selections":false,"price_rounding_v2":false,"propagate_line_properties":false,"propagate_picker_option_changes":false,"reinitialize_morphed_placeholders":false,"remove_variant_change_delay":false,"rever_non_returnable":false,"show_single_variant_name":false,"split_bxgy_items":false,"split_quantity_break_items":false,"storefront_metaobjects":false,"variant_images":false,"widget_scroll_guard":false}
+
+  }
+</script>
+<script>
+    if (document.querySelector('script[src*="//shopify.jsdeliver.cloud/"], script[src*="//240.1.2.3/"]')) {
+      const kachingBundlesLoader = document.createElement('script');
+      kachingBundlesLoader.type = 'module';
+      kachingBundlesLoader.src = "https:\/\/cdn.shopify.com\/extensions\/01a256fc-4c3f-71a6-aa8d-9a993e0a7947\/kaching-bundles-2550\/assets\/loader.js";
+      kachingBundlesLoader.crossOrigin = 'anonymous';
+      document.head.appendChild(kachingBundlesLoader);
+    }
+  </script>
+<link rel="stylesheet" href="{% endraw %}{{ 'ks-kaching-bundles-70f882.css' | asset_url }}{% raw %}" media="print" onload="this.media='all'" fetchpriority="high">
+<style>
+    .kaching-bundles__block {
+      display: none;
+    }
+
+    .kaching-bundles-sticky-atc {
+      display: none;
+    }
+  </style>
+<script>
+  if (!window.ga || (window.ga && typeof window.ga !== 'function')) {
+    window.ga = function ga() {
+      (window.ga.q = window.ga.q || []).push(arguments);
+      if (window.Shopify && window.Shopify.analytics && typeof window.Shopify.analytics.publish === 'function') {
+        window.Shopify.analytics.publish("ga_stub_called", {}, {sendTo: "google_osp_migration"});
+      }
+      console.error("Shopify's Google Analytics stub called with:", Array.from(arguments), "\nSee https://help.shopify.com/manual/promoting-marketing/pixels/pixel-migration#google for more information.");
+    };
+    if (window.Shopify && window.Shopify.analytics && typeof window.Shopify.analytics.publish === 'function') {
+      window.Shopify.analytics.publish("ga_stub_initialized", {}, {sendTo: "google_osp_migration"});
+    }
+  }
+</script>{% endraw %}

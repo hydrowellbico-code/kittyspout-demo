@@ -1,0 +1,551 @@
+<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/blog">Blogs</a></li>
+
+      <li aria-current="page">Wet Food Beats Dry Food for Most Cats</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Wet Food Beats Dry Food for Most Cats</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-10-22">22 Oct 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>9 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/cat-eating_shutterstock_africa-studio-1701795521371_600x_b8ecca3d-c116-42f5-a8a9-3acef9c165f8.webp"
+
+               srcset="/cdn/shop/articles/cat-eating_shutterstock_africa-studio-1701795521371_600x_b8ecca3d-c116-42f5-a8a9-3acef9c165f8.webp 700w, /cdn/shop/articles/cat-eating_shutterstock_africa-studio-1701795521371_600x_b8ecca3d-c116-42f5-a8a9-3acef9c165f8.webp 1100w, /cdn/shop/articles/cat-eating_shutterstock_africa-studio-1701795521371_600x_b8ecca3d-c116-42f5-a8a9-3acef9c165f8.webp 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="Wet Food Beats Dry Food for Most Cats"
+
+               width="1400" height="933" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-why-wet-food-is-the-right-choice-for-most-cats-1">Why Wet Food Is The Right Choice For Most Cats</a></li><li><a href="#sec-how-much-water-each-diet-actually-gives-your-cat-2">How Much Water Each Diet Actually Gives Your Cat</a></li><li><a href="#sec-how-your-cats-health-changes-the-split-3">How Your Cat's Health Changes the Split</a></li><li><a href="#sec-how-to-move-your-cat-onto-a-wet-and-dry-mix-4">How to Move Your Cat Onto a Wet and Dry Mix</a></li><li><a href="#sec-topping-up-the-water-a-dry-share-leaves-behind-5">Topping Up the Water a Dry Share Leaves Behind</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p dir="ltr"><span>For most cats, wet food beats dry food, mainly because of the water it carries. A cat on canned food takes in more water each day than a cat on kibble, even though it drinks less from the bowl.</span></p>
+<p dir="ltr"><span>Dry food still has a place. It costs far less, and there's no good evidence that kibble harms a healthy cat. For most cats we'd use a mix, with at least half the day's calories coming from wet food.</span></p>
+<p dir="ltr"><span>This guide shows how much water each diet really gives your cat and how to move a fussy eater onto a mix without risking its health. Cats with bladder or kidney problems need the split pushed further toward wet food.</span></p>
+<h2 id="sec-why-wet-food-is-the-right-choice-for-most-cats-1" dir="ltr"><span>Why Wet Food Is The Right Choice For Most Cats</span></h2>
+<p dir="ltr"><span>Put at least half a healthy adult cat's daily calories in the can and size the kibble to the budget. That is the split we use, and we move it toward all-canned for bladder, weight or kidney cases.</span></p>
+<p dir="ltr"><span>Kibble's real advantage is price, and </span><a href="https://sites.tufts.edu/petfoodology/2022/05/17/comparing-cat-food-costs/"><span>Tufts' clinical nutrition team</span></a><span> found the most expensive bag still cost less than the cheapest can, on daily bills that ran from 23 cents to nearly $6. We'd spend the money on the can first and let the bag fill the rest, because the can is the part of the bowl that carries the water.</span></p>
+<style>
+  .ks-foodcmp-wrap {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 32px 0;
+    padding: 4px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .ks-foodcmp {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff;
+    color: #2A2118;
+    font-size: 16px;
+    line-height: 1.55;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px -12px rgba(217, 154, 62, 0.25), 0 4px 12px -6px rgba(0,0,0,0.06);
+  }
+  .ks-foodcmp thead th {
+    background: linear-gradient(135deg, #E3A648 0%, #D08A2C 100%);
+    color: #fff;
+    font-weight: 700;
+    text-align: left;
+    padding: 18px 20px;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    vertical-align: middle;
+    border: 0;
+  }
+  .ks-foodcmp thead th:not(:last-child) {
+    border-right: 1px solid rgba(255,255,255,0.18);
+  }
+  .ks-foodcmp thead th:first-child {
+    background: linear-gradient(135deg, #C8872A 0%, #B5751F 100%);
+    width: 22%;
+  }
+  .ks-foodcmp tbody td {
+    padding: 18px 20px;
+    border-bottom: 1px solid #F2E6D1;
+    vertical-align: top;
+  }
+  .ks-foodcmp tbody td:not(:last-child) {
+    border-right: 1px solid #F7EEDC;
+  }
+  .ks-foodcmp tbody tr:last-child td {
+    border-bottom: 0;
+  }
+  .ks-foodcmp tbody tr:nth-child(even) td {
+    background: #FDF8EE;
+  }
+  .ks-foodcmp tbody tr:hover td {
+    background: #FBF0D9;
+    transition: background 0.2s ease;
+  }
+  .ks-foodcmp tbody td:first-child {
+    font-weight: 700;
+    color: #1A1410;
+    background: #FBF5E9;
+    font-size: 15px;
+    letter-spacing: 0.01em;
+  }
+  .ks-foodcmp tbody tr:nth-child(even) td:first-child {
+    background: #F7EEDC;
+  }
+  .ks-foodcmp__footer {
+    padding: 16px 20px;
+    background: #FBF5E9;
+    color: #6B5B47;
+    font-style: italic;
+    font-size: 14px;
+    text-align: center;
+    border-radius: 0 0 18px 18px;
+    margin-top: -4px;
+  }
+  @media (max-width: 560px) {
+    .ks-foodcmp { font-size: 15px; }
+    .ks-foodcmp thead th { padding: 14px 16px; font-size: 12px; }
+    .ks-foodcmp tbody td { padding: 14px 16px; }
+    .ks-foodcmp tbody td:first-child { font-size: 14px; }
+    .ks-foodcmp__footer { font-size: 13px; padding: 14px 16px; }
+  }
+</style>
+<div class="ks-foodcmp-wrap">
+<table class="ks-foodcmp">
+<thead>
+<tr>
+<th>What you are weighing</th>
+<th>Wet food <span style="font-weight: 400; text-transform: none; letter-spacing: 0; opacity: 0.85;">(canned or pouch)</span>
+</th>
+<th>Dry food <span style="font-weight: 400; text-transform: none; letter-spacing: 0; opacity: 0.85;">(kibble)</span>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Water</td>
+<td>Most of the day's water comes in the meal</td>
+<td>The bowl has to supply almost all of it</td>
+</tr>
+<tr>
+<td>Calories</td>
+<td>Fewer per bite, because water adds bulk</td>
+<td>Dense, so a small scoop goes a long way</td>
+</tr>
+<tr>
+<td>Cost per day</td>
+<td>Higher for the same calories</td>
+<td>Lower, even for premium brands</td>
+</tr>
+<tr>
+<td>Convenience</td>
+<td>Served as meals and lifted afterwards</td>
+<td>Easy to measure and can wait in a feeder</td>
+</tr>
+<tr>
+<td>Shelf life</td>
+<td>Opened food goes in the fridge or the bin</td>
+<td>Keeps in a sealed bag at room temperature</td>
+</tr>
+<tr>
+<td>Best suited to</td>
+<td>The main diet for most adult cats, and close to essential for bladder, weight and kidney cases</td>
+<td>A smaller daily share for budget and convenience, given as timed meals</td>
+</tr>
+</tbody>
+</table>
+<div class="ks-foodcmp__footer">How wet and dry food compare on the points that matter most day to day.</div>
+</div>
+<h2 id="sec-how-much-water-each-diet-actually-gives-your-cat-2" dir="ltr"><span>How Much Water Each Diet Actually Gives Your Cat</span></h2>
+<p dir="ltr"><span>Compare wet and dry food by the day's total water, food plus bowl. Measured that way, the difference between the two diets shows up in milliliters, and the bowl alone is a misleading gauge: the dry-fed cats that drink most finish the day with the least.</span></p>
+<h3 dir="ltr"><span>Dry-Fed Cats Drink More but Still Fall Short</span></h3>
+<p dir="ltr"><span>A July 2026 home study in the </span><a href="https://academic.oup.com/jas/article/doi/10.1093/jas/skag201/8723505"><span>Journal of Animal Science</span></a><span> shows the gap. Its authors rotated twelve colony cats and ten household pets through all three diets, timing every drinking visit against the meals, and at home the household pets took in 169 mL a day on wet food against 104 mL on dry.</span></p>
+<p dir="ltr"><span>In the same home study, free drinking water was highest on the dry diet: about 98 mL a day from the bowl, against 37 mL on wet food, with far more trips to the bowl.</span></p>
+<p dir="ltr"><span>We'd read an empty bowl on a dry diet as a cat that is drinking, which is good. It tells you nothing about whether the total was enough, and our </span><a href="/blogs/blog/cat-stops-drinking-water"><span>cat not drinking water</span></a><span> guide lists the signs that it wasn't.</span></p>
+<p dir="ltr"><span>That shortfall comes down to thirst, not willpower: a cat's thirst is a weak signal, strong enough to send it back to the bowl after a dry meal and too weak to make up everything the meal left out.</span></p>
+<h3 dir="ltr"><span>Adding Water to Kibble Helps Less Than It Looks</span></h3>
+<p dir="ltr"><span>A splash of water over kibble barely moves the total. In </span><a href="https://cambridge.org/core/journals/british-journal-of-nutrition/article/effect-of-dietary-water-intake-on-urinary-output-specific-gravity-and-relative-supersaturation-for-calcium-oxalate-and-struvite-in-the-cat/7FF71DDA2706FDCDA3BA961C3D8DB46F"><span>one controlled feeding trial</span></a><span>, total water stayed level right through a half-wet version of the diet and only rose at 73% moisture, which is as wet as a can.</span></p>
+<p dir="ltr"><span>If you do soak kibble, go all the way to a soft mash about as wet as canned food, and lift the bowl once your cat walks away. Mashing a pate with a little water is often the easier route.</span></p>
+<h3 dir="ltr"><span>One Wet Meal a Day Already Moves the Numbers</span></h3>
+<p dir="ltr"><span>Swap one of two daily kibble meals for a can and your cat is on half wet, half dry food.</span></p>
+<p dir="ltr"><span>In the same home study, that diet lifted water intake by about a third over all-dry while the cats drank about a quarter less.</span></p>
+<p><img loading="lazy" decoding="async" src="/cdn/shop/files/cat_wet_Food_graphic.png" alt=""></p>
+<h2 id="sec-how-your-cats-health-changes-the-split-3" dir="ltr"><span>How Your Cat's Health Changes the Split</span></h2>
+<h3 dir="ltr"><span>A Bladder History Calls for the Biggest Wet Share</span></h3>
+<p dir="ltr"><span>A </span><a href="https://mro.massey.ac.nz/handle/10179/72857"><span>systematic review</span></a><span> of 22 studies put a higher-moisture diet alongside prescription urinary food as the main treatment for recurring cystitis in cats. It also noted how few high-quality trials exist.</span></p>
+<p dir="ltr"><span>More water in means more urine and more dilute urine, in which </span><a href="/blogs/blog/cat-urine-crystals"><span>urine crystals</span></a><span> are less likely to form and the bladder lining has less to react to. Even between two prescription urinary diets, the canned version gives more water and more dilute urine than the kibble version of the same formula. Vets measure that dilution as urine specific gravity, so ask yours to recheck it a few weeks after the switch.</span></p>
+<p dir="ltr"><span>A male cat straining in the litter box with little or nothing coming out needs a vet the same day, whatever you feed.</span></p>
+<p dir="ltr"><span>Watch for the slower signs too, like extra litter-box trips or peeing beside the box; our </span><a href="/blogs/blog/cat-uti-symptoms"><span>cat UTI symptoms</span></a><span> guide lists them for the weeks you spend switching.</span></p>
+<h3 dir="ltr"><span>Wetter Meals Help an Overweight Cat Eat Fewer Calories</span></h3>
+<p dir="ltr"><span>For an overweight cat, the can does part of the portioning a measuring cup does for kibble: with the water left in, each bite carries fewer calories than a bite of kibble.</span></p>
+<p dir="ltr"><span>A bowl of kibble left down all day works the other way, since a few small handfuls cover a whole day's calories for an indoor cat that barely moves.</span></p>
+<p dir="ltr"><span>The diabetes worry about kibble is weaker than its reputation. Where a link shows up, it runs through calorie-dense food fed free-choice and the weight gain that follows, more than through the carbohydrate itself. The weight gain is the part to watch, and our guide to a </span><a href="/blogs/blog/healthy-cat-weight"><span>healthy cat weight</span></a><span> shows how to judge your cat's shape at home.</span></p>
+<h3 dir="ltr"><span>Wet Food Matters Most Once Kidney Disease Is Diagnosed</span></h3>
+<p dir="ltr"><span>After the diagnosis, we'd put the can in charge: damaged kidneys spill water the cat used to keep, and the meal is the easiest place to put it back without relying on thirst.</span></p>
+<p dir="ltr"><span>Before a diagnosis, the food hasn't been shown to be the culprit. A review in </span><a href="https://production.veterinaryevidence.org/index.php/ve/article/download/130/195?inline=1"><span>Veterinary Evidence</span></a><span> looked at the studies on diet and kidney disease and found no good evidence either way. In a large US primary-care study it examined, 64% of cats with kidney disease ate dry food, against 66% of cats without it. Our </span><a href="/blogs/blog/cat-kidney-disease"><span>cat kidney disease</span></a><span> guide covers what to feed after a diagnosis.</span></p>
+<h3 dir="ltr"><span>Teeth Are a Weak Reason to Keep Feeding Kibble</span></h3>
+<p dir="ltr"><span>A cleans-teeth line on an ordinary bag of kibble needs no proof behind it, and the chewing benefit is minor. Cats crack a piece once or swallow it whole. Either way it never scrapes along the tooth for long enough to clear plaque.</span></p>
+<p dir="ltr"><span>The foods that have proven a benefit carry the seal of the </span><a href="https://vohc.org/accepted-products/"><span>Veterinary Oral Health Council</span></a><span>, which lists only a handful of cat diets, all of them purpose-made dental formulas.</span></p>
+<p dir="ltr"><span>Switching to cans won't protect the gums either, because gingivitis is common whatever a cat eats.</span></p>
+<p dir="ltr"><span>If teeth are your worry, brush or wipe your cat's teeth and use a dental diet or chew with the VOHC seal. Choose between canned and kibble on water and weight, and treat tartar and gingivitis as a separate job.</span></p>
+<h2 id="sec-how-to-move-your-cat-onto-a-wet-and-dry-mix-4" dir="ltr"><span>How to Move Your Cat Onto a Wet and Dry Mix</span></h2>
+<h3 dir="ltr"><span>Warm Food and a Slow Swap Win Over Holdouts</span></h3>
+<p dir="ltr"><span>For a holdout cat, start the slow swap by warming the wet food and putting it down beside the usual kibble, in a separate bowl. Warm food smells stronger. A cat that ignores a cold spoonful from the fridge will often eat the same food at body temperature. Test it on your wrist first so it's warm and never hot.</span></p>
+<p dir="ltr"><span>Once the new food is familiar, usually after a day or two, cut the old food back by about a quarter each day. Done this way, </span><a href="https://indoorpet.osu.edu/sites/default/files/imce/Diet%20and%20Feeding%20Management.pdf"><span>a slow swap</span></a><span> is usually complete within about a week.</span></p>
+<p dir="ltr"><span>A cat that refuses its first spoonful may only need a different texture, since smooth pate suits some kibble cats and others only take to chunks or shreds.</span></p>
+<p dir="ltr"><span>A picky eater raised on kibble may take weeks or months to come round. Cats that were never offered wet food as a kitten are often the slowest, and a senior cat set in its habits can be slower still.</span></p>
+<h3 dir="ltr"><span>Two Days Without Eating Is Already a Risk</span></h3>
+<p dir="ltr"><span>In reported cases, </span><a href="https://www.ivis.org/library/veterinary-focus/topics-feline-medicine-veterinary-focus-vol-332-aug-2023/feline-hepatic-lipidosis"><span>as little as two days without food</span></a><span> has come before a diagnosis of hepatic lipidosis, or fatty liver disease.</span></p>
+<p dir="ltr"><span>A long stretch of eating too little always comes first, and a new diet with poor palatability is one of the recognized causes, which means a forced switch creates that stretch.</span></p>
+<p dir="ltr"><span>If a full day passes with nothing eaten, put the old kibble back and call your vet; the slow swap can restart once your cat is eating again.</span></p>
+<h3 dir="ltr"><span>Read the Calorie Line on Both Labels</span></h3>
+<p dir="ltr"><span>On a US cat food label, the calorie statement has to sit under a </span><a href="https://www.aafco.org/consumers/understanding-pet-food/reading-labels/"><span>Calorie Content heading</span></a><span>. That statement gives kilocalories per kilogram as fed and per can or cup, the two numbers you need to balance your cat's wet and dry food.</span></p>
+<p dir="ltr"><span>Start from the daily calorie target your veterinarian gives you, then do the sum. Say the target is 200 kcal, the can's Calorie Content line reads 80 kcal per can and the kibble bag reads 400 kcal per cup. Two cans cover 160 kcal, well over half the day, and the last 40 kcal is a tenth of a cup of kibble, about a level tablespoon and a half.</span></p>
+<p dir="ltr"><span>Ignore the protein and fat percentages when you compare a can with a bag. The can is mostly water, so its numbers look low until the water is taken out, which our guide to </span><a href="/blogs/blog/decoding-cat-food-labels-a-guide-to-feline-nutrition"><span>decoding cat food labels</span></a><span> walks through.</span></p>
+<p dir="ltr"><span>Check that the wet food says complete and balanced, too, since some cans are meant only as an occasional extra.</span></p>
+<h3 dir="ltr"><span>Two or Three Meals Beat a Bowl That Never Empties</span></h3>
+<p dir="ltr"><span>Serve the day's food as two or three set meals and take the kibble up between them. A cat grazing a full bowl has met its calories before the wet meal is served. It has no reason to try the can, and the day's total drifts upward.</span></p>
+<p dir="ltr"><span>That structure still works if you're out all day. Give the dry share as small timed portions from an automatic feeder or a puzzle feeder, so your cat gets several small meals and never a full bowl to graze. Portion the wet food as carefully as the dry, too, because generous wet portions put weight on a cat as well.</span></p>
+<p dir="ltr"><span>Put leftover wet food in the bin or cover it and refrigerate it at </span><a href="https://www.fda.gov/animal-veterinary/animal-health-literacy/tips-safe-handling-pet-food-and-treats"><span>40°F or below</span></a><span>, and never leave it sitting in the bowl all day the way kibble often is. Set meals also show you what was eaten.</span></p>
+<h2 id="sec-topping-up-the-water-a-dry-share-leaves-behind-5" dir="ltr"><span>Topping Up the Water a Dry Share Leaves Behind</span></h2>
+<p><span><img loading="lazy" decoding="async" src="/cdn/shop/files/F10-2-5L-jc-07.png" alt="KittySpout Wireless Fountain 2.0 (2.5L)" width="502" height="502" style="display: block; margin-left: auto; margin-right: auto;"></span></p>
+<p dir="ltr"><span>However you split your cat's meals, the kibble share brings almost no water with it, and one 4L (135 oz) fill of the KittySpout Wireless Fountain 2.0 tops that share up for close to two weeks, cable-free.</span></p>
+<p dir="ltr"><span>Keep as many cans as the budget allows, because each can you drop moves roughly a can's worth of water onto the bowl. For the kibble that remains, pick up the Wireless Fountain 2.0, one of our </span><a href="/"><span>fountains that keep a cat's drinking water flowing</span></a><span>.</span></p>
+<p dir="ltr"><span>Our </span><a href="/products/the-kittyfeeder"><span>KittyFeeder</span></a><span> can then set the meal times and portions for that kibble.</span></p>
+<p dir="ltr"><span>As for who wrote this guide, we're the KittySpout Team, cat owners who make water fountains. Every outside figure in it links back to where it came from for you to check.</span></p>
+<p> </p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-why-wet-food-is-the-right-choice-for-most-cats-1">Why Wet Food Is The Right Choice For Most Cats</a></li><li><a href="#sec-how-much-water-each-diet-actually-gives-your-cat-2">How Much Water Each Diet Actually Gives Your Cat</a></li><li><a href="#sec-how-your-cats-health-changes-the-split-3">How Your Cat's Health Changes the Split</a></li><li><a href="#sec-how-to-move-your-cat-onto-a-wet-and-dry-mix-4">How to Move Your Cat Onto a Wet and Dry Mix</a></li><li><a href="#sec-topping-up-the-water-a-dry-share-leaves-behind-5">Topping Up the Water a Dry Share Leaves Behind</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/ks-logo.gif" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "Wet Food Beats Dry Food for Most Cats",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/wet-food" },
+
+  "inLanguage": "en",
+
+  "description": "Is wet food the right choice for your cat? Read our guide to plan the most effective meal plan for your kitty to keep them happy and healthy.",
+
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/cat-eating_shutterstock_africa-studio-1701795521371_600x_b8ecca3d-c116-42f5-a8a9-3acef9c165f8.webp?v=1792681423\u0026width=1400" ],
+
+  "datePublished": "2026-10-22T09:03:42-06:00",
+
+  "dateModified": "2026-10-22T09:18:32-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "KittySpout Team",
+
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+
+  "name": "KittySpout",
+
+  "url": "https:\/\/www.kittyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

@@ -1,0 +1,368 @@
+{% raw %}<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+  .ks-article *{box-sizing:border-box;}
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+  .ks-a__header{max-width:var(--ks-max);}
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+  .ks-a__meta>span{white-space:nowrap;}
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+  .ks-a__body p{margin:0 0 1.15em;}
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+  .ks-a__body li{margin:.4em 0;}
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+  .ks-a__toc li{margin:0 0 9px;}
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+  .ks-a__byline:hover{color:var(--ks-accent);}
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+  .ks-a__ab-bio p{margin:0 0 10px;}
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+  @media (max-width:989px){
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+    .ks-a__sidebar{display:none;}
+    .ks-a__body{font-size:16px;}
+    .ks-a__meta{row-gap:4px;}
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+    .ks-a__ab-media{flex:none;}
+  }
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+</style>
+
+<article class="ks-article">
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Startseite</a></li>
+      <li><a href="/blogs/blog">Blogs</a></li>
+      <li aria-current="page">Gewichtstabellen &amp; Ratgeber für gesunde Katzen</li>
+    </ol>
+  </nav>
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Gewichtstabellen &amp; Ratgeber für gesunde Katzen</h1>
+    <p class="ks-a__meta">
+      <span>Von <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Veröffentlicht am <time datetime="2026-09-29">29. Sep. 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>11 Min. Lesezeit</span>
+    </p>
+  </header>
+
+  <div class="ks-a__grid">
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+          <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/healthy-weight-cat-2-1698232755021_ff4022d1-a62b-4677-aa0d-fe0a4a052f22.jpg?v=1797175551"
+               srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/healthy-weight-cat-2-1698232755021_ff4022d1-a62b-4677-aa0d-fe0a4a052f22.jpg?v=1797175551 300w"
+               sizes="(min-width: 990px) 760px, 100vw"
+               alt="Gewichtstabellen &amp; Ratgeber für gesunde Katzen"
+               width="1400" height="784" fetchpriority="high">
+        </figure><details class="ks-a__toc-mobile">
+          <summary>Auf dieser Seite</summary>
+          <nav aria-label="Auf dieser Seite (mobil)"><ol><li><a href="#sec-cat-weight-chart-by-age-in-lb-and-kg-1">Gewichtstabelle für Katzen nach Alter in lb und kg</a></li><li><a href="#sec-checking-your-cats-body-condition-2">Den Körperzustand Ihrer Katze prüfen</a></li><li><a href="#sec-how-much-to-feed-for-weight-loss-3">Wie viel Sie zum Abnehmen füttern sollten</a></li><li><a href="#sec-recommended-food-for-cat-weight-loss-4">Empfohlenes Futter zum Abnehmen</a></li><li><a href="#sec-the-safe-rate-of-weight-loss-5">Das sichere Abnehmtempo</a></li><li><a href="#sec-using-an-automatic-feeder-for-portion-control-6">Einen Futterautomaten zur Portionskontrolle nutzen</a></li></ol></nav>
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+        <p dir="ltr"><span>Ein gesundes Gewicht für eine erwachsene Katze liegt meist zwischen 3,6 und 5,4 kg. Etwa 4,5 kg ist das durchschnittliche Katzengewicht, und das ist die Zahl, die ich Ihnen nennen würde, wenn Sie mich auf der Straße nach einer einzigen Zahl fragten.</span></p>
+<p dir="ltr"><span>Diese Spanne ist für Ihre konkrete Katze auch fast nutzlos, und das sage ich als derjenige, der sie Ihnen gerade gegeben hat. Der Körperbau Ihrer Katze verschiebt dieses Ziel, ebenso wie die Muskelmasse, die sie trägt.</span></p>
+<p dir="ltr"><span>Ich habe die Tabelle unten für Sie zusammengestellt, damit Sie das Gewicht Ihrer eigenen Katze einordnen können. Danach folgen meine Tipps, wie Sie das Gewicht Ihrer Katze mit den Händen prüfen und wie Ihre Katze gesund abnimmt.</span></p>
+<h2 id="sec-cat-weight-chart-by-age-in-lb-and-kg-1" dir="ltr"><span>Gewichtstabelle für Katzen nach Alter in lb und kg</span></h2>
+<p dir="ltr"><span>Jede brauchbare Gewichtstabelle für Katzen zeigt einen Bereich, der sich über das Leben verschiebt. Ein gesundes Katzengewicht steigt bis ins mittlere Alter und sinkt in den Seniorenjahren wieder.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 620px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Lebensphase</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Typischer gesunder Bereich (lb)</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Typischer gesunder Bereich (kg)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Kätzchen, erste 4 bis 5 Monate</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Etwa 1 lb pro Lebensmonat</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Etwa 0,45 kg pro Lebensmonat</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Kätzchen, 5 bis 12 Monate</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Wachstumsraten variieren stark, verfolgen Sie also den Trend</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Den Trend verfolgen</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Junge Erwachsene, 1 bis 6 Jahre</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">8 bis 12 lb</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">3,6 bis 5,4 kg</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Reife Katzen, 7 bis 10 Jahre</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Kater etwa 5 bis 5,4 kg, Kätzinnen etwa 4 bis 4,5 kg</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Kater um 5,2 kg, Kätzinnen um 4,3 kg</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Senioren, 11 bis 16 Jahre</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Kater gehen gegen 5 kg, Kätzinnen gegen 3,6 kg</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Kater gegen 4,9 kg, Kätzinnen gegen 3,7 kg</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Diese Werte für reife und ältere Katzen sind nicht meine Schätzungen. Sie stammen aus der </span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12415779/"><span>Cat Prospective Ageing and Welfare Study</span></a><span>, einer Langzeitkohorte, die 209 Hauskatzen über 1.231 tierärztliche Untersuchungen begleitete. Über sieben Jahre Beobachtung stiegen Kater von 5,19 kg mit sieben auf 5,38 kg mit zehneinhalb, bevor sie bis sechzehn auf 4,93 kg fielen.</span></p>
+<p dir="ltr"><span>Kätzinnen in derselben Kohorte nahmen durchgehend ab, von 4,35 kg mit sieben auf 3,67 kg mit sechzehn.</span></p>
+<p dir="ltr"><span>Lesen Sie die Seniorenzeile genau, denn genau sie wird von Besitzern falsch gelesen. Ein sinkendes Gewicht bei einer älteren Katze bedeutet meist, dass etwas nicht stimmt.</span></p>
+<p dir="ltr"><span>Auch die Rasse verschiebt den Bereich. Ein Maine-Coon-Kater kann mit 8 kg vollkommen gesund sein, während eine Siamkatze mit demselben Gewicht in echten Schwierigkeiten wäre. Schwerer zu erkennen ist, welche Katze tatsächlich Probleme bekommt. Laut </span><a href="https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2026.1757719/full"><span>einer dänischen Studie aus dem Jahr 2026</span></a><span> mit 192 Katzen, die von geschulten Prüfern bei sich zu Hause bewertet wurden, machten Europäisch Kurzhaar-Hauskatzen 70 % der schweren und adipösen Gruppe aus, Rassekatzen nur 8 %.</span></p>
+<p dir="ltr"><span>Damit ist die ganz normale Hauskatze am stärksten gefährdet, und keine Rassetabelle deckt sie überhaupt ab.</span></p>
+<h2 id="sec-checking-your-cats-body-condition-2" dir="ltr"><span>Den Körperzustand Ihrer Katze prüfen</span></h2>
+<p dir="ltr"><span>Eine Tabelle beschreibt eine Population. Ihre Katze ist ein einzelnes Tier mit einem bestimmten Körperbau, und klären lässt sich das mit Ihren Händen.</span></p>
+<div style="max-width: 340px; aspect-ratio: 9/16; margin: 0 auto;"><iframe src="https://www.youtube-nocookie.com/embed/issZOyPDhcQ?rel=0&amp;playsinline=1" title="YouTube Shorts video" style="width: 100%; height: 100%; border: 0;">
+  </iframe></div>
+<h3 dir="ltr"><span>Der Rippen- und Taillentest</span></h3>
+<p dir="ltr"><span>Fahren Sie mit beiden Händen an den Seiten Ihrer Katze entlang und tasten Sie nach den Rippen. Sie sollten sie unter einer dünnen Fettschicht spüren, ohne zu drücken. Müssen Sie drücken, ist die Polsterung zu dick, fühlen sich die Rippen scharf und knubbelig an, ist sie zu dünn.</span></p>
+<p dir="ltr"><span>Wenn Sie die Rippen geprüft haben, schauen Sie von oben auf Ihre Katze. Hinter dem Brustkorb sollte eine sichtbare Taille zu erkennen sein. Von der Seite betrachtet sollte der Bauch leicht zu den Hüften hin ansteigen. Ein gerader oder hängender Bauch ist das Zeichen zum Handeln.</span></p>
+<p dir="ltr"><span>Sie haben gerade den Body Condition Score Ihrer Katze ermittelt, genau wie ein Tierarzt in der Sprechstunde, und die </span><a href="https://www.aaha.org/resources/2021-aaha-nutrition-and-weight-management-guidelines/"><span>AAHA-Leitlinien 2021 zu Ernährung und Gewichtsmanagement</span></a><span> setzen das Ziel bei 4 bis 5 von 9. Lassen Sie Ihren Tierarzt einmal neben Ihnen bewerten, damit Ihre Hände sich an seinen kalibrieren. Was Ihre Finger gemessen haben, ist Fett, und Fett ist nur die Hälfte dessen, woraus der Körper einer Katze besteht.</span></p>
+<h3 dir="ltr"><span>Fettabbau versus Muskelabbau</span></h3>
+<p dir="ltr"><span>Unter dem Fett liegt Muskulatur, und beides wird getrennt gemessen. Laut dem </span><a href="https://wsava.org/wp-content/uploads/2021/04/WSAVA-Global-Nutrition-Toolkit-English.pdf"><span>WSAVA-Ernährungs-Toolkit</span></a><span> ist der Muskelzustand eine eigene Bewertung, die an anderen Stellen des Körpers erfolgt. Eine Katze kann gleichzeitig zu viel Fett und zu wenig Muskeln haben, weil sich beides unabhängig voneinander verändert.</span></p>
+<p dir="ltr"><span>Dieselbe Alterskohorte hat die Veränderung gemessen. Die Muskelzustandswerte sanken von 30 Punkten mit sieben auf 27,7 mit zehn und fielen dann bis sechzehn auf 14,5. Leichter Muskelabbau wurde ab etwa zehneinhalb Jahren wahrscheinlicher als keiner.</span></p>
+<p dir="ltr"><span>Eine ältere Katze kann auf der Waage eine beruhigend stabile Zahl halten, während sie Muskeln gegen Fett tauscht. Diese Katze sieht auf dem Papier gut aus und fühlt sich falsch an, sobald Sie sie anfassen. Besitzer von </span><a href="/blogs/blog/aging-gracefully-nurturing-the-health-and-happiness-of-senior-cats"><span>älteren Katzen</span></a><span> sollten ein stabiles Gewicht als Anlass nehmen, den Körperzustand zu prüfen.</span></p>
+<h3 dir="ltr"><span>Ihre Katze zu Hause wiegen</span></h3>
+<p dir="ltr"><span>Dafür brauchen Sie keine spezielle Ausrüstung. Stellen Sie sich auf Ihre Personenwaage und notieren Sie den Wert, nehmen Sie dann Ihre Katze auf den Arm und stellen Sie sich erneut darauf. Ziehen Sie das eine vom anderen ab.</span></p>
+<p dir="ltr"><span>Machen Sie das monatlich und schreiben Sie es auf, denn eine langsame Veränderung bemerken Sie von Tag zu Tag kaum, und den Trend zu verfolgen schlägt jede einzelne Messung.</span></p>
+<p dir="ltr"><span>Gehen Sie nicht davon aus, dass Ihre Tierarztpraxis das zwischen den Besuchen verfolgt. Laut </span><a href="https://www.petobesityprevention.org/articlesandnews/dzjvowbhdnq9ec6mkkmq9s39sim0ax"><span>Umfragedaten der Association for Pet Obesity Prevention</span></a><span> vom März 2026 bewerten 70 % der Praxisteams den Körperzustand bei jeder Vorsorgeuntersuchung, aber nur 21 % bei anderen Besuchen. Eine Katze, die wegen eines Hinkens kommt, kann jahrelang ohne Erfassung ihrer Figur bleiben.</span></p>
+<p dir="ltr"><span>Die APOP-Umfrage vom März 2026 enthielt ein zweites Ergebnis, das wichtiger ist als die Prozentzahlen oben. 87 % der Tiermediziner gaben an, mindestens einmal erlebt zu haben, dass die Sorge um die Reaktion des Besitzers beeinflusste, wie sie das Thema Gewicht ansprachen. Wenn noch nie ein Tierarzt das Gewicht Ihrer Katze angesprochen hat, deuten Sie das Schweigen bitte nicht als Unbedenklichkeitsbescheinigung. Dieses Zögern betrifft das Gespräch, nicht Ihre Katze.</span></p>
+<h2 id="sec-how-much-to-feed-for-weight-loss-3" dir="ltr"><span>Wie viel Sie zum Abnehmen füttern sollten</span></h2>
+<p dir="ltr"><span>Der tägliche Kalorienbedarf Ihrer Katze wird anhand des gesunden Gewichts berechnet, das sie haben sollte, was viele überrascht. Die AAHA betont, dass das Ziel auf dem Idealgewicht beruht; wer nach dem heutigen Wert auf der Waage füttert, hält eine übergewichtige Katze übergewichtig. Die Genauigkeit leidet dann gleich beim nächsten Schritt, wenn aus dieser Zahl Futter wird.</span></p>
+<h3 dir="ltr"><span>Futter wiegen statt Messbecher nutzen</span></h3>
+<p dir="ltr"><span>Das Messbecher-Problem in einem Bild: Die APOP-Umfrage vom März 2026 ergab, dass nur 3 % der Katzenbesitzer das Futter wiegen, 35 % eine Diät versucht haben und weniger als jede fünfte Katze einen gesunden Körperzustand erreicht.</span></p>
+<p dir="ltr"><span>Ein Messbecher liefert keine gleichbleibende Kalorienmenge. Größe und Dichte der Kroketten unterscheiden sich zwischen Marken und sogar zwischen Rezepturen derselben Marke, sodass dieselbe Portion je nach Inhalt des Beutels eine andere Energiemenge enthält.</span></p>
+<p dir="ltr"><span>Die APOP-Umfrage hat beziffert, wie wenige von uns das berücksichtigen. Nur 3 % der Katzenbesitzer gaben an, das Futter ihrer Katze zu wiegen. Die meisten schätzen nach Augenmaß, und die Forscher merkten an, dass schon fünf bis zehn zusätzliche Kroketten pro Mahlzeit reichen, um das angestrebte Defizit zunichtezumachen.</span></p>
+<p dir="ltr"><span>Eine günstige digitale Küchenwaage beseitigt diese Schwankung dauerhaft. Wiegen Sie jeden Morgen die Tagesration in Gramm ab und teilen Sie sie in Mahlzeiten auf. Das dauert etwa zwanzig Sekunden und ist die eine Änderung, die alles andere auf dieser Seite wirksam macht.</span></p>
+<h3 dir="ltr"><span>Katzen auf unterschiedlichen Höhen füttern</span></h3>
+<p dir="ltr"><span>Mit mehr als einer Katze im Haus ist die Portion nur die Hälfte des Problems, denn sie ins richtige Tier zu bekommen, ist die andere Hälfte.</span></p>
+<p dir="ltr"><span>Dr. Ann Hohenhaus ist Fachärztin für Innere Medizin am Schwarzman Animal Medical Center in New York. Sie schlägt vor, den </span><a href="https://www.amcny.org/blog/2026/06/17/how-to-feed-multiple-cats-different-diets/"><span>Unterschied in der Beweglichkeit</span></a><span> zwischen Ihren Katzen zu nutzen. Füttern Sie die Kletterin auf einer Arbeitsplatte oder einem hohen Platz, den die andere Katze nie aufsucht, und die Trennung hält, während Sie nicht im Raum sind, ohne Sie etwas zu kosten.</span></p>
+<p dir="ltr"><span>Das funktioniert nur, wenn eine Katze nicht folgen kann. Wo alle klettern, brauchen Sie etwas anderes.</span></p>
+<h3 dir="ltr"><span>Die Karton-Methode</span></h3>
+<p dir="ltr"><span>Ihr anderer Vorschlag ist mein Favorit, weil er Ihnen zeigt, wann er funktioniert.</span></p>
+<p dir="ltr"><span>Nehmen Sie einen Karton und schneiden Sie eine Öffnung hinein, die gerade groß genug für die kleinere Katze ist, und stellen Sie deren Napf hinein. Die größere kommt nicht heran. Wie sie sagt, ist das eine gute Lösung, wenn die große Katze auf Diät ist, zumindest bis sie genug abgenommen hat, um in den Karton zu passen.</span></p>
+<p dir="ltr"><span>Das dient gleichzeitig als Fortschrittsanzeige, mehr als eine Waage Ihnen bietet.</span></p>
+<p dir="ltr"><span>Passt keiner der beiden Tricks zu Ihrem Haushalt, füttern Sie in getrennten Räumen hinter geschlossener Tür und bleiben Sie zur Aufsicht dabei. Besitzer, die das zuverlässig lösen, tun es meist mit Türen.</span></p>
+<h2 id="sec-recommended-food-for-cat-weight-loss-4" dir="ltr"><span>Empfohlenes Futter zum Abnehmen</span></h2>
+<p dir="ltr"><span>Ist die Portion festgelegt, wird wichtig, was hineinkommt. Die richtige Menge des falschen Futters kostet Ihre Katze trotzdem Muskeln.</span></p>
+<h3 dir="ltr"><span>Protein schützt die Muskeln während einer Diät</span></h3>
+<p dir="ltr"><span>Reduziert man die Kalorien, beginnt der Körper, Energie aus seinem eigenen Gewebe zu ziehen, und das Nahrungsprotein hat großen Einfluss darauf, welches Gewebe das ist.</span></p>
+<p dir="ltr"><span>Die AAHA-Leitlinien besagen, dass proteinreiche Diäten während einer Kalorienreduktion Muskelmasse schonen können. Den Proteingehalt prüfe ich auf einem Beutel als Erstes, noch vor jeder Aussage auf der Vorderseite, denn eine Katze, die Fett und Muskeln zusammen verliert, wird nur leichter und schwächer.</span></p>
+<p dir="ltr"><span>Ein Vorbehalt gehört hierher. Katzen mit </span><a href="/blogs/blog/cat-kidney-disease"><span>Nierenerkrankung</span></a><span> brauchen einen Proteingehalt, den ihr eigener Tierarzt festlegt.</span></p>
+<h3 dir="ltr"><span>Mehr Feuchtigkeit hilft Katzen, sich satt zu fühlen</span></h3>
+<p dir="ltr"><span>Sättigung ist die andere Hälfte der Aufgabe, und dieselben Leitlinien gehen direkt darauf ein. Protein und zugesetzte Ballaststoffe fördern beide das Sättigungsgefühl, und zugesetzte Ballaststoffe senken zudem die Kaloriendichte des Futters. Speziell bei Katzen können Diäten mit hohem Feuchtigkeitsgehalt die Sättigung erhöhen und das Abnehmen unterstützen.</span></p>
+<p dir="ltr"><span>Wasser gibt einer Mahlzeit Volumen, ohne Energie hinzuzufügen. Eine Nassfutterportion füllt bei gleichen Kalorien mehr vom Magen, deshalb lohnt es sich, die Frage </span><a href="/blogs/blog/wet-food-or-dry-food-whats-better-for-your-feline-friend"><span>Nass- oder Trockenfutter</span></a><span> während einer Diät neu zu stellen. Hunger ist der Grund, warum Besitzer eine Diät um die dritte Woche aufgeben.</span></p>
+<p dir="ltr"><span>Zwei praktische Hinweise zu Etiketten schließen das ab. Therapeutische Abnehmdiäten sind gerade deshalb angereichert, weil eine starke Kalorienreduktion das Risiko eines Nährstoffmangels birgt, und laut APOP hatten nur 35 % der befragten Katzenbesitzer je eine genutzt. Manche Futter tragen den Hinweis „Ergänzungsfuttermittel“, das heißt, sie sind nicht als alleinige Nahrung gedacht.</span></p>
+<h2 id="sec-the-safe-rate-of-weight-loss-5" dir="ltr"><span>Das sichere Abnehmtempo</span></h2>
+<p dir="ltr"><span>Von allem hier ist das der Abschnitt, den Besitzer am dringendsten lesen sollten.</span></p>
+<p dir="ltr"><span>Eine Katze sollte zwischen 0,5 % und 2 % ihres Körpergewichts pro Woche verlieren. Diese Zahl stammt aus </span><a href="https://www.tandfonline.com/doi/full/10.2147/VMRR.S40869"><span>einer begutachteten Übersichtsarbeit zum Management von Übergewicht bei Katzen</span></a><span> von Hoelmkjaer und Bjornvad, die den Weg für eine Katze, die 3 kg abnehmen muss, auf 24 bis 60 Wochen ansetzen.</span></p>
+<p dir="ltr"><span>Das sind sechs Monate bis über ein Jahr, während Besitzer einer Diät typischerweise drei Wochen geben, bevor sie sie für gescheitert erklären.</span></p>
+<p dir="ltr"><span>Diese Lücke zwischen dem tatsächlichen und dem erwarteten Zeitrahmen verleitet Besitzer dazu, mehr Druck zu machen. Für eine Katze, die 3 kg abnehmen muss, sieht die Rechnung so aus.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Wöchentliche Abnahme</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Zeit bis zum Zielgewicht</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">0,5 % des Körpergewichts</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Etwa 60 Wochen</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">1 % des Körpergewichts</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Etwa 30 Wochen</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">2 % des Körpergewichts</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Etwa 24 Wochen</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Diese Zeiträume sind das sichere Ende der Spanne. Darüber hinaus, schreiben Hoelmkjaer und Bjornvad, kann Energiereduktion bei adipösen Katzen zu starkem Proteinmangel und vermehrter Fettmobilisierung führen, was eine hepatische Lipidose auslöst.</span></p>
+<p dir="ltr"><span>Eine Katze in ihrer Übersicht entwickelte genau das bei einer überwachten, reduzierten Diät zu Hause. Bei einem übergewichtigen Tier gelangt Fett schneller in die Leber, als die Leber es abbauen kann.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Was Sie während einer Diät beobachten</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Was zu tun ist</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Bis zu 2 % des Körpergewichts pro Woche verlieren</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Auf Kurs, weitermachen</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Schneller als 2 % pro Woche verlieren</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Kalorien erhöhen, mit dem Tierarzt sprechen</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">3 bis 4 Tage lang Mahlzeiten auslassen</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Dringender Tierarzttermin</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Wenn Ihre Katze also mitten in der Diät aufhört zu fressen, rufen Sie schnell Ihren Tierarzt an. Katzen mit hepatischer Lipidose haben oft nur drei oder vier Tage nicht gefressen, behandeln Sie eine verweigerte Mahlzeit also als dringend.</span></p>
+<p dir="ltr"><span>Das Gewicht zu halten ist die andere Hälfte der Herausforderung. Hoelmkjaer und Bjornvad berichten, dass fast die Hälfte der Katzen in einer Nachbeobachtungsgruppe nach einem erfolgreichen Programm wieder zunahm, 27 % davon mehr als die Hälfte des Verlorenen. APOP stellte fest, dass weniger als jeder fünfte Besitzer angab, seine Katze habe einen gesunden Körperzustand erreicht und gehalten.</span></p>
+<p dir="ltr"><span>Lesen Sie das noch einmal, wenn Ihr eigener Versuch ins Stocken geraten ist, denn Sie sind klar in der Mehrheit, und die Hürden hier sind biologischer und systemischer Natur.</span></p>
+<p dir="ltr"><span>All das beschreibt eine geplante Diät. Ungeplanter Gewichtsverlust ist ein anderes Thema, und unser Ratgeber zu </span><a href="/blogs/blog/cat-diabetes"><span>Diabetes bei Katzen</span></a><span> ist der richtige Ausgangspunkt, wenn Ihre Katze gut frisst und trotzdem leichter wird.</span></p>
+<h2 id="sec-using-an-automatic-feeder-for-portion-control-6" dir="ltr"><span>Einen Futterautomaten zur Portionskontrolle nutzen</span></h2>
+<p dir="ltr"><span>Pläne scheitern am Futternapf, lange nachdem die Rechnung gemacht ist. Der Schwachpunkt ist der Besitzer, und jeder Tierarzt weiß das.</span></p>
+<p dir="ltr"><span>Die American Animal Hospital Association legt den Ernährungsstandard fest, nach dem akkreditierte US-Praxen arbeiten, und ihre Leitlinien sind offen darüber, wo Pläne scheitern. Sie beschreiben die ersten Tage als größtes Hindernis, weil der Besitzer sich mit einer neuen Normalität abfinden muss, in der Liebe nicht über Futter gezeigt wird. Es sei üblich, dass Gewichtsabnahme nicht erreicht oder gehalten wird, und mangelnde Konsequenz der Besitzer sei ein wesentlicher Faktor.</span></p>
+<p dir="ltr"><span>Das klingt wahr. Die Zahlen auszurechnen ist leicht. Ein Jahr lang zweimal täglich zum selben hoffnungsvollen Gesicht Nein zu sagen, ist es nicht.</span></p>
+<p dir="ltr"><span>Die AAHA nennt die Lösung direkt und bezeichnet Futterspielzeuge und Futterautomaten als „unschätzbare Hilfsmittel“, die beim Abnehmen besonders nützlich sein können, weil sie Besitzern die Umsetzung des Plans erleichtern.</span></p>
+<p dir="ltr"><span>Ein Futterautomat löst gezielt das Problem der Konsequenz, deshalb führt die AAHA ihn überhaupt auf. Der </span><a href="/products/the-kittyfeeder"><span>KittyFeeder</span></a><span> wird einmal mit Fütterungszeiten und Portionsgröße programmiert und wiederholt diese Entscheidung dann jeden Tag, ohne dass Sie sie erneut treffen müssen. Die übrigen technischen Daten sind weniger wichtig als diese Beständigkeit, aber gut zu wissen.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">KittyFeeder</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Fassungsvermögen</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">4 Liter Trockenfutter</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Portion control</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Programmierbare Fütterungszeiten und Portionsgrößen</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Stromversorgung</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Doppelte Stromversorgung, USB plus Ersatzbatterien, damit die Mahlzeiten auch bei einem Stromausfall weiterlaufen</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Extra</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Nehmen Sie Ihre eigene Stimme auf, um Ihre Katze zu den Mahlzeiten zu rufen</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Preis</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Ab 89,99 $</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Seien Sie sich im Klaren darüber, was er tut. Er steuert, wann Futter erscheint und wie viel, wodurch der ständig gefüllte Napf samt täglicher Verhandlung wegfällt. Er weiß nicht, welches Tier vor ihm steht, ein Mehrkatzenhaushalt braucht also weiterhin den Höhen-Trick oder den Karton dazu. Unser Ratgeber zu </span><a href="/blogs/blog/automatic-cat-feeders-the-top-choice-for-worry-free-pet-care"><span>Futterautomaten für Katzen</span></a><span> geht genauer auf die Einrichtung ein.</span></p>
+<p dir="ltr"><span>Für einen Plan, der sechs Monate mit einer hoffnungsvollen Katze überstehen muss, ist es mehr wert als fast alles andere, was Sie kaufen können, wenn Ihnen die Entscheidung zweimal täglich abgenommen wird. Holen Sie sich den </span><a href="/products/the-kittyfeeder"><span>KittyFeeder</span></a><span>, wenn das Abmessen der Tagesportion der Schritt ist, den Sie immer wieder auslassen.</span></p>
+<p dir="ltr"><span>Wenn Sie auch die gesamte Routine überdenken, behandelt unser Ratgeber zum </span><a href="/blogs/blog/purr-fectly-balanced-a-guide-to-cat-weight-management"><span>Gewichtsmanagement bei Katzen</span></a><span> die alltäglichen Gewohnheiten, die ein gesundes Katzengewicht halten, sobald Sie es erreicht haben.</span></p>
+      </div>
+
+    </div><aside class="ks-a__sidebar" aria-label="Quellen zum Artikel">
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+              <p class="ks-a__toc-title" id="ksTocTitle">Auf dieser Seite</p>
+              <ol><li><a href="#sec-cat-weight-chart-by-age-in-lb-and-kg-1">Gewichtstabelle für Katzen nach Alter in lb und kg</a></li><li><a href="#sec-checking-your-cats-body-condition-2">Den Körperzustand Ihrer Katze prüfen</a></li><li><a href="#sec-how-much-to-feed-for-weight-loss-3">Wie viel Sie zum Abnehmen füttern sollten</a></li><li><a href="#sec-recommended-food-for-cat-weight-loss-4">Empfohlenes Futter zum Abnehmen</a></li><li><a href="#sec-the-safe-rate-of-weight-loss-5">Das sichere Abnehmtempo</a></li><li><a href="#sec-using-an-automatic-feeder-for-portion-control-6">Einen Futterautomaten zur Portionskontrolle nutzen</a></li></ol>
+            </nav></div>
+      </aside></div>
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+    <div class="ks-a__ab-media">
+      <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/ks-logo.gif?v=1797176460" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+    </div>
+    <div class="ks-a__ab-body">
+      <p class="ks-a__ab-kicker">Über den Autor</p>
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+      <div class="ks-a__ab-bio"><p>Alle, die für diesen Blog schreiben, teilen ihr Zuhause mit Katzen, daher sind die Fragen, die wir behandeln, oft solche, vor denen wir selbst standen. Durch den Verkauf von mehr als 1.100.000 Trinkbrunnen stehen wir außerdem mit sehr vielen Besitzern in Kontakt, und was sie uns über ihre eigenen Katzen erzählen, prägt die Themen, die wir wählen. Zusätzlich zu dieser Erfahrung arbeiten wir mit Tiermedizinern zusammen und recherchieren unsere Ratgeber anhand tiermedizinischer und wissenschaftlicher Quellen.</p></div><a class="ks-a__ab-link" href="/pages/about">Unsere Geschichte lesen</a>
+    </div>
+  </aside>
+</article><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Gesundes Katzengewicht: Tabellen \u0026 Ratgeber",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/healthy-cat-weight" },
+  "inLanguage": "de",
+  "description": "Cat weight chart by age in lb and kg, plus how to check body condition at home, weigh food accurately and help an overweight cat lose weight safely.",
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/healthy-weight-cat-2-1698232755021_ff4022d1-a62b-4677-aa0d-fe0a4a052f22.jpg?v=1790719683\u0026width=1400" ],
+  "datePublished": "2026-09-29T16:07:43-06:00",
+  "dateModified": "2026-09-29T16:08:03-06:00",
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+  "author": {
+    "@type": "Organization",
+    "name": "KittySpout Team",
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+  },
+  "publisher": {
+  "@type": "Organization",
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+  "name": "KittySpout",
+  "url": "https:\/\/www.kittyspout.com",
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+}
+}
+</script><script>
+(function(){
+  var nav = document.getElementById('ksTocDesktop');
+  if(!nav || !('IntersectionObserver' in window)) return;
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+  links.forEach(function(a){
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+    if(h){ map[id] = a; heads.push(h); }
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting && map[e.target.id]){
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+        map[e.target.id].classList.add('is-active');
+      }
+    });
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+  heads.forEach(function(h){ io.observe(h); });
+})();
+</script>
+</section>{% endraw %}

@@ -1,0 +1,1529 @@
+{% raw %}" defer></script></div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const observer = new MutationObserver((mutations) => {
+        mutations.forEach((mutation) => {
+            if (mutation.type === 'childList' || mutation.type === 'subtree') {
+                document.querySelectorAll('.grid-product__price--original, .visually-hidden, .grid-product__price--savings').forEach((priceElement) => {
+                    if (!priceElement.querySelector('.currency-suffix')) {
+                        const suffix = document.createElement('span');
+                        suffix.className = 'currency-suffix';
+
+                        // Check if the currency is USD
+                        const currencyCode = `EUR`.trim();
+                        if (currencyCode === 'USD') {
+                            suffix.style.display = 'none';  // Hide if USD
+                        } else {
+                            suffix.textContent = ` ${currencyCode}`;
+                        }
+
+                        priceElement.appendChild(suffix);
+                    }
+                });
+            }
+        });
+    });
+
+    observer.observe(document.body, {
+        childList: true,
+        subtree: true
+    });
+});
+</script>
+<style>
+  .currency-suffix {
+    display: inline;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+</style>
+<div class="grid__item grid-product small--one-half medium-up--one-third  collection-grid-item" data-aos="row-of-3" data-product-handle="kittyspout-water-pump" data-product-id="15473811390684"><div class="grid-product__content"><a href="/products/kittyspout-water-pump" class="grid-product__link">
+      <div class="grid-product__image-mask"><div
+            class="grid__image-ratio grid__image-ratio--square">
+
+
+
+
+  
+    <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/KS_pump_wireless-de.png?v=1797699137" alt="KittySpout Wasserpumpe" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/KS_pump_wireless-de.png?v=1797699137 1080w" width="1080" height="1080" loading="lazy" class=" grid__image-contain image-style--
+" sizes="(min-width: 769px) 33vw, 50vw">
+  
+
+
+
+</div><div class="grid-product__secondary-image small--hide">
+
+
+
+
+  
+    <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/KS_pump_4L-de.png?v=1797699137" alt="KittySpout Wasserpumpe" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/KS_pump_4L-de.png?v=1797699137 1080w" width="1080" height="1080" loading="lazy" class="image-style--
+" sizes="(min-width: 769px) 33vw, 50vw">
+  
+
+
+
+</div></div>
+
+      <div class="grid-product__meta">
+        <div class="grid-product__title grid-product__title--heading">KittySpout™ - Wasserpumpe</div>
+  <div class="scm-reviews-rate" data-rate-version2=null data-product-id= 15473811390684></div>
+
+       
+<div class="grid-product__desc">Ersatz-Wasserpumpe für Ihren Kitty...</div>
+<div class="grid-product__price">€18,95
+</div>
+            
+       
+   
+</div>
+    </a>
+  </div>
+<div class="hide">
+
+<div class="product__var-image" data-product-id="15473811390684" data-title="Wireless">
+
+      <div class="product__var-price-item"><div class="">€18,95
+</div>
+      </div>
+      <div class="product__var-image-item">
+        <div class="grid__image-ratio grid__image-ratio--square">
+
+
+
+
+  
+    <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/KS_pump_wireless-de.png?v=1797699137" alt="KittySpout Wasserpumpe" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/KS_pump_wireless-de.png?v=1797699137 1080w" width="1080" height="1080" loading="lazy" class=" grid__image-contain image-style--
+" sizes="100vw">
+  
+
+
+
+</div>
+      </div>
+    </div>
+<div class="product__var-image" data-product-id="15473811390684" data-title="4L / 4L 2.0">
+
+      <div class="product__var-price-item"><div class="">€18,95
+</div>
+      </div>
+      <div class="product__var-image-item">
+        <div class="grid__image-ratio grid__image-ratio--square">
+
+
+
+
+  
+    <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/KS_pump_4L-de.png?v=1797699137" alt="KittySpout Wasserpumpe" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/KS_pump_4L-de.png?v=1797699137 1080w" width="1080" height="1080" loading="lazy" class=" grid__image-contain image-style--
+" sizes="100vw">
+  
+
+
+
+</div>
+      </div>
+    </div>
+<div class="product__var-image" data-product-id="15473811390684" data-title="Wireless 2.0">
+
+      <div class="product__var-price-item"><div class="">€18,95
+</div>
+      </div>
+      <div class="product__var-image-item">
+        <div class="grid__image-ratio grid__image-ratio--square">
+
+
+
+
+  
+    <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/KS_pump_wf20-de.png?v=1797699137" alt="KittySpout Wasserpumpe" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/KS_pump_wf20-de.png?v=1797699137 1080w" width="1080" height="1080" loading="lazy" class=" grid__image-contain image-style--
+" sizes="100vw">
+  
+
+
+
+</div>
+      </div>
+    </div>
+<div class="product__var-image" data-product-id="15473811390684" data-title="2.2L">
+
+      <div class="product__var-price-item"><div class="">€18,95
+</div>
+      </div>
+      <div class="product__var-image-item">
+        <div class="grid__image-ratio grid__image-ratio--square">
+
+
+
+
+  
+    <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/KS_pump_22L-de.png?v=1797699137" alt="KittySpout Wasserpumpe" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/KS_pump_22L-de.png?v=1797699137 1080w" width="1080" height="1080" loading="lazy" class=" grid__image-contain image-style--
+" sizes="100vw">
+  
+
+
+
+</div>
+      </div>
+    </div>
+</div>
+  
+
+<div>
+
+
+
+
+ 
+
+
+
+
+
+<div class="product-form__option " data-option-index="1" data-other-options='option2option3'>
+ 
+  <div class="product-form__option-item ">
+    <select class="js-variants">
+  
+    
+    
+    
+    
+
+    
+
+    
+
+    
+
+    
+    
+      
+
+      
+
+      
+
+      
+
+      
+    
+      
+
+      
+        
+      
+
+      
+        
+      
+
+      
+        
+
+    
+     
+      
+
+      
+
+      
+
+      
+      
+
+      
+     
+      
+         
+      
+         
+      
+        
+
+    
+
+    
+
+    
+
+    
+
+  
+     
+      
+      <option data-image="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/product_icon_check.svg?v=1797179156" value="Wireless" selected>Wireless</option>
+    
+    
+    
+  
+    
+    
+    
+    
+
+    
+
+    
+
+    
+
+    
+    
+      
+
+      
+        
+      
+
+      
+
+      
+
+      
+
+      
+    
+      
+
+      
+        
+      
+
+      
+        
+
+    
+     
+      
+         
+      
+
+      
+
+      
+
+      
+      
+
+      
+     
+      
+         
+      
+        
+
+    
+
+    
+
+    
+
+    
+
+  
+     
+      
+      <option data-image="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/product_icon_check.svg?v=1797179156" value="4L / 4L 2.0" >4L / 4L 2.0</option>
+    
+    
+    
+  
+    
+    
+    
+    
+
+    
+
+    
+
+    
+
+    
+    
+      
+
+      
+        
+      
+
+      
+        
+      
+
+      
+
+      
+
+      
+
+      
+    
+      
+
+      
+        
+
+    
+     
+      
+         
+      
+         
+      
+
+      
+
+      
+
+      
+      
+
+      
+     
+      
+        
+
+    
+
+    
+
+    
+
+    
+
+  
+     
+      
+      <option data-image="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/product_icon_check.svg?v=1797179156" value="Wireless 2.0" >Wireless 2.0</option>
+    
+    
+    
+  
+    
+    
+    
+    
+
+    
+
+    
+
+    
+
+    
+    
+      
+
+      
+        
+      
+
+      
+        
+      
+
+      
+        
+      
+
+      
+
+      
+
+      
+
+      
+    
+
+    
+     
+      
+         
+      
+         
+      
+         
+      
+
+      
+
+      
+
+      
+      
+
+      
+    
+
+    
+
+    
+
+    
+
+    
+
+  
+     
+      
+      <option data-image="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/product_icon_check.svg?v=1797179156" value="2.2L" >2.2L</option>
+    
+    
+    
+   
+     </select>
+   </div>
+</div>
+
+ 
+<script id="pf-config" type="application/json">
+  {
+    "product": {"id":15473811390684,"title":"KittySpout™ - Wasserpumpe","handle":"kittyspout-water-pump","description":"\u003cp\u003eErsatz-Wasserpumpe für Ihren KittySpout. Wählen Sie oben Ihren Trinkbrunnen.\u003c\/p\u003e","published_at":"2026-10-28T16:41:52-06:00","created_at":"2026-10-28T16:39:55-06:00","vendor":"KittySpout","type":"Replacement Parts","tags":["block-sticky-atc-bar","filters \u0026 parts","pump","replacement pump","Web Filters and Parts"],"price":1895,"price_min":1895,"price_max":1895,"available":true,"price_varies":false,"compare_at_price":null,"compare_at_price_min":0,"compare_at_price_max":0,"compare_at_price_varies":false,"variants":[{"id":67934378295516,"title":"Wireless","option1":"Wireless","option2":null,"option3":null,"sku":"ACC-PMP-F6","requires_shipping":true,"taxable":true,"featured_image":{"id":56057174655196,"product_id":15473811390684,"position":1,"created_at":"2026-10-29T02:23:22-06:00","updated_at":"2026-10-29T02:23:24-06:00","alt":"kittyspout-water-pump","width":1080,"height":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_wireless.png?v=1793262204","variant_ids":[67934378295516]},"available":true,"name":"KittySpout™ - Wasserpumpe - Wireless","public_title":"Wireless","options":["Wireless"],"price":1895,"weight":90,"compare_at_price":null,"inventory_management":null,"barcode":"DPED5-QW109001","featured_media":{"alt":"kittyspout-water-pump","id":46731389272284,"position":1,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_wireless.png?v=1793262204"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":67934378328284,"title":"4L \/ 4L 2.0","option1":"4L \/ 4L 2.0","option2":null,"option3":null,"sku":"ACC-PMP-F345","requires_shipping":true,"taxable":true,"featured_image":{"id":56057168855260,"product_id":15473811390684,"position":2,"created_at":"2026-10-29T02:23:04-06:00","updated_at":"2026-10-29T02:23:06-06:00","alt":"kittyspout-water-pump","width":1080,"height":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_4L.png?v=1793262186","variant_ids":[67934378328284]},"available":true,"name":"KittySpout™ - Wasserpumpe - 4L \/ 4L 2.0","public_title":"4L \/ 4L 2.0","options":["4L \/ 4L 2.0"],"price":1895,"weight":165,"compare_at_price":null,"inventory_management":null,"barcode":"DHOD5-QW126001","featured_media":{"alt":"kittyspout-water-pump","id":46731385110748,"position":2,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_4L.png?v=1793262186"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":67934378361052,"title":"Wireless 2.0","option1":"Wireless 2.0","option2":null,"option3":null,"sku":"ACC-PMP-F9","requires_shipping":true,"taxable":true,"featured_image":{"id":56057177506012,"product_id":15473811390684,"position":4,"created_at":"2026-10-29T02:23:30-06:00","updated_at":"2026-10-29T02:23:32-06:00","alt":"kittyspout-water-pump","width":1080,"height":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_wf20.png?v=1793262212","variant_ids":[67934378361052]},"available":true,"name":"KittySpout™ - Wasserpumpe - Wireless 2.0","public_title":"Wireless 2.0","options":["Wireless 2.0"],"price":1895,"weight":90,"compare_at_price":null,"inventory_management":null,"barcode":"DPED5-QW094004","featured_media":{"alt":"kittyspout-water-pump","id":46731391762652,"position":4,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_wf20.png?v=1793262212"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":67934378393820,"title":"2.2L","option1":"2.2L","option2":null,"option3":null,"sku":"ACC-PMP-F8","requires_shipping":true,"taxable":true,"featured_image":{"id":56057437585628,"product_id":15473811390684,"position":5,"created_at":"2026-10-29T02:46:05-06:00","updated_at":"2026-10-29T02:46:06-06:00","alt":"kittyspout-water-pump","width":1080,"height":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_22L.png?v=1793263566","variant_ids":[67934378393820]},"available":true,"name":"KittySpout™ - Wasserpumpe - 2.2L","public_title":"2.2L","options":["2.2L"],"price":1895,"weight":90,"compare_at_price":null,"inventory_management":null,"barcode":"DPED5-QW094004","featured_media":{"alt":"kittyspout-water-pump","id":46731588174044,"position":5,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_22L.png?v=1793263566"}},"requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}}],"images":["\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_wireless.png?v=1793262204","\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_4L.png?v=1793262186","\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_4L20.png?v=1793262195","\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_wf20.png?v=1793262212","\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_22L.png?v=1793263566"],"featured_image":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_wireless.png?v=1793262204","options":["Fountain"],"media":[{"alt":"kittyspout-water-pump","id":46731389272284,"position":1,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_wireless.png?v=1793262204"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_wireless.png?v=1793262204","width":1080},{"alt":"kittyspout-water-pump","id":46731385110748,"position":2,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_4L.png?v=1793262186"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_4L.png?v=1793262186","width":1080},{"alt":"kittyspout-water-pump","id":46731387109596,"position":3,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_4L20.png?v=1793262195"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_4L20.png?v=1793262195","width":1080},{"alt":"kittyspout-water-pump","id":46731391762652,"position":4,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_wf20.png?v=1793262212"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_wf20.png?v=1793262212","width":1080},{"alt":"kittyspout-water-pump","id":46731588174044,"position":5,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_22L.png?v=1793263566"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/KS_pump_22L.png?v=1793263566","width":1080}],"requires_selling_plan":false,"selling_plan_groups":[],"content":"\u003cp\u003eErsatz-Wasserpumpe für Ihren KittySpout. Wählen Sie oben Ihren Trinkbrunnen.\u003c\/p\u003e"},
+    "moneyFormat": "€{{amount_with_comma_separator}}",
+    "giftRule": {
+      "triggerIds": [
+        15473811390684
+,67934378295516
+,67934378328284
+,67934378361052
+,67934378393820
+],
+      "gifts": []
+    },
+    "variantGiftRules": {}
+  }
+</script>
+<script>
+  /* ============================================================
+   Pre-order button label  —  self-contained, Liquid-independent
+   ------------------------------------------------------------
+   Shows "PRE-ORDER" on the Add-to-Cart button for the listed
+   variant IDs, and the normal label for every other variant.
+   Reacts to variant changes, survives add-to-cart, and re-asserts
+   itself if the button is ever re-rendered. It only ever touches
+   its OWN label — it never disturbs "Ausverkauft" or "Adding…".
+   ============================================================ */
+(function () {
+  'use strict';
+
+  /* ── The only things you ever need to edit ── */
+  var PREORDER_IDS   = [];
+  var PREORDER_LABEL = 'PRE-ORDER';
+
+  /* DOM hooks (these come from the theme, not from your edits) */
+  var FORM_SELECTOR = 'form.product-single__form';
+  var TEXT_SELECTOR = '[data-add-to-cart-text]';
+
+  /* Remembers the normal label per button so we can restore it. */
+  var cleanLabel = new WeakMap();
+
+  function idFromDetail(d) {
+    if (!d) return '';
+    var c = [d.variantId, d.id, d.variant && d.variant.id, d.variant && d.variant.variantId];
+    for (var i = 0; i < c.length; i++) {
+      if (c[i] != null && String(c[i]).length) return String(c[i]);
+    }
+    return '';
+  }
+
+  function currentVariantId(detail) {
+    return idFromDetail(detail)                                              // 1) event payload
+        || window.__ks_variantId                                            // 2) swatcher's synchronous source of truth
+        || new URLSearchParams(location.search).get('variant')              // 3) ?variant= in URL
+        || (document.querySelector(FORM_SELECTOR + ' [name="id"]') || {}).value // 4) form id input
+        || '';
+  }
+
+  function apply(detail) {
+    var isPre = PREORDER_IDS.indexOf(String(currentVariantId(detail))) !== -1;
+    var els = document.querySelectorAll(TEXT_SELECTOR);
+    var ship = document.querySelector('[data-ships-by-june16]');
+if (ship) ship.style.display = isPre ? '' : 'none';
+
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+
+      /* Don't fight the transient "Adding…" loading state. */
+      var loading = el.getAttribute('data-loading-text') || 'Wird hinzugefügt …';
+      if (el.textContent.trim() === loading) continue;
+
+      /* Capture the normal label once (anything that isn't our override). */
+      var dd = el.getAttribute('data-default-text') || '';
+      if (dd && dd !== PREORDER_LABEL && !cleanLabel.has(el)) cleanLabel.set(el, dd);
+      var clean = cleanLabel.get(el) || dd;
+
+      if (isPre) {
+        if (el.textContent.trim() !== PREORDER_LABEL) el.textContent = PREORDER_LABEL;
+        /* keep the theme's submit-restore value correct too, so it survives add-to-cart */
+        if (el.getAttribute('data-default-text') !== PREORDER_LABEL) {
+          el.setAttribute('data-default-text', PREORDER_LABEL);
+        }
+      } else {
+        /* only undo OUR label — leave "Ausverkauft" / custom labels alone */
+        if (el.textContent.trim() === PREORDER_LABEL && clean) el.textContent = clean;
+        if (el.getAttribute('data-default-text') === PREORDER_LABEL && clean) {
+          el.setAttribute('data-default-text', clean);
+        }
+      }
+    }
+  }
+
+  function bind() {
+    /* primary: the theme's own variant-change event */
+    document.addEventListener('cw:variant:changed', function (e) { apply(e.detail); });
+
+    /* fallbacks for however the variant actually gets selected */
+    document.addEventListener('change', function (e) {
+      if (e.target.closest && e.target.closest(FORM_SELECTOR)) apply();
+    }, true);
+    document.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest(FORM_SELECTOR)) setTimeout(apply, 80);
+    }, true);
+    window.addEventListener('popstate', function () { apply(); });
+
+    /* self-heal: if the button is re-rendered or reset, re-assert the label */
+    var host = document.querySelector(FORM_SELECTOR) || document.body;
+    if (host && window.MutationObserver) {
+      new MutationObserver(function () { apply(); })
+        .observe(host, { childList: true, subtree: true, characterData: true });
+    }
+
+    apply(); /* initial state on load */
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bind);
+  } else {
+    bind();
+  }
+})();
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script type="text/javascript">
+    var shipTimerData = {"timezone":"America/New_York","today_message":"Bestellen Sie innerhalb der nächsten $time$ für den Versand am selben Tag.","tomorrow_message":"Bestellen Sie innerhalb der nächsten $time$, damit Ihre Bestellung morgen versandt wird.","fallback_message":"","days":{"0":null,"1":null,"2":null,"3":null,"4":null,"5":null,"6":null},"dates":{"20220427":{"hour":"18","minute":"00"}}};
+  </script>
+
+  <div class="ship-timer-display-box" style="padding:10px 0px;">
+    <span class='ship-timer-display'></span>
+  </div>
+
+
+<form method="post" action="/cart/add" id="AddToCartForm--15473811390684" accept-charset="UTF-8" class="product-single__form" enctype="multipart/form-data" data-productid="15473811390684"><input type="hidden" name="form_type" value="product" /><input type="hidden" name="utf8" value="✓" /><div id="hidden-gifts-container">
+    <input
+      type="hidden"
+      name="properties[Selected Kit]"
+      id="buy-box-kit-property"
+      value=""
+    >
+  </div>
+  
+
+    <input
+      type="hidden"
+      name="quantity"
+      value="1"
+      id="product-form-quantity-input"
+    ><button
+    type="submit"
+    name="add"
+    data-add-to-cart
+    class="btn btn--full add-to-cart"
+    
+  >
+<span
+  data-add-to-cart-text
+  data-default-text="In den Einkaufswagen legen"
+>
+  In den Einkaufswagen legen
+</span>
+  </button><div data-ships-by-june16 style="display:none; text-align:center; font-size:16px; font-weight:bold; margin-top:15px;">
+  <span>📦 Versand bis 18. September</span>
+</div><div class="shopify-payment-terms product__policies">
+    
+  </div><select
+    name="id"
+    data-productid="15473811390684"
+    data-product-select
+    class="product-single__variants no-js"
+  ><option
+          selected="selected"
+          value="67934378295516"
+          data-title="Wireless"
+        >
+          Wireless — €18,95 EUR
+        </option><option
+          
+          value="67934378328284"
+          data-title="4L / 4L 2.0"
+        >
+          4L / 4L 2.0 — €18,95 EUR
+        </option><option
+          
+          value="67934378361052"
+          data-title="Wireless 2.0"
+        >
+          Wireless 2.0 — €18,95 EUR
+        </option><option
+          
+          value="67934378393820"
+          data-title="2.2L"
+        >
+          2.2L — €18,95 EUR
+        </option></select><input type="hidden" name="product-id" value="15473811390684" /><input type="hidden" name="section-id" value="template--22421640118492__main-collection" /></form>
+<script src="{% endraw %}{{ 'ks-product-form-atc.js' | asset_url }}" defer></script>
+
+
+<script src="{{ 'ks-gift-sync.js' | asset_url }}{% raw %}" defer></script></div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const observer = new MutationObserver((mutations) => {
+        mutations.forEach((mutation) => {
+            if (mutation.type === 'childList' || mutation.type === 'subtree') {
+                document.querySelectorAll('.grid-product__price--original, .visually-hidden, .grid-product__price--savings').forEach((priceElement) => {
+                    if (!priceElement.querySelector('.currency-suffix')) {
+                        const suffix = document.createElement('span');
+                        suffix.className = 'currency-suffix';
+
+                        // Check if the currency is USD
+                        const currencyCode = `EUR`.trim();
+                        if (currencyCode === 'USD') {
+                            suffix.style.display = 'none';  // Hide if USD
+                        } else {
+                            suffix.textContent = ` ${currencyCode}`;
+                        }
+
+                        priceElement.appendChild(suffix);
+                    }
+                });
+            }
+        });
+    });
+
+    observer.observe(document.body, {
+        childList: true,
+        subtree: true
+    });
+});
+</script>
+<style>
+  .currency-suffix {
+    display: inline;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+</style>
+<div class="grid__item grid-product small--one-half medium-up--one-third  collection-grid-item" data-aos="row-of-3" data-product-handle="cleaning-kit" data-product-id="9222396084444"><div class="grid-product__content"><a href="/products/cleaning-kit" class="grid-product__link">
+      <div class="grid-product__image-mask"><div
+            class="grid__image-ratio grid__image-ratio--square">
+
+
+
+
+  
+    <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Imagery_web_assets_for_pdps_sebmannyjc_6.png?v=1797176365" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Imagery_web_assets_for_pdps_sebmannyjc_6.png?v=1797176365 1080w" width="1080" height="1080" loading="lazy" class=" grid__image-contain image-style--
+" sizes="(min-width: 769px) 33vw, 50vw">
+  
+
+
+
+</div><div class="grid-product__secondary-image small--hide">
+
+
+
+
+  
+    <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Imagery_web_assets_for_pdps_sebmannyjc_1.png?v=1797176365" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Imagery_web_assets_for_pdps_sebmannyjc_1.png?v=1797176365 1080w" width="1080" height="1080" loading="lazy" class="image-style--
+" sizes="(min-width: 769px) 33vw, 50vw">
+  
+
+
+
+</div></div>
+
+      <div class="grid-product__meta">
+        <div class="grid-product__title grid-product__title--heading">KittySpout™ Reinigungsset</div>
+  <div class="scm-reviews-rate" data-rate-version2={"rate1":0,"rate2":0,"rate3":0,"rate4":0,"rate5":2,"total":2,"average":5,"product_shopify_id":"9222396084444"} data-product-id= 9222396084444></div>
+
+       
+
+<div class="grid-product__price">€18,95
+</div>
+            
+       
+   
+</div>
+    </a>
+  </div>
+<div class="hide">
+
+
+</div>
+  
+
+<div>
+
+
+
+
+ 
+
+
+
+
+
+<div class="product-form__option visually-invisible" data-option-index="1" data-other-options='option2option3'>
+ 
+  <div class="product-form__option-item ">
+    <select class="js-variants">
+  
+    
+    
+    
+    
+
+    
+
+    
+
+    
+
+    
+    
+      
+
+      
+
+      
+
+      
+
+      
+    
+
+    
+     
+      
+
+      
+
+      
+
+      
+      
+
+      
+    
+
+    
+
+    
+
+    
+
+    
+
+  
+     
+      
+      <option data-image="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/product_icon_check.svg?v=1797179156" value="Default Title" selected>Standard</option>
+    
+    
+    
+   
+     </select>
+   </div>
+</div>
+
+ 
+<script id="pf-config" type="application/json">
+  {
+    "product": {"id":9222396084444,"title":"KittySpout™ Reinigungsset","handle":"cleaning-kit","description":"","published_at":"2026-02-09T14:41:28-06:00","created_at":"2026-01-28T09:22:20-06:00","vendor":"KittySpout","type":"","tags":["exclude_rebuy","main-listing","Web Filters and Parts"],"price":1895,"price_min":1895,"price_max":1895,"available":true,"price_varies":false,"compare_at_price":null,"compare_at_price_min":0,"compare_at_price_max":0,"compare_at_price_varies":false,"variants":[{"id":47499206852828,"title":"Default Title","option1":"Default Title","option2":null,"option3":null,"sku":"ACC-CLN-KIT","requires_shipping":true,"taxable":true,"featured_image":null,"available":true,"name":"KittySpout™ Reinigungsset","public_title":null,"options":["Default Title"],"price":1895,"weight":50,"compare_at_price":null,"inventory_management":"shopify","barcode":"DPED5-B0041001001","requires_selling_plan":false,"selling_plan_allocations":[],"quantity_rule":{"min":1,"max":null,"increment":1}}],"images":["\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_6.png?v=1770099804","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_1.png?v=1770099804","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_2.png?v=1770099804","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_3.png?v=1770099804","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_4.png?v=1770099804","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_5.png?v=1770099804","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc.png?v=1770099804"],"featured_image":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_6.png?v=1770099804","options":["Titel"],"media":[{"alt":null,"id":36422563365084,"position":1,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_6.png?v=1770099804"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_6.png?v=1770099804","width":1080},{"alt":null,"id":36422563496156,"position":2,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_1.png?v=1770099804"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_1.png?v=1770099804","width":1080},{"alt":null,"id":36422563528924,"position":3,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_2.png?v=1770099804"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_2.png?v=1770099804","width":1080},{"alt":null,"id":36422563430620,"position":4,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_3.png?v=1770099804"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_3.png?v=1770099804","width":1080},{"alt":null,"id":36422563332316,"position":5,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_4.png?v=1770099804"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_4.png?v=1770099804","width":1080},{"alt":null,"id":36422563397852,"position":6,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_5.png?v=1770099804"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_5.png?v=1770099804","width":1080},{"alt":null,"id":36422563463388,"position":7,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc.png?v=1770099804"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc.png?v=1770099804","width":1080}],"requires_selling_plan":false,"selling_plan_groups":[],"content":""},
+    "moneyFormat": "€{{amount_with_comma_separator}}",
+    "giftRule": {
+      "triggerIds": [
+        9222396084444
+,47499206852828
+],
+      "gifts": []
+    },
+    "variantGiftRules": {}
+  }
+</script>
+<script>
+  /* ============================================================
+   Pre-order button label  —  self-contained, Liquid-independent
+   ------------------------------------------------------------
+   Shows "PRE-ORDER" on the Add-to-Cart button for the listed
+   variant IDs, and the normal label for every other variant.
+   Reacts to variant changes, survives add-to-cart, and re-asserts
+   itself if the button is ever re-rendered. It only ever touches
+   its OWN label — it never disturbs "Ausverkauft" or "Adding…".
+   ============================================================ */
+(function () {
+  'use strict';
+
+  /* ── The only things you ever need to edit ── */
+  var PREORDER_IDS   = [];
+  var PREORDER_LABEL = 'PRE-ORDER';
+
+  /* DOM hooks (these come from the theme, not from your edits) */
+  var FORM_SELECTOR = 'form.product-single__form';
+  var TEXT_SELECTOR = '[data-add-to-cart-text]';
+
+  /* Remembers the normal label per button so we can restore it. */
+  var cleanLabel = new WeakMap();
+
+  function idFromDetail(d) {
+    if (!d) return '';
+    var c = [d.variantId, d.id, d.variant && d.variant.id, d.variant && d.variant.variantId];
+    for (var i = 0; i < c.length; i++) {
+      if (c[i] != null && String(c[i]).length) return String(c[i]);
+    }
+    return '';
+  }
+
+  function currentVariantId(detail) {
+    return idFromDetail(detail)                                              // 1) event payload
+        || window.__ks_variantId                                            // 2) swatcher's synchronous source of truth
+        || new URLSearchParams(location.search).get('variant')              // 3) ?variant= in URL
+        || (document.querySelector(FORM_SELECTOR + ' [name="id"]') || {}).value // 4) form id input
+        || '';
+  }
+
+  function apply(detail) {
+    var isPre = PREORDER_IDS.indexOf(String(currentVariantId(detail))) !== -1;
+    var els = document.querySelectorAll(TEXT_SELECTOR);
+    var ship = document.querySelector('[data-ships-by-june16]');
+if (ship) ship.style.display = isPre ? '' : 'none';
+
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+
+      /* Don't fight the transient "Adding…" loading state. */
+      var loading = el.getAttribute('data-loading-text') || 'Wird hinzugefügt …';
+      if (el.textContent.trim() === loading) continue;
+
+      /* Capture the normal label once (anything that isn't our override). */
+      var dd = el.getAttribute('data-default-text') || '';
+      if (dd && dd !== PREORDER_LABEL && !cleanLabel.has(el)) cleanLabel.set(el, dd);
+      var clean = cleanLabel.get(el) || dd;
+
+      if (isPre) {
+        if (el.textContent.trim() !== PREORDER_LABEL) el.textContent = PREORDER_LABEL;
+        /* keep the theme's submit-restore value correct too, so it survives add-to-cart */
+        if (el.getAttribute('data-default-text') !== PREORDER_LABEL) {
+          el.setAttribute('data-default-text', PREORDER_LABEL);
+        }
+      } else {
+        /* only undo OUR label — leave "Ausverkauft" / custom labels alone */
+        if (el.textContent.trim() === PREORDER_LABEL && clean) el.textContent = clean;
+        if (el.getAttribute('data-default-text') === PREORDER_LABEL && clean) {
+          el.setAttribute('data-default-text', clean);
+        }
+      }
+    }
+  }
+
+  function bind() {
+    /* primary: the theme's own variant-change event */
+    document.addEventListener('cw:variant:changed', function (e) { apply(e.detail); });
+
+    /* fallbacks for however the variant actually gets selected */
+    document.addEventListener('change', function (e) {
+      if (e.target.closest && e.target.closest(FORM_SELECTOR)) apply();
+    }, true);
+    document.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest(FORM_SELECTOR)) setTimeout(apply, 80);
+    }, true);
+    window.addEventListener('popstate', function () { apply(); });
+
+    /* self-heal: if the button is re-rendered or reset, re-assert the label */
+    var host = document.querySelector(FORM_SELECTOR) || document.body;
+    if (host && window.MutationObserver) {
+      new MutationObserver(function () { apply(); })
+        .observe(host, { childList: true, subtree: true, characterData: true });
+    }
+
+    apply(); /* initial state on load */
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bind);
+  } else {
+    bind();
+  }
+})();
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script type="text/javascript">
+    var shipTimerData = {"timezone":"America/New_York","today_message":"Bestellen Sie innerhalb der nächsten $time$ für den Versand am selben Tag.","tomorrow_message":"Bestellen Sie innerhalb der nächsten $time$, damit Ihre Bestellung morgen versandt wird.","fallback_message":"","days":{"0":null,"1":null,"2":null,"3":null,"4":null,"5":null,"6":null},"dates":{"20220427":{"hour":"18","minute":"00"}}};
+  </script>
+
+  <div class="ship-timer-display-box" style="padding:10px 0px;">
+    <span class='ship-timer-display'></span>
+  </div>
+
+
+<form method="post" action="/cart/add" id="AddToCartForm--9222396084444" accept-charset="UTF-8" class="product-single__form" enctype="multipart/form-data" data-productid="9222396084444"><input type="hidden" name="form_type" value="product" /><input type="hidden" name="utf8" value="✓" /><div id="hidden-gifts-container">
+    <input
+      type="hidden"
+      name="properties[Selected Kit]"
+      id="buy-box-kit-property"
+      value=""
+    >
+  </div>
+  
+
+    <input
+      type="hidden"
+      name="quantity"
+      value="1"
+      id="product-form-quantity-input"
+    ><button
+    type="submit"
+    name="add"
+    data-add-to-cart
+    class="btn btn--full add-to-cart"
+    
+  >
+<span
+  data-add-to-cart-text
+  data-default-text="In den Einkaufswagen legen"
+>
+  In den Einkaufswagen legen
+</span>
+  </button><div data-ships-by-june16 style="display:none; text-align:center; font-size:16px; font-weight:bold; margin-top:15px;">
+  <span>📦 Versand bis 18. September</span>
+</div><div class="shopify-payment-terms product__policies">
+    
+  </div><select
+    name="id"
+    data-productid="9222396084444"
+    data-product-select
+    class="product-single__variants no-js"
+  ><option
+          selected="selected"
+          value="47499206852828"
+          data-title="Default Title"
+        >
+          Standard — €18,95 EUR
+        </option></select><input type="hidden" name="product-id" value="9222396084444" /><input type="hidden" name="section-id" value="template--22421640118492__main-collection" /></form>
+<script src="{% endraw %}{{ 'ks-product-form-atc.js' | asset_url }}" defer></script>
+
+
+<script src="{{ 'ks-gift-sync.js' | asset_url }}{% raw %}" defer></script></div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const observer = new MutationObserver((mutations) => {
+        mutations.forEach((mutation) => {
+            if (mutation.type === 'childList' || mutation.type === 'subtree') {
+                document.querySelectorAll('.grid-product__price--original, .visually-hidden, .grid-product__price--savings').forEach((priceElement) => {
+                    if (!priceElement.querySelector('.currency-suffix')) {
+                        const suffix = document.createElement('span');
+                        suffix.className = 'currency-suffix';
+
+                        // Check if the currency is USD
+                        const currencyCode = `EUR`.trim();
+                        if (currencyCode === 'USD') {
+                            suffix.style.display = 'none';  // Hide if USD
+                        } else {
+                            suffix.textContent = ` ${currencyCode}`;
+                        }
+
+                        priceElement.appendChild(suffix);
+                    }
+                });
+            }
+        });
+    });
+
+    observer.observe(document.body, {
+        childList: true,
+        subtree: true
+    });
+});
+</script>
+<style>
+  .currency-suffix {
+    display: inline;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+</style>
+<div class="grid__item grid-product small--one-half medium-up--one-third  collection-grid-item" data-aos="row-of-3" data-product-handle="kittyspout-sub" data-product-id="8841313419484"><div class="grid-product__content"><div class="grid-product__tag grid-product__tag--sale">
+          Reduziert
+        </div><a href="/products/kittyspout-sub" class="grid-product__link">
+      <div class="grid-product__image-mask"><div
+            class="grid__image-ratio grid__image-ratio--square">
+
+
+
+
+  
+    <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/1_374b16b4-4a69-492c-8d1b-772d4d356ded-de.png?v=1797699086" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/1_374b16b4-4a69-492c-8d1b-772d4d356ded-de.png?v=1797699086 1080w" width="1080" height="1080" loading="lazy" class=" grid__image-contain image-style--
+" sizes="(min-width: 769px) 33vw, 50vw">
+  
+
+
+
+</div><div class="grid-product__secondary-image small--hide">
+
+
+
+
+  
+    <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/2_a4053eaa-1881-4b80-86ad-971bef3f868d-de.png?v=1797699086" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/2_a4053eaa-1881-4b80-86ad-971bef3f868d-de.png?v=1797699086 1080w" width="1080" height="1080" loading="lazy" class="image-style--
+" sizes="(min-width: 769px) 33vw, 50vw">
+  
+
+
+
+</div></div>
+
+      <div class="grid-product__meta">
+        <div class="grid-product__title grid-product__title--heading">Der KittySpout™</div>
+  <div class="scm-reviews-rate" data-rate-version2={"rate1":6,"rate2":12,"rate3":18,"rate4":322,"rate5":3082,"total":3440,"average":4.9,"product_shopify_id":"8841313419484"} data-product-id= 8841313419484></div>
+
+       
+<div class="grid-product__desc">Der einzige Trinkbrunnen, den Ihre Ka...</div>
+<div class="grid-product__price"><span class="visually-hidden">Normaler Preis</span>
+            <span class="grid-product__price--original">€103,95</span>
+            <span class="visually-hidden">Sonderpreis</span>€61,95
+<span class="grid-product__price--savings">
+                Sparen €42,00
+              </span></div>
+            
+       
+   
+</div>
+    </a>
+  </div>
+<div class="hide">
+
+
+</div>
+  
+
+<div>
+
+
+
+
+ 
+
+
+
+
+
+<div class="product-form__option visually-invisible" data-option-index="1" data-other-options='option2option3'>
+ 
+  <div class="product-form__option-item ">
+    <select class="js-variants">
+  
+    
+    
+    
+    
+
+    
+
+    
+
+    
+
+    
+    
+      
+
+      
+
+      
+
+      
+
+      
+    
+
+    
+     
+      
+
+      
+
+      
+
+      
+      
+
+      
+    
+
+    
+
+    
+
+    
+
+    
+
+  
+     
+      
+      <option data-image="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/product_icon_check.svg?v=1797179156" value="Default Title" selected>Standard</option>
+    
+    
+    
+   
+     </select>
+   </div>
+</div>
+
+ 
+<script id="pf-config" type="application/json">
+  {
+    "product": {"id":8841313419484,"title":"Der KittySpout™","handle":"kittyspout-sub","description":"\u003cmeta charset=\"utf-8\"\u003e\u003cspan\u003eDer einzige Trinkbrunnen, den Ihre Katze jemals brauchen wird. Völlig geräuschlos und macht das Aufdrehen des Wasserhahns für Ihre Katze überflüssig. Halten Sie Ihre Katze gesund und glücklich, indem Sie diesen automatischen Katzenbrunnen verwenden. Es besteht aus BPA-freiem Kunststoff und hochwertigem Material, was bedeutet, dass es 100 % sicher für alle Katzen ist, langlebig und leicht zu reinigen. Die KittySpout-Pumpe ist extrem leise und verbrauchsarm. Es hat eine Wasserkapazität von 2 l, was bedeutet, dass es ideal für alle Katzen ist. Das Zirkulationssystem hilft, den ganzen Tag über gesundes und hygienisches Wasser für Katzen bereitzustellen. Die Aktivkohlefilter, das Ionenaustauschharz und der Vliesstoff bilden ein dreifaches Filtersystem, um Ihre Haustiere gesund und hydratisiert zu halten, indem 99 % der Verunreinigungen entfernt werden. Dieses Produkt hält Ihre Katze gesund und beugt auch Missmut und Krankheiten vor. Sehen Sie, warum mehr als 25.000 Kunden und ihre Katzen den KittySpout lieben!\u003c\/span\u003e","published_at":"2024-12-13T11:44:38-06:00","created_at":"2024-12-13T11:17:20-06:00","vendor":"KittySpout","type":"Trinkbrunnen-Sets","tags":["block-sticky-atc-bar","exclude_rebuy","hide-subscription","test"],"price":6195,"price_min":6195,"price_max":6195,"available":true,"price_varies":false,"compare_at_price":10395,"compare_at_price_min":10395,"compare_at_price_max":10395,"compare_at_price_varies":false,"variants":[{"id":45915001487580,"title":"Default Title","option1":"Default Title","option2":null,"option3":null,"sku":"WF-F5-V1-B2","requires_shipping":true,"taxable":true,"featured_image":null,"available":true,"name":"Der KittySpout™","public_title":null,"options":["Default Title"],"price":6195,"weight":1040,"compare_at_price":10395,"inventory_management":"shopify","barcode":null,"requires_selling_plan":false,"selling_plan_allocations":[{"price_adjustments":[{"position":1,"price":6195},{"position":2,"price":2495}],"price":6195,"compare_at_price":6195,"per_delivery_price":6195,"selling_plan_id":32483213532,"selling_plan_group_id":"6c819509c8de19993a9ff16dd38b8fb2fa1a7ee2"}],"quantity_rule":{"min":1,"max":null,"increment":1}}],"images":["\/\/www.kittyspout.com\/cdn\/shop\/files\/1_374b16b4-4a69-492c-8d1b-772d4d356ded.png?v=1796190369","\/\/www.kittyspout.com\/cdn\/shop\/files\/2_a4053eaa-1881-4b80-86ad-971bef3f868d.png?v=1796190375","\/\/www.kittyspout.com\/cdn\/shop\/files\/SubofferPDPImages_3.png?v=1751902517","\/\/www.kittyspout.com\/cdn\/shop\/files\/4_839a7833-71ae-420e-8c6f-d5f5810249bb.png?v=1751902517","\/\/www.kittyspout.com\/cdn\/shop\/files\/5_3423ced7-ef2b-4c33-96ba-694e5431d24b.png?v=1751902517","\/\/www.kittyspout.com\/cdn\/shop\/files\/6_b243e7f4-139d-43eb-99c4-ba6e3125590b.png?v=1751902517","\/\/www.kittyspout.com\/cdn\/shop\/files\/SubofferPDPImages_2.png?v=1751902517","\/\/www.kittyspout.com\/cdn\/shop\/files\/7_4af5cb15-4ba6-4913-aafa-9a9f8eec4bbe.png?v=1751902517"],"featured_image":"\/\/www.kittyspout.com\/cdn\/shop\/files\/1_374b16b4-4a69-492c-8d1b-772d4d356ded.png?v=1796190369","options":["Titel"],"media":[{"alt":null,"id":34929308664028,"position":1,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/1_374b16b4-4a69-492c-8d1b-772d4d356ded.png?v=1796190369"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/1_374b16b4-4a69-492c-8d1b-772d4d356ded.png?v=1796190369","width":1080},{"alt":null,"id":34929308696796,"position":2,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/2_a4053eaa-1881-4b80-86ad-971bef3f868d.png?v=1796190375"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/2_a4053eaa-1881-4b80-86ad-971bef3f868d.png?v=1796190375","width":1080},{"alt":null,"id":34933178761436,"position":3,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/SubofferPDPImages_3.png?v=1751902517"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/SubofferPDPImages_3.png?v=1751902517","width":1080},{"alt":null,"id":34929308795100,"position":4,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/4_839a7833-71ae-420e-8c6f-d5f5810249bb.png?v=1751902517"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/4_839a7833-71ae-420e-8c6f-d5f5810249bb.png?v=1751902517","width":1080},{"alt":null,"id":34929308729564,"position":5,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/5_3423ced7-ef2b-4c33-96ba-694e5431d24b.png?v=1751902517"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/5_3423ced7-ef2b-4c33-96ba-694e5431d24b.png?v=1751902517","width":1080},{"alt":null,"id":34929308598492,"position":6,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/6_b243e7f4-139d-43eb-99c4-ba6e3125590b.png?v=1751902517"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/6_b243e7f4-139d-43eb-99c4-ba6e3125590b.png?v=1751902517","width":1080},{"alt":null,"id":34929418928348,"position":7,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/SubofferPDPImages_2.png?v=1751902517"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/SubofferPDPImages_2.png?v=1751902517","width":1080},{"alt":null,"id":34929308631260,"position":8,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/7_4af5cb15-4ba6-4913-aafa-9a9f8eec4bbe.png?v=1751902517"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/7_4af5cb15-4ba6-4913-aafa-9a9f8eec4bbe.png?v=1751902517","width":1080}],"requires_selling_plan":false,"selling_plan_groups":[{"id":"6c819509c8de19993a9ff16dd38b8fb2fa1a7ee2","name":"Abonnieren und sparen","options":[{"name":"Frequency","position":1,"values":["Lieferung alle 2 Monate"]}],"selling_plans":[{"id":32483213532,"name":"Lieferung alle 2 Monate","description":"","options":[{"name":"Frequency","position":1,"value":"Lieferung alle 2 Monate"}],"recurring_deliveries":true,"price_adjustments":[{"order_count":1,"position":1,"value_type":"fixed_amount","value":0},{"order_count":null,"position":2,"value_type":"price","value":2439}],"checkout_charge":{"value_type":"percentage","value":100}}],"app_id":"5284869"}],"content":"\u003cmeta charset=\"utf-8\"\u003e\u003cspan\u003eDer einzige Trinkbrunnen, den Ihre Katze jemals brauchen wird. Völlig geräuschlos und macht das Aufdrehen des Wasserhahns für Ihre Katze überflüssig. Halten Sie Ihre Katze gesund und glücklich, indem Sie diesen automatischen Katzenbrunnen verwenden. Es besteht aus BPA-freiem Kunststoff und hochwertigem Material, was bedeutet, dass es 100 % sicher für alle Katzen ist, langlebig und leicht zu reinigen. Die KittySpout-Pumpe ist extrem leise und verbrauchsarm. Es hat eine Wasserkapazität von 2 l, was bedeutet, dass es ideal für alle Katzen ist. Das Zirkulationssystem hilft, den ganzen Tag über gesundes und hygienisches Wasser für Katzen bereitzustellen. Die Aktivkohlefilter, das Ionenaustauschharz und der Vliesstoff bilden ein dreifaches Filtersystem, um Ihre Haustiere gesund und hydratisiert zu halten, indem 99 % der Verunreinigungen entfernt werden. Dieses Produkt hält Ihre Katze gesund und beugt auch Missmut und Krankheiten vor. Sehen Sie, warum mehr als 25.000 Kunden und ihre Katzen den KittySpout lieben!\u003c\/span\u003e"},
+    "moneyFormat": "€{{amount_with_comma_separator}}",
+    "giftRule": {
+      "triggerIds": [
+        8841313419484
+,45915001487580
+],
+      "gifts": []
+    },
+    "variantGiftRules": {}
+  }
+</script>
+<script>
+  /* ============================================================
+   Pre-order button label  —  self-contained, Liquid-independent
+   ------------------------------------------------------------
+   Shows "PRE-ORDER" on the Add-to-Cart button for the listed
+   variant IDs, and the normal label for every other variant.
+   Reacts to variant changes, survives add-to-cart, and re-asserts
+   itself if the button is ever re-rendered. It only ever touches
+   its OWN label — it never disturbs "Ausverkauft" or "Adding…".
+   ============================================================ */
+(function () {
+  'use strict';
+
+  /* ── The only things you ever need to edit ── */
+  var PREORDER_IDS   = [];
+  var PREORDER_LABEL = 'PRE-ORDER';
+
+  /* DOM hooks (these come from the theme, not from your edits) */
+  var FORM_SELECTOR = 'form.product-single__form';
+  var TEXT_SELECTOR = '[data-add-to-cart-text]';
+
+  /* Remembers the normal label per button so we can restore it. */
+  var cleanLabel = new WeakMap();
+
+  function idFromDetail(d) {
+    if (!d) return '';
+    var c = [d.variantId, d.id, d.variant && d.variant.id, d.variant && d.variant.variantId];
+    for (var i = 0; i < c.length; i++) {
+      if (c[i] != null && String(c[i]).length) return String(c[i]);
+    }
+    return '';
+  }
+
+  function currentVariantId(detail) {
+    return idFromDetail(detail)                                              // 1) event payload
+        || window.__ks_variantId                                            // 2) swatcher's synchronous source of truth
+        || new URLSearchParams(location.search).get('variant')              // 3) ?variant= in URL
+        || (document.querySelector(FORM_SELECTOR + ' [name="id"]') || {}).value // 4) form id input
+        || '';
+  }
+
+  function apply(detail) {
+    var isPre = PREORDER_IDS.indexOf(String(currentVariantId(detail))) !== -1;
+    var els = document.querySelectorAll(TEXT_SELECTOR);
+    var ship = document.querySelector('[data-ships-by-june16]');
+if (ship) ship.style.display = isPre ? '' : 'none';
+
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+
+      /* Don't fight the transient "Adding…" loading state. */
+      var loading = el.getAttribute('data-loading-text') || 'Wird hinzugefügt …';
+      if (el.textContent.trim() === loading) continue;
+
+      /* Capture the normal label once (anything that isn't our override). */
+      var dd = el.getAttribute('data-default-text') || '';
+      if (dd && dd !== PREORDER_LABEL && !cleanLabel.has(el)) cleanLabel.set(el, dd);
+      var clean = cleanLabel.get(el) || dd;
+
+      if (isPre) {
+        if (el.textContent.trim() !== PREORDER_LABEL) el.textContent = PREORDER_LABEL;
+        /* keep the theme's submit-restore value correct too, so it survives add-to-cart */
+        if (el.getAttribute('data-default-text') !== PREORDER_LABEL) {
+          el.setAttribute('data-default-text', PREORDER_LABEL);
+        }
+      } else {
+        /* only undo OUR label — leave "Ausverkauft" / custom labels alone */
+        if (el.textContent.trim() === PREORDER_LABEL && clean) el.textContent = clean;
+        if (el.getAttribute('data-default-text') === PREORDER_LABEL && clean) {
+          el.setAttribute('data-default-text', clean);
+        }
+      }
+    }
+  }
+
+  function bind() {
+    /* primary: the theme's own variant-change event */
+    document.addEventListener('cw:variant:changed', function (e) { apply(e.detail); });
+
+    /* fallbacks for however the variant actually gets selected */
+    document.addEventListener('change', function (e) {
+      if (e.target.closest && e.target.closest(FORM_SELECTOR)) apply();
+    }, true);
+    document.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest(FORM_SELECTOR)) setTimeout(apply, 80);
+    }, true);
+    window.addEventListener('popstate', function () { apply(); });
+
+    /* self-heal: if the button is re-rendered or reset, re-assert the label */
+    var host = document.querySelector(FORM_SELECTOR) || document.body;
+    if (host && window.MutationObserver) {
+      new MutationObserver(function () { apply(); })
+        .observe(host, { childList: true, subtree: true, characterData: true });
+    }
+
+    apply(); /* initial state on load */
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bind);
+  } else {
+    bind();
+  }
+})();
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script type="text/javascript">
+    var shipTimerData = {"timezone":"America/New_York","today_message":"Bestellen Sie innerhalb der nächsten $time$ für den Versand am selben Tag.","tomorrow_message":"Bestellen Sie innerhalb der nächsten $time$, damit Ihre Bestellung morgen versandt wird.","fallback_message":"","days":{"0":null,"1":null,"2":null,"3":null,"4":null,"5":null,"6":null},"dates":{"20220427":{"hour":"18","minute":"00"}}};
+  </script>
+
+  <div class="ship-timer-display-box" style="padding:10px 0px;">
+    <span class='ship-timer-display'></span>
+  </div>
+
+
+<form method="post" action="/cart/add" id="AddToCartForm--8841313419484" accept-charset="UTF-8" class="product-single__form" enctype="multipart/form-data" data-productid="8841313419484"><input type="hidden" name="form_type" value="product" /><input type="hidden" name="utf8" value="✓" /><input
+      type="hidden"
+      name="selling_plan"
+      value="32483213532"
+    ><div id="hidden-gifts-container">
+    <input
+      type="hidden"
+      name="properties[Selected Kit]"
+      id="buy-box-kit-property"
+      value=""
+    >
+  </div>
+  
+
+    <input
+      type="hidden"
+      name="quantity"
+      value="1"
+      id="product-form-quantity-input"
+    ><button
+    type="submit"
+    name="add"
+    data-add-to-cart
+    class="btn btn--full add-to-cart"
+    
+  >
+<span
+  data-add-to-cart-text
+  data-default-text="In den Einkaufswagen legen"
+>
+  In den Einkaufswagen legen
+</span>
+  </button><div data-ships-by-june16 style="display:none; text-align:center; font-size:16px; font-weight:bold; margin-top:15px;">
+  <span>📦 Versand bis 18. September</span>
+</div><div class="shopify-payment-terms product__policies">
+    
+  </div><select
+    name="id"
+    data-productid="8841313419484"
+    data-product-select
+    class="product-single__variants no-js"
+  ><option
+          selected="selected"
+          value="45915001487580"
+          data-title="Default Title"
+        >
+          Standard — €61,95 EUR
+        </option></select><input type="hidden" name="product-id" value="8841313419484" /><input type="hidden" name="section-id" value="template--22421640118492__main-collection" /></form>
+<script src="{% endraw %}{{ 'ks-product-form-atc.js' | asset_url }}" defer></script>
+
+
+<script src="{{ 'ks-gift-sync.js' | asset_url }}{% raw %}" defer></script></div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const observer = new MutationObserver((mutations) => {
+        mutations.forEach((mutation) => {
+            if (mutation.type === 'childList' || mutation.type === 'subtree') {
+                document.querySelectorAll('.grid-product__price--original, .visually-hidden, .grid-product__price--savings').forEach((priceElement) => {
+                    if (!priceElement.querySelector('.currency-suffix')) {
+                        const suffix = document.createElement('span');
+                        suffix.className = 'currency-suffix';
+
+                        // Check if the currency is USD
+                        const currencyCode = `EUR`.trim();
+                        if (currencyCode === 'USD') {
+                            suffix.style.display = 'none';  // Hide if USD
+                        } else {
+                            suffix.textContent = ` ${currencyCode}`;
+                        }
+
+                        priceElement.appendChild(suffix);
+                    }
+                });
+            }
+        });
+    });
+
+    observer.observe(document.body, {
+        childList: true,
+        subtree: true
+    });
+});
+</script></div>
+</div>
+<style data-shopify>
+.collection-filter__item--drawer {
+  display: none;
+}
+.collection-filter__item--count {
+  text-align: left;
+}
+html[dir="rtl"] .collection-filter__item--count {
+  text-align: right;
+}
+</style>
+<style data-shopify>
+.collection-filter__sort-container {
+  display: none;
+}
+</style>
+
+<div class="pagination">
+  
+
+  
+    
+      
+        <span class="page current">1</span>
+      
+    
+  
+    
+      <span class="page">
+        <a href="/collections/all?page=2">2</a>
+      </span>
+    
+  
+    
+      <span class="page">
+        <a href="/collections/all?page=3">3</a>
+      </span>
+    
+  
+
+  
+    <span class="next">
+      <a href="/collections/all?page=2" title="Vorwärts">
+        <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-chevron-right" viewBox="0 0 284.49 498.98"><path d="M35 498.98a35 35 0 0 1-24.75-59.75l189.74-189.74L10.25 59.75a35.002 35.002 0 0 1 49.5-49.5l214.49 214.49a35 35 0 0 1 0 49.5L59.75 488.73A34.89 34.89 0 0 1 35 498.98z"/></svg>
+        <span class="icon__fallback-text">Vorwärts</span>
+      </a>
+    </span>
+  
+</div>
+</div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+<style data-shopify>
+  .collection-content .grid__item--sidebar { width: 0; padding:0; }
+  .collection-content .grid__item--content { width: 100%; }
+  .grid__item--sidebar { position: static; overflow: hidden; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "CollectionPage",
+  
+  
+    
+    "image": {
+      "@type": "ImageObject",
+      "height": 128,
+      "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logog_gif_2_ed648a83-260d-418a-8d78-ba4a8310d050_640x.gif?v=1630269750",
+      "width": 640
+    },
+  
+  "name": "Alle Produkte"
+}
+</script>
+
+
+<style> #shopify-section-template--22421640118492__main-collection .scm-reviews-rate, #shopify-section-template--22421640118492__main-collection .loop-display-none, #shopify-section-template--22421640118492__main-collection .loop-subscription-container {display: none;} </style></div>{% endraw %}

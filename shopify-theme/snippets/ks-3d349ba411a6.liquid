@@ -1,0 +1,457 @@
+{% raw %}<div id="shopify-section-template--23600492413148__faq_v2_2l" class="shopify-section"><style data-shopify>.faq-v2-template--23600492413148__faq_v2_2l {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background-color: #ffffff;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .faq-v2-template--23600492413148__faq_v2_2l * {
+    box-sizing: border-box;
+  }
+
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-container {
+    width: 100%;
+  }
+
+  /* Header/Heading Styles */
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-heading {
+    color: #000000;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+  }
+
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-heading span {
+    color: #d29a46;
+    font-style: italic;
+  }
+
+  /* Structural Columns Layout */
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-row {
+    display: flex;
+    flex-direction: column;
+    /* gap: 20px; */
+  }
+
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-column {
+    display: flex;
+    flex-direction: column;
+    /* gap: 12px; */
+    width: 100%;
+  }
+
+  /* Item Details Accordion Container Box */
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-item {
+    background-color: #ffffff;
+    border: 1px solid #121212;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  /* Interactive Summary Header Row */
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 20px;
+    cursor: pointer;
+    user-select: none;
+    list-style: none;
+  }
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-question {
+    color: #242424;
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0;
+    padding-right: 15px;
+    line-height: 1.3;
+  }
+
+  /* Icon Control Wrappers */
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-icon-wrapper {
+    position: relative;
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-icon-open,
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-icon-close {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+  }
+
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-icon-open svg,
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-icon-close svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  /* Set initial icon visibility visibility rules */
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-item .faq-icon-close { opacity: 0; transform: rotate(-90deg); }
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-item .faq-icon-open { opacity: 1; transform: rotate(0deg); }
+
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-item[open] .faq-icon-close { opacity: 1; transform: rotate(0deg); }
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-item[open] .faq-icon-open { opacity: 0; transform: rotate(90deg); }
+
+  /* Slide Wrapper Window Layer */
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-content-wrapper {
+    transition: height 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    height: 0;
+    overflow: hidden;
+  }
+
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-item[open] .faq-content-wrapper {
+    height: auto;
+  }
+
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-body {
+    padding: 0 20px 20px 20px;
+    color: #4f2e09;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-body p {
+    margin: 0 0 12px 0;
+  }
+  .faq-v2-template--23600492413148__faq_v2_2l .faq-body p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Desktop View Breakdown Rules */
+  @media (min-width: 768px) {
+    .faq-v2-template--23600492413148__faq_v2_2l {
+      padding-top: 60px;
+      padding-bottom: 60px;
+    }
+
+    .faq-v2-template--23600492413148__faq_v2_2l .faq-header {
+      margin-bottom: 55px;
+    }
+
+    .faq-v2-template--23600492413148__faq_v2_2l .faq-heading {
+      font-size: 38px;
+    }
+
+    .faq-v2-template--23600492413148__faq_v2_2l .faq-row {
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 24px;
+    }
+
+    .faq-v2-template--23600492413148__faq_v2_2l .faq-column {
+      width: 50%;
+      /* gap: 14px; */
+    }
+
+    .faq-v2-template--23600492413148__faq_v2_2l .faq-summary {
+      padding: 22px 24px;
+    }
+
+    .faq-v2-template--23600492413148__faq_v2_2l .faq-question {
+      font-size: 18px;
+    }
+
+    .faq-v2-template--23600492413148__faq_v2_2l .faq-body {
+      padding: 0 24px 24px 24px;
+      font-size: 18px;
+    }
+  }</style><section class="faq-v2-template--23600492413148__faq_v2_2l" data-section-id="template--23600492413148__faq_v2_2l">
+  <div class="faq-container page-width"><div class="faq-header">
+        <h2 class="faq-heading">
+          Noch Fragen, <span>die wir nicht beantwortet haben?</span>
+        </h2>
+      </div><div class="faq-row">
+      <div class="faq-column faq-column-left"><details class="faq-item" >
+              <summary class="faq-summary">
+                <h3 class="faq-question">Wie reinige ich ihn?</h3>
+                <div class="faq-icon-wrapper">
+                  <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+                  <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+                </div>
+              </summary>
+              <div class="faq-content-wrapper">
+                <div class="faq-body">
+                  <p>Ziehen Sie einfach den Stecker der Pumpe, leeren Sie das Wasser aus und waschen Sie den Trinkbrunnen einmal pro Woche mit warmem Seifenwasser. Keine schwer erreichbaren Ecken, und da er aus Edelstahl ist, geht es ganz einfach.</p><p><strong>Die Reinigung von Hand dauert weniger als 5 Minuten, oder Sie geben ihn einfach in die Spülmaschine.</strong></p>
+                </div>
+              </div>
+            </details><details class="faq-item" >
+              <summary class="faq-summary">
+                <h3 class="faq-question">Was, wenn meine Katze ihn nicht mag?</h3>
+                <div class="faq-icon-wrapper">
+                  <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+                  <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+                </div>
+              </summary>
+              <div class="faq-content-wrapper">
+                <div class="faq-body">
+                  <p>Keine Sorge! Katzen sind von Natur aus neugierig und lieben fließendes Wasser, die Chancen stehen also gut, dass sie sofort daraus trinken.<br/><br/>Laut Kundenumfragen <strong>bemerken 95 % der Katzenbesitzer, dass ihre Katze 3-mal mehr Wasser trinkt</strong>, und zwar schon am ersten Tag nach dem Aufstellen des KittySpout.<br/><br/>Und falls nicht, sind Sie durch unsere 1-Jahres-Zufriedenheitsgarantie abgesichert.</p>
+                </div>
+              </div>
+            </details><details class="faq-item" >
+              <summary class="faq-summary">
+                <h3 class="faq-question">Kann meine Katze ihn umwerfen und eine Sauerei anrichten?</h3>
+                <div class="faq-icon-wrapper">
+                  <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+                  <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+                </div>
+              </summary>
+              <div class="faq-content-wrapper">
+                <div class="faq-body">
+                  <p>Nein, <strong>der KittySpout™ hat einen stabilen, rutschfesten Boden und einen massiven Edelstahlkörper. </strong>Er bleibt selbst bei den wildesten Katzen an seinem Platz.</p>
+                </div>
+              </div>
+            </details><details class="faq-item" >
+              <summary class="faq-summary">
+                <h3 class="faq-question">Wie funktionieren die Filter?</h3>
+                <div class="faq-icon-wrapper">
+                  <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+                  <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+                </div>
+              </summary>
+              <div class="faq-content-wrapper">
+                <div class="faq-body">
+                  <p>Der KittySpout™ verwendet ein <strong>dreischichtiges Aktivkohle-Filtersystem</strong>, das das Wasser Ihrer Katze sauber und frisch hält.</p><p>Die Filterschichten wirken zusammen, um:</p><ul><li>Fell und Schmutz aufzufangen, damit sie nicht im Wasser bleiben</li><li>Gerüche und Verunreinigungen für besser schmeckendes Wasser zu entfernen</li><li>Schwermetalle und Schadstoffe zu reduzieren</li><li>den Sauerstoff im Wasser zu erhöhen, damit es frischer bleibt</li></ul><p>Dieser Filterprozess entfernt bis zu 99,9 % der Verunreinigungen und <strong>gibt Ihrer Katze bei jedem Trinken sauberes, gesundes Wasser.</strong></p>
+                </div>
+              </div>
+            </details><details class="faq-item" >
+              <summary class="faq-summary">
+                <h3 class="faq-question">Was ist im Paket?</h3>
+                <div class="faq-icon-wrapper">
+                  <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+                  <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+                </div>
+              </summary>
+              <div class="faq-content-wrapper">
+                <div class="faq-body">
+                  <p>Das alles erhalten Sie mit Ihrer Bestellung:</p><p>🐱 <strong>KittySpout™</strong> – unser 4L Edelstahl-Trinkbrunnen</p><p>⚙️ <strong>Wasserpumpe –</strong> ultraleise und langlebig</p><p>🧽 <strong>2</strong> <strong>Ersatzfilter –</strong> für frisches, sauberes Wasser</p><p>🧶 <strong>Gratis-Katzenspielzeug - </strong>damit Ihre Katze glücklich und aktiv bleibt</p><p>🎁 <strong>Gratis-Überraschungsgeschenk –</strong> eine lustige Überraschung für Ihre Katze</p><p>🧼 <strong>Reinigungsbürste - </strong>zur Reinigung von Brunnen und Pumpe</p><p>📖 <strong>Bedienungsanleitung –</strong> schnelle Einrichtung und Pflegehinweise</p>
+                </div>
+              </div>
+            </details><details class="faq-item" >
+              <summary class="faq-summary">
+                <h3 class="faq-question">Lebenslange Garantie</h3>
+                <div class="faq-icon-wrapper">
+                  <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+                  <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+                </div>
+              </summary>
+              <div class="faq-content-wrapper">
+                <div class="faq-body">
+                  <p>Wir stehen hinter unserem Trinkbrunnen, ganz im Ernst.</p><p>Deshalb kommt Ihr Trinkbrunnen mit einer <strong>lebenslangen Garantie</strong>, die Herstellungsfehler und Materialmängel bei normalem Gebrauch abdeckt.</p><p>Wenn etwas nicht stimmt, müssen Sie es nicht allein herausfinden. Wenden Sie sich einfach an unser Support-Team unter <strong>support@kittyspout.com </strong>und wir kümmern uns innerhalb von 24 Stunden und ohne Umstände darum.</p><p>Denn wenn es um das Wasser und die Gesundheit Ihrer Katze geht, zählt die Gewissheit.</p>
+                </div>
+              </div>
+            </details><details class="faq-item" >
+              <summary class="faq-summary">
+                <h3 class="faq-question">Kontakt</h3>
+                <div class="faq-icon-wrapper">
+                  <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+                  <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+                </div>
+              </summary>
+              <div class="faq-content-wrapper">
+                <div class="faq-body">
+                  <p>Haben Sie eine Frage oder brauchen Sie Hilfe? Wir sind für Sie da.</p><p>Schreiben Sie uns an <strong>support@kittyspout.com</strong>, um unser Support-Team zu erreichen.</p><p>Wir antworten in der Regel innerhalb von 24 Stunden.</p>
+                </div>
+              </div>
+            </details></div>
+
+      <div class="faq-column faq-column-right"><details class="faq-item" >
+              <summary class="faq-summary">
+                <h3 class="faq-question">Wie oft muss der Filter gewechselt werden?</h3>
+                <div class="faq-icon-wrapper">
+                  <div class="faq-icon-wrapper">
+                    <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+                    <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+                  </div>
+                </div>
+              </summary>
+              <div class="faq-content-wrapper">
+                <div class="faq-body">
+                  <p>Schätzungsweise mindestens 45 % des US-Leitungswassers enthalten nachweisbare Mengen an PFAS, sogenannten „Ewigkeitschemikalien“. Deshalb <strong>empfehlen wir, den Filter alle 2 Wochen zu wechseln</strong>, damit das Wasser Ihrer Katze rund um die Uhr sauber, frisch und richtig gefiltert ist.</p>
+                </div>
+              </div>
+            </details><details class="faq-item" >
+              <summary class="faq-summary">
+                <h3 class="faq-question">Wird er schleimig wie Plastikbrunnen und -näpfe?</h3>
+                <div class="faq-icon-wrapper">
+                  <div class="faq-icon-wrapper">
+                    <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+                    <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+                  </div>
+                </div>
+              </summary>
+              <div class="faq-content-wrapper">
+                <div class="faq-body">
+                  <p>Nein! Anders als Kunststoff widersteht Edelstahl Bakterienablagerungen und Schleim. Die mitgelieferten Kohlefilter <strong>halten das Wasser länger frisch und sauber.</strong></p>
+                </div>
+              </div>
+            </details><details class="faq-item" >
+              <summary class="faq-summary">
+                <h3 class="faq-question">Kann ich Leitungswasser in diesem Trinkbrunnen verwenden?</h3>
+                <div class="faq-icon-wrapper">
+                  <div class="faq-icon-wrapper">
+                    <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+                    <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+                  </div>
+                </div>
+              </summary>
+              <div class="faq-content-wrapper">
+                <div class="faq-body">
+                  <p>Ja, Leitungswasser eignet sich bestens für Ihren KittySpout. Für optimale Leistung und weniger Kalkablagerungen empfehlen wir jedoch, wenn möglich gefiltertes oder gereinigtes Wasser zu verwenden.</p><p><strong>Das eingebaute Filtersystem des Trinkbrunnens hilft, Verunreinigungen aus dem Leitungswasser zu entfernen</strong>, aber vorgefiltertes Wasser kann die Lebensdauer Ihrer Filter verlängern und den Pflegeaufwand verringern. Denken Sie daran, die Filterkartuschen für beste Ergebnisse alle 2 Wochen zu wechseln.</p>
+                </div>
+              </div>
+            </details><details class="faq-item" >
+              <summary class="faq-summary">
+                <h3 class="faq-question">Ist er einfach aufzustellen?</h3>
+                <div class="faq-icon-wrapper">
+                  <div class="faq-icon-wrapper">
+                    <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+                    <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+                  </div>
+                </div>
+              </summary>
+              <div class="faq-content-wrapper">
+                <div class="faq-body">
+                  <p>Ja! Da wir ihn mit nur 3 Hauptteilen entwickelt haben, dauert das Aufstellen weniger als 2 Minuten. So geht's:<br/><br/><strong>Schritt 1:</strong> Setzen Sie den Filter in den vorgesehenen Steckplatz ein.<br/><strong>Schritt 2:</strong> Füllen Sie die Edelstahlschale mit frischem, sauberem Wasser.<br/><strong>Schritt 3:</strong> Einstecken und einschalten – das war's! Ihre Katze hat jetzt ständig Zugang zu sauberem, gefiltertem Wasser.<br/><br/></p>
+                </div>
+              </div>
+            </details><details class="faq-item" >
+              <summary class="faq-summary">
+                <h3 class="faq-question">Kann ich ihn für mehrere Katzen verwenden?</h3>
+                <div class="faq-icon-wrapper">
+                  <div class="faq-icon-wrapper">
+                    <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+                    <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+                  </div>
+                </div>
+              </summary>
+              <div class="faq-content-wrapper">
+                <div class="faq-body">
+                  <p>Ja! <strong>Der KittySpout™ ist perfekt für Haushalte mit mehreren Katzen.</strong> Sein großes Fassungsvermögen bietet reichlich frisches, fließendes Wasser, sodass mehrere Katzen den ganzen Tag trinken können, ohne dass ständig nachgefüllt werden muss.</p><p>Für Haushalte mit mehr als einer Katze sorgt die größere Variante dafür, dass alle mit sauberem, gefiltertem Wasser gut versorgt bleiben. 💧</p><p>Größere 4L-Varianten finden Sie im Menü.</p>
+                </div>
+              </div>
+            </details><details class="faq-item" >
+              <summary class="faq-summary">
+                <h3 class="faq-question">1 Jahr volle Zufriedenheitsgarantie</h3>
+                <div class="faq-icon-wrapper">
+                  <div class="faq-icon-wrapper">
+                    <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+                    <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+                  </div>
+                </div>
+              </summary>
+              <div class="faq-content-wrapper">
+                <div class="faq-body">
+                  <p>In 30 Minuten oder in 365 Tagen … Wenn Sie als Kunde nicht zufrieden sind, <strong>reparieren, tauschen oder erstatten wir ihn innerhalb von 45 Tagen.</strong></p>
+                </div>
+              </div>
+            </details><details class="faq-item" >
+              <summary class="faq-summary">
+                <h3 class="faq-question">Versandinformationen</h3>
+                <div class="faq-icon-wrapper">
+                  <div class="faq-icon-wrapper">
+                    <div class="faq-icon-open"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></div>
+                    <div class="faq-icon-close"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+                  </div>
+                </div>
+              </summary>
+              <div class="faq-content-wrapper">
+                <div class="faq-body">
+                  <p>Alle Bestellungen werden je nach Standort innerhalb von <strong>24–48 Stunden</strong> versandt. Die Lieferung dauert in der Regel <strong>5–8 Werktage</strong>. Wir versenden international, ausgenommen sind nur wenige abgelegene Inseln. Wenn Ihr Land an der Kasse erscheint, liefern wir dorthin.</p>
+
+                </div>
+              </div>
+            </details></div>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const initFaqSection = (sectionContainer) => {
+      const structuralColumns = sectionContainer.querySelectorAll('.faq-column');
+      structuralColumns.forEach((column) => {
+        const structuralItems = column.querySelectorAll('.faq-item');
+        structuralItems.forEach((item) => {
+          const summary = item.querySelector('.faq-summary');
+          const wrapper = item.querySelector('.faq-content-wrapper');
+
+          summary.addEventListener('click', function (e) {
+            e.preventDefault();
+
+            if (item.classList.contains('animating')) return;
+
+            const isOpen = item.hasAttribute('open');
+
+            if (!isOpen) {
+              structuralItems.forEach((sibling) => {
+                if (sibling !== item && sibling.hasAttribute('open')) {
+                  const siblingWrapper = sibling.querySelector('.faq-content-wrapper');
+                  sibling.classList.add('animating');
+                  siblingWrapper.style.height = `${siblingWrapper.offsetHeight}px`;
+
+                  siblingWrapper.offsetHeight;
+                  siblingWrapper.style.height = '0px';
+
+                  setTimeout(() => {
+                    sibling.removeAttribute('open');
+                    sibling.classList.remove('animating');
+                  }, 300);
+                }
+              });
+
+              item.setAttribute('open', '');
+              item.classList.add('animating');
+              const naturalHeight = wrapper.scrollHeight;
+              wrapper.style.height = '0px';
+
+              wrapper.offsetHeight;
+              wrapper.style.height = `${naturalHeight}px`;
+
+              setTimeout(() => {
+                wrapper.style.height = 'auto';
+                item.classList.remove('animating');
+              }, 300);
+            } else {
+              item.classList.add('animating');
+              wrapper.style.height = `${wrapper.scrollHeight}px`;
+
+              wrapper.offsetHeight;
+              wrapper.style.height = '0px';
+
+              setTimeout(() => {
+                item.removeAttribute('open');
+                item.classList.remove('animating');
+              }, 300);
+            }
+          });
+        });
+      });
+    };
+
+    const targetSection = document.querySelector('.faq-v2-template--23600492413148__faq_v2_2l');
+    if (targetSection) initFaqSection(targetSection);
+  });
+</script>
+
+</div>{% endraw %}

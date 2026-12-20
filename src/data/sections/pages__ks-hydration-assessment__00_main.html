@@ -1,0 +1,539 @@
+<section id="shopify-section-template--22421641822428__main" class="shopify-section section-hydration-quiz"><style>
+
+  #HydrationQuiz-template--22421641822428__main{
+
+    --hq-primary: #dd9933;
+
+    --hq-primary-text: #ffffff;
+
+    --hq-text: #333333;
+
+    --hq-bg: #ffffff;
+
+    --hq-card-bg: #ffffff;
+
+    --hq-opt-border: #888888;
+
+    --hq-opt-hover: #dd9933;
+
+    --hq-opt-sel-bg: #f4f6f8;
+
+    --hq-opt-sel-border: #333333;
+
+    --hq-btn-radius: 30px;
+
+    --hq-opt-radius: 4px;
+
+    --hq-max: 640px;
+
+    --hq-logo-w: 150px;
+
+    --hq-badge-w: 480px;
+
+    background: var(--hq-bg);
+
+    color: var(--hq-text);
+
+    padding: 30px 16px 56px;
+
+    font-family: inherit;
+
+  }
+
+  #HydrationQuiz-template--22421641822428__main *{ box-sizing: border-box; }
+
+  .hq-wrap{ max-width: var(--hq-max); margin: 0 auto; width: 100%; }
+
+  .hq-logo{ text-align:center; margin: 4px 0 20px; }
+
+  .hq-logo img{ display:inline-block; height:auto; max-width: var(--hq-logo-w); width:100%; }
+
+  .hq-topbar{ position:relative; margin-bottom: 26px; }
+
+  .hq-back{ position:absolute; left:0; top:0; height:18px; line-height:18px; display:inline-flex; align-items:center;
+
+    background:none; border:none; color:var(--hq-text); font-size:13px; letter-spacing:.03em; cursor:pointer;
+
+    padding:0; margin:0; opacity:.7; visibility:hidden; }
+
+  .hq-back:hover{ opacity:1; }
+
+  .hq-progress-wrap{ max-width: 520px; margin: 0 auto; }
+
+  .hq-progress{ height:14px; box-sizing:border-box; border:2px solid var(--hq-primary); border-radius:999px; background:#fff; overflow:hidden; }
+
+  .hq-progress > span{ display:block; height:100%; width:0; background:var(--hq-primary); border-radius:999px; transition:width .35s ease; }
+
+  .hq-progress-pct{ text-align:center; color:var(--hq-primary); font-weight:700; font-size:13px; margin-top:7px; }
+
+  .hq-card{ background:var(--hq-card-bg); text-align:center; }
+
+  .hq-img{ max-width:340px; width:100%; height:auto; margin:0 auto 18px; display:block; }
+
+  .hq-card .hq-body + .hq-img{ max-width:460px; }
+
+  .hq-title{ font-size:28px; line-height:1.25; font-weight:700; margin:6px 0 8px; }
+
+  .hq-sub{ font-size:16px; opacity:.85; margin:0 0 20px; }
+
+  .hq-body{ font-size:16px; line-height:1.55; margin:0 auto 22px; max-width:560px; text-align:center; }
+
+  .hq-body p{ margin:0 0 12px; }
+
+  .hq-options{ display:flex; flex-direction:column; gap:12px; max-width:520px; margin:20px auto 0; }
+
+  .hq-opt{ display:flex; align-items:center; justify-content:center; text-align:center; gap:8px;
+
+    background:#fff; border:1px solid var(--hq-opt-border); border-radius:var(--hq-opt-radius);
+
+    padding:16px 18px; font-size:16px; cursor:pointer; transition:all .15s ease; color:var(--hq-text); width:100%; }
+
+  .hq-opt:hover{ border-color:var(--hq-opt-hover); border-width:2px; }
+
+  .hq-opt.selected{ background:var(--hq-opt-sel-bg); border-color:var(--hq-opt-sel-border); border-width:2px; font-weight:600; }
+
+  .hq-input{ width:100%; max-width:350px; margin:8px auto 0; display:block; padding:14px 16px;
+
+    font-size:16px; border:1px solid var(--hq-text); background:#fff; color:var(--hq-text); border-radius:6px; text-align:center; }
+
+  .hq-actions{ margin-top:24px; }
+
+  .hq-btn{ appearance:none; border:1px solid var(--hq-primary); background:var(--hq-primary); color:var(--hq-primary-text);
+
+    font-size:16px; font-weight:600; letter-spacing:.02em; padding:15px 44px; border-radius:var(--hq-btn-radius);
+
+    cursor:pointer; transition:opacity .15s ease; }
+
+  .hq-btn:hover{ opacity:.9; }
+
+  .hq-btn[disabled]{ opacity:.45; cursor:not-allowed; }
+
+  .hq-error{ color:#c0392b; font-size:14px; margin-top:8px; min-height:18px; }
+
+  .hq-trust{ text-align:center; margin: 34px auto 4px; }
+
+  .hq-trust img{ display:inline-block; max-width: var(--hq-badge-w); width:100%; height:auto; }
+
+  .hq-ph{ display:inline-block; border:2px dashed var(--hq-primary); color:var(--hq-primary);
+
+    border-radius:8px; padding:14px 22px; font-size:13px; font-weight:600; line-height:1.3; }
+
+  @media (max-width:600px){
+
+    .hq-title{ font-size:23px; }
+
+    .hq-opt{ padding:14px 16px; }
+
+    .hq-back{ position:static; display:block; visibility:hidden; margin-bottom:10px; }
+
+  }/* chromeless: fill the viewport and vertically center like the original takeover */
+
+  html.hq-chromeless #HydrationQuiz-template--22421641822428__main{ min-height:100vh; display:flex; flex-direction:column; justify-content:center; }
+
+  html.hq-chromeless body{ margin:0; }</style>
+
+
+
+<div id="HydrationQuiz-template--22421641822428__main" class="hydration-quiz" data-hydration-quiz>
+
+  <div class="hq-wrap"><div class="hq-logo"><img src="/cdn/shop/files/non_moving_logo_1.png" alt="KittySpout"></div><div class="hq-topbar">
+
+      <button type="button" class="hq-back" data-hq-back>&larr; BACK</button><div class="hq-progress-wrap">
+
+          <div class="hq-progress"><span data-hq-progress></span></div>
+
+          <div class="hq-progress-pct" data-hq-pct>0%</div>
+
+        </div></div>
+
+    <div class="hq-card" data-hq-stage aria-live="polite"></div>
+
+    <div class="hq-trust"><img src="/cdn/shop/files/20d3a187-667a-45e2-9345-ec980a6fbaa9.svg" alt="Rated Excellent on Trustpilot" loading="lazy"></div>
+
+  </div><script type="application/json" data-hq-data>[{
+
+      "block_id": "q_start",
+
+      "type": "choice",
+
+      "screen_id": "q_start",
+
+      "next_screen": "",
+
+      "title": "Is Your Cat Drinking Enough Water?",
+
+      "subtitle": "Take Dr Alex Crow's 60-second assessment to find out",
+
+      "body": null,
+
+      "placeholder": null,
+
+      "captures_name": false,
+
+      "required": false,
+
+      "multiselect": false,
+
+      "show_continue": false,
+
+      "is_results": false,
+
+      "continue_text": "CONTINUE",
+
+      "options_raw": "Yes, I'm confident they are\nNo, I don't think so\nNot sure \/ I don't know",
+
+      "image": "https:\/\/assets.octaneai.com\/iv3qrpzdeiajxdll\/quizimg\/5656be80-f6a4-44d5-b4b4-3e1f84cb24b4"
+
+    },{
+
+      "block_id": "q_name",
+
+      "type": "text",
+
+      "screen_id": "q_name",
+
+      "next_screen": "",
+
+      "title": "What Is Your Cat's Name?",
+
+      "subtitle": "",
+
+      "body": null,
+
+      "placeholder": "Cat's name...",
+
+      "captures_name": true,
+
+      "required": true,
+
+      "multiselect": false,
+
+      "show_continue": false,
+
+      "is_results": false,
+
+      "continue_text": "Continue",
+
+      "options_raw": null,
+
+      "image": ""
+
+    },{
+
+      "block_id": "q_age",
+
+      "type": "choice",
+
+      "screen_id": "q_age",
+
+      "next_screen": "",
+
+      "title": "How old is [name]?",
+
+      "subtitle": "",
+
+      "body": null,
+
+      "placeholder": null,
+
+      "captures_name": false,
+
+      "required": false,
+
+      "multiselect": false,
+
+      "show_continue": false,
+
+      "is_results": false,
+
+      "continue_text": "CONTINUE",
+
+      "options_raw": "🐱 Kitten (Under 1 year)\n🐱 Young Adult (1-3 years)\n🐱 Adult (4-7 years)\n🐱 Senior (8-11 years)\n🐱 Elderly (12+ years)",
+
+      "image": ""
+
+    },{
+
+      "block_id": "q_water",
+
+      "type": "choice",
+
+      "screen_id": "q_water",
+
+      "next_screen": "",
+
+      "title": "How does [name] currently get their water?",
+
+      "subtitle": "",
+
+      "body": null,
+
+      "placeholder": null,
+
+      "captures_name": false,
+
+      "required": false,
+
+      "multiselect": false,
+
+      "show_continue": false,
+
+      "is_results": false,
+
+      "continue_text": "CONTINUE",
+
+      "options_raw": "Regular water bowl | q_bowl\nPlastic pet fountain | q_fountain\nKitchen\/bathroom sink | q_sink\nCombination of the above | q_bowl",
+
+      "image": ""
+
+    },{
+
+      "block_id": "q_bowl",
+
+      "type": "choice",
+
+      "screen_id": "q_bowl",
+
+      "next_screen": "q_health",
+
+      "title": "Does [name] show any of these behaviors?",
+
+      "subtitle": "",
+
+      "body": null,
+
+      "placeholder": null,
+
+      "captures_name": false,
+
+      "required": false,
+
+      "multiselect": false,
+
+      "show_continue": false,
+
+      "is_results": false,
+
+      "continue_text": "CONTINUE",
+
+      "options_raw": "Dances around the bowl before drinking\nSplashes or paws at the water\nStares at the bowl but doesn't drink much\nPrefers drinking from faucets\nNone of these - drinks normally",
+
+      "image": ""
+
+    },{
+
+      "block_id": "q_fountain",
+
+      "type": "choice",
+
+      "screen_id": "q_fountain",
+
+      "next_screen": "q_health",
+
+      "title": "What issue do you experience with [name]'s current fountain?",
+
+      "subtitle": "",
+
+      "body": null,
+
+      "placeholder": null,
+
+      "captures_name": false,
+
+      "required": false,
+
+      "multiselect": false,
+
+      "show_continue": false,
+
+      "is_results": false,
+
+      "continue_text": "CONTINUE",
+
+      "options_raw": "Gets slimy or moldy quickly\nToo noisy\nDifficult to clean\nCat seems scared or hesitant to use it",
+
+      "image": ""
+
+    },{
+
+      "block_id": "q_sink",
+
+      "type": "choice",
+
+      "screen_id": "q_sink",
+
+      "next_screen": "q_health",
+
+      "title": "What challenges do you face with sink drinking?",
+
+      "subtitle": "",
+
+      "body": null,
+
+      "placeholder": null,
+
+      "captures_name": false,
+
+      "required": false,
+
+      "multiselect": false,
+
+      "show_continue": false,
+
+      "is_results": false,
+
+      "continue_text": "CONTINUE",
+
+      "options_raw": "Have to turn faucet on\/off constantly\nWorried they're not drinking enough when I'm away\nCat wakes me up at night for water\nWasting water leaving faucet dripping",
+
+      "image": ""
+
+    },{
+
+      "block_id": "q_health",
+
+      "type": "choice",
+
+      "screen_id": "q_health",
+
+      "next_screen": "",
+
+      "title": "Are you concerned about any of these?",
+
+      "subtitle": "",
+
+      "body": null,
+
+      "placeholder": null,
+
+      "captures_name": false,
+
+      "required": false,
+
+      "multiselect": false,
+
+      "show_continue": false,
+
+      "is_results": false,
+
+      "continue_text": "CONTINUE",
+
+      "options_raw": "Kidney problems or UTIs\nOverall health and longevity\nLow energy levels\nPreventing future health issues\nMy cat seems healthy",
+
+      "image": ""
+
+    },{
+
+      "block_id": "q_priority",
+
+      "type": "choice",
+
+      "screen_id": "q_priority",
+
+      "next_screen": "",
+
+      "title": "What's most important to you?",
+
+      "subtitle": "",
+
+      "body": null,
+
+      "placeholder": null,
+
+      "captures_name": false,
+
+      "required": false,
+
+      "multiselect": false,
+
+      "show_continue": false,
+
+      "is_results": false,
+
+      "continue_text": "CONTINUE",
+
+      "options_raw": "Best value for money\nHighest quality materials\nMaximum health benefits\nEasy maintenance\nAll of the above",
+
+      "image": ""
+
+    },{
+
+      "block_id": "q_educate",
+
+      "type": "explainer",
+
+      "screen_id": "q_educate",
+
+      "next_screen": "",
+
+      "title": "One More Step...",
+
+      "subtitle": null,
+
+      "body": "\u003cp\u003eDr Alex Crow, Veterinarian (vet partner to KittySpout) is creating your cat's personalized hydration kit...\u003c\/p\u003e\u003cp\u003eDid you know 1 in 3 cats are chronically dehydrated?\u003c\/p\u003e\u003cp\u003eCats need around 8 ounces of water daily, or more if your cat is already in their older years...\u003c\/p\u003e\u003cp\u003eUnfortunately, most cats only drink 2-4 ounces daily - that's less than half of what they need!\u003c\/p\u003e\u003cp\u003eBased on your cat's age and hydration habits, [name] needs to drink exactly 1 cup of water per day to stay hydrated and prevent serious health issues like kidney disease and UTI's.\u003c\/p\u003e",
+
+      "placeholder": null,
+
+      "captures_name": false,
+
+      "required": false,
+
+      "multiselect": false,
+
+      "show_continue": false,
+
+      "is_results": false,
+
+      "continue_text": "CONTINUE",
+
+      "options_raw": null,
+
+      "image": ""
+
+    },{
+
+      "block_id": "q_results",
+
+      "type": "explainer",
+
+      "screen_id": "q_results",
+
+      "next_screen": "",
+
+      "title": "Assessment Results",
+
+      "subtitle": null,
+
+      "body": "\u003cp\u003eWe're exited to share [name]'s personalized Hydration \u0026 Happiness Cat Kit!\u003c\/p\u003e\u003cp\u003eDr Alex Crow has chosen this kit that has already helped over 1,100,000+ cats with a similar profile to [name] drink the water they need daily to stay hydrated and healthy!\u003c\/p\u003e\u003cp\u003eGet [name]'s recommended hydration kit below with 50% OFF + 4 FREE GIFTS!\u003c\/p\u003e",
+
+      "placeholder": null,
+
+      "captures_name": false,
+
+      "required": false,
+
+      "multiselect": false,
+
+      "show_continue": false,
+
+      "is_results": true,
+
+      "continue_text": "SEE MY HYDRATION KIT →",
+
+      "options_raw": null,
+
+      "image": ""
+
+    }]</script>
+
+
+
+  
+
+</div>
+
+
+
+
+
+</section>

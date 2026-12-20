@@ -1,0 +1,85 @@
+<div id="shopify-section-template--22421657747676__advanced_content_cJnj7U" class="shopify-section"><div class="index-section"><div class="page-width"><div class="custom-content"><div class="custom__item small--one-whole one-half align--center" >
+      <div class="custom__item-inner custom__item-inner--liquid"><div class="rte">
+                <!-- Add To Cart Scroll Button -->
+<style>
+  #backToTop {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    padding: 14px 0;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #DD9933;
+    color: #fff;
+    border: none;
+    border-radius: 35px;
+    cursor: pointer;
+    display: none;
+    z-index: 9999;
+    transition: border 0.3s, background 0.3s;
+  }
+
+  @media (min-width: 768px) {
+    #backToTop {
+      width: 25%;
+    }
+  }
+</style>
+
+<button id="backToTop">Add To Cart</button>
+
+<script>
+  const backToTopBtn = document.getElementById('backToTop');
+
+  window.addEventListener('scroll', () => {
+    const scrollY = window.scrollY;
+    const windowHeight = window.innerHeight;
+    const documentHeight = document.documentElement.scrollHeight;
+
+    const showBtn = scrollY > 1000;
+    const nearBottom = (scrollY + windowHeight) >= (documentHeight - 500);
+
+    // Show or hide button
+    backToTopBtn.style.display = showBtn ? 'block' : 'none';
+
+    // Add black border if near bottom
+    backToTopBtn.style.border = nearBottom ? '1px solid black' : 'none';
+  });
+
+  // Scroll to Add to Cart button
+  backToTopBtn.addEventListener('click', () => {
+    const addToCartBtn = document.querySelector('button[name="add"], input[name="add"]');
+    if (addToCartBtn) {
+      addToCartBtn.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  });
+</script>
+              </div></div>
+    </div></div></div></div><script>
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('a[href="#addtocart"]').forEach(function(link) {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+
+      // Find the Add to Cart form (works with Shopify's dynamic IDs)
+      const form = document.querySelector('form[action*="/cart/add"]');
+      if (!form) return;
+
+      const targetY = form.getBoundingClientRect().top + window.scrollY;
+
+      // Scroll to 85% of its vertical position (or adjust to your liking)
+      const scrollY = targetY * 0.85;
+
+      window.scrollTo({
+        top: scrollY,
+        behavior: 'smooth'
+      });
+    });
+  });
+});
+</script>
+
+
+</div>

@@ -1,0 +1,337 @@
+{% raw %}<div id="shopify-section-template--27943958970588__multi_column_features_BFrg4C" class="shopify-section">
+
+<style>
+  /* Base / Mobile-First Styles */
+  #multi-column-features-template--27943958970588__multi_column_features_BFrg4C {
+    background-color: #f2e9d7;
+    padding-top: 48px;
+    padding-bottom: 48px;
+    padding-left: 16px;
+    padding-right: 16px;
+    font-family: inherit;
+    color: #000;
+  }
+
+  .multi-column-features__container {
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+
+  /* --- NEW: Header Styles --- */
+  .multi-column-features__header {
+    text-align: center;
+    margin-bottom: 32px;
+  }
+
+  .multi-column-features__main-title {
+    color: #000;
+    text-align: center;
+
+    /* Heading/Heading - H4 */
+    font-family: Poppins;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 44.2px;
+    /* 138.125% */
+    margin: 0 0 16px;
+  }
+
+  .multi-column-features__sub-title {
+    color: #000;
+    text-align: center;
+
+    /* Body/Text - Small */
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    /* 157.143% */
+    margin: 0 auto;
+  }
+
+  /* --- UPDATED: Mobile Slider Grid --- */
+  .multi-column-features__slider-wrapper {
+    position: relative;
+  }
+
+  .multi-column-features__grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    gap: 16px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    /* Firefox */
+  }
+
+  .multi-column-features__grid::-webkit-scrollbar {
+    display: none;
+    /* Safari/Chrome */
+  }
+
+  .multi-column-features__item {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    flex: 0 0 85%;
+    /* Allows the next card to peek in on mobile */
+    scroll-snap-align: center;
+  }
+
+  .multi-column-features__image-wrapper {
+    border-radius: 10px;
+    border: 5px solid var(--Main-1, #D93);
+    margin-bottom: 8px;
+    overflow: hidden;
+    line-height: 0;
+    width: 100%;
+  }
+
+  .multi-column-features__image {
+    width: 100%;
+    height: auto;
+    display: block;
+    height: 250px;
+    object-fit: cover;
+  }
+
+  .multi-column-features__image--placeholder {
+    background-color: #f3f3f3;
+  }
+
+  .multi-column-features__title {
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 33.4px;
+    text-align: center;
+    text-transform: capitalize;
+    margin: 0 0 12px;
+  }
+
+  .multi-column-features__text {
+    text-align: center;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+  }
+
+  .multi-column-features__text p {
+    margin: 0 0 10px;
+  }
+
+  .multi-column-features__text p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* --- NEW: Mobile Indicators --- */
+  .multi-column-features__indicators {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 24px;
+  }
+
+  .multi-column-features__dot {
+    height: 4px;
+    width: 16px;
+    background-color: #DD993373;
+    /* Inactive color */
+    border-radius: 4px;
+    transition: width 0.3s ease
+    , background-color 0.3s ease;
+  }
+
+  .multi-column-features__dot.active {
+    width: 48px;
+    /* Elongated active bar */
+    background-color: #D93;
+    /* Active color */
+  }
+
+  /* Desktop Responsive Styles (min-width: 769px) */
+  @media screen and (min-width: 769px) {
+    #multi-column-features-template--27943958970588__multi_column_features_BFrg4C {
+      padding-top: 64px;
+      padding-bottom: 64px;
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+
+    .multi-column-features__grid {
+      /* Reverts flex slider back to grid on desktop */
+      display: grid;
+      overflow-x: visible;
+      scroll-snap-type: none;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 34px;
+    }
+
+    .multi-column-features__item {
+      text-align: left;
+      flex: unset;
+      max-width: unset;
+      /* Removes flex-basis */
+      scroll-snap-align: none;
+    }
+
+    .multi-column-features__image-wrapper {
+      margin-bottom: 32px;
+    }
+
+    /* Hides the swipe indicators on desktop */
+    .multi-column-features__indicators {
+      display: none;
+    }
+
+    .multi-column-features__main-title {
+      font-size: 42px;
+      line-height: 54px;
+      /* 128.571% */
+    }
+
+    .multi-column-features__sub-title {
+      font-size: 16px;
+      line-height: 26px;
+    }
+  }
+</style>
+
+<section class="multi-column-features" id="multi-column-features-template--27943958970588__multi_column_features_BFrg4C">
+  <div class="multi-column-features__container">
+
+    <div class="multi-column-features__header">
+      
+        <h2 class="multi-column-features__main-title">Voller für Katzen essenzieller Inhaltsstoffe</h2>
+      
+
+      
+        <p class="multi-column-features__sub-title">Jede Zutat hat ihren Grund und ist durch echte Forschung belegt, nicht durch Marketinggerede. Keine geheimen Mischungen, keine vagen Etiketten. Nur eine klare Liste, was drin ist und warum es für Katzen wichtig ist.</p>
+      
+    </div>
+
+    <div class="multi-column-features__slider-wrapper">
+      <div class="multi-column-features__grid" id="slider-template--27943958970588__multi_column_features_BFrg4C">
+        
+          <article class="multi-column-features__item" >
+            <div class="multi-column-features__image-wrapper">
+              
+                <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Taurine.png?v=1797176872" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Taurine.png?v=1797176872 1254w" width="600" height="600" loading="lazy" class="multi-column-features__image" style="object-position:50.0% 49.414%;">
+              
+            </div>
+
+            
+              <h3 class="multi-column-features__title">Taurin</h3>
+            
+
+            
+              <div class="multi-column-features__text">
+                <p>Das ist der wichtigste für Katzen. Ihr Körper kann nicht genug Taurin selbst bilden, sie müssen es also jeden einzelnen Tag über das aufnehmen, was sie fressen. Es unterstützt ein gesundes Herz, normales Sehvermögen und gleichmäßige Energie. Wir packen es in jeden Kausnack, damit Ihre Katze es ohne Kampf bekommt.</p>
+              </div>
+            
+          </article>
+        
+          <article class="multi-column-features__item" >
+            <div class="multi-column-features__image-wrapper">
+              
+                <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Arachidonic_Acid.png?v=1797175933" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Arachidonic_Acid.png?v=1797175933 1254w" width="600" height="600" loading="lazy" class="multi-column-features__image" style="object-position:49.121% 58.691%;">
+              
+            </div>
+
+            
+              <h3 class="multi-column-features__title">Arachidonsäure</h3>
+            
+
+            
+              <div class="multi-column-features__text">
+                <p>Eine Fettsäure, die Katzen nur aus tierischen Quellen bekommen, denn anders als Hunde und Menschen können sie sie nicht selbst bilden. Sie unterstützt gesunde Haut und ein weiches, glänzendes Fell von innen heraus. Sie ist einer der Nährstoffe, die eine Nahrungsergänzung wirklich katzengerecht machen.</p>
+              </div>
+            
+          </article>
+        
+          <article class="multi-column-features__item" >
+            <div class="multi-column-features__image-wrapper">
+              
+                <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Vitamin_A.png?v=1797176955" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Vitamin_A.png?v=1797176955 1254w" width="600" height="600" loading="lazy" class="multi-column-features__image" style="object-position:49.023% 54.395%;">
+              
+            </div>
+
+            
+              <h3 class="multi-column-features__title">Vitamin A</h3>
+            
+
+            
+              <div class="multi-column-features__text">
+                <p>Katzen können pflanzliches Vitamin A nicht in die Form umwandeln, die ihr Körper tatsächlich nutzt. Deshalb verzichten wir auf die Variante, die bei ihnen nicht wirkt, und verwenden die fertige Form, die sie sofort aufnehmen können. Sie unterstützt gesundes Sehvermögen, gesunde Haut und ein starkes Immunsystem.</p>
+              </div>
+            
+          </article>
+        
+          <article class="multi-column-features__item" >
+            <div class="multi-column-features__image-wrapper">
+              
+                <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/d61c80e001823be2d57ab4e74bca5b5244a4cba7.png?v=1797176091" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/d61c80e001823be2d57ab4e74bca5b5244a4cba7.png?v=1797176091 1024w" width="600" height="600" loading="lazy" class="multi-column-features__image" style="object-position:50.098% 62.695%;">
+              
+            </div>
+
+            
+              <h3 class="multi-column-features__title">Omega-Fettsäuren</h3>
+            
+
+            
+              <div class="multi-column-features__text">
+                <p>Eine Mischung aus Omega-3-, -6- und -9-Fettsäuren, die ein weiches Fell, gesunde Haut und weniger Haarausfall unterstützt. Das sind die Nährstoffe, die Besitzer zuerst bemerken, meist an einem Fell, das sich mit der Zeit weicher anfühlt und glänzender aussieht.</p>
+              </div>
+            
+          </article>
+        
+      </div>
+
+      <div class="multi-column-features__indicators" id="indicators-template--27943958970588__multi_column_features_BFrg4C">
+        
+          <div class="multi-column-features__dot active" data-index="0"></div>
+        
+          <div class="multi-column-features__dot " data-index="1"></div>
+        
+          <div class="multi-column-features__dot " data-index="2"></div>
+        
+          <div class="multi-column-features__dot " data-index="3"></div>
+        
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const slider = document.getElementById('slider-template--27943958970588__multi_column_features_BFrg4C');
+    const dots = document.querySelectorAll('#indicators-template--27943958970588__multi_column_features_BFrg4C .multi-column-features__dot');
+    const items = slider.querySelectorAll('.multi-column-features__item');
+  
+    if (!slider || dots.length === 0) return;
+  
+    // Use IntersectionObserver to easily detect which slide is currently in view
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const index = Array.from(items).indexOf(entry.target);
+          dots.forEach(dot => dot.classList.remove('active'));
+          if(dots[index]) dots[index].classList.add('active');
+        }
+      });
+    }, {
+      root: slider,
+      threshold: 0.6 // Triggers when 60% of the slide is visible
+    });
+  
+    items.forEach(item => observer.observe(item));
+  });
+</script>
+
+</div>{% endraw %}

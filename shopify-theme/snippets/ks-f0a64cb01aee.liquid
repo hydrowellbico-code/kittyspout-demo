@@ -1,0 +1,294 @@
+{% raw %}<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+  .ks-article *{box-sizing:border-box;}
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+  .ks-a__header{max-width:var(--ks-max);}
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+  .ks-a__meta>span{white-space:nowrap;}
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+  .ks-a__body p{margin:0 0 1.15em;}
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+  .ks-a__body li{margin:.4em 0;}
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+  .ks-a__toc li{margin:0 0 9px;}
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+  .ks-a__byline:hover{color:var(--ks-accent);}
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+  .ks-a__ab-bio p{margin:0 0 10px;}
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+  @media (max-width:989px){
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+    .ks-a__sidebar{display:none;}
+    .ks-a__body{font-size:16px;}
+    .ks-a__meta{row-gap:4px;}
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+    .ks-a__ab-media{flex:none;}
+  }
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+</style>
+
+<article class="ks-article">
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Startseite</a></li>
+      <li><a href="/blogs/blog">Blogs</a></li>
+      <li aria-current="page">Warum ist meine Katze so gesprächig? Ihre redselige Katze verstehen</li>
+    </ol>
+  </nav>
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Warum ist meine Katze so gesprächig? Ihre redselige Katze verstehen</h1>
+    <p class="ks-a__meta">
+      <span>Von <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Aktualisiert am <time datetime="2026-10-08">8. Okt. 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>8 Min. Lesezeit</span>
+    </p>
+  </header>
+
+  <div class="ks-a__grid">
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+          <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/vocal-cat_da03f8e1-e5e2-4db9-a42c-0e8e31439318.jpg?v=1797175578"
+               srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/vocal-cat_da03f8e1-e5e2-4db9-a42c-0e8e31439318.jpg?v=1797175578 300w"
+               sizes="(min-width: 990px) 760px, 100vw"
+               alt="Warum ist meine Katze so gesprächig? Ihre redselige Katze verstehen"
+               width="1400" height="1325" fetchpriority="high">
+        </figure><details class="ks-a__toc-mobile">
+          <summary>Auf dieser Seite</summary>
+          <nav aria-label="Auf dieser Seite (mobil)"><ol><li><a href="#sec-rule-out-pain-and-illness-before-you-treat-meowing-as-behaviour-1">Schließen Sie Schmerzen und Krankheit aus, bevor Sie Miauen als Verhalten behandeln</a></li><li><a href="#sec-a-noisy-week-home-from-the-cattery-settles-without-treatment-2">Eine laute Woche nach der Katzenpension legt sich ohne Behandlung</a></li><li><a href="#sec-dawn-and-dusk-are-when-your-cat-is-built-to-be-busy-3">Morgen- und Abenddämmerung sind die Zeiten, in denen Ihre Katze aktiv sein will</a></li><li><a href="#sec-announcing-after-the-litter-tray-is-usually-a-habit-4">Ankündigen nach dem Katzenklo ist meist eine Gewohnheit</a></li><li><a href="#sec-meowing-after-every-meal-is-rarely-about-more-food-5">Miauen nach jeder Mahlzeit geht selten um mehr Futter</a></li><li><a href="#sec-some-breeds-are-simply-built-to-talk-more-6">Manche Rassen sind einfach zum Reden geboren</a></li></ol></nav>
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+        <p dir="ltr"><span>Viele Besitzer fragen, warum ihre Katze so gesprächig ist, selbst nachdem sie das Offensichtliche wie Futter, Wasser und Katzenklo geprüft haben.</span></p>
+<p dir="ltr"><span>Eine Katze, die schon immer geredet hat, ist ein anderes Problem als eine, die vor drei Wochen angefangen hat zu miauen. Eine Katze, die zu einer bestimmten Stunde viel miaut, sagt Ihnen weit mehr als eine laute Katze, die den ganzen Tag plaudert.</span></p>
+<p dir="ltr"><span>In diesem Artikel untersuche ich, was gesprächige Katzen genau mitteilen wollen, und betrachte bestimmte Umgebungen, die Ihre Katze von Natur aus redseliger machen.</span></p>
+<p dir="ltr" style="text-align: center;"><span><iframe src="https://www.tiktok.com/player/v1/7513414708095913238?music_info=1&amp;description=1" width="325" height="580" title="TikTok-Video von @kittysittycatbehaviour" style="border: 0;">
+</iframe></span></p>
+<h2 id="sec-rule-out-pain-and-illness-before-you-treat-meowing-as-behaviour-1" dir="ltr"><span>Schließen Sie Schmerzen und Krankheit aus, bevor Sie Miauen als Verhalten behandeln</span></h2>
+<p dir="ltr"><span>Vor der Uhrzeit wird eines zuerst geprüft. Unbehagen macht eine Katze lauter, lange bevor sie krank aussieht, und Sorgen machen sollten Sie sich bei denen, die zu keiner festen Stunde und nach keinem festen Ereignis reden. Sie haben Ihnen überhaupt kein Muster gegeben. Bei einer Katze mittleren oder höheren Alters behandeln Sie das als körperliche Frage, bis das Gegenteil bewiesen ist.</span></p>
+<h3 dir="ltr"><span>Neun von zehn Katzen über zwölf haben auf dem Röntgenbild Arthrose, und fast keine hinkt</span></h3>
+<p dir="ltr"><span>Im Journal of Feline Medicine and Surgery berichteten David Bennett und Kollegen aus Glasgow über radiologische Arthrose bei 61 % der Katzen über sechs Jahren und bei rund 90 % der Katzen über zwölf. Die meisten Fälle waren weder vom Besitzer noch vom Tierarzt erkannt worden.</span></p>
+<p dir="ltr"><span>Das überrascht viele, weil wir ein Hinken erwarten. Katzen hinken selten. Die echten Anzeichen hat </span><a href="https://cvm.ncsu.edu/comparative-pain-research-and-education-center/arthritis-pain-in-cats/"><span>das Comparative Pain Research Center der NC State</span></a><span> zusammengestellt: seltener auf Möbel springen und weniger putzen. Schwierigkeiten bei der Nutzung des Katzenklos. Klettern und Rennen vermeiden.</span></p>
+<p dir="ltr"><span>Achten Sie vor allem auf die Fensterbank. Eine Katze, die eine Fensterbank aufgegeben hat, die sie früher mit einem Sprung erreichte, sollten Sie beim Termin erwähnen.</span></p>
+<h3 dir="ltr"><span>Schilddrüse und Blutdruck sind die zwei Tests, die Sie ausdrücklich verlangen sollten</span></h3>
+<p dir="ltr"><span>Gelenke sind nur die Hälfte. Die Schilddrüsenüberfunktion gehört zu den häufigsten Hormonstörungen älterer Katzen, und eine überaktive Schilddrüse erzeugt genau das Tier, das Sie beschreiben: eine unruhige Katze, die hungrig und laut ist.</span></p>
+<p dir="ltr"><span>Blutdruck ist der Partnertest, denn Bluthochdruck geht oft mit einer Schilddrüsenerkrankung einher. Die </span><a href="https://www.canadianveterinarians.net/media/0g4bes1x/dr-margie-scherk-isfm-hypertension-guidelines-jfms-2017.pdf"><span>ISFM-Konsensusleitlinien</span></a><span> empfehlen, ihn bei gesunden Katzen ab sieben Jahren mindestens alle 12 Monate zu messen und ab elf Jahren alle 6 bis 12 Monate.</span></p>
+<p dir="ltr"><span>Verlangen Sie ausdrücklich ein Schilddrüsenprofil und eine Blutdruckmessung. Beides geht schnell, und beides fällt bei einem Routinebesuch leicht weg, wenn niemand es anspricht. </span><a href="https://www.vet.cornell.edu/hospitals/services/internal-medicine-0/feline-hyperthyroidism"><span>Cornell</span></a><span> führt zudem rund 98 % der Fälle von Schilddrüsenüberfunktion auf eine gutartige Vergrößerung der Schilddrüse zurück, ein positives Ergebnis ist also meist eine behandelbare Nachricht. Sollten die Blutwerte auf die Nieren hindeuten, haben wir </span><a href="/blogs/blog/cat-kidney-disease"><span>Nierenerkrankungen bei Katzen</span></a><span> gesondert behandelt.</span></p>
+<h3 dir="ltr"><span>Schreien im oder nach dem Katzenklo kann nicht bis zum Morgen warten</span></h3>
+<p dir="ltr"><span>Ein Bild steht für sich. Ein Kater, der im Katzenklo schreit und beim Urinieren presst, braucht noch heute Nacht den Notdienst, nicht nächste Woche einen Termin. Kater haben Harnwegsverschlüsse, Kätzinnen nur sehr selten. Die vollständige Liste der </span><a href="/blogs/blog/cat-uti-symptoms"><span>Harnwegssymptome, auf die Sie achten sollten</span></a><span>, sollten Sie lesen, bevor Sie sie brauchen.</span></p>
+<h2 id="sec-a-noisy-week-home-from-the-cattery-settles-without-treatment-2" dir="ltr"><span>Eine laute Woche nach der Katzenpension legt sich ohne Behandlung</span></h2>
+<p dir="ltr"><span>Ist Krankheit ausgeschlossen, fragen Sie, was direkt vor dem Lärm passiert ist. Ein Aufenthalt in der Katzenpension ist das deutlichste Beispiel. Deshalb fragen Besitzer so oft in der Woche, in der sie ihre Katze wieder nach Hause holen, warum sie so gesprächig ist. Katzen leben von Vorhersehbarkeit. Eine Katzenpension nimmt ihnen all das auf einmal: anderer Raum, andere Gerüche, andere Menschen.</span></p>
+<p dir="ltr"><span>In der Praxis zeigt sich das als ein paar Tage, in denen die Katze Ihnen von Raum zu Raum folgt und schreit, wenn Sie eine Tür schließen. Besitzer entschuldigen sich oft, dass sie es schwer finden, was mir immer verkehrt herum vorkommt. Eine Besitzerin auf </span><a href="https://thecatsite.com/threads/after-first-visit-to-the-cattery.304708/"><span>TheCatSite</span></a><span> holte eine sechs Monate alte Katze nach zwei Nächten Abwesenheit ab:</span></p>
+<p dir="ltr"><span>Seit sie zu Hause ist, ist sie sehr anhänglich und sehr verschmust. Allerdings scheint sie ein neues Verhalten angenommen zu haben: Sie schreit, wenn sie in einem anderen Raum ist. Der Schrei ist tiefer als alles, was ich vorher gehört habe.</span></p>
+<p dir="ltr"><span>Solche Anhänglichkeit ist normal, und </span><a href="https://www.takuruavets.nz/boarding-cattery/settling-home-after-boarding"><span>die meisten Katzen werden schnell wieder normal</span></a><span>. Ihr Instinkt wird sein, mit extra Aufmerksamkeit auszugleichen. Die Besitzer in Cernas Studie haben genau das versucht: Wo sie das Miauen als Aufmerksamkeitssuche einschätzten, stoppte Aufmerksamkeit es in 43,2 % der Fälle. In mehr als der Hälfte der Fälle brachte es nichts. Ein langweiligerer Schritt wirkt besser.</span></p>
+<p dir="ltr"><span>Stellen Sie die alte Routine exakt wieder her. Füttern Sie zur gewohnten Stunde, im gewohnten Raum, und behalten Sie den Abendablauf bei, den sie kennt. Lassen Sie sie an einem ruhigen Ort aus der Transportbox, mit Futter und ihrem </span><a href="/"><span>Katzentrinkbrunnen</span></a><span> in der Nähe.</span></p>
+<p dir="ltr"><span>Diese Geduld hat eine Grenze. Miauen, das nach einer Woche noch anhält, oder eine Katze, die dabei nicht frisst, beruhigt sich nicht mehr, und ich würde sie von einem Tierarzt untersuchen lassen.</span></p>
+<h2 id="sec-dawn-and-dusk-are-when-your-cat-is-built-to-be-busy-3" dir="ltr"><span>Morgen- und Abenddämmerung sind die Zeiten, in denen Ihre Katze aktiv sein will</span></h2>
+<h3 dir="ltr"><span>Lärm am frühen Morgen folgt einer Jagduhr, die Sie nicht umstellen können</span></h3>
+<p dir="ltr"><span>Früher Lärm ist die Uhr, die ihre Arbeit macht. Katzen sind dämmerungsaktiv und darauf programmiert, in der Morgen- und Abenddämmerung am aktivsten zu sein, eine Katze um fünf Uhr hält sich also an ihren Zeitplan.</span></p>
+<p dir="ltr"><span>Die Nacht ist auch nicht der Normalfall. Die gesprächigen Katzen in </span><a href="https://www.mdpi.com/2076-2615/10/6/1092"><span>Petra Cernas Edinburgher Kohorte</span></a><span> teilten sich fast gleichmäßig auf: 35,1 % miauten überwiegend nachts, 34,4 % überwiegend tagsüber. Cernas Team fragte die Besitzer auch, wie sehr es sie belastete, und 40,5 % bewerteten es mit 3 oder mehr auf einer fünfstufigen Stressskala.</span></p>
+<p dir="ltr"><span>Wenn Sie das wissen, lesen Sie die Uhr anders. Ihr Weckruf um fünf Uhr ist kein Verhaltensproblem. Es ist ein kleines Raubtier, das tut, was ihm das Licht sagt. Das Frühstück steht nur zufällig hinter einer Tür.</span></p>
+<p dir="ltr"><span>Begrüßungen folgen derselben Verdrahtung. Demirbas und Kollegen maßen im Dezember 2025 für Ethology, wie Katzen ihre Besitzer an der Tür begrüßen, und ihre Zahlen waren eindeutig: 4,3 Miauer in den ersten 100 Sekunden bei Männern gegenüber 1,8 bei Frauen. Die Autoren führten das darauf zurück, dass Männer weniger mit ihren Katzen sprechen, sodass die Katzen sich mehr anstrengen, um bemerkt zu werden.</span></p>
+<p dir="ltr"><span>Sie können diesen Höhepunkt verschieben, aber nicht abschalten. Eine jagdähnliche Spielrunde spät am Abend, gefolgt von der letzten Mahlzeit des Tages, verschiebt ihn bei vielen Katzen nach hinten. Aufzustehen, um sie zu füttern, geht nach hinten los. Es macht aus einem biologischen Rhythmus einen antrainierten.</span></p>
+<h3 dir="ltr"><span>Nächtliches Wecken braucht einen anderen Plan als Lärm am Morgen</span></h3>
+<p dir="ltr"><span>Wecken nach Einbruch der Dunkelheit hat eigene Ursachen und eigene Lösungen, die wir in unserem Beitrag darüber erklären, </span><span>warum Ihre Katze nachts miaut</span><span>.</span></p>
+<h2 id="sec-announcing-after-the-litter-tray-is-usually-a-habit-4" dir="ltr"><span>Ankündigen nach dem Katzenklo ist meist eine Gewohnheit</span></h2>
+<p dir="ltr"><span>Viele Katzen verkünden einen erfolgreichen Toilettengang. Sie benutzen das Katzenklo, rufen es laut aus und machen mit ihrem Nachmittag weiter. Das ist harmlos, und niemand weiß genau, warum sie es tun.</span></p>
+<p dir="ltr"><span>Trotzdem ist eine Variante davon wichtig, und die Trennlinie ist, ob der Laut beim Verlassen oder während des Hockens kommt. Eine Katze, die beim Verlassen des Katzenklos ruft, gibt einen Kommentar ab, den Sie getrost ignorieren können. Eine Katze, die während des Urinierens schreit, muss noch am selben Tag untersucht werden.</span></p>
+<p dir="ltr"><span>Ein Vergleich zeigt, warum diese Linie wichtig ist. Bei der Beobachtung von </span><a href="https://www.nature.com/articles/s41598-025-12360-5"><span>5.230 Katzen über elf Jahre</span></a><span> verzeichnete Scientific Reports Harnwegsverschlüsse bei 7,4 % der Kater in der Gesamtpopulation und bei 36 % derer, die bereits Symptome zeigten. Das Pressen verfünffacht das Risiko ungefähr.</span></p>
+<h2 id="sec-meowing-after-every-meal-is-rarely-about-more-food-5" dir="ltr"><span>Miauen nach jeder Mahlzeit geht selten um mehr Futter</span></h2>
+<p dir="ltr"><span>Futter ist der andere Auslöser, den Besitzer falsch deuten. Eine Katze, die einen Napf leert und sofort wieder fragt, wird leicht als verfressen abgetan. Bei einer älteren Katze ist es häufiger ein Stoffwechselsignal.</span></p>
+<p dir="ltr"><span>Der tierärztliche Ratgeber von petMD ist da deutlich. Eine Katze, die dauerhaft hungrig und laut ist, besonders wenn sie abnimmt, könnte eine Schilddrüsenüberfunktion, Bluthochdruck oder Diabetes haben.</span></p>
+<p dir="ltr"><span>Hinter dieser Liste steckt ein Mechanismus, und Cornell beschreibt ihn klar. Eine Katze mit Schilddrüsenüberfunktion läuft auf Hochtouren, unruhig und ungewöhnlich gesprächig, mit einem Appetit, der steigt, während das Gewicht sinkt.</span></p>
+<p dir="ltr"><span>Das Gewicht ist deshalb die Zahl, die ich beobachten würde. Eine Katze, die gut frisst und trotzdem leichter wird, braucht eine Blutuntersuchung vor einem größeren Napf, und wenn Sie keinen aktuellen Vergleichswert haben, hat die Praxis fast immer einen von der letzten Impfung in der Akte.</span></p>
+<h2 id="sec-some-breeds-are-simply-built-to-talk-more-6" dir="ltr"><span>Manche Rassen sind einfach zum Reden geboren</span></h2>
+<p dir="ltr"><span>Manchmal sind die Untersuchungen unauffällig und nichts im Tagesablauf erklärt es, und die Antwort auf die Frage, warum Ihre Katze so gesprächig ist, ist einfach, wer Ihre Katze ist. Eine kurze Liste von Rassen ist von Natur aus redselig, und wenn Ihre dazugehört, ist ein ständiger Kommentar ihr Normalzustand.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 620px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Rasse</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Wie die Stimme klingt</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Warum sie redet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Siam</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Laute Miauer, Jaulen, Zwitschern und Trillern</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Die gesprächigste Rasse überhaupt. Das Merkmal tritt so beständig auf, dass es fast sicher genetisch ist</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Orientalisch Kurzhaar</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Nicht von einer Siamkatze zu unterscheiden</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Identisch mit der Siamkatze in allem außer der Fellfarbe</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Balinese</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Sanfter als eine Siamkatze und weniger fordernd</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Ein langhaariger Verwandter der Siamkatze, der das Temperament behalten hat</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Japanese Bobtail</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Sanftes Zwitschern und singende Miauer</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">In Japan natürlich entstanden. Besitzer beschreiben es als Unterhaltung</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Tonkinese</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Miaut und trillert und antwortet Ihnen direkt</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Eine Kreuzung aus Siam und Burma, also von beiden Seiten gesprächig</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Burma</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Melodische, sanfte Miauer und Triller</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Menschenbezogen und nutzt ihre Stimme, um in Kontakt zu bleiben</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Sphynx</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Miauen, Zwitschern, Trillern und Jaulen</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Wegen ihres starken Bedürfnisses nach Gesellschaft als Klettkatze bekannt</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Bengal</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Ein breites Spektrum einschließlich Zwitschern und Jaulen</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Vorfahren der Asiatischen Leopardkatze, dazu Burma-Anteile</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Peterbald</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Fast ständiges Gespräch</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Aus Orientalisch Kurzhaar gezüchtet, der zweitgesprächigsten Rasse</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Savannah</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Miauen, Zwitschern, Knurren und Fauchen</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Afrikanische Serval-Vorfahren sorgen für ein breites Repertoire</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Singapura</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Kleine, beharrliche Miaus</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Fordert Aufmerksamkeit und hat selten das Gefühl, genug bekommen zu haben</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p> <meta charset="utf-8"><span>Fast jeder Eintrag geht auf Siam-Linien oder asiatische Ursprünge zurück, und fast alle wurden auf menschliche Gesellschaft hin gezüchtet. Bei diesen Rassen ist übermäßiges Miauen Geselligkeit, die ein Ventil findet. Das Jaulen ist derselbe Instinkt in höherer Lautstärke.</span></p>
+<p dir="ltr"><span>Das Zusammenleben mit uns hat dieses Spektrum erweitert. Die Gruppe von Danilo Russo in Neapel verglich im Dezember 2025 </span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12695941/"><span>248 Miauer von sechs Katzenarten</span></a><span> und fand Hauskatzen weit variabler als ihre wilden Verwandten; das Schnurren identifizierte die einzelne Katze in 85,5 % der Fälle, das Miauen nur in 64,4 %. Keine zwei gesprächigen Katzen klingen gleich, denn das Miauen ist das Unbeständigste, was eine Katze sagt.</span></p>
+<p dir="ltr"><span>Die Rasse erklärt, wo Ihre Katze angefangen hat, und Sie hören diese Abstammungen auch bei einer Hauskatze, einschließlich </span><a href="/blogs/blog/bengal-personality"><span>des Bengal-Charakters</span></a><span>. Sie setzt die obigen Untersuchungen aber nicht außer Kraft.</span></p>
+<p dir="ltr"><span>Nehmen Sie also eine Frage mit zum Termin, egal welche Rasse. Ist diese Katze lauter als vor sechs Monaten? Ein neues Jaulen gehört zuerst zum Tierarzt und erst dann in einen Verhaltensplan.</span></p>
+<p> </p>
+      </div>
+
+    </div><aside class="ks-a__sidebar" aria-label="Quellen zum Artikel">
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+              <p class="ks-a__toc-title" id="ksTocTitle">Auf dieser Seite</p>
+              <ol><li><a href="#sec-rule-out-pain-and-illness-before-you-treat-meowing-as-behaviour-1">Schließen Sie Schmerzen und Krankheit aus, bevor Sie Miauen als Verhalten behandeln</a></li><li><a href="#sec-a-noisy-week-home-from-the-cattery-settles-without-treatment-2">Eine laute Woche nach der Katzenpension legt sich ohne Behandlung</a></li><li><a href="#sec-dawn-and-dusk-are-when-your-cat-is-built-to-be-busy-3">Morgen- und Abenddämmerung sind die Zeiten, in denen Ihre Katze aktiv sein will</a></li><li><a href="#sec-announcing-after-the-litter-tray-is-usually-a-habit-4">Ankündigen nach dem Katzenklo ist meist eine Gewohnheit</a></li><li><a href="#sec-meowing-after-every-meal-is-rarely-about-more-food-5">Miauen nach jeder Mahlzeit geht selten um mehr Futter</a></li><li><a href="#sec-some-breeds-are-simply-built-to-talk-more-6">Manche Rassen sind einfach zum Reden geboren</a></li></ol>
+            </nav></div>
+      </aside></div>
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+    <div class="ks-a__ab-media">
+      <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/ks-logo.gif?v=1797176460" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+    </div>
+    <div class="ks-a__ab-body">
+      <p class="ks-a__ab-kicker">Über den Autor</p>
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+      <div class="ks-a__ab-bio"><p>Alle, die für diesen Blog schreiben, teilen ihr Zuhause mit Katzen, daher sind die Fragen, die wir behandeln, oft solche, vor denen wir selbst standen. Durch den Verkauf von mehr als 1.100.000 Trinkbrunnen stehen wir außerdem mit sehr vielen Besitzern in Kontakt, und was sie uns über ihre eigenen Katzen erzählen, prägt die Themen, die wir wählen. Zusätzlich zu dieser Erfahrung arbeiten wir mit Tiermedizinern zusammen und recherchieren unsere Ratgeber anhand tiermedizinischer und wissenschaftlicher Quellen.</p></div><a class="ks-a__ab-link" href="/pages/about">Unsere Geschichte lesen</a>
+    </div>
+  </aside>
+</article><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Warum ist meine Katze so gesprächig? Ihre redselige Katze verstehen",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/cat-vocal" },
+  "inLanguage": "de",
+  "description": "A talkative cat can be telling you about pain, thyroid trouble or a urinary blockage. Learn to tell illness from routine, stress, hunting or breed.",
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/vocal-cat_da03f8e1-e5e2-4db9-a42c-0e8e31439318.jpg?v=1790718361\u0026width=1400" ],
+  "datePublished": "2026-09-29T15:46:00-06:00",
+  "dateModified": "2026-10-08T07:06:54-06:00",
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+  "author": {
+    "@type": "Organization",
+    "name": "KittySpout Team",
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+  },
+  "publisher": {
+  "@type": "Organization",
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+  "name": "KittySpout",
+  "url": "https:\/\/www.kittyspout.com",
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+}
+}
+</script><script>
+(function(){
+  var nav = document.getElementById('ksTocDesktop');
+  if(!nav || !('IntersectionObserver' in window)) return;
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+  links.forEach(function(a){
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+    if(h){ map[id] = a; heads.push(h); }
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting && map[e.target.id]){
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+        map[e.target.id].classList.add('is-active');
+      }
+    });
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+  heads.forEach(function(h){ io.observe(h); });
+})();
+</script>
+</section>{% endraw %}

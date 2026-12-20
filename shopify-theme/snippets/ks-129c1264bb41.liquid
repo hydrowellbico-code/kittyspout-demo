@@ -1,0 +1,397 @@
+{% raw %}<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+  .ks-article *{box-sizing:border-box;}
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+  .ks-a__header{max-width:var(--ks-max);}
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+  .ks-a__meta>span{white-space:nowrap;}
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+  .ks-a__body p{margin:0 0 1.15em;}
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+  .ks-a__body li{margin:.4em 0;}
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+  .ks-a__toc li{margin:0 0 9px;}
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+  .ks-a__byline:hover{color:var(--ks-accent);}
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+  .ks-a__ab-bio p{margin:0 0 10px;}
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+  @media (max-width:989px){
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+    .ks-a__sidebar{display:none;}
+    .ks-a__body{font-size:16px;}
+    .ks-a__meta{row-gap:4px;}
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+    .ks-a__ab-media{flex:none;}
+  }
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+</style>
+
+<article class="ks-article">
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Startseite</a></li>
+      <li><a href="/blogs/blog">Blogs</a></li>
+      <li aria-current="page">Maine-Coon-Charakter: Ein ehrlicher Ratgeber für Erstbesitzer</li>
+    </ol>
+  </nav>
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Maine-Coon-Charakter: Ein ehrlicher Ratgeber für Erstbesitzer</h1>
+    <p class="ks-a__meta">
+      <span>Von <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Aktualisiert am <time datetime="2026-10-08">8. Okt. 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>10 Min. Lesezeit</span>
+    </p>
+  </header>
+
+  <div class="ks-a__grid">
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+          <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Maine_Coon_e9e592cd-13ab-4da3-810b-a1ec8d07341d.jpg?v=1797175551"
+               srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Maine_Coon_e9e592cd-13ab-4da3-810b-a1ec8d07341d.jpg?v=1797175551 1280w"
+               sizes="(min-width: 990px) 760px, 100vw"
+               alt="Maine-Coon-Charakter: Ein ehrlicher Ratgeber für Erstbesitzer"
+               width="1400" height="1120" fetchpriority="high">
+        </figure><details class="ks-a__toc-mobile">
+          <summary>Auf dieser Seite</summary>
+          <nav aria-label="Auf dieser Seite (mobil)"><ol><li><a href="#sec-are-maine-coon-cats-friendly-1">Sind Maine-Coon-Katzen freundlich?</a></li><li><a href="#sec-genetics-and-early-socialization-2">Genetik und frühe Sozialisierung</a></li><li><a href="#sec-maine-coon-size-and-weight-3">Größe und Gewicht der Maine Coon</a></li><li><a href="#sec-maine-coon-lifespan-4">Lebenserwartung der Maine Coon</a></li><li><a href="#sec-daily-water-needs-for-a-maine-coon-5">Täglicher Wasserbedarf einer Maine Coon</a></li></ol></nav>
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+        <p dir="ltr"><span>2026 veröffentlichte die </span><a href="https://cfa.org/cat-talk/most-popular-breeds-for-2026/"><span>Cat Fanciers' Association</span></a><span> ihre jährliche Rangliste. Die Maine Coon wurde zum zweiten Mal in Folge zur beliebtesten Rassekatze gekürt.</span></p>
+<p dir="ltr"><span>Wenn Sie zum ersten Mal überlegen, eine Maine Coon zu adoptieren, sollten Sie wissen, dass sie große, gesprächige Katzen sind, die Ihnen von Raum zu Raum folgen. Ihr Ruf als sanfte Riesen ist absolut verdient.</span></p>
+<p dir="ltr"><span>In diesem Artikel erkläre ich den Charakter der Maine Coon, wie Sie sie gesund versorgen, und prüfe, ob sie die richtige Katze für Sie ist.</span></p>
+<p dir="ltr"><span>Wenn Sie den Rest Ihrer Ausstattung noch zusammenstellen, behandelt die KittySpout-</span><a href="/blogs/blog/new-kitten-checklist"><span>Checkliste für neue Kätzchen</span></a><span> die Ausrüstung. Dieser Artikel behandelt die Katze.</span></p>
+<h2 id="sec-are-maine-coon-cats-friendly-1" dir="ltr"><span>Sind Maine-Coon-Katzen freundlich?</span></h2>
+<div style="max-width: 340px; aspect-ratio: 9/16; margin: 0 auto;"><iframe src="https://www.youtube-nocookie.com/embed/XOi8lexBz7A?rel=0&amp;playsinline=1" title="YouTube Shorts video" style="width: 100%; height: 100%; border: 0;">
+  </iframe></div>
+<p dir="ltr"><span>Ja, und verlässlicher als die meisten Rassen, denn eine gut sozialisierte Maine Coon geht meist auf einen Fremden zu, während die Türklingel noch läutet. Sie kommen auch gut mit Hunden und anderen Katzen zurecht.</span></p>
+<p dir="ltr"><span>Die Freundlichkeit geht hier meist von der Katze aus: Sie kommt freiwillig und bleibt in der Nähe. Eine Besitzerin im Forum r/MaineCoon beschreibt das Muster genau: Sie sitzt nicht einfach auf Ihrem Schoß, sie muss ganz hochkommen und sich auf Ihre Brust setzen. Heben Sie aber eine hoch und halten Sie sie fest, fließt sie meist sofort wieder auf den Boden.</span></p>
+<h3 dir="ltr"><span>Das Temperament der Maine Coon</span></h3>
+<p dir="ltr"><span>Eine Maine Coon beaufsichtigt: Sie besetzt den Türrahmen des Raums, in dem Sie sich befinden, folgt Ihnen ins Bad und zieht mit, wenn Sie umziehen.</span></p>
+<p dir="ltr"><span>Was viele nicht tun, ist auf Ihnen zu sitzen. Maine Coons wollen eher einfach in Ihrer Nähe sein, schrieb eine langjährige Besitzerin in diesem Forum, sind aber wirklich keine Kuschelkatzen.</span></p>
+<p dir="ltr"><span>Die Größe verändert, wie das aussieht. Eine andere Besitzerin im selben Forum sagte es geradeheraus: Maine Coons sitzen im Allgemeinen nicht auf dem Schoß, schrieb sie, wahrscheinlich auch gut so, denn mein 12-kg-Mädchen tut oft weh, wenn es auf mich tritt.</span></p>
+<p dir="ltr"><span>Besitzer schließen daraus oft, dass ihre Katze weniger an sie gebunden ist, als sie sein sollte. Der Schluss trägt nicht, denn viele der anhänglichsten Katzen zeigen es, indem sie in der Nähe bleiben und nie auf jemanden klettern.</span></p>
+<h3 dir="ltr"><span>Die Bindung an eine Person</span></h3>
+<p dir="ltr"><span>Die meisten Maine Coons wählen einen Liebling, und das ist nicht zuverlässig die Person, die sie füttert. Die oben zitierte Besitzerin hat genau das bemerkt.</span></p>
+<p dir="ltr"><span>Wenn Sie derjenige sind, der nicht gewählt wurde, ist das normal und kein Urteil über Sie. Die Katze bewertet den Haushalt nicht. Sie hat die Person gewählt, deren Routine sie vorhersagen kann.</span></p>
+<h3 dir="ltr"><span>Wasserspiel vs. echtes Trinken</span></h3>
+<p dir="ltr"><span>Eine Gewohnheit wird ständig falsch gedeutet. Besitzer beschreiben Maine Coons, die jedes Waschbecken im Haus kontrollieren, und eine erzählte, wie ihre in eine flache Badewanne stieg, um den Stöpsel zu ziehen und dem abfließenden Wasser zuzusehen.</span></p>
+<p dir="ltr"><span>Hier würde ich etwas ergänzen. Wasserspiel ist ein echtes Merkmal des Maine-Coon-Charakters, sagt aber fast nichts über die Flüssigkeitsversorgung, denn eine Katze, die fröhlich plantscht, ist nicht unbedingt eine Katze, die genug trinkt.</span></p>
+<p dir="ltr"><span>Plantschen und Trinken sind getrennte Verhaltensweisen, und nur eines davon zeigt, ob eine Maine Coon genug Wasser bekommt. Wenn Sie Ihre Maine Coon selten beim Trinken erwischen, führt Sie der Ratgeber zu </span><a href="/blogs/blog/cat-stops-drinking-water"><span>Katzen, die nicht trinken</span></a><span>, durch die Prüfungen.</span></p>
+<h2 id="sec-genetics-and-early-socialization-2" dir="ltr"><span>Genetik und frühe Sozialisierung</span></h2>
+<p dir="ltr"><span>Das ist die Frage hinter vielen Sorgen von Besitzern, auch wenn sie als etwas anderes daherkommt. Meine Katze ist nicht so verschmust, wie auf der Website stand. Meine Katze versteckt sich vor Besuch.</span></p>
+<p dir="ltr"><span>Zwei getrennte Mechanismen erklären das meiste vom Maine-Coon-Charakter, mit dem Sie am Ende leben, und die ehrliche Antwort ist, dass keiner davon irgendjemandes Schuld ist, am wenigsten Ihre.</span></p>
+<h3 dir="ltr"><span>Wurfgeschwister mit gegensätzlichem Charakter</span></h3>
+<p dir="ltr"><span>Die Genetik kommt zuerst, und diese Rasse ist eine der wenigen, bei denen sie direkt gemessen wurde. Milla Salonen und die Forschungsgruppe für Hunde- und Katzengenetik der Universität Helsinki führten </span><a href="https://www.nature.com/articles/s41598-019-44324-x"><span>die erste Studie zur Erblichkeit von Verhaltensmerkmalen bei Katzen</span></a><span> durch.</span></p>
+<p dir="ltr"><span>Laut Salonen und ihren Mitautoren umfassten die Daten rund 6.000 Katzen aus 40 Rassen, und Maine Coons waren eine von nur drei Rassen, die gut genug vertreten waren, um sie richtig auszuwerten. Die Rassen unterschieden sich voneinander, vor allem im Aktivitätsniveau.</span></p>
+<p dir="ltr"><span>Ein zweites Ergebnis derselben Arbeit ist für Sie wichtiger. Auch innerhalb jeder Rasse gibt es erhebliche genetische Unterschiede, das heißt, die Beschreibung, die Sie vor dem Kauf gelesen haben, war immer nur ein Durchschnitt vieler verschiedener Katzen.</span></p>
+<p dir="ltr"><span>Das lässt sich in echten Haushalten beobachten. Meine 2 Maine Coons sind Schwestern, schrieb eine Besitzerin im selben Forum, Wurfgeschwister, aber jede hat einen ganz anderen, eigenen Charakter.</span></p>
+<p dir="ltr"><span>In einem r/MaineCoon-Thread schrieb jemand rundheraus, die Rasse sei keine Kuschelkatze. Eine Antwort direkt darunter sagte, ihre wollten alle nur kuscheln. Beide beschrieben echte Tiere zutreffend.</span></p>
+<h3 dir="ltr"><span>Das Sozialisierungsfenster von zwei bis sieben Wochen</span></h3>
+<p dir="ltr"><span>Ein zweiter Mechanismus wird Erstkäufern selten genannt. Kätzchen haben eine sensible Phase etwa von der zweiten bis zur siebten Lebenswoche. Eine gewisse Flexibilität bleibt bis etwa zur neunten Woche.</span></p>
+<p dir="ltr"><span>In diesem Fenster ist </span><a href="https://improveinternational.com/uk/clinical-library/early-socialisation-and-habituation-in-kittens-implications-for-behaviour-into-adulthood"><span>die neuronale Plastizität hoch</span></a><span>, das heißt, Erfahrungen haben unverhältnismäßig dauerhafte Auswirkungen auf Verhalten und emotionale Reaktionen. Anfassen in dieser Zeit trägt viel dazu bei, dass eine Katze später die Nähe von Menschen sucht.</span></p>
+<p dir="ltr"><span>Der Zeitpunkt macht das so wichtig. Fast alles passiert, bevor Sie das Kätzchen überhaupt kennenlernen. Im Januar 2026 veröffentlichten Elin Netti Hirsch und Kollegen von der Schwedischen Universität für Agrarwissenschaften eine Umfrage unter 133 Rassekatzenzüchtern. Nur 2,3 % benannten dieses Fenster richtig.</span></p>
+<p dir="ltr"><span>Auch Überzeugung und Umsetzung klafften auseinander:</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 620px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Wonach Züchter gefragt wurden</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Hielten es für wichtig</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Haben es tatsächlich umgesetzt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Kätzchen von mehreren verschiedenen Personen angefasst</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">93.2%</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">76.7%</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Kätzchen begegnen anderen Tieren als Katzen</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">71%</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">32%</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>In derselben Umfrage gab etwa ein Drittel der Züchter an, weniger als vierzig Minuten Anfassen pro Tag zu bieten. Mir geht es nicht darum, jemandem die Schuld zu geben, und den Autoren auch nicht, deren Fazit war, dass Züchter besseren Zugang zu Beratung brauchen.</span></p>
+<p dir="ltr"><span>Nach Lesart der Autoren ist die praktische Erkenntnis enger. Ob ein Kätzchen reiche erste sieben Wochen hatte, war weitgehend Glück, und es bleibt einer der stärksten Vorhersagefaktoren für die erwachsene Katze, mit der Sie am Ende leben.</span></p>
+<h3 dir="ltr"><span>Die Vorgeschichte des Wurfs beim Anfassen</span></h3>
+<p dir="ltr"><span>Ein Züchter führt kein formelles Protokoll über das Anfassen, aber er erinnert sich, was er getan hat. Fragen Sie, wie viele verschiedene Personen den Wurf angefasst haben, wie viel die Kätzchen täglich angefasst wurden und ob sie Hunde oder andere Tiere kennengelernt haben. Ein Züchter, der das im Kopf hat, antwortet leicht, und ein guter freut sich über die Frage.</span></p>
+<p dir="ltr"><span>Fällt die Vorgeschichte dürftig aus, ist das trotzdem gut zu wissen. Die Beziehung einer Katze zu Menschen entwickelt sich noch bis etwa zur sechzehnten bis siebzehnten Woche weiter.</span></p>
+<h3 dir="ltr"><span>Spielbeißen und Beißhemmung</span></h3>
+<p dir="ltr"><span>Dasselbe frühe Fenster legt noch etwas anderes fest, und es zählt bei dieser Rasse mehr als bei den meisten. Soziales Spiel beginnt mit etwa vier Wochen. Es erreicht zwischen sechs und neun Wochen seinen Höhepunkt und klingt bis vierzehn Wochen ab.</span></p>
+<p dir="ltr"><span>Kätzchen lernen von ihren Wurfgeschwistern, wie fest zu fest ist. Ein früh getrenntes oder ohne Geschwister aufgezogenes Kätzchen hatte vielleicht nie die Chance, das zu lernen.</span></p>
+<p dir="ltr"><span>Richtig wichtig wird das wegen der Größe. Bei den meisten Rassen bekommen Sie eine leicht zwickende Katze. Hier, wie eine Besitzerin in diesem Forum schrieb, reifen sie viel langsamer als normale Katzen, und Sie haben am Ende ein SEHR GROSSES Kätzchen, das VIEL Schaden anrichten kann.</span></p>
+<p dir="ltr"><span>Wenn Ihre junge Maine Coon zu grob spielt, lenken Sie sie jedes Mal, wenn Sie Zähne spüren, auf ein Spielzeug um. Fangen Sie an, solange die Katze noch weniger wiegt als eine Packung Zucker.</span></p>
+<h2 id="sec-maine-coon-size-and-weight-3" dir="ltr"><span>Größe und Gewicht der Maine Coon</span></h2>
+<p style="text-align: center;"><span><iframe src="https://www.instagram.com/reel/DQ5HZjGkWUK/embed" width="400" height="700" title="Instagram Reel" style="border: 0; overflow: hidden; max-width: 100%;">
+</iframe></span></p>
+<p dir="ltr"><span>Die Größe prägt den Maine-Coon-Charakter mehr, als neue Besitzer erwarten, und sie ist das andere, was sie beständig unterschätzen, wenn sie sich das Leben mit einer dieser Katzen vorstellen. Was überrascht, ist, wie lange es dauert, bis sie ausgewachsen ist.</span></p>
+<p dir="ltr"><span>Die International Cat Association nennt sie eine der größten natürlichen Hauskatzenrassen. Sie weist darauf hin, dass sich die Rasse langsam entwickelt und ihre volle Größe womöglich erst mit 3–5 Jahren erreicht. Erwachsene Kater wiegen typischerweise 8–10 kg, Kätzinnen meist 5,5–7 kg.</span></p>
+<h3 dir="ltr"><span>Maine-Coon-Größe vs. normale Katze</span></h3>
+<p dir="ltr"><span>Eine typische erwachsene Hauskatze wiegt etwa 4 kg. Ein Maine-Coon-Kater mit 8 bis 10 kg ist also ungefähr doppelt so schwer wie eine gewöhnliche Katze. Große Kätzinnen liegen nicht weit dahinter.</span></p>
+<p dir="ltr"><span>Etwas anderes überrascht noch mehr. Ein Kater überschreitet mit etwa sechs Monaten das gesamte Erwachsenengewicht einer durchschnittlichen Hauskatze, bleibt aber in jeder Hinsicht, die für Sie zählt, ein Kätzchen.</span></p>
+<h3 dir="ltr"><span>Wachstum vom Kätzchen zur Erwachsenengröße</span></h3>
+<p dir="ltr"><span>Das Gewicht steigt auf einer ziemlich vorhersehbaren Kurve, wobei Kätzinnen durchgehend ein paar Kilo leichter sind:</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 620px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Alter</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Kater</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Kätzinnen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">3 Monate</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">2,3 bis 3,2 kg</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">1,8 bis 2,7 kg</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">6 Monate</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">4 bis 5,4 kg</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">3,2 bis 4,5 kg</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">1 Jahr</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">6,4 bis 8,2 kg</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">4,5 bis 6,4 kg</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">2 Jahre</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">8,2 bis 10 kg</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">5,4 bis 6,8 kg</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Diese Zahlen verbergen aber etwas Nützliches. Der Großteil der Zunahme passiert in den ersten zehn Monaten, und das zweite Jahr fügt weit weniger hinzu, als der Endpunkt der Tabelle vermuten lässt.</span></p>
+<p dir="ltr"><span>Danach verändert sich die Form noch jahrelang. Höhe und Länge stehen meist mit zwei bis drei Jahren fest. Körpertiefe und Muskeln füllen sich bis vier oder sogar fünf weiter auf, besonders bei Katern.</span></p>
+<p dir="ltr"><span>Zum Vergleich: Die meisten Hauskatzen sind mit zwölf bis achtzehn Monaten körperlich ausgewachsen. Sie haben es mit einer Wachstumsphase zu tun, die zwei- bis viermal länger ist, als Sie es vielleicht gewohnt sind.</span></p>
+<h2 id="sec-maine-coon-lifespan-4" dir="ltr"><span>Lebenserwartung der Maine Coon</span></h2>
+<p dir="ltr"><span>Die meisten Maine Coons leben 12 bis 15 Jahre, auch wenn veröffentlichte Zahlen stärker voneinander abweichen, als man erwarten würde. Welche Zahl man Ihnen nennt, hängt stark davon ab, welche Population gemessen wurde.</span></p>
+<p dir="ltr"><span>Diese Abweichungen lohnt es sich zu verstehen. Laut Agria, deren schwedische Versicherungsdaten rund 50.000 versicherte Katzen umfassen, liegt die mittlere Lebenserwartung der Maine Coon bei über 12,5 Jahren.</span></p>
+<p dir="ltr"><span>Was unter diesem Median liegt, ist wichtiger. Laut denselben Agria-Daten erreichten 74 % der Katzen das zehnte Lebensjahr – die Zahl, die Sie im Kopf behalten sollten, wenn Sie abwägen, worauf Sie sich einlassen.</span></p>
+<p dir="ltr"><span>Diese Zahl hat allerdings einen Vorbehalt. Versicherte Populationen sind gesünder als die Rasse insgesamt, betrachten Sie den Median also als obere Hälfte des Bildes, nicht als Versprechen für jede Katze.</span></p>
+<p dir="ltr"><span>Geschlecht und Lebensweise verschieben ihn ebenfalls, beide stärker, als die meisten Besitzer annehmen. Kätzinnen leben tendenziell länger als Kater, und Wohnungskatzen länger als Freigänger. Drei rassetypische Erkrankungen machen einen guten Teil dieses Unterschieds aus. Auf alle drei kann vor dem Kauf untersucht werden:</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 620px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Condition</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Wie häufig in der Rasse</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Was Sie vom Züchter verlangen sollten</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Hüftdysplasie</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Häufig in der Rasse</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">HD-Befunde beider Elterntiere</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Hypertrophe Kardiomyopathie</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Das wichtigste Herzrisiko der Rasse</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Das Ergebnis des A31P-Gentests</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Spinal muscular atrophy</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">etwa 1 zu 7.000</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">SMA-Trägerstatus</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Beginnen Sie mit den Gelenken, da sie per Röntgen untersucht werden. Hüftdysplasie ist bei dieser Rasse so häufig, wie sie es bei den meisten Katzen einfach nicht ist, und mehr als ein Drittel der untersuchten Maine Coons zeigt radiologische Anzeichen davon. Der Schweregrad steigt mit Alter und Körpermasse, und angesichts der Gewichte im vorigen Abschnitt ist die zweite Hälfte nicht theoretisch.</span></p>
+<p dir="ltr"><span>Gewichtskontrolle ist bei dieser Rasse daher eine Entscheidung für ihre Gelenke. Besitzer bemerken den Punkt, an dem diese Gelenke zu schmerzen beginnen, meist lange vor jedem Tierarzt, und die frühen Anzeichen sehen typischerweise so aus:</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Was Sie zu Hause bemerken</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Was es oft bedeutet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Nutzt einen hohen Platz oder ein Regal nicht mehr</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Frühe Gelenkschmerzen</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Zögert, bevor sie aufs Bett springt</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Weniger Vertrauen in die Hinterbeine</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Gereizt, wenn sie am Hinterteil angefasst wird</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Beschwerden in Hüften oder Wirbelsäule</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Schläft unauffällig nur noch unten</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Meidet Treppen und Höhen</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Angesichts dieser Liste deuten Besitzer die Veränderungen verständlicherweise als Katze, die im Alter grantig wird. Bei dieser Rasse sind sie einen Tierarzttermin wert, denn Schmerzen sind behandelbar, eine Charakteränderung nicht.</span></p>
+<p dir="ltr"><span>Dann ist da das Herz. Die hypertrophe Kardiomyopathie ist eine Verdickung des Herzmuskels und die häufigste Herzerkrankung bei Katzen. Bei dieser Rasse ist sie mit Mutationen im MYBPC3-Gen verbunden.</span></p>
+<p dir="ltr"><span>Eine Mutation, A31P, wurde bei Maine Coons und bei keiner anderen Rassekatze nachgewiesen, deshalb gibt es einen rassespezifischen Test. Trägerschaft der Mutation garantiert die Erkrankung nicht, da sie eine unvollständige Penetranz zeigt.</span></p>
+<p dir="ltr"><span>HD-Befunde und ein A31P-Ergebnis sind Dokumente. Die Verhaltensliste oben ist das, was Sie zuerst sehen, Monate oder Jahre bevor einer der Tests wiederholt wird, deshalb wäre es mir lieber, ein Maine-Coon-Besitzer reagiert über, wenn eine Katze nicht mehr springt, als abzuwarten, ob es sich legt. Nierenerkrankungen verkürzen bei dieser Rasse ebenfalls Leben, und unser Überblick zu </span><a href="/blogs/blog/cat-kidney-disease"><span>Nierenerkrankungen bei Katzen</span></a><span> lohnt sich als Ergänzung.</span></p>
+<h2 id="sec-daily-water-needs-for-a-maine-coon-5" dir="ltr"><span>Täglicher Wasserbedarf einer Maine Coon</span></h2>
+<div style="max-width: 340px; aspect-ratio: 9/16; margin: 0 auto;"><iframe src="https://www.youtube-nocookie.com/embed/Qn0JaEvR7Fw?rel=0&amp;playsinline=1" title="YouTube Shorts video" style="width: 100%; height: 100%; border: 0;">
+  </iframe></div>
+<p dir="ltr"><span>Diese Wachstumstabelle ist auch eine Wassertabelle. Eine Katze braucht täglich </span><a href="https://academy.royalcanin.com/en/veterinary/the-water-requirements-and-drinking-habits-of-cats"><span>etwa 50 ml Wasser pro kg</span></a><span> Körpergewicht, eine Maine Coon verdoppelt ihren Tagesbedarf also zwischen sechs Monaten und zwei Jahren, während der Napf gleich groß bleibt. Mit zwei Jahren trinkt ein Kater rund einen halben Liter pro Tag.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 620px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Katze</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Typisches Gewicht</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Täglicher Gesamtwasserbedarf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Durchschnittliche erwachsene Hauskatze</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">4kg</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">etwa 200 ml</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Erwachsene weibliche Maine Coon</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">6kg</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">etwa 300 ml</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Erwachsener Maine-Coon-Kater</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">9 bis 10 kg</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">etwa 450 bis 500 ml</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 dir="ltr"><span>Die Grenzen eines Standardnapfs</span></h3>
+<p dir="ltr"><span>Der Napf ist nie mit der Katze mitgewachsen. Er wurde im ersten Monat für ein Kätzchen gekauft, und mit achtzehn Monaten hat sich die Maine Coon verdoppelt, der Napf nicht. Die allgemeine Argumentation finden Sie in unserem Ratgeber zum </span><a href="/blogs/blog/fountain-bowl"><span>Vergleich von Trinkbrunnen und Napf für Katzen</span></a><span>.</span></p>
+<h3 dir="ltr"><span>Ein Trinkbrunnen für große Katzen</span></h3>
+<p dir="ltr"><span>Das meiste, was Sie in der ersten Woche einer Maine Coon kaufen, ist für ein Tier bemessen, das es im achten Monat nicht mehr gibt. Der KittySpout kabellose Trinkbrunnen 2.0 ist ein </span><a href="/"><span>Trinkbrunnen für große Katzen</span></a><span>, dessen Fassungsvermögen von 4 l pro Füllung für 12 bis 13 Tage reicht, an beiden Enden dieser Wachstumskurve.</span></p>
+<p dir="ltr"><span>Drei Fließmodi und eine 365-Tage-Geld-zurück-Garantie für die Maine Coon, die alle drei ablehnt. Holen Sie sich den </span><a href="/products/kittyspout-colored-wf"><span>KittySpout kabellosen Trinkbrunnen 2.0</span></a><span> und planen Sie ihn für das dritte Jahr.</span></p>
+<p dir="ltr"><span>Eine letzte Sache, auf die Sie achten sollten, weil sie in die andere Richtung geht. Ein steigender Wasserverbrauch bei einer wachsenden Maine Coon deutet auf Wachstum hin, ein Sprung, der nichts mit der Größe zu tun hat, ist dagegen ein frühes Anzeichen für Nierenerkrankung oder Diabetes, deshalb sollten Sie auch die </span><a href="/blogs/blog/how-to-tell-if-your-cat-is-dehydrated-signs-and-solutions"><span>Anzeichen von Dehydrierung bei Katzen</span></a><span> kennen.</span><b id="docs-internal-guid-35459780-7fff-2b95-1799-a3129a363a80"></b></p>
+      </div>
+
+    </div><aside class="ks-a__sidebar" aria-label="Quellen zum Artikel">
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+              <p class="ks-a__toc-title" id="ksTocTitle">Auf dieser Seite</p>
+              <ol><li><a href="#sec-are-maine-coon-cats-friendly-1">Sind Maine-Coon-Katzen freundlich?</a></li><li><a href="#sec-genetics-and-early-socialization-2">Genetik und frühe Sozialisierung</a></li><li><a href="#sec-maine-coon-size-and-weight-3">Größe und Gewicht der Maine Coon</a></li><li><a href="#sec-maine-coon-lifespan-4">Lebenserwartung der Maine Coon</a></li><li><a href="#sec-daily-water-needs-for-a-maine-coon-5">Täglicher Wasserbedarf einer Maine Coon</a></li></ol>
+            </nav></div>
+      </aside></div>
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+    <div class="ks-a__ab-media">
+      <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/ks-logo.gif?v=1797176460" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+    </div>
+    <div class="ks-a__ab-body">
+      <p class="ks-a__ab-kicker">Über den Autor</p>
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+      <div class="ks-a__ab-bio"><p>Alle, die für diesen Blog schreiben, teilen ihr Zuhause mit Katzen, daher sind die Fragen, die wir behandeln, oft solche, vor denen wir selbst standen. Durch den Verkauf von mehr als 1.100.000 Trinkbrunnen stehen wir außerdem mit sehr vielen Besitzern in Kontakt, und was sie uns über ihre eigenen Katzen erzählen, prägt die Themen, die wir wählen. Zusätzlich zu dieser Erfahrung arbeiten wir mit Tiermedizinern zusammen und recherchieren unsere Ratgeber anhand tiermedizinischer und wissenschaftlicher Quellen.</p></div><a class="ks-a__ab-link" href="/pages/about">Unsere Geschichte lesen</a>
+    </div>
+  </aside>
+</article><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Maine-Coon-Charakter: ein ehrlicher Ratgeber für Erstbesitzer",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/maine-coon" },
+  "inLanguage": "de",
+  "description": "A first-time owner's guide to Maine Coon temperament, covering how friendly they are, the one-person bond, adult size and weight, lifespan and health.",
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/Maine_Coon_e9e592cd-13ab-4da3-810b-a1ec8d07341d.jpg?v=1790719477\u0026width=1400" ],
+  "datePublished": "2026-09-29T16:00:56-06:00",
+  "dateModified": "2026-10-08T07:12:56-06:00",
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+  "author": {
+    "@type": "Organization",
+    "name": "KittySpout Team",
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+  },
+  "publisher": {
+  "@type": "Organization",
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+  "name": "KittySpout",
+  "url": "https:\/\/www.kittyspout.com",
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+}
+}
+</script><script>
+(function(){
+  var nav = document.getElementById('ksTocDesktop');
+  if(!nav || !('IntersectionObserver' in window)) return;
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+  links.forEach(function(a){
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+    if(h){ map[id] = a; heads.push(h); }
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting && map[e.target.id]){
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+        map[e.target.id].classList.add('is-active');
+      }
+    });
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+  heads.forEach(function(h){ io.observe(h); });
+})();
+</script>
+</section>{% endraw %}

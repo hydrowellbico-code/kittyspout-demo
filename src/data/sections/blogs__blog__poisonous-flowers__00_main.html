@@ -1,0 +1,583 @@
+<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/blog">Blogs</a></li>
+
+      <li aria-current="page">The Flowers Poisonous to Cats Organized by Real Danger</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">The Flowers Poisonous to Cats Organized by Real Danger</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Updated <time datetime="2026-09-29">29 Sep 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>12 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/Cat_sat_on_table_next_to_vase_of_flowers_aba90452-9235-4660-96cd-3f1ef788ef6e.jpg"
+
+               srcset="/cdn/shop/articles/Cat_sat_on_table_next_to_vase_of_flowers_aba90452-9235-4660-96cd-3f1ef788ef6e.jpg 700w, /cdn/shop/articles/Cat_sat_on_table_next_to_vase_of_flowers_aba90452-9235-4660-96cd-3f1ef788ef6e.jpg 1100w, /cdn/shop/articles/Cat_sat_on_table_next_to_vase_of_flowers_aba90452-9235-4660-96cd-3f1ef788ef6e.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="The Flowers Poisonous to Cats Organized by Real Danger"
+
+               width="1400" height="933" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-lilies-and-daylilies-cause-fatal-kidney-failure-from-pollen-alone-1">Lilies And Daylilies Cause Fatal Kidney Failure From Pollen Alone</a></li><li><a href="#sec-autumn-crocus-poisons-slowly-enough-to-look-like-nothing-2">Autumn Crocus Poisons Slowly Enough To Look Like Nothing</a></li><li><a href="#sec-daffodil-bulbs-are-more-dangerous-than-daffodil-stems-3">Daffodil Bulbs Are More Dangerous Than Daffodil Stems</a></li><li><a href="#sec-tulip-and-hyacinth-bulbs-carry-most-of-the-toxin-4">Tulip And Hyacinth Bulbs Carry Most Of The Toxin</a></li><li><a href="#sec-azaleas-and-rhododendrons-go-for-the-heart-5">Azaleas And Rhododendrons Go For The Heart</a></li><li><a href="#sec-oleander-makes-vase-water-poisonous-6">Oleander Makes Vase Water Poisonous</a></li><li><a href="#sec-foxglove-and-lily-of-the-valley-stop-the-heart-not-the-kidneys-7">Foxglove And Lily Of The Valley Stop The Heart, Not The Kidneys</a></li><li><a href="#sec-chrysanthemums-carry-an-insecticide-compound-8">Chrysanthemums Carry An Insecticide Compound</a></li><li><a href="#sec-cyclamen-roots-are-far-more-toxic-than-cyclamen-leaves-9">Cyclamen Roots Are Far More Toxic Than Cyclamen Leaves</a></li><li><a href="#sec-amaryllis-carries-the-same-toxin-as-a-daffodil-10">Amaryllis Carries The Same Toxin As A Daffodil</a></li><li><a href="#sec-hydrangea-only-upsets-a-cats-stomach-11">Hydrangea Only Upsets A Cat's Stomach</a></li><li><a href="#sec-iris-and-gladiolus-make-a-cat-sick-without-damaging-anything-12">Iris And Gladiolus Make A Cat Sick Without Damaging Anything</a></li><li><a href="#sec-babys-breath-and-bouquet-greenery-are-rarely-named-on-a-label-13">Baby's Breath And Bouquet Greenery Are Rarely Named On A Label</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p dir="ltr"><span>Every list of flowers poisonous to cats gives you a dozen names in alphabetical order. Almost none of them tell you which one to panic about. A cat that chewed a hydrangea leaf and a cat that walked through lily pollen are in very different trouble.</span></p>
+<p dir="ltr"><span>Part of why that confusion survives is measurable. Cats Protection's owner survey found </span><a href="https://vethelpdirect.com/vetblog/2025/03/28/lilies-52-of-owners-still-arent-aware-that-lilies-are-toxic-to-cats/"><span>more than half</span></a><span> of owners are not aware that lilies are a danger to their cat.</span></p>
+<p dir="ltr"><span>Closing that gap is the point of this guide. What owners want is rarely a list of which plants are toxic. It is how frightened they should be right now, with a bouquet on a table and a cat washing its paws.</span></p>
+<p dir="ltr"><span>This ranking runs by what each flower does to a cat. It opens with the one that kills, and finishes on two that will ruin a rug and nothing worse.</span></p>
+<h2 id="sec-lilies-and-daylilies-cause-fatal-kidney-failure-from-pollen-alone-1" dir="ltr"><span>Lilies And Daylilies Cause Fatal Kidney Failure From Pollen Alone</span></h2>
+<p dir="ltr"><span>Lilies are so poisonous that a cat can suffer fatal kidney failure just from biting into a lily leaf or petal. Pollen licked off a paw does it. So does water from a vase. Nobody there has identified the toxin responsible.</span></p>
+<p dir="ltr"><span>What that same guidance is certain about is the clock. Delayed treatment, by more than 18 hours after ingestion, generally leads to irreversible kidney failure, which is why the hours after contact matter more than the amount eaten.</span></p>
+<p dir="ltr"><span>One species escapes all of that. Dogs which eat lilies get an upset stomach and keep their kidneys, and cats do not get that luxury.</span></p>
+<p dir="ltr"><span>Which is where careful owners get caught out, because a pollen-free lily gets marketed as the safe choice for a cat household and sells on exactly that promise. International Cat Care, reviewed by the Veterinary Poisons Information Service, </span><a href="https://icatcare.org/articles/lily-poisoning-in-cats"><span>puts it plainly</span></a><span>.</span></p>
+<blockquote>
+<p dir="ltr"><em>Pollen-free lilies are often marketed as a safe option for cat owners. However, as all parts of the lily are toxic, not just the pollen, a pollen-free lily will not be safe for cats.</em></p>
+</blockquote>
+<p dir="ltr"><span>Roselily is the pollen-free hybrid usually sold on that promise, and it appears by name on the list of dangerous lilies published by </span><a href="https://www.petpoisonhelpline.com/veterinarians/free-resources-clinic-clients/no-lilies-for-kitties/"><span>Pet Poison Helpline</span></a><span>. Buying that variety to protect a cat buys nothing at all.</span></p>
+<p dir="ltr"><span>Dose is the other thing that surprises people. According to Pet Poison Helpline, even 2 to 3 petals or leaves of a true lily can cause severe kidney failure.</span></p>
+<p dir="ltr"><span>Naming matters here more than usual, because two genera do all this damage. True lilies are </span><span>Lilium</span><span> and daylilies are </span><span>Hemerocallis</span><span>. Easter lily is the one most households meet. Tiger lily and stargazer lily turn up in mixed bouquets all year round. Asiatic lily is a florist's workhorse.</span></p>
+<p dir="ltr"><span>Signs of lily poisoning occur within 1 to 6 hours, which is early enough that a cat seen chewing at breakfast should be watched closely by lunchtime. They are also ordinary enough that plenty of owners put them down to a hairball:</span></p>
+<ul>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Drooling</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Vomiting</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Loss of appetite</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Lethargy or weakness</span></p>
+</li>
+<li dir="ltr">
+<p dir="ltr" role="presentation"><span>Grooming pollen out of a dusty coat</span></p>
+</li>
+</ul>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Hours after contact</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">What you may see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">1 to 6</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Drooling and vomiting</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">6 to 12</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Sickness eases and your cat looks better</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">12 to 24</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Drinking and urinating more than usual</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">24 to 72</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Kidney failure if nothing has been done</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Lily cases reach a clinic late because of what happens next. A cat that vomited at breakfast and seems bright by lunchtime has not recovered, and that apparent improvement is what persuades owners to wait a while longer. Waiting is exactly what an eighteen-hour window cannot absorb.</span></p>
+<p dir="ltr"><span>What follows that calm is measurable. Thirst and urine output climbing at twelve to twenty-four hours are </span><a href="https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/chronic-kidney-disease"><span>signs of kidney damage</span></a><span> taking hold.</span></p>
+<p dir="ltr"><span>Cats that come through lily poisoning can still be left with permanent kidney damage needing lifelong management.</span></p>
+<p dir="ltr"><span>Do not wait to see what happens. Photograph a stem or bag one, ring your own vet or an emergency vet line, then go. Decontamination and activated charcoal work best early, and a drip protects kidneys while poisoning clears.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">In the first hour</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Photograph the plant or bag a stem</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Species identification changes what your vet treats for</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Ring ahead before you travel</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">The practice can prepare and tell you what to do on the way</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Note the time of contact</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">The eighteen-hour window is measured from it, not from the first sign</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>One more thing if you live a long way from a clinic. A study of 112 cats at the University of Pennsylvania School of Veterinary Medicine compared inpatients on intravenous fluids against outpatients on fluids under the skin, and found </span><a href="https://www.veterinarypracticenews.com/lily-toxicity-outpatient-treatment/"><span>no significant difference</span></a><span> in acute kidney injury between them. Its authors were careful to call this no kind of treatment recommendation.</span></p>
+<p dir="ltr"><span>Survival was still better in hospital. Read it as a reason to reach whatever vet you can, never a reason to stay home.</span></p>
+<h2 id="sec-autumn-crocus-poisons-slowly-enough-to-look-like-nothing-2" dir="ltr"><span>Autumn Crocus Poisons Slowly Enough To Look Like Nothing</span></h2>
+<p dir="ltr"><span>Autumn crocus punishes a sensible approach. Every other flower here tells you something within hours. This one may not.</span></p>
+<p dir="ltr"><span>That delay comes down to colchicine. It attacks rapidly dividing cells, so damage to gut, liver and kidneys can take several days to surface and may never show up the same evening. All parts of this plant carry it. Watching to see whether your cat gets sick gives you a false all clear here, and contact alone is reason enough to call.</span></p>
+<h2 id="sec-daffodil-bulbs-are-more-dangerous-than-daffodil-stems-3" dir="ltr"><span>Daffodil Bulbs Are More Dangerous Than Daffodil Stems</span></h2>
+<p dir="ltr"><span>A daffodil in a vase and a daffodil bulb in a pot are two different problems.</span></p>
+<p dir="ltr"><span>Lycorine runs throughout narcissus species and concentrates underground. A cat chewing a cut stem will most likely drool and vomit. A cat that digs up a bulb and gnaws at it can develop abdominal pain, a disturbed heart rhythm and convulsions in bad cases.</span></p>
+<p dir="ltr"><span>That split matters most in autumn, when bulbs sit in trays in a shed and in fresh soil outside. Daffodil cases tend to cluster in that season for exactly this reason. Plant them where your cat does not dig.</span></p>
+<h2 id="sec-tulip-and-hyacinth-bulbs-carry-most-of-the-toxin-4" dir="ltr"><span>Tulip And Hyacinth Bulbs Carry Most Of The Toxin</span></h2>
+<p dir="ltr"><span>Tulips and hyacinths belong to that same family as lilies. Family membership puts them on every list of flowers poisonous to cats looking rather worse than they deserve.</span></p>
+<p dir="ltr"><span>Tuliposide A and tulipalin A do damage in tulips. Allergenic lactones do it in hyacinths. Both </span><a href="https://firstvet.com/us/articles/poisonous-plants-for-dogs-and-cats-tulips"><span>concentrate in bulbs</span></a><span> and sit at far lower levels in stems, leaves and flowers. Which part your cat reached is what decides how worried to be.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 620px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">What your cat got at</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Usual picture</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">What can happen with more</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Cut tulip stem</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Drooling and vomiting</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Rarely worse than a bad day</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Tulip bulb</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Same signs, harder</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Abnormal heart rhythm and breathing difficulty</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Hyacinth bulb</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Mouth and throat irritation</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Stumbling and facial swelling</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Daffodil bulb</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Drooling and vomiting</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Abdominal pain and convulsions</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>I want to be careful here. A poison control service files cut tulips among its safer alternatives, and that framing is easy to read as harmless. One chewed petal is very unlikely to cause real trouble. A swallowed bulb is another matter, and large ingestions of tulip material have caused cardiac signs, respiratory distress and sudden death.</span></p>
+<p dir="ltr"><span>My working rule is simpler than remembering which bulb is which. If it grows from a bulb, keep that bulb away from your cat.</span></p>
+<h2 id="sec-azaleas-and-rhododendrons-go-for-the-heart-5" dir="ltr"><span>Azaleas And Rhododendrons Go For The Heart</span></h2>
+<p dir="ltr"><span>Up to here, every serious flower has been a gut or a kidney problem. Azaleas and rhododendrons change organ.</span></p>
+<p dir="ltr"><span>Grayanotoxins interfere with sodium channels that let muscle fire properly, and heart muscle is included in that. A poisoned cat may drool and pass loose stools like any plant case, then go on to an abnormal heart rate, tremors and seizures. Quantity is what makes this one worrying. A few leaves chewed while sheltering under a hedge is enough to put a cat in a vet's consulting room, and azaleas make hedges.</span></p>
+<h2 id="sec-oleander-makes-vase-water-poisonous-6" dir="ltr"><span>Oleander Makes Vase Water Poisonous</span></h2>
+<p dir="ltr"><span>Watch the vase water as closely as you watch the flowers standing in it. Oleander is the second flower here whose water will poison a cat, which widens vase water from a lily quirk into a rule covering cut flowers generally. Its cardiac glycosides act on heart muscle directly. Leaves, flowers and vase water all carry them, and signs run from drooling through loss of coordination to fatal changes in heart rhythm.</span></p>
+<p dir="ltr"><span>Vase water is not a strange place for a cat to drink. It shifts when a stem is knocked, it carries a plant smell that a bowl or </span><a href="/"><span>pet fountain for cats</span></a><span> never has, and it sits at face height on a table. That combination is enough to make it interesting to an animal that investigates with its mouth.</span></p>
+<p dir="ltr"><span>So cover it or move the vase out of that room, whatever is standing in it. It is the cheapest thing on this whole list to get right. A cat that has started </span><a href="/blogs/blog/cat-stops-drinking-water"><span>drinking from odd places</span></a><span> is worth mentioning to your vet for separate reasons.</span></p>
+<h2 id="sec-foxglove-and-lily-of-the-valley-stop-the-heart-not-the-kidneys-7" dir="ltr"><span>Foxglove And Lily Of The Valley Stop The Heart, Not The Kidneys</span></h2>
+<p dir="ltr"><span>Lily of the valley shares one word with a lily and almost nothing else.</span></p>
+<p dir="ltr"><span>Cardenolides make it behave like digitalis, so the organ at risk is the heart, and in a bad case an abnormal rhythm becomes life-threatening. Foxglove works through the same chemistry.</span></p>
+<p dir="ltr"><span>Two more get filed wrongly for exactly the same reason. Peace lily and calla lily are not true lilies either. Calcium oxalate crystals in both cause painful mouth irritation, occasionally serious if an airway swells, and the risk there sits in the mouth and throat.</span></p>
+<p dir="ltr"><span>This matters at a clinic door, and it is worth being precise about. When an owner tells a vet their cat ate a lily and it was lily of the valley, the vet starts by looking at the wrong organ.</span></p>
+<h2 id="sec-chrysanthemums-carry-an-insecticide-compound-8" dir="ltr"><span>Chrysanthemums Carry An Insecticide Compound</span></h2>
+<p dir="ltr"><span>If a cat is unsteady on its feet after chewing a flower, chrysanthemum is high on the list. Mums carry pyrethrins, which are natural insecticides.</span></p>
+<p dir="ltr"><span>You almost certainly have a synthetic version of that chemistry in a flea treatment somewhere, and cats are famously sensitive to it. Sesquiterpene lactones sit alongside them. Beyond vomiting you get wobbliness, and sometimes </span><a href="/blogs/blog/cat-skin-problems"><span>inflamed skin</span></a><span> where a plant made contact. Wobbliness is usually what tells you which flower you are dealing with.</span></p>
+<h2 id="sec-cyclamen-roots-are-far-more-toxic-than-cyclamen-leaves-9" dir="ltr"><span>Cyclamen Roots Are Far More Toxic Than Cyclamen Leaves</span></h2>
+<p dir="ltr"><span>A potted cyclamen is my clearest example of one plant occupying two places on a scale. It sells as a winter houseplant and usually ends up on a windowsill within reach.</span></p>
+<p dir="ltr"><span>Saponins sit throughout it and concentrate heavily in tubers and roots. A cat chewing a leaf or a petal will most likely drool, vomit and pass loose stools.</span></p>
+<p dir="ltr"><span>A cat that gets into a root can develop an abnormal heart rate and rhythm, and in quantity that outcome can be fatal. With a potted cyclamen my question is not whether your cat chewed it. It is whether your cat got into that pot.</span></p>
+<h2 id="sec-amaryllis-carries-the-same-toxin-as-a-daffodil-10" dir="ltr"><span>Amaryllis Carries The Same Toxin As A Daffodil</span></h2>
+<p dir="ltr"><span>Amaryllis reaches most homes at Christmas in a box with its own pot. Owners file it separately from a daffodil sitting in a border outside.</span></p>
+<p dir="ltr"><span>It belongs to that same family and carries lycorine in exactly the same way, concentrated down in a bulb sitting under soil while its flower sits harmlessly on top. Expect drooling and vomiting, with abdominal discomfort and lethargy alongside. Treat a gifted amaryllis exactly as you would treat a tray of daffodil bulbs.</span></p>
+<h2 id="sec-hydrangea-only-upsets-a-cats-stomach-11" dir="ltr"><span>Hydrangea Only Upsets A Cat's Stomach</span></h2>
+<p dir="ltr"><span>Type size does a lot of quiet damage on these lists. Hydrangea appears on every list of flowers poisonous to cats, printed at that same size as a lily four rows above it. Plant poisoning gets flattened by lists built like that.</span></p>
+<p dir="ltr"><span>Recorded signs are vomiting, diarrhea and low energy, with no organ failure and no cardiac component behind them. Nothing here justifies driving across a county at midnight.</span></p>
+<p dir="ltr"><span>I include hydrangea because a useful ranking has to tell you what you can stop worrying about.</span></p>
+<p dir="ltr"><span>If biting a hydrangea is all your cat has done today, watch its litter tray and offer water. Ring your practice in the morning if nothing has settled.</span></p>
+<h2 id="sec-iris-and-gladiolus-make-a-cat-sick-without-damaging-anything-12" dir="ltr"><span>Iris And Gladiolus Make A Cat Sick Without Damaging Anything</span></h2>
+<p dir="ltr"><span>Somebody has to occupy the bottom of a ranking like this. Iris and gladiolus do, and they show what toxic means down there.</span></p>
+<p dir="ltr"><span>ASPCA Animal Poison Control gives iris a named toxic principle, </span><a href="https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/iris"><span>pentacyclic terpenoids</span></a><span>, while gladiolus has no compound identified at all. Both produce the same short run of salivation and drooling, with lethargy and diarrhea sometimes following on afterwards in a milder case. Neither will damage a kidney, a liver or a heart.</span></p>
+<h2 id="sec-babys-breath-and-bouquet-greenery-are-rarely-named-on-a-label-13" dir="ltr"><span>Baby's Breath And Bouquet Greenery Are Rarely Named On A Label</span></h2>
+<p dir="ltr"><span>Stems that are least worrying individually are the ones owners can almost never identify.</span></p>
+<p dir="ltr"><span>Baby's breath is a classic filler and mildly toxic, which in practice means vomiting or diarrhea and very rarely worse. Eucalyptus, dusty miller and ruscus turn up in those arrangements at roughly similar risk. None of them justify panic.</span></p>
+<p dir="ltr"><span>What they do is make a bouquet impossible to assess from a doorway, because none of them get named on anything. Nearly all flowers poisonous to cats reach a home as a gift, wrapped, carrying a card and a price and nothing about what is inside.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Where it came from</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">What you can find out</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Your own florist</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Everything, if you ask before they build it</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Supermarket bunch</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Focal flowers only, and not always those</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Gift delivery</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Usually nothing at all</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Dr Mikel Delgado, a cat behavior researcher, went and checked what buyers actually get told. She also found the figure that sits behind this whole article: in one study of pet owners whose cats had ingested lilies, only 27% of them were aware before the poisoning that lilies were toxic. What she </span><a href="https://whatyourcatwants.com/lilies"><span>reported back</span></a><span> from the shops was blunter still.</span></p>
+<blockquote>
+<p dir="ltr"><span>There was no warning on any Easter lily plants, just a UPC code and a price.</span></p>
+</blockquote>
+<p dir="ltr"><span>One florist told her she does not always ask customers about cats, since she would be asking people all day.</span></p>
+<p dir="ltr"><span>Her findings point at one practical move. Stop relying on a label, and give your florist a Latin name for whatever you want left out. Common names travel badly, and in the middle of an emergency owners are often able to say only that the packaging said premium lilies.</span></p>
+<p dir="ltr"><span>Anyone else looking after your cat needs telling too, whether you </span><a href="/blogs/blog/traveling-with-cats"><span>travel with a cat</span></a><span> or leave them at home with a sitter.</span></p>
+<p dir="ltr"><span>Sitters aside, one group of cats has far less margin than the rest. A kidney already running at reduced capacity has nothing spare to absorb a nephrotoxic hit, so an identical exposure lands harder on it. For those cats, clear the flowers out of the house.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Your cat's history</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">What I would do with flowers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">No known urinary or kidney problems</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Keep true lilies out, place the rest away from jumping routes</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Past urinary trouble</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Keep bulb flowers and lilies out of the house entirely</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Diagnosed kidney disease</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">No cut flowers indoors that are not on a verified safe list</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>The difficulty is that owners rarely connect the two things. A cat treated last winter for </span><a href="/blogs/blog/cat-uti-symptoms"><span>cat UTI symptoms</span></a><span> is filed under a solved problem, and the bouquet on the hall table is filed under decoration. To your vet, those two facts belong on the same page.</span></p>
+<p dir="ltr"><span>A cat that once passed </span><a href="/blogs/blog/cat-urine-crystals"><span>crystals in cat urine</span></a><span> sits in that same category. Diagnosed </span><a href="/blogs/blog/cat-kidney-disease"><span>kidney disease</span></a><span> settles the question outright. A house like that stays free of lilies at any height.</span></p>
+<p dir="ltr"><span>Your vet sees your cat in three dimensions and can test in ways an article never can. If you are unsure what is in that vase, photograph it and ask.</span></p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-lilies-and-daylilies-cause-fatal-kidney-failure-from-pollen-alone-1">Lilies And Daylilies Cause Fatal Kidney Failure From Pollen Alone</a></li><li><a href="#sec-autumn-crocus-poisons-slowly-enough-to-look-like-nothing-2">Autumn Crocus Poisons Slowly Enough To Look Like Nothing</a></li><li><a href="#sec-daffodil-bulbs-are-more-dangerous-than-daffodil-stems-3">Daffodil Bulbs Are More Dangerous Than Daffodil Stems</a></li><li><a href="#sec-tulip-and-hyacinth-bulbs-carry-most-of-the-toxin-4">Tulip And Hyacinth Bulbs Carry Most Of The Toxin</a></li><li><a href="#sec-azaleas-and-rhododendrons-go-for-the-heart-5">Azaleas And Rhododendrons Go For The Heart</a></li><li><a href="#sec-oleander-makes-vase-water-poisonous-6">Oleander Makes Vase Water Poisonous</a></li><li><a href="#sec-foxglove-and-lily-of-the-valley-stop-the-heart-not-the-kidneys-7">Foxglove And Lily Of The Valley Stop The Heart, Not The Kidneys</a></li><li><a href="#sec-chrysanthemums-carry-an-insecticide-compound-8">Chrysanthemums Carry An Insecticide Compound</a></li><li><a href="#sec-cyclamen-roots-are-far-more-toxic-than-cyclamen-leaves-9">Cyclamen Roots Are Far More Toxic Than Cyclamen Leaves</a></li><li><a href="#sec-amaryllis-carries-the-same-toxin-as-a-daffodil-10">Amaryllis Carries The Same Toxin As A Daffodil</a></li><li><a href="#sec-hydrangea-only-upsets-a-cats-stomach-11">Hydrangea Only Upsets A Cat's Stomach</a></li><li><a href="#sec-iris-and-gladiolus-make-a-cat-sick-without-damaging-anything-12">Iris And Gladiolus Make A Cat Sick Without Damaging Anything</a></li><li><a href="#sec-babys-breath-and-bouquet-greenery-are-rarely-named-on-a-label-13">Baby's Breath And Bouquet Greenery Are Rarely Named On A Label</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/ks-logo.gif" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "The Flowers Poisonous to Cats Organized by Real Danger",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/poisonous-flowers" },
+
+  "inLanguage": "en",
+
+  "description": "Lilies, daffodils, tulips, azaleas and other flowers ranked by how dangerous they are to cats, with the symptoms to watch for and when to get to a vet.",
+
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/Cat_sat_on_table_next_to_vase_of_flowers_aba90452-9235-4660-96cd-3f1ef788ef6e.jpg?v=1790719906\u0026width=1400" ],
+
+  "datePublished": "2026-09-28T16:30:00-06:00",
+
+  "dateModified": "2026-09-29T16:11:46-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "KittySpout Team",
+
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+
+  "name": "KittySpout",
+
+  "url": "https:\/\/www.kittyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

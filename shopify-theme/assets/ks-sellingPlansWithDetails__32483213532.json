@@ -1,0 +1,1 @@
+{"success":true,"message":"Successfully fetched selling plans","data":{"sellingPlans":{"32483213532":{"isPrepaidV2":false,"deliveriesPerBillingCycle":1,"isDefault":true,"adjustmentType":"FIXED_AMOUNT","availableOnCheckout":false}},"isCheckoutWidgetEnabled":null},"messageKey":"","placeholders":null}

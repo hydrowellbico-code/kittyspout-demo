@@ -1,0 +1,545 @@
+<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/blog">Blogs</a></li>
+
+      <li aria-current="page">Healthy Cat Weight Charts & Guide</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Healthy Cat Weight Charts & Guide</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-09-29">29 Sep 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>11 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/healthy-weight-cat-2-1698232755021_ff4022d1-a62b-4677-aa0d-fe0a4a052f22.jpg"
+
+               srcset="/cdn/shop/articles/healthy-weight-cat-2-1698232755021_ff4022d1-a62b-4677-aa0d-fe0a4a052f22.jpg 700w, /cdn/shop/articles/healthy-weight-cat-2-1698232755021_ff4022d1-a62b-4677-aa0d-fe0a4a052f22.jpg 1100w, /cdn/shop/articles/healthy-weight-cat-2-1698232755021_ff4022d1-a62b-4677-aa0d-fe0a4a052f22.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="Healthy Cat Weight Charts &amp; Guide"
+
+               width="1400" height="784" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-cat-weight-chart-by-age-in-lb-and-kg-1">Cat weight chart by age in lb and kg</a></li><li><a href="#sec-checking-your-cats-body-condition-2">Checking your cat's body condition</a></li><li><a href="#sec-how-much-to-feed-for-weight-loss-3">How much to feed for weight loss</a></li><li><a href="#sec-recommended-food-for-cat-weight-loss-4">Recommended food for cat weight loss</a></li><li><a href="#sec-the-safe-rate-of-weight-loss-5">The safe rate of weight loss</a></li><li><a href="#sec-using-an-automatic-feeder-for-portion-control-6">Using an automatic feeder for portion control</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p dir="ltr"><span>A healthy weight for an adult cat usually falls between 8 and 12 lb, which is 3.6 to 5.4 kg. Around 10 lb is the average cat weight, and it is the figure I would give you if you stopped me in the street wanting one number.</span></p>
+<p dir="ltr"><span>That range is also close to useless for your particular cat, and I say that as the person who just handed it to you. Your cat's frame moves that target, and so does how much muscle it is carrying.</span></p>
+<p dir="ltr"><span>I have put together the chart below for you to measure your own cat's weight. After that is my advice for hands-on checking your cat's weight, and how to get your cat to lose weight healthily.</span></p>
+<h2 id="sec-cat-weight-chart-by-age-in-lb-and-kg-1" dir="ltr"><span>Cat weight chart by age in lb and kg</span></h2>
+<p dir="ltr"><span>Any cat weight chart worth using shows a band that moves across a lifetime. A healthy cat weight climbs into middle age and comes back down again in the senior years.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 620px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Life stage</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Typical healthy range (lb)</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Typical healthy range (kg)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Kitten, first 4 to 5 months</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Roughly 1 lb per month of age</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Roughly 0.45 kg per month of age</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Kitten, 5 to 12 months</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Growth rates vary widely, so track the trend</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Track the trend</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Young adult, 1 to 6 years</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">8 to 12 lb</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">3.6 to 5.4 kg</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Mature, 7 to 10 years</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Males around 11 to 12 lb, females around 9 to 10 lb</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Males around 5.2 kg, females around 4.3 kg</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Senior, 11 to 16 years</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Males easing toward 11 lb, females toward 8 lb</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Males toward 4.9 kg, females toward 3.7 kg</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Those mature and senior figures are not my estimates. They come from the </span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12415779/"><span>Cat Prospective Ageing and Welfare Study</span></a><span>, a longitudinal cohort that followed 209 pet cats through 1,231 veterinary examinations. Over seven years of follow-up observations, males rose from 5.19 kg at seven to 5.38 kg by ten and a half before falling to 4.93 kg by sixteen.</span></p>
+<p dir="ltr"><span>Females in the same cohort declined the whole way, from 4.35 kg at seven down to 3.67 kg by sixteen.</span></p>
+<p dir="ltr"><span>Read that senior row carefully, because it is the one owners misread. A falling weight in an older cat usually means something is wrong.</span></p>
+<p dir="ltr"><span>Breed shifts the band too. A Maine Coon male can be perfectly healthy at 18 lb while a Siamese carrying the same weight would be in real trouble. Harder to spot is which cat actually ends up in difficulty. According to </span><a href="https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2026.1757719/full"><span>a 2026 Danish study</span></a><span> of 192 cats scored in their own homes by trained assessors, domestic shorthairs made up 70% of the heavy and obese group against 8% for pedigrees.</span></p>
+<p dir="ltr"><span>That leaves the ordinary moggy most at risk, and no breed chart covers her at all.</span></p>
+<h2 id="sec-checking-your-cats-body-condition-2" dir="ltr"><span>Checking your cat's body condition</span></h2>
+<p dir="ltr"><span>A chart describes a population. Your cat is one animal with a particular frame, and the way to settle it is with your hands.</span></p>
+<div style="max-width: 340px; aspect-ratio: 9/16; margin: 0 auto;"><iframe src="https://www.youtube-nocookie.com/embed/issZOyPDhcQ?rel=0&amp;playsinline=1" title="YouTube Shorts video" style="width: 100%; height: 100%; border: 0;">
+  </iframe></div>
+<h3 dir="ltr"><span>The rib and waist check</span></h3>
+<p dir="ltr"><span>Run both hands along your cat's sides and feel for the ribs. You want to find them under a thin layer of fat without pressing. Having to push means there is too much covering, while ribs that feel sharp and knobbly mean there is too little.</span></p>
+<p dir="ltr"><span>With the ribs done, look down at your cat from above. There should be a visible narrowing behind the ribcage. Viewed from the side, the belly should tuck up slightly toward the hips. A level or hanging belly is the sign to act on.</span></p>
+<p dir="ltr"><span>You have just taken your cat's body condition score, the same way a vet would in a consult, and the </span><a href="https://www.aaha.org/resources/2021-aaha-nutrition-and-weight-management-guidelines/"><span>2021 AAHA nutrition and weight management guidelines</span></a><span> put the target at 4 to 5 out of 9. Get your vet to score alongside you once so your hands calibrate against theirs. What your fingers have measured is fat, and fat is only half of what a cat's body is made of.</span></p>
+<h3 dir="ltr"><span>Fat loss versus muscle loss</span></h3>
+<p dir="ltr"><span>Underneath the fat there is muscle, and the two are measured separately. According to the </span><a href="https://wsava.org/wp-content/uploads/2021/04/WSAVA-Global-Nutrition-Toolkit-English.pdf"><span>WSAVA nutrition toolkit</span></a><span>, muscle condition is its own assessment carried out at different points on the body. A cat can carry too much fat and too little muscle at the same time, because the two move independently of each other.</span></p>
+<p dir="ltr"><span>That same ageing cohort measured the drift. Muscle condition scores eased from 30 points at age seven to 27.7 by ten, then fell away to 14.5 by sixteen. Mild muscle loss became more likely than no muscle loss at around ten and a half years.</span></p>
+<p dir="ltr"><span>An older cat can hold a reassuringly steady number on the scale while swapping muscle for fat. That cat reads fine on paper and feels wrong the moment you put your hands on it. Owners of </span><a href="/blogs/blog/aging-gracefully-nurturing-the-health-and-happiness-of-senior-cats"><span>senior cats</span></a><span> should treat a stable weight as a prompt to check condition.</span></p>
+<h3 dir="ltr"><span>Weighing your cat at home</span></h3>
+<p dir="ltr"><span>No special equipment is needed for this. Stand on your bathroom scales and note the figure, then pick your cat up and stand on them again. Subtract one from the other.</span></p>
+<p dir="ltr"><span>Do it monthly and write it down, because a slow change gives you almost nothing to notice day to day, and tracking the trend beats any single reading.</span></p>
+<p dir="ltr"><span>Do not assume your vet practice is tracking this between visits. According to </span><a href="https://www.petobesityprevention.org/articlesandnews/dzjvowbhdnq9ec6mkkmq9s39sim0ax"><span>survey data published by the Association for Pet Obesity Prevention</span></a><span> in March 2026, 70% of veterinary teams score body condition at every wellness exam but only 21% do so at other visits. A cat coming in for a limp can go years without anyone recording its shape.</span></p>
+<p dir="ltr"><span>APOP's March 2026 survey carried a second finding that matters more than the percentages above. It reported that 87% of veterinary professionals had experienced at least one occasion where worry about the owner's reaction changed how they raised the subject of weight. If no vet has ever raised your cat's weight with you, please do not read the silence as a clean bill of health. That hesitation is about the conversation, not about your cat.</span></p>
+<h2 id="sec-how-much-to-feed-for-weight-loss-3" dir="ltr"><span>How much to feed for weight loss</span></h2>
+<p dir="ltr"><span>Your cat's daily calorie allowance is calculated from the healthy cat weight it should be, which catches people out. AAHA is specific that the target is based on ideal weight, so feeding to what the scale says today keeps an overweight cat overweight. Accuracy then slips at the very next step, where that figure gets turned into food.</span></p>
+<h3 dir="ltr"><span>Weighing food instead of using a cup</span></h3>
+<p dir="ltr"><span>The measuring cup problem in one picture: APOP's March 2026 survey found only 3% of cat owners weigh food, 35% have tried a weight-loss diet, and fewer than one in five reach a healthy condition.</span></p>
+<p dir="ltr"><span>A measuring cup does not deliver a consistent number of calories. Kibble size and density differ between brands and even between formulas from one brand, so the same scoop holds a different energy load depending on what is in the bag.</span></p>
+<p dir="ltr"><span>The APOP survey put a number on how few of us account for that. Only 3% of cat owners reported weighing their cat's food. Most estimate by eye, and the researchers noted that even five to ten extra kibbles a meal is enough to erase the deficit you were aiming for.</span></p>
+<p dir="ltr"><span>A cheap digital kitchen scale removes that variability permanently. Weigh the day's allowance in grams each morning and split it into meals. It takes about twenty seconds, and it is the one change that makes everything else on this page real.</span></p>
+<h3 dir="ltr"><span>Feeding cats at different heights</span></h3>
+<p dir="ltr"><span>With more than one cat in the house, the portion is only half the problem, because getting it into the right animal is the other half.</span></p>
+<p dir="ltr"><span>Dr Ann Hohenhaus is an internal medicine specialist at the Schwarzman Animal Medical Center in New York. She suggests using the </span><a href="https://www.amcny.org/blog/2026/06/17/how-to-feed-multiple-cats-different-diets/"><span>difference in agility</span></a><span> between your cats. Feed the climber on a counter or a high perch that the other cat never visits, and the separation holds while you are out of the room without costing you anything.</span></p>
+<p dir="ltr"><span>This only works if one cat cannot follow. Where everybody climbs, you will need something else.</span></p>
+<h3 dir="ltr"><span>The cardboard box method</span></h3>
+<p dir="ltr"><span>Her other suggestion is my favorite, because it tells you when it is working.</span></p>
+<p dir="ltr"><span>Take a cardboard box and cut an opening just big enough for the smaller cat to fit through, then put that cat's bowl inside. The bigger one cannot reach it. As she puts it, this is a good solution if the big cat is on a weight loss plan, at least until she loses enough weight to fit into the box.</span></p>
+<p dir="ltr"><span>That doubles as a progress indicator, which is more than a scale gives you.</span></p>
+<p dir="ltr"><span>Where neither trick suits your household, feed in separate rooms behind a closed door and stay to supervise. Owners who solve this reliably tend to do it with doors.</span></p>
+<h2 id="sec-recommended-food-for-cat-weight-loss-4" dir="ltr"><span>Recommended food for cat weight loss</span></h2>
+<p dir="ltr"><span>With the portion fixed, what fills it starts to matter. A correct amount of the wrong food still costs your cat muscle.</span></p>
+<h3 dir="ltr"><span>Protein protects muscle during a diet</span></h3>
+<p dir="ltr"><span>Cut calories and the body begins pulling energy from its own tissue, and dietary protein has a strong influence over which tissue that turns out to be.</span></p>
+<p dir="ltr"><span>Those AAHA guidelines state that high-protein diets can spare lean mass during calorie restriction. Protein content is the first thing I check on a bag, ahead of any claim printed on the front, because a cat that loses fat and muscle together just ends up lighter and weaker.</span></p>
+<p dir="ltr"><span>One caveat belongs here. Cats with </span><a href="/blogs/blog/cat-kidney-disease"><span>kidney disease</span></a><span> need protein levels set by their own vet.</span></p>
+<h3 dir="ltr"><span>Higher moisture helps cats feel full</span></h3>
+<p dir="ltr"><span>Satiety is the other half of the job, and the same guidance addresses it directly. Protein and added fiber both promote a feeling of fullness, while added fiber lowers the calorie density of the food as well. On cats specifically, high-moisture diets may increase satiety and help promote weight loss.</span></p>
+<p dir="ltr"><span>Water adds volume to a meal without adding energy. A wet portion fills more of the stomach for the same calories, which is why the </span><a href="/blogs/blog/wet-food-or-dry-food-whats-better-for-your-feline-friend"><span>wet food or dry food</span></a><span> question is worth revisiting during a diet. Hunger is what makes owners give up on a diet around the third week.</span></p>
+<p dir="ltr"><span>Two practical notes on labels close this out. Therapeutic weight loss diets are fortified precisely because heavy calorie restriction risks leaving a cat short of nutrients, and according to APOP only 35% of cat owners surveyed had ever used one. Some foods carry an intermittent or supplemental use label, meaning they are not designed to be fed as the whole diet.</span></p>
+<h2 id="sec-the-safe-rate-of-weight-loss-5" dir="ltr"><span>The safe rate of weight loss</span></h2>
+<p dir="ltr"><span>Of everything here, this is the section I would most like owners to read.</span></p>
+<p dir="ltr"><span>A cat should lose somewhere between 0.5% and 2% of its bodyweight a week. That figure comes from </span><a href="https://www.tandfonline.com/doi/full/10.2147/VMRR.S40869"><span>a peer-reviewed review of feline obesity management</span></a><span> by Hoelmkjaer and Bjornvad, who put the journey at 24 to 60 weeks for a cat needing to shed 3 kg.</span></p>
+<p dir="ltr"><span>That works out at six months to over a year, while owners typically give a diet three weeks before deciding it has failed.</span></p>
+<p dir="ltr"><span>That gap between the real timeline and the expected one is what tempts owners to push harder. For a cat needing to lose 3 kg, the arithmetic looks like this.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Weekly rate of loss</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Time to reach target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">0.5% of bodyweight</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">About 60 weeks</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">1% of bodyweight</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">About 30 weeks</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">2% of bodyweight</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">About 24 weeks</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Those timescales are the safe end of the range. Past it, Hoelmkjaer and Bjornvad write that energy restriction in obese cats can drive severe protein restriction and increased lipid mobilisation, which leads to hepatic lipidosis.</span></p>
+<p dir="ltr"><span>One cat in their review developed exactly that on a supervised, restricted diet at home. In an overweight animal, fat reaches the liver faster than the liver can clear it.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">What you see during a diet</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Losing up to 2% of bodyweight a week</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">On track, keep going</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Losing faster than 2% a week</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Raise calories, speak to your vet</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Skipping meals for 3 to 4 days</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Urgent vet appointment</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>So if your cat stops eating mid-diet, call your vet quickly. Cats presented with hepatic lipidosis have often gone only three or four days without eating, so treat a refused meal as urgent.</span></p>
+<p dir="ltr"><span>Keeping the weight off is the other half of the challenge. Hoelmkjaer and Bjornvad report that nearly half the cats in one follow-up group regained weight after a successful program, with 27% putting back more than half of what they had lost. APOP found that fewer than one in five owners said their cat reached a healthy body condition and stayed there.</span></p>
+<p dir="ltr"><span>Read that again if your own attempt has stalled, because you are firmly in the majority, and the barriers here are biological and systemic.</span></p>
+<p dir="ltr"><span>All of that describes a diet you planned. Weight you did not plan for is a different article, and our guide to </span><a href="/blogs/blog/cat-diabetes"><span>feline diabetes</span></a><span> is the place to start if your cat is eating well and getting lighter anyway.</span></p>
+<h2 id="sec-using-an-automatic-feeder-for-portion-control-6" dir="ltr"><span>Using an automatic feeder for portion control</span></h2>
+<p dir="ltr"><span>Plans fall over at the food bowl, long after the arithmetic is done. The failure point is the owner, and every vet knows it.</span></p>
+<p dir="ltr"><span>The American Animal Hospital Association sets the nutrition standard of care that accredited US practices work to, and its guidelines are candid about where plans break. They describe the first few days as the largest obstacle, because the owner has to reconcile a new normal that does not involve showing love through food. Failure to achieve and maintain weight loss is common, they note, and owner non-adherence is a major factor.</span></p>
+<p dir="ltr"><span>That rings true. Working out the numbers is easy. Saying no to the same hopeful face twice a day for a year is not.</span></p>
+<p dir="ltr"><span>AAHA names the fix directly, calling puzzle toys and automated feeders "invaluable resources" that may be especially useful for achieving weight loss, because they make the plan easier for owners to implement.</span></p>
+<p dir="ltr"><span>A feeder answers the adherence problem specifically, which is why AAHA lists one at all. The </span><a href="/products/the-kittyfeeder"><span>KittyFeeder</span></a><span> is programmed once with the meal times and the portion size, and then it repeats that decision every day without you being asked to make it again. The rest of the specification matters less than that consistency, but it is worth knowing.</span></p>
+<div style="width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #EAE3D7; border-radius: 12px; margin: 24px 0; box-sizing: border-box; background: #ffffff;">
+<table style="width: 100%; min-width: 480px; border-collapse: collapse; border: 0; margin: 0; background: #ffffff;">
+<thead>
+<tr>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">KittyFeeder</th>
+<th style="background: #DD9933; color: #ffffff; font-weight: 600; text-align: left; vertical-align: bottom; padding: 16px 18px; font-family: inherit; font-size: 15px; line-height: 1.55;">Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Capacity</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">4 litres of dry food</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Portion control</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Programmable meal times and portion sizes</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Power</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Dual supply, USB plus backup batteries, so meals continue through an outage</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Extra</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Record your own voice to call your cat at mealtimes</td>
+</tr>
+<tr>
+<td style="font-weight: 600; color: #1f1f1f; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">Price</td>
+<td style="font-weight: 400; color: #3a3a3a; text-align: left; vertical-align: middle; padding: 16px 18px; border-top: 1px solid #EFE8DC; font-family: inherit; font-size: 15px; line-height: 1.55;">From $89.99</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p dir="ltr"><span>Be clear about what it does. It controls when food appears and how much, which removes the standing bowl along with the daily negotiation. It does not know which animal is standing in front of it, so a multi-cat house still needs the height trick or the box alongside it. Our guide to </span><a href="/blogs/blog/automatic-cat-feeders-the-top-choice-for-worry-free-pet-care"><span>automatic cat feeders</span></a><span> goes into the setup in more detail.</span></p>
+<p dir="ltr"><span>For a plan that has to survive six months of a hopeful cat, taking the decision out of your hands twice a day is worth more than almost anything else you can buy. Shop the </span><a href="/products/the-kittyfeeder"><span>KittyFeeder</span></a><span> if measuring out the daily portion is the step you keep skipping.</span></p>
+<p dir="ltr"><span>If you are rethinking the wider routine as well, our guide to </span><a href="/blogs/blog/purr-fectly-balanced-a-guide-to-cat-weight-management"><span>cat weight management</span></a><span> covers the day-to-day habits that hold a healthy cat weight in place once you have reached it.</span></p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-cat-weight-chart-by-age-in-lb-and-kg-1">Cat weight chart by age in lb and kg</a></li><li><a href="#sec-checking-your-cats-body-condition-2">Checking your cat's body condition</a></li><li><a href="#sec-how-much-to-feed-for-weight-loss-3">How much to feed for weight loss</a></li><li><a href="#sec-recommended-food-for-cat-weight-loss-4">Recommended food for cat weight loss</a></li><li><a href="#sec-the-safe-rate-of-weight-loss-5">The safe rate of weight loss</a></li><li><a href="#sec-using-an-automatic-feeder-for-portion-control-6">Using an automatic feeder for portion control</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/ks-logo.gif" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "Healthy Cat Weight Charts \u0026 Guide",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/healthy-cat-weight" },
+
+  "inLanguage": "en",
+
+  "description": "Cat weight chart by age in lb and kg, plus how to check body condition at home, weigh food accurately and help an overweight cat lose weight safely.",
+
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/healthy-weight-cat-2-1698232755021_ff4022d1-a62b-4677-aa0d-fe0a4a052f22.jpg?v=1790719683\u0026width=1400" ],
+
+  "datePublished": "2026-09-29T16:07:43-06:00",
+
+  "dateModified": "2026-09-29T16:08:03-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "KittySpout Team",
+
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+
+  "name": "KittySpout",
+
+  "url": "https:\/\/www.kittyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

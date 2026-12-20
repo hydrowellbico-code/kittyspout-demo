@@ -1,0 +1,834 @@
+{% raw %}") format("woff");
+}
+.pdp-tabs__card {
+    display: none !important;
+}
+
+  #PdpTabs-pdp_tabs_9Va7Ug {
+    --pt-font: "Poppins", sans-serif;
+    --pt-card-bg: #ffffff;
+    --pt-card-border: #ece4d6;
+    --pt-bar-bg: #f0eee9;
+    --pt-tab-active-bg: #ffffff;
+    --pt-tab-active: #1a1a1a;
+    --pt-tab: #666666;
+    --pt-heading: #1a1a1a;
+    --pt-title: #1a1a1a;
+    --pt-text: #666666;
+    --pt-accent: #854f0b;
+    --pt-icon-bg: #fdf3e3;
+    --pt-check: #dd9934;
+    --pt-empty: #d6d2ca;
+    --pt-list-check: #2d7a3a;
+    --pt-quote-bg: #fdf8f0;
+    --pt-line: #ece4d6;
+    --pt-avatar-bg: #ece4d6;
+
+    --fs-tab: 11px;
+    --fs-heading: 16px;
+    --fs-title: 14px;
+    --fs-text: 12px;
+    --fs-col: 11px;
+    --fs-label: 12px;
+    --fs-list: 14px;
+    --fs-quote: 13px;
+    --fs-name: 13px;
+    --fs-role: 11px;
+    --fs-badge: 10px;
+
+    margin: 0 0 16px;
+    font-family: var(--pt-font);
+  }
+  @media (min-width: 750px) {
+    #PdpTabs-pdp_tabs_9Va7Ug {
+      --fs-tab: 11px;
+      --fs-heading: 16px;
+      --fs-title: 14px;
+      --fs-text: 12px;
+      --fs-col: 11px;
+      --fs-label: 12px;
+      --fs-list: 14px;
+      --fs-quote: 13px;
+      --fs-name: 13px;
+      --fs-role: 11px;
+      --fs-badge: 10px;
+    }
+  }
+
+  #PdpTabs-pdp_tabs_9Va7Ug *, #PdpTabs-pdp_tabs_9Va7Ug *::before, #PdpTabs-pdp_tabs_9Va7Ug *::after { box-sizing: border-box; }
+  #PdpTabs-pdp_tabs_9Va7Ug p, #PdpTabs-pdp_tabs_9Va7Ug h3 { margin: 0; }
+
+  #PdpTabs-pdp_tabs_9Va7Ug .pdp-tabs__card {
+    display: flex; flex-direction: column; gap: 16px;
+    padding: 12px 16px 20px;
+    background: var(--pt-card-bg);
+    border: 1px solid var(--pt-card-border);
+    border-radius: 16px;
+  }
+
+  #PdpTabs-pdp_tabs_9Va7Ug .pdp-tabs__bar {
+    position: relative; display: flex; align-items: stretch; gap: 4px;
+    padding: 4px; background: var(--pt-bar-bg); border-radius: 14px;
+  }
+  #PdpTabs-pdp_tabs_9Va7Ug .pdp-tabs__indicator {
+    position: absolute; top: 4px; left: 0; bottom: 4px; width: 0;
+    background: var(--pt-tab-active-bg);
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+    opacity: 0; pointer-events: none; z-index: 0;
+  }
+  #PdpTabs-pdp_tabs_9Va7Ug .pdp-tabs__indicator.is-ready { opacity: 1; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pdp-tabs__indicator.is-animated {
+    transition: transform .35s cubic-bezier(.4, 0, .2, 1), width .35s cubic-bezier(.4, 0, .2, 1);
+  }
+  #PdpTabs-pdp_tabs_9Va7Ug .pdp-tabs__btn {
+    position: relative; z-index: 1;
+    flex: 1 1 0; min-width: 0; min-height: 48px;
+    display: flex; align-items: center; justify-content: center;
+    padding: 10px 4px; margin: 0;
+    border: 0; border-radius: 10px; background: transparent;
+    font-family: var(--pt-font); font-size: var(--fs-tab); line-height: 1.27; font-weight: 500;
+    letter-spacing: 0; text-transform: none;
+    text-align: center; color: var(--pt-tab);
+    cursor: pointer; -webkit-appearance: none; appearance: none;
+    -webkit-tap-highlight-color: transparent;
+    transition: color .25s ease;
+  }
+  #PdpTabs-pdp_tabs_9Va7Ug:not(.is-ready) .pdp-tabs__btn.is-active {
+    background: var(--pt-tab-active-bg); box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+  }
+  #PdpTabs-pdp_tabs_9Va7Ug .pdp-tabs__btn.is-active { color: var(--pt-tab-active); font-weight: 600; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pdp-tabs__btn:focus-visible { outline: 2px solid var(--pt-accent); outline-offset: -2px; }
+
+  #PdpTabs-pdp_tabs_9Va7Ug .pdp-tabs__panels { position: relative; overflow: hidden;text-align:left; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pdp-tabs__panels.is-animating { transition: height .35s cubic-bezier(.4, 0, .2, 1); }
+  #PdpTabs-pdp_tabs_9Va7Ug .pdp-tab__panel { display: none; flex-direction: column; gap: 16px; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pdp-tab__panel:focus { outline: none; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pdp-tab__panel.is-active { display: flex; }
+  #PdpTabs-pdp_tabs_9Va7Ug.is-ready .pdp-tab__panel.is-active.is-entering {
+    animation: pdpTabIn-pdp_tabs_9Va7Ug .35s cubic-bezier(.4, 0, .2, 1) both;
+  }
+  @keyframes pdpTabIn-pdp_tabs_9Va7Ug {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  #PdpTabs-pdp_tabs_9Va7Ug .pdp-tab__heading {
+    font-family: var(--pt-font); font-size: var(--fs-heading); line-height: 1.375; font-weight: 600;
+    letter-spacing: 0; text-transform: none; color: var(--pt-heading);
+  }
+
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-icon {
+    flex: 0 0 40px; width: 40px; height: 40px; border-radius: 100px;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--pt-icon-bg); color: var(--pt-accent);
+  }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-icon svg { width: 20px; height: 20px; display: block; }
+
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-feature { display: flex; align-items: center; gap: 12px; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-copy { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1 1 auto; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-title { font-size: var(--fs-title); line-height: 1.36; font-weight: 600; color: var(--pt-title); }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-text { font-size: var(--fs-text); line-height: 1.42; font-weight: 400; color: var(--pt-text); }
+
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-quote {
+    display: flex; flex-direction: column; gap: 12px;
+    padding: 14px; border-radius: 10px; background: var(--pt-quote-bg);
+  }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-quote__text { font-size: var(--fs-quote); line-height: 1.46; font-style: italic; font-weight: 400; color: var(--pt-title); }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-quote__author { display: flex; align-items: center; gap: 10px; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-quote__avatar {
+    flex: 0 0 40px; width: 40px; height: 40px; border-radius: 50%;
+    object-fit: cover; background: var(--pt-avatar-bg); display: block;
+  }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-quote__who { display: flex; flex-direction: column; gap: 2px; flex: 1 1 auto; min-width: 0; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-quote__name { font-size: var(--fs-name); line-height: 1.54; font-weight: 600; color: var(--pt-title); }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-quote__role { font-size: var(--fs-role); line-height: 1.45; font-weight: 400; color: var(--pt-text); }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-quote__badge {
+    flex: 0 0 auto; padding: 4px 8px; border-radius: 100px;
+    background: var(--pt-icon-bg); color: var(--pt-accent);
+    font-size: var(--fs-badge); line-height: 1.5; font-weight: 600; white-space: nowrap;
+  }
+
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-compare { display: flex; flex-direction: column; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-compare__head { display: flex; align-items: flex-end; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-compare__spacer { flex: 1 1 auto; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-compare__brand-head {
+    flex: 0 0 76px; width: 76px; display: flex; justify-content: center;
+    padding: 14px 4px 10px; border-radius: 14px 14px 0 0; background: var(--pt-accent);
+    font-size: var(--fs-col); line-height: 1.45; font-weight: 700; color: #ffffff; text-align: center;
+  }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-compare__other-head {
+    flex: 0 0 64px; width: 64px; display: flex; justify-content: center;
+    padding: 0 2px 10px;
+    font-size: var(--fs-col); line-height: 1.45; font-weight: 600; color: var(--pt-title); text-align: center;
+  }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-row { display: flex; align-items: stretch; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-row__feature {
+    flex: 1 1 auto; min-width: 0;
+    display: flex; align-items: center; gap: 12px;
+    padding: 12px 8px 12px 0;
+    border-bottom: 1px solid var(--pt-line);
+  }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-row__brand {
+    flex: 0 0 76px; width: 76px;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--pt-accent);
+    border-bottom: 1px solid rgba(255, 255, 255, .12);
+  }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-row:last-child .pt-row__brand { border-bottom-color: transparent; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-row__other {
+    flex: 0 0 64px; width: 64px;
+    display: flex; align-items: center; justify-content: center;
+    border-bottom: 1px solid var(--pt-line);
+  }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-check {
+    width: 24px; height: 24px; border-radius: 100px;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--pt-check); color: #ffffff;
+  }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-check svg { width: 14px; height: 14px; display: block; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-empty { width: 24px; height: 24px; border-radius: 100px; border: 1.5px solid var(--pt-empty); }
+
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-list { display: flex; flex-direction: column; gap: 10px; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-divider { height: 1px; width: 100%; background: var(--pt-line); }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-list__label { font-size: var(--fs-label); line-height: 1.5; font-weight: 600; color: var(--pt-accent); }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-list__item { display: flex; align-items: center; gap: 10px; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-list__check {
+    flex: 0 0 22px; width: 22px; height: 22px; border-radius: 100px;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--pt-list-check); color: #ffffff;
+  }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-list__check svg { width: 13px; height: 13px; display: block; }
+  #PdpTabs-pdp_tabs_9Va7Ug .pt-list__text { flex: 1 1 auto; min-width: 0; font-size: var(--fs-list); line-height: 1.36; font-weight: 500; color: var(--pt-title); }
+
+  @media (prefers-reduced-motion: reduce) {
+    #PdpTabs-pdp_tabs_9Va7Ug .pdp-tabs__indicator.is-animated,
+    #PdpTabs-pdp_tabs_9Va7Ug .pdp-tabs__panels.is-animating { transition: none; }
+    #PdpTabs-pdp_tabs_9Va7Ug.is-ready .pdp-tab__panel.is-active.is-entering { animation: none; }
+  }
+</style>
+
+<script>
+  (function () {
+    var root = document.getElementById('PdpTabs-pdp_tabs_9Va7Ug');
+    if (!root || root.dataset.pdpTabsInit) return;
+    root.dataset.pdpTabsInit = '1';
+
+    var bar = root.querySelector('[data-pdp-tabs-bar]');
+    var indicator = root.querySelector('[data-pdp-tabs-indicator]');
+    var wrap = root.querySelector('[data-pdp-tabs-panels]');
+    var buttons = Array.prototype.slice.call(root.querySelectorAll('[data-pdp-tab-btn]'));
+    var panels = Array.prototype.slice.call(root.querySelectorAll('[data-pdp-tab-panel]'));
+    if (!buttons.length || buttons.length !== panels.length) return;
+
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var current = 0;
+    var timer;
+
+    function moveIndicator(animate) {
+      var btn = buttons[current];
+      if (!btn || !indicator) return;
+      indicator.classList.toggle('is-animated', !!animate && !reduce);
+      indicator.style.width = btn.offsetWidth + 'px';
+      indicator.style.transform = 'translateX(' + btn.offsetLeft + 'px)';
+      indicator.classList.add('is-ready');
+    }
+
+    function activate(index, focus) {
+      if (index === current || index < 0 || index >= panels.length) return;
+      var prevHeight = wrap.offsetHeight;
+
+      buttons.forEach(function (b, i) {
+        var on = i === index;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-selected', on ? 'true' : 'false');
+        b.setAttribute('tabindex', on ? '0' : '-1');
+      });
+      panels.forEach(function (p, i) {
+        var on = i === index;
+        p.classList.toggle('is-active', on);
+        p.classList.remove('is-entering');
+        p.hidden = !on;
+      });
+      current = index;
+      moveIndicator(true);
+      if (focus) buttons[index].focus();
+
+      if (reduce) return;
+
+      void panels[index].offsetWidth;
+      panels[index].classList.add('is-entering');
+
+      clearTimeout(timer);
+      wrap.classList.remove('is-animating');
+      wrap.style.height = '';
+      var nextHeight = wrap.offsetHeight;
+      wrap.style.height = prevHeight + 'px';
+      void wrap.offsetHeight;
+      wrap.classList.add('is-animating');
+      wrap.style.height = nextHeight + 'px';
+      timer = setTimeout(function () {
+        wrap.classList.remove('is-animating');
+        wrap.style.height = '';
+      }, 380);
+    }
+
+    buttons.forEach(function (btn, i) {
+      btn.addEventListener('click', function () {
+        activate(i, false);
+      });
+      btn.addEventListener('keydown', function (e) {
+        var next = null;
+        if (e.key === 'ArrowRight') next = (i + 1) % buttons.length;
+        if (e.key === 'ArrowLeft') next = (i - 1 + buttons.length) % buttons.length;
+        if (e.key === 'Home') next = 0;
+        if (e.key === 'End') next = buttons.length - 1;
+        if (next !== null) {
+          e.preventDefault();
+          activate(next, true);
+        }
+      });
+    });
+
+    moveIndicator(false);
+    root.classList.add('is-ready');
+
+    if (window.ResizeObserver) {
+      new ResizeObserver(function () {
+        moveIndicator(false);
+      }).observe(bar);
+    } else {
+      window.addEventListener('resize', function () {
+        moveIndicator(false);
+      });
+    }
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function () {
+        moveIndicator(false);
+      });
+    }
+  })();
+</script>
+
+                    
+          
+      
+        
+            <details class="main-product__accordion" >
+              <summary class="main-product__accordion-summary">
+                <div class="main-product__accordion-header-group">
+                  
+                    <div class="main-product__accordion-icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewbox="0 0 26 26" fill="none">
+  <path d="M24.375 10.9688C24.375 11.5312 24.2082 12.081 23.8957 12.5487C23.5833 13.0163 23.1391 13.3808 22.6195 13.596C22.0999 13.8113 21.5281 13.8676 20.9765 13.7579C20.4248 13.6481 19.9181 13.3773 19.5204 12.9796C19.1227 12.5819 18.8519 12.0752 18.7421 11.5235C18.6324 10.9719 18.6887 10.4001 18.904 9.8805C19.1192 9.36087 19.4837 8.91673 19.9513 8.60426C20.419 8.29178 20.9688 8.125 21.5313 8.125C22.2855 8.125 23.0088 8.42461 23.5421 8.95792C24.0754 9.49122 24.375 10.2145 24.375 10.9688ZM7.3125 10.9688C7.3125 10.4063 7.14572 9.8565 6.83324 9.38885C6.52077 8.9212 6.07663 8.5567 5.55701 8.34147C5.03738 8.12623 4.4656 8.06992 3.91396 8.17964C3.36233 8.28937 2.85562 8.56021 2.45792 8.95792C2.06021 9.35562 1.78937 9.86233 1.67964 10.414C1.56992 10.9656 1.62623 11.5374 1.84147 12.057C2.05671 12.5766 2.4212 13.0208 2.88885 13.3332C3.3565 13.6457 3.90631 13.8125 4.46875 13.8125C5.22296 13.8125 5.94628 13.5129 6.47959 12.9796C7.01289 12.4463 7.3125 11.723 7.3125 10.9688ZM9.34375 8.9375C9.90619 8.9375 10.456 8.77072 10.9237 8.45824C11.3913 8.14577 11.7558 7.70163 11.971 7.18201C12.1863 6.66238 12.2426 6.0906 12.1329 5.53896C12.0231 4.98733 11.7523 4.48062 11.3546 4.08292C10.9569 3.68521 10.4502 3.41437 9.89854 3.30464C9.34691 3.19492 8.77512 3.25123 8.2555 3.46647C7.73587 3.68171 7.29173 4.0462 6.97926 4.51385C6.66678 4.9815 6.5 5.53131 6.5 6.09375C6.5 6.84796 6.79961 7.57128 7.33292 8.10459C7.86622 8.63789 8.58954 8.9375 9.34375 8.9375ZM16.6563 8.9375C17.2187 8.9375 17.7685 8.77072 18.2362 8.45824C18.7038 8.14577 19.0683 7.70163 19.2835 7.18201C19.4988 6.66238 19.5551 6.0906 19.4454 5.53896C19.3356 4.98733 19.0648 4.48062 18.6671 4.08292C18.2694 3.68521 17.7627 3.41437 17.211 3.30464C16.6594 3.19492 16.0876 3.25123 15.568 3.46647C15.0484 3.68171 14.6042 4.0462 14.2918 4.51385C13.9793 4.9815 13.8125 5.53131 13.8125 6.09375C13.8125 6.84796 14.1121 7.57128 14.6454 8.10459C15.1787 8.63789 15.902 8.9375 16.6563 8.9375ZM19.0044 15.1186C18.5917 14.8909 18.2279 14.5841 17.9339 14.2157C17.6399 13.8473 17.4215 13.4245 17.291 12.9716C17.0209 12.0425 16.4565 11.2262 15.6827 10.6454C14.9089 10.0646 13.9675 9.75058 13 9.75058C12.0325 9.75058 11.0911 10.0646 10.3173 10.6454C9.54351 11.2262 8.97914 12.0425 8.70899 12.9716C8.44803 13.8829 7.83624 14.6536 7.00781 15.1145C6.21311 15.5445 5.58444 16.2272 5.22126 17.0546C4.85807 17.882 4.78109 18.8069 5.00249 19.6829C5.22389 20.559 5.73103 21.3362 6.44371 21.8917C7.15638 22.4472 8.03391 22.7492 8.9375 22.75C9.47899 22.7516 10.0152 22.6434 10.5138 22.4321C12.1033 21.7766 13.8876 21.7766 15.4771 22.4321C16.4399 22.8508 17.5274 22.8806 18.5116 22.5151C19.4958 22.1496 20.3003 21.4173 20.7564 20.4717C21.2126 19.5261 21.2849 18.4406 20.9583 17.4428C20.6316 16.445 19.9314 15.6124 19.0044 15.1196V15.1186Z" fill="#DD9933"></path>
+</svg>
+                    </div>
+                  
+                  <span>Was ist in der Box?</span>
+                </div>
+
+                <div class="main-product__arrow">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="13"
+                    height="12"
+                    viewBox="0 0 13 12"
+                    fill="none">
+                    <path
+                      d="M0.857178 3.25281L6.32575 8.72566L11.7986 3.25281"
+                      stroke="black"
+                      stroke-width="1.71429"
+                      stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                </div>
+              </summary>
+              <div class="main-product__accordion-content">
+                <ul>
+<li>
+<strong>1x KittySpout™ 2.2L Trinkbrunnen: </strong>Der von Tierärzten am häufigsten empfohlene Edelstahlbrunnen, der den natürlichen Instinkt Ihrer Katze weckt, mehr zu trinken.</li>
+<li>
+<strong>1x 2-Monats-Vorrat an Filtern</strong>:<strong>: </strong>Aktivkohlefilter, die helfen, Haare, Ablagerungen, Gerüche und Verunreinigungen zu reduzieren für stets sauberes Wasser.</li>
+<li>
+<strong>2x Katzenspielzeug (KOSTENLOS)</strong>: Ein kleiner Bonus, um Ihre Katze zu unterhalten, während sie ihren neuen Trinkbrunnen erkundet.</li>
+<li>
+<strong>1x Reinigungsset (KOSTENLOS): </strong>Einfache Werkzeuge, die die Reinigung schnell und stressfrei machen.</li>
+<li>
+<strong>1× Länderspezifischer Netzadapter: </strong>Bereit zur Verwendung mit dem richtigen Adapter für Ihre Region.</li>
+<li>
+<strong>1x Bedienungsanleitung</strong>: Einfache Schritt-für-Schritt-Einrichtung, damit Ihre Katze KittySpout in wenigen Minuten genießen kann. </li>
+</ul>
+              </div>
+            </details>
+
+          
+      
+        
+            <details class="main-product__accordion" >
+              <summary class="main-product__accordion-summary">
+                <div class="main-product__accordion-header-group">
+                  
+                    <div class="main-product__accordion-icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewbox="0 0 26 26" fill="none">
+  <path d="M17.6719 4.84963C16.4174 3.40077 15.0054 2.09612 13.4621 0.959782C13.3255 0.864081 13.1627 0.812744 12.9959 0.812744C12.8291 0.812744 12.6664 0.864081 12.5298 0.959782C10.9893 2.09659 9.58011 3.40123 8.32812 4.84963C5.53617 8.05595 4.0625 11.436 4.0625 14.625C4.0625 16.9954 5.00413 19.2687 6.68023 20.9448C8.35634 22.6209 10.6296 23.5625 13 23.5625C15.3704 23.5625 17.6437 22.6209 19.3198 20.9448C20.9959 19.2687 21.9375 16.9954 21.9375 14.625C21.9375 11.436 20.4638 8.05595 17.6719 4.84963ZM5.6875 14.625C5.6875 8.81259 11.3212 3.96095 13 2.64064V21.9375C11.0613 21.9354 9.20255 21.1643 7.83166 19.7934C6.46076 18.4225 5.68965 16.5638 5.6875 14.625Z" fill="#DD9933"></path>
+</svg>
+                    </div>
+                  
+                  <span>Wie die Filter funktionieren</span>
+                </div>
+
+                <div class="main-product__arrow">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="13"
+                    height="12"
+                    viewBox="0 0 13 12"
+                    fill="none">
+                    <path
+                      d="M0.857178 3.25281L6.32575 8.72566L11.7986 3.25281"
+                      stroke="black"
+                      stroke-width="1.71429"
+                      stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                </div>
+              </summary>
+              <div class="main-product__accordion-content">
+                <p>KittySpout™ verwendet ein <strong>3-Schichten-Aktivkohlefiltersystem</strong>, das speziell dafür entwickelt wurde, das Wasser Ihrer Katze den ganzen Tag sauber, frisch und trinkbar zu halten.</p><p>Jeder Filter kombiniert <strong>hochdichte Aktivkohle</strong>, <strong>Ionenaustauschmedien</strong> und <strong>feine mechanische Filtration</strong>, um gängige Leitungswasserkontaminanten zu bekämpfen:</p><ul>
+<li>
+<strong>Entfernt bis zu 99,9 % Chlor</strong>, das den Geschmack beeinträchtigt und empfindliche Verdauungssysteme reizen kann</li>
+<li>
+<strong>Eliminiert 95–98 % Schwermetalle</strong> wie Blei und Kupfer, die sich im Körper ansammeln</li>
+<li>
+<strong>Filtert 90–95 % pharmazeutische Rückstände</strong>, die häufig im kommunalen Wasser vorkommen</li>
+<li>
+<strong>Fängt Haare, Schmutz und Sedimente</strong> ab, bevor sie den Napf Ihrer Katze erreichen</li>
+</ul><p>Da das Wasser kontinuierlich gefiltert wird, während es zirkuliert, bleibt es den ganzen Tag sauberer, nicht nur direkt nach dem Nachfüllen.</p><p>Um die Filterleistung aufrechtzuerhalten, sollten die Filter regelmäßig ausgetauscht werden. Mit einem Abonnement werden frische Filter automatisch nach Ihrem gewählten Zeitplan geliefert, sodass Ihre Katze immer sauberes Wasser hat, ohne dass Sie daran denken müssen. Sie können jederzeit pausieren oder kündigen.</p>
+              </div>
+            </details>
+
+          
+      
+        
+            <details class="main-product__accordion" >
+              <summary class="main-product__accordion-summary">
+                <div class="main-product__accordion-header-group">
+                  
+                    <div class="main-product__accordion-icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewbox="0 0 26 26" fill="none">
+  <path d="M24.1659 10.8885C24.1432 10.7741 24.0962 10.6659 24.0281 10.5713C23.9599 10.4767 23.8721 10.3978 23.7708 10.3401L20.7412 8.61354L20.729 5.19901C20.7286 5.08141 20.7027 4.9653 20.6531 4.85868C20.6035 4.75207 20.5313 4.6575 20.4416 4.58151C19.3426 3.6519 18.077 2.93951 16.7122 2.48221C16.6047 2.44583 16.4908 2.43237 16.3778 2.44269C16.2648 2.45301 16.1552 2.48688 16.0561 2.54213L13.0001 4.25041L9.94101 2.53908C9.84184 2.48352 9.73211 2.44939 9.61892 2.4389C9.50573 2.4284 9.3916 2.44177 9.2839 2.47815C7.91988 2.93838 6.65571 3.65353 5.55859 4.58557C5.46898 4.66145 5.39688 4.75586 5.34726 4.86229C5.29764 4.96871 5.27168 5.08463 5.27117 5.20205L5.25593 8.61963L2.22632 10.3462C2.12496 10.4039 2.03722 10.4827 1.96904 10.5774C1.90087 10.672 1.85387 10.7802 1.83124 10.8946C1.55397 12.288 1.55397 13.7223 1.83124 15.1156C1.85387 15.23 1.90087 15.3382 1.96904 15.4328C2.03722 15.5275 2.12496 15.6063 2.22632 15.664L5.25593 17.3906L5.26812 20.8061C5.26849 20.9237 5.29438 21.0398 5.344 21.1464C5.39362 21.2531 5.4658 21.3476 5.55554 21.4236C6.65452 22.3532 7.92007 23.0656 9.28491 23.5229C9.3924 23.5593 9.50631 23.5728 9.61931 23.5624C9.73231 23.5521 9.8419 23.5182 9.94101 23.463L13.0001 21.7496L16.0591 23.461C16.1802 23.5284 16.3166 23.5634 16.4552 23.5625C16.544 23.5625 16.6321 23.5481 16.7162 23.5199C18.0799 23.0598 19.344 22.3454 20.4416 21.4145C20.5312 21.3386 20.6033 21.2442 20.6529 21.1378C20.7025 21.0313 20.7285 20.9154 20.729 20.798L20.7442 17.3804L23.7738 15.6539C23.8752 15.5961 23.9629 15.5173 24.0311 15.4227C24.0993 15.328 24.1463 15.2198 24.1689 15.1054C24.4446 13.7132 24.4436 12.2803 24.1659 10.8885ZM13.0001 17.0625C12.1966 17.0625 11.4111 16.8243 10.7431 16.3779C10.075 15.9315 9.55429 15.297 9.24681 14.5547C8.93933 13.8123 8.85888 12.9955 9.01563 12.2075C9.17238 11.4194 9.5593 10.6956 10.1274 10.1274C10.6956 9.55925 11.4195 9.17233 12.2075 9.01558C12.9956 8.85883 13.8124 8.93928 14.5547 9.24676C15.297 9.55424 15.9315 10.0749 16.3779 10.743C16.8243 11.4111 17.0626 12.1965 17.0626 13C17.0626 14.0775 16.6346 15.1108 15.8727 15.8726C15.1108 16.6345 14.0775 17.0625 13.0001 17.0625Z" fill="#DD9933"></path>
+</svg>
+                    </div>
+                  
+                  <span>Spezifikationen</span>
+                </div>
+
+                <div class="main-product__arrow">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="13"
+                    height="12"
+                    viewBox="0 0 13 12"
+                    fill="none">
+                    <path
+                      d="M0.857178 3.25281L6.32575 8.72566L11.7986 3.25281"
+                      stroke="black"
+                      stroke-width="1.71429"
+                      stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                </div>
+              </summary>
+              <div class="main-product__accordion-content">
+                <ul>
+<li>Edelstahl 304, gebaut für eine lange Lebensdauer</li>
+<li>BPA-frei, sicher für Katzen</li>
+<li>Spülmaschinenfest</li>
+<li>Leicht zu reinigen</li>
+<li>3-Schicht-Filtersystem mit Aktivkohlefilter und Vorfilterschwamm</li>
+<li>Filter alle 4 Wochen wechseln</li>
+<li>2,2 l / 74 oz Fassungsvermögen, ausreichend Wasser für 8-10 Tage.</li>
+<li>Wasserstandsanzeigen enthalten</li>
+<li>Ultra-leise Pumpe (&lt;20 dB), kann über Nacht laufen, ohne den Schlaf zu stören</li>
+<li>Mit drei Modi, passend zu den Trinkgewohnheiten Ihrer Katze und um sie zum Trinken zu animieren</li>
+<li>Artikelabmessungen (L x B x H): 6,89" x 6,89" x 6,89"</li>
+</ul>
+              </div>
+            </details>
+
+          
+      
+        
+            <details class="main-product__accordion" >
+              <summary class="main-product__accordion-summary">
+                <div class="main-product__accordion-header-group">
+                  
+                    <div class="main-product__accordion-icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewbox="0 0 26 26" fill="none">
+  <path d="M22.7175 6.71835L13.78 1.82811C13.5412 1.69617 13.2728 1.62695 13 1.62695C12.7272 1.62695 12.4588 1.69617 12.22 1.82811L3.2825 6.72038C3.02726 6.86003 2.8142 7.06565 2.66556 7.31576C2.51692 7.56588 2.43816 7.85131 2.4375 8.14225V17.8557C2.43816 18.1466 2.51692 18.4321 2.66556 18.6822C2.8142 18.9323 3.02726 19.1379 3.2825 19.2776L12.22 24.1698C12.4588 24.3018 12.7272 24.371 13 24.371C13.2728 24.371 13.5412 24.3018 13.78 24.1698L22.7175 19.2776C22.9727 19.1379 23.1858 18.9323 23.3344 18.6822C23.4831 18.4321 23.5618 18.1466 23.5625 17.8557V8.14327C23.5624 7.85181 23.4839 7.56574 23.3352 7.31504C23.1865 7.06435 22.9732 6.85825 22.7175 6.71835ZM13 3.24999L21.1605 7.71874L18.136 9.37319L9.97547 4.90444L13 3.24999ZM13 12.1875L4.83945 7.71874L8.28344 5.83272L16.444 10.3015L13 12.1875ZM21.9375 17.8598L13.8125 22.3072V13.5921L17.0625 11.8137V15.4375C17.0625 15.653 17.1481 15.8596 17.3005 16.012C17.4528 16.1644 17.6595 16.25 17.875 16.25C18.0905 16.25 18.2972 16.1644 18.4495 16.012C18.6019 15.8596 18.6875 15.653 18.6875 15.4375V10.9241L21.9375 9.14569V17.8557V17.8598Z" fill="#DD9933"></path>
+</svg>
+                    </div>
+                  
+                  <span>Versandinformationen</span>
+                </div>
+
+                <div class="main-product__arrow">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="13"
+                    height="12"
+                    viewBox="0 0 13 12"
+                    fill="none">
+                    <path
+                      d="M0.857178 3.25281L6.32575 8.72566L11.7986 3.25281"
+                      stroke="black"
+                      stroke-width="1.71429"
+                      stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg>
+                </div>
+              </summary>
+              <div class="main-product__accordion-content">
+                <p>Aufgrund des hohen Bestellvolumens kann es zu geringfügigen Verzögerungen beim Versand kommen. Seien Sie versichert, alle Bestellungen werden innerhalb von <strong>24–48 Stunden</strong> versandt. Je nach Standort dauert die Lieferung in der Regel <strong>5–7 Werktage</strong>.</p><p>Wir versenden international, obwohl eine kleine Anzahl abgelegener Inseln ausgeschlossen ist. Wenn Ihr Land an der Kasse aufgeführt ist, versenden wir dorthin. Alle Bestellungen beinhalten <strong>kostenlosen internationalen Versand mit Sendungsverfolgung</strong> ohne zusätzliche Kosten.</p><p>Prioritärer Versand mit Sendungsverfolgung ist ebenfalls verfügbar und wird für eine schnellere Lieferung und bevorzugte Bearbeitung empfohlen.</p>
+              </div>
+            </details>
+
+          
+      
+        
+      
+        
+      
+        
+      
+
+    </div>
+  </div>
+      <textarea
+        class="hide"
+        aria-hidden="true"
+        aria-label="Produktdaten"
+        data-variant-json>
+        [{"id":46458854834396,"title":"Default Title","option1":"Default Title","option2":null,"option3":null,"sku":"WF-F8-V1-B1","requires_shipping":true,"taxable":true,"featured_image":null,"available":true,"name":"Der KittySpout™ – 2,2-Liter-Brunnen – 2-Monats-Kit","public_title":null,"options":["Default Title"],"price":4695,"weight":670,"compare_at_price":9395,"inventory_management":"shopify","barcode":"DPED5-QW103008","requires_selling_plan":true,"selling_plan_allocations":[{"price_adjustments":[{"position":1,"price":4695},{"position":2,"price":2895}],"price":4695,"compare_at_price":4695,"per_delivery_price":4695,"selling_plan_id":32555532508,"selling_plan_group_id":"7206f0da59077534c5bea3a8fafb8740bbda9ec7"}],"quantity_rule":{"min":1,"max":null,"increment":1}}]
+      </textarea>
+</div>
+
+
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    var formId = 'AddToCartForm-template--22421655224540__cw_main_product_mD3nX4-8932735647964';
+    var form = document.getElementById(formId);
+    
+    if (!form) {
+      console.error('❌ Form not found');
+      return;
+    }
+  
+    // 1. Build the Variant ID -> Selling Plan ID map
+    var sellingPlanMap = {};
+    
+      
+        sellingPlanMap[46458854834396] = 32555532508;
+      
+    
+  
+    // 2. Find or create the hidden selling_plan input
+    var sellingPlanInput = form.querySelector('input[name="selling_plan"]');
+    if (!sellingPlanInput) {
+      sellingPlanInput = document.createElement('input');
+      sellingPlanInput.type = 'hidden';
+      sellingPlanInput.name = 'selling_plan';
+      form.appendChild(sellingPlanInput);
+    }
+  
+    // 3. Function to update the selling plan in real-time
+    function updateSellingPlan() {
+      // Get the current variant ID that is currently selected in the form
+      var formData = new FormData(form);
+      var currentVariantId = formData.get('id');
+      
+      var dynamicSellingPlan = sellingPlanMap[currentVariantId];
+  
+      if (dynamicSellingPlan) {
+        // If a plan exists, set the value and make sure the input is enabled
+        sellingPlanInput.value = dynamicSellingPlan;
+        sellingPlanInput.disabled = false;
+      } else {
+        // If no plan exists, disable the input so it doesn't get sent to the cart
+        sellingPlanInput.value = '';
+        sellingPlanInput.disabled = true;
+      }
+    }
+  
+    // 4. Run once on page load to set the initial state
+    updateSellingPlan();
+  
+    // 5. Listen for changes when the user selects different variants/bundles
+    form.addEventListener('change', updateSellingPlan);
+  
+    // Fallback: Apps like Kaching sometimes change values via JS without triggering a "change" event.
+    // Listening to clicks inside the form ensures we catch the update.
+    form.addEventListener('click', function() {
+      setTimeout(updateSellingPlan, 50); // 50ms delay lets Kaching update the variant ID first
+    });
+  });
+</script>
+
+
+<script>
+  // --- 1. PRODUCT VARIABLES ---
+  var productImages = [
+    
+      "https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Copy_of_Value_Prop_19-de.png?v=1797698982", 
+    
+      "https://cdn.shopify.com/s/files/1/1043/4523/9918/files/18_739382ad-5506-42dd-9c3c-684e7ccf154b_800x.png?v=1797175657", 
+    
+      "https://cdn.shopify.com/s/files/1/1043/4523/9918/files/21_b9dea912-266a-4883-8c8d-45b7f0e8ff15_800x.png?v=1797175743", 
+    
+      "https://cdn.shopify.com/s/files/1/1043/4523/9918/files/2-2L-quieter-than-a-cats-purr-de.png?v=1797698982", 
+    
+      "https://cdn.shopify.com/s/files/1/1043/4523/9918/files/32_5233d2c9-92c0-4f37-bc4c-80a858147bf8-de.png?v=1797698982", 
+    
+      "https://cdn.shopify.com/s/files/1/1043/4523/9918/files/17_8948cf40-6375-4963-9607-53aaac9157a2_800x.png?v=1797175630", 
+    
+      "https://cdn.shopify.com/s/files/1/1043/4523/9918/files/22_7578a42f-9a8c-4393-994e-c32830b227cc_800x.png?v=1797175743", 
+    
+      "https://cdn.shopify.com/s/files/1/1043/4523/9918/files/24_96696af2-9cf3-444c-ac85-cc39adb1e5b5_800x.png?v=1797175768", 
+    
+      "https://cdn.shopify.com/s/files/1/1043/4523/9918/files/25_a45d1257-c425-420c-8d94-eda88bea7c7c_800x.png?v=1797175768", 
+    
+      "https://cdn.shopify.com/s/files/1/1043/4523/9918/files/DSC_1592_800x.jpg?v=1797176091", 
+    
+      "https://cdn.shopify.com/s/files/1/1043/4523/9918/files/19_b81ceea8-cb55-497b-bd52-3e6da94de0ef_800x.png?v=1797175686", 
+    
+  ];
+  
+  var currentImageIndex = 0;
+  
+  // --- 2. NAVIGATION FUNCTIONS ---
+  
+  function selectGalleryImage(index) {
+    currentImageIndex = index;
+    updateGalleryDOM();
+  }
+  
+  function changeGallerySlide(direction) {
+    var newIndex = currentImageIndex + direction;
+  
+    // Block if trying to go past the limit (No Loop)
+    if (newIndex >= 0 && newIndex < productImages.length) {
+      currentImageIndex = newIndex;
+      updateGalleryDOM();
+    }
+  }
+  
+  function updateGalleryDOM() {
+    var mainImage = document.getElementById('mainImage');
+    var thumbs = document.querySelectorAll('.main-product__gallery-thumb');
+    var dots = document.querySelectorAll('.gallery-dot');
+    
+    // A. Update Main Image
+    if(productImages[currentImageIndex]) {
+      mainImage.src = productImages[currentImageIndex];
+    }
+  
+    // B. Update Thumbnails
+    thumbs.forEach(function(t) { t.classList.remove('is-active'); });
+    if (thumbs[currentImageIndex]) {
+      var activeThumb = thumbs[currentImageIndex];
+      activeThumb.classList.add('is-active');
+      
+      
+      var thumbContainer = document.querySelector('.main-product__gallery-thumbs');
+      if (thumbContainer) {
+        var containerRect = thumbContainer.getBoundingClientRect();
+        var thumbRect = activeThumb.getBoundingClientRect();
+        
+        var scrollPos = thumbContainer.scrollLeft + (thumbRect.left - containerRect.left) - (containerRect.width / 2) + (thumbRect.width / 2);
+        
+        thumbContainer.scrollTo({
+          left: scrollPos,
+          behavior: 'smooth'
+        });
+      }
+    }
+    
+    // C. Atualizar Bolinhas
+    dots.forEach(function(dot, index) {
+      if (index === currentImageIndex) {
+        dot.classList.add('is-active');
+      } else {
+        dot.classList.remove('is-active');
+      }
+    });
+    
+    // D. Badge Logic
+    var badges = document.querySelectorAll('.js-main-badge');
+    badges.forEach(function(badge) {
+      badge.style.display = currentImageIndex === 0 ? 'flex' : 'none';
+    });
+  
+    // D. Update arrows state (Gray out if unclickable)
+    updateArrowsState();
+  }
+  
+  function updateArrowsState() {
+    var prevBtn = document.querySelector('.main-product__arrow-btn--prev');
+    var nextBtn = document.querySelector('.main-product__arrow-btn--next');
+  
+    if (prevBtn) {
+      // Dim left arrow if on the first photo
+      prevBtn.style.opacity = currentImageIndex === 0 ? '0.3' : '1';
+      prevBtn.style.cursor = currentImageIndex === 0 ? 'default' : 'pointer';
+    }
+    if (nextBtn) {
+      // Dim right arrow if on the last photo
+      nextBtn.style.opacity = currentImageIndex === productImages.length - 1 ? '0.3' : '1';
+      nextBtn.style.cursor = currentImageIndex === productImages.length - 1 ? 'default' : 'pointer';
+    }
+  }
+  
+  function scrollToVet(index) {
+    const carousel = document.getElementById('vetCarousel');
+    const cards = carousel.querySelectorAll('.main-product__vet-card');
+    
+    if (cards[index]) {
+      const position = cards[index].offsetLeft - carousel.offsetLeft; 
+      carousel.scrollTo({
+        left: position,
+        behavior: 'smooth'
+      });
+    }
+  }
+  
+  // --- 3. INITIALIZATION AND EVENT LISTENERS ---
+  document.addEventListener('DOMContentLoaded', function() {
+    
+    // Update arrows on page load
+    updateArrowsState();
+  
+    // --- Vet Carousel Logic ---
+    const carousel = document.getElementById('vetCarousel');
+    const indicators = document.querySelectorAll('.main-product__trust-indicator');
+    
+    if (carousel && indicators.length > 0) {
+      const cards = carousel.querySelectorAll('.main-product__vet-card');
+      carousel.addEventListener('scroll', function() {
+        const scrollPosition = carousel.scrollLeft;
+        let activeIndex = 0;
+        let minDistance = Number.MAX_VALUE;
+  
+        cards.forEach((card, index) => {
+          const cardLeftPosition = (card.offsetLeft - carousel.offsetLeft);
+          const distance = Math.abs(cardLeftPosition - scrollPosition);
+          if (distance < minDistance) {
+            minDistance = distance;
+            activeIndex = index;
+          }
+        });
+  
+        indicators.forEach((dot, index) => {
+          if (index === activeIndex) {
+            dot.classList.add('is-active');
+          } else {
+            dot.classList.remove('is-active');
+          }
+        });
+      });
+    }
+  
+    // --- Gallery Swipe Logic (Optimized) ---
+    var container = document.querySelector('.main-product__gallery-main');
+    if (container) {
+      var startX = 0;
+      var startY = 0;
+      
+      container.addEventListener('touchstart', function(e) {
+        startX = e.changedTouches[0].screenX;
+        startY = e.changedTouches[0].screenY;
+      }, {passive: true});
+  
+      container.addEventListener('touchend', function(e) {
+        var endX = e.changedTouches[0].screenX;
+        var endY = e.changedTouches[0].screenY;
+        handleGesture(startX, startY, endX, endY);
+      }, {passive: true});
+    }
+  
+    function handleGesture(startX, startY, endX, endY) {
+      var diffX = startX - endX;
+      var diffY = startY - endY;
+      
+      // If user scrolled more vertically (page scroll), ignore swipe
+      if (Math.abs(diffY) > Math.abs(diffX)) return;
+  
+      var threshold = 50; 
+  
+      if (Math.abs(diffX) > threshold) {
+        if (diffX > 0) {
+          changeGallerySlide(1); // Swipe Left -> Next
+        } else {
+          changeGallerySlide(-1); // Swipe Right -> Previous
+        }
+      }
+    }
+  });
+</script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    
+    // Smart function to replace only the numbers and keep the currency symbols ($, R$, €, etc)
+    function updatePriceOnlyNumber(element, cents) {
+      if (!element || typeof cents !== 'number') return;
+      const currentText = element.textContent;
+      const newNumberStr = (cents / 100).toFixed(2);
+      
+      // Regex to find the number part (including dots and commas)
+      const regex = /[\d.,]+/;
+      if (regex.test(currentText)) {
+        element.textContent = currentText.replace(regex, newNumberStr);
+      } else {
+        element.textContent = newNumberStr;
+      }
+    }
+
+    // Listen for the custom event dispatched by our custom-variant-selector
+    document.addEventListener('cw:variant:changed', function(e) {
+      const detail = e.detail;
+      if (!detail) return;
+
+      const priceCurrentEl = document.querySelector('.main-product__price-current');
+      const priceCompareEl = document.querySelector('.main-product__price-compare');
+      const priceBadgeEl = document.querySelector('.main-product__price-badge');
+
+      // 1. Update Current Price
+      if (priceCurrentEl && detail.price) {
+        updatePriceOnlyNumber(priceCurrentEl, detail.price);
+      }
+
+      // 2. Update Compare Price (Strikethrough)
+      if (priceCompareEl) {
+        if (detail.comparePrice > detail.price) {
+          updatePriceOnlyNumber(priceCompareEl, detail.comparePrice);
+          priceCompareEl.style.display = 'inline-block';
+        } else {
+          priceCompareEl.style.display = 'none'; // Hide if no discount
+        }
+      }
+
+      // 3. Update the "SAVE X%" Badge
+      if (priceBadgeEl) {
+        if (detail.comparePrice > detail.price) {
+          const savingsPct = Math.round(((detail.comparePrice - detail.price) / detail.comparePrice) * 100);
+          const saveLabel = (document.querySelector('[data-cw-price-mirror]') || {}).dataset ? document.querySelector('[data-cw-price-mirror]').dataset.saveLabel || 'SAVE' : 'SAVE';
+          priceBadgeEl.textContent = `${saveLabel} ${savingsPct}%`;
+          priceBadgeEl.style.display = 'inline-block';
+        } else {
+          priceBadgeEl.style.display = 'none'; // Hide if no discount
+        }
+      }
+    });
+  });
+</script></div>{% endraw %}

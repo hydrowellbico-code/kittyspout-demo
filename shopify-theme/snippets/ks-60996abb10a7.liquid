@@ -1,0 +1,409 @@
+{% raw %}<div id="shopify-section-template--28376790335708__lp1_top" class="shopify-section ksb-section"><style>
+  
+  
+header.site-header, .site-header, .header-wrapper, .header-sticky-wrapper,
+    .shopify-section-group-header-group sticky-header { display: none !important; }
+    .main-content { padding-top: 0 !important; margin-top: 0 !important; }
+  
+  
+  /* A hidden store popup can still lock scrolling (SOP §17.6). */
+  html, body { overflow: visible !important; position: static !important; inset: auto !important; }
+
+  #ksb-template--28376790335708__lp1_top {
+    --ksb-bg: #F5F0E8;
+    --ksb-ink: #000000;
+    --ksb-body: #1C1D1D;
+    --ksb-muted: #5A5149;
+    --ksb-accent: #DD9933;
+    --ksb-accent-h: #D38D23;
+    --ksb-btn-text: #000000;
+    --ksb-mark: #F6CF8E;
+    --ksb-card: #FFFFFF;
+    --ksb-line: #EADFCB;
+    --ksb-ksbg: #FFF4E0;
+    --ksb-vsbg: #1A1A1A;
+    --ksb-vsfg: #F5D27A;
+    --ksb-tp: #00B67A;
+    --ksb-tpink: #191919;
+    --ksb-h1-m: 31px;
+    --ksb-h1-d: 62px;
+    --ksb-h2-m: 26px;
+    --ksb-h2-d: 44px;
+    --ksb-p-m: 16px;
+    --ksb-p-d: 18px;
+    --ksb-btn-m: 16px;
+    --ksb-btn-d: 24px;
+    --ksb-radius: 24px;
+    --ksb-btn-radius: 50px;
+    --ksb-max: 1140px;
+    --ksb-gap-m: 22px;
+    --ksb-gap-d: 28px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    background: var(--ksb-bg);
+    color: var(--ksb-ink);
+    font-family: Poppins, system-ui, sans-serif;
+    overflow-x: clip;
+  }
+  @media (min-width: 900px) {
+    #ksb-template--28376790335708__lp1_top { padding-top: 0px; padding-bottom: 0px; }
+  }
+  .ksb *, .ksb *::before, .ksb *::after { box-sizing: border-box; }
+  /* The theme's blockquote and label styles leak in (SOP §6.7 point 5). */
+  .ksb blockquote { margin: 0; padding: 0; border: 0; font-style: normal; quotes: none; }
+  .ksb blockquote::before, .ksb blockquote::after { content: none; }
+  .ksb label { text-transform: none; letter-spacing: normal; }
+  .ksb p { margin: 0; }
+  .ksb img, .ksb video { display: block; max-width: 100%; }
+  .ksb-h1 { margin: 0; font-weight: 800; font-size: var(--ksb-h1-m); line-height: 1.12; letter-spacing: .3px; color: var(--ksb-ink); }
+  .ksb-h2 { margin: 0; font-weight: 800; font-size: var(--ksb-h2-m); line-height: 1.18; letter-spacing: .3px; color: var(--ksb-ink); text-align: center; }
+  .ksb-p { font-size: var(--ksb-p-m); line-height: 1.6; color: var(--ksb-body); }
+  .ksb-p p + p { margin-top: .8em; }
+  .ksb-mark { background: linear-gradient(180deg, transparent 58%, var(--ksb-mark) 58%, var(--ksb-mark) 90%, transparent 90%); padding: 0 2px; }
+  .ksb-cta { display: block; text-align: center; text-decoration: none; background: var(--ksb-accent); color: var(--ksb-btn-text); border-radius: var(--ksb-btn-radius); padding: 16px 28px; font: 700 var(--ksb-btn-m)/1.2 Poppins, sans-serif; text-transform: uppercase; letter-spacing: .4px; transition: background .15s; min-height: 44px; }
+  .ksb-cta:hover { background: var(--ksb-accent-h); color: var(--ksb-btn-text); }
+  .ksb-media { position: relative; width: 100%; height: 100%; }
+  .ksb-media img, .ksb-media video { width: 100%; height: 100%; object-fit: cover; }
+  .ksb-media .ksb-d { display: none; }
+  @media (min-width: 900px) {
+    .ksb-media .ksb-d { display: block; }
+    .ksb-media .ksb-d + .ksb-m { display: none; }
+    .ksb-h1 { font-size: var(--ksb-h1-d); line-height: 1.06; }
+    .ksb-h2 { font-size: var(--ksb-h2-d); }
+    .ksb-p { font-size: var(--ksb-p-d); }
+    .ksb-cta { font-size: var(--ksb-btn-d); }
+  }
+  .ksb-panel { position: relative; width: 100%; }
+  .ksb-wrap { max-width: 760px; margin: 0 auto; padding: var(--pt-m) 20px var(--pb-m); display: flex; flex-direction: column; gap: var(--ksb-gap-m); }
+  @media (min-width: 900px) { .ksb-wrap { max-width: var(--ksb-max); padding: var(--pt-d) 24px var(--pb-d); gap: var(--ksb-gap-d); } }
+  .ksb-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* ---------- Hero ---------- */
+  .ksb-hero { position: relative; overflow: hidden; }
+  .ksb-hero__art { position: relative; height: var(--hero-h-m); overflow: hidden; }
+  .ksb-hero__art img, .ksb-hero__art video { object-position: var(--hero-pos-m); opacity: var(--hero-op-m, 1); height: calc(100% + var(--hero-crop-m, 0px)); }
+  .ksb-hero__art::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(to bottom, color-mix(in srgb, var(--ksb-bg) var(--hero-cream-m, 0%), transparent) 0%, transparent 50%), rgba(0,0,0,var(--hero-dark-m, 0)); }
+  .ksb-hero__head { position: absolute; left: 0; right: 0; top: 0; z-index: 2; padding: var(--hero-top-m, 14px) 18px 0; text-align: var(--hero-align-m, left); }
+  .ksb-hero__head .ksb-h1 { text-shadow: 0 0 16px rgba(255,250,240,.95), 0 0 6px rgba(255,250,240,.9); }
+  .ksb-hero__cta { position: absolute; left: 18px; right: 18px; top: var(--hero-cta-top-m); z-index: 2; padding: 14px 22px; box-shadow: 0 8px 20px rgba(0,0,0,.28); }
+  .ksb-hero__sub { padding: 18px 20px 26px; }
+  @media (min-width: 900px) {
+    .ksb-hero { min-height: var(--hero-h-d); display: flex; flex-direction: column; }
+    .ksb-hero__art { position: absolute; inset: 0; height: auto; z-index: 0; }
+    .ksb-hero__art img, .ksb-hero__art video { object-position: var(--hero-pos-d); opacity: var(--hero-op-d, 1); height: 100%; }
+    .ksb-hero__art::after { background: linear-gradient(to right, color-mix(in srgb, var(--ksb-bg) var(--hero-cream-d1, 82%), transparent) 0%, color-mix(in srgb, var(--ksb-bg) var(--hero-cream-d2, 62%), transparent) 18%, color-mix(in srgb, var(--ksb-bg) var(--hero-cream-d3, 28%), transparent) 34%, transparent 48%), rgba(0,0,0,var(--hero-dark-d, 0)); }
+    .ksb-hero--center { height: var(--hero-h-d); justify-content: center; }
+    .ksb-hero__head { position: relative; padding: var(--hero-top-d) 24px 0 56px; max-width: 660px; text-align: left; }
+    .ksb-hero__head .ksb-h1 { text-shadow: none; }
+    .ksb-hero__cta { position: relative; left: auto; right: auto; top: auto; align-self: flex-start; margin: var(--hero-cta-gap-d) 0 0 56px; padding: 31px 84px; min-width: 484px; box-shadow: none; }
+    .ksb-hero__sub { position: relative; padding: 18px 24px 0 56px; max-width: 660px; }
+  }
+
+  /* ---------- Biofilm ---------- */
+  .ksb-bio .ksb-wrap > .ksb-p { font-size: var(--ksb-p-m); }
+  .ksb-stages { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .ksb-stage { background: var(--ksb-card); border: 1px solid var(--ksb-line); border-radius: 18px; padding: 8px 8px 12px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 6px 18px rgba(26,26,26,.05); }
+  .ksb-stage__media { aspect-ratio: 1 / 1; border-radius: 14px; overflow: hidden; border: 1px solid var(--ksb-line); }
+  .ksb-stage__time { align-self: flex-start; background: var(--ksb-accent); color: var(--ksb-btn-text); border-radius: 50px; padding: 3px 12px; font: 800 14px/1.3 Poppins, sans-serif; }
+  .ksb-stage__cap { margin: 0 2px; font-size: 13.5px; line-height: 1.45; font-weight: 500; }
+  .ksb-germbox { position: relative; overflow: hidden; border-radius: 24px; border: 1px solid var(--ksb-line); box-shadow: 0 6px 18px rgba(26,26,26,.06); background: var(--ksb-card); }
+  .ksb-germbox__bg { position: absolute; inset: 0; }
+  .ksb-germbox__bg img { object-position: 50% 100%; }
+  .ksb-germbox__shade { position: absolute; left: 0; right: 0; top: 0; height: 55%; background: linear-gradient(to bottom, rgba(26,20,14,.5) 0%, rgba(26,20,14,.2) 60%, rgba(26,20,14,0) 100%); }
+  .ksb-germbox__body { position: relative; padding: 22px 14px 26px; display: flex; flex-direction: column; gap: 20px; }
+  .ksb-germbox__intro { font-size: 15px; line-height: 1.6; font-weight: 600; color: #FFFFFF; text-align: center; text-shadow: 0 1px 3px rgba(0,0,0,.75), 0 0 12px rgba(0,0,0,.35); }
+  .ksb-germs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .ksb-germ { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+  .ksb-germ__disc { width: 100%; max-width: 104px; aspect-ratio: 1 / 1; border-radius: 999px; overflow: hidden; border: 2.5px solid var(--ksb-accent); background: radial-gradient(circle at 40% 35%, #FFFFFF, #F3F8FA 70%); box-shadow: 0 6px 16px rgba(26,26,26,.18); }
+  .ksb-germ__name { background: #FFFFFF; border-radius: 50px; padding: 4px 12px; font-weight: 700; font-size: 14px; color: var(--ksb-ink); box-shadow: 0 2px 8px rgba(26,26,26,.12); }
+  @media (min-width: 900px) {
+    .ksb-bio { isolation: isolate; overflow: hidden; }
+    .ksb-bio__bgd { position: absolute; left: 0; right: 0; bottom: 0; height: 58%; z-index: -1; opacity: .3; -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 42%, #000 78%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0%, #000 42%, #000 78%, transparent 100%); }
+    .ksb-bio__bgd img { object-position: center 70%; }
+    .ksb-bio .ksb-wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; column-gap: 64px; row-gap: 28px; align-items: start; }
+    .ksb-bio .ksb-h2 { grid-column: 1 / -1; grid-row: 1; }
+    .ksb-bio .ksb-stages { grid-column: 1; grid-row: 2 / 5; gap: 18px; }
+    .ksb-bio .ksb-stage__cap { font-size: 15px; }
+    .ksb-bio .ksb-wrap > .ksb-p { grid-column: 2; grid-row: 2; font-size: calc(var(--ksb-p-d) + 6px); line-height: 1.6; }
+    .ksb-bio .ksb-germbox { grid-column: 2; grid-row: 3 / 5; align-self: stretch; background: transparent; border: 0; box-shadow: none; border-radius: 0; overflow: visible; }
+    .ksb-bio .ksb-germbox__bg, .ksb-bio .ksb-germbox__shade { display: none; }
+    .ksb-bio .ksb-germbox__body { padding: 0; gap: 24px; height: 100%; }
+    .ksb-bio .ksb-germbox__intro { color: var(--ksb-body); text-shadow: none; text-align: left; font-size: 23px; line-height: 1.5; }
+    .ksb-bio .ksb-germs { gap: 16px; margin: auto 0; }
+    .ksb-bio .ksb-germ__disc { max-width: 184px; border-width: 3px; }
+    .ksb-bio .ksb-germ__name { font-size: 19px; padding: 6px 16px; }
+  }
+
+  /* ---------- Thirsty ---------- */
+  .ksb-chain { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+  .ksb-chain li { display: flex; align-items: center; gap: 14px; }
+  .ksb-chain__ico { flex: 0 0 52px; height: 52px; border-radius: 999px; overflow: hidden; background: #FFFFFF; border: 2px solid var(--ksb-accent); box-shadow: 0 3px 10px rgba(26,26,26,.08); }
+  .ksb-chain__ico img { object-fit: contain; padding: 8px; }
+  .ksb-chain p { font-size: 15px; line-height: 1.45; color: var(--ksb-body); }
+  .ksb-stat { position: relative; margin: 6px -20px 0; overflow: hidden; }
+  .ksb-stat .ksb-media img, .ksb-stat .ksb-media video { height: auto; -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 86%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 86%, transparent 100%); }
+  .ksb-stat__fade { position: absolute; inset: 0; background: linear-gradient(to right, rgba(244,234,219,.92) 0%, rgba(244,234,219,.7) 30%, rgba(244,234,219,0) 52%); }
+  .ksb-stat__text { position: absolute; left: 20px; top: 22%; width: 42%; display: flex; flex-direction: column; gap: 4px; }
+  .ksb-stat__num { font-weight: 800; font-size: 40px; line-height: 1; letter-spacing: .3px; }
+  .ksb-stat__label { font-weight: 600; font-size: 15px; line-height: 1.35; }
+  .ksb-close { margin: 4px 0 6px; font-weight: 700; font-size: 18px; line-height: 1.45; text-align: center; }
+  @media (min-width: 900px) {
+    .ksb-thirsty .ksb-wrap { max-width: none; padding: var(--pt-d) 0 var(--pb-d) 64px; display: grid; grid-template-columns: minmax(0, 600px) minmax(0, 1fr); column-gap: 56px; row-gap: 24px; align-items: center; }
+    .ksb-thirsty .ksb-h2 { grid-column: 1; grid-row: 1; text-align: left; align-self: end; }
+    .ksb-thirsty .ksb-chain { grid-column: 1; grid-row: 2; gap: 22px; }
+    .ksb-thirsty .ksb-chain li { gap: 20px; }
+    .ksb-thirsty .ksb-chain__ico { flex-basis: 84px; height: 84px; border-width: 2.5px; }
+    .ksb-thirsty .ksb-chain__ico img { padding: 18px; }
+    .ksb-thirsty .ksb-chain p { font-size: 19px; }
+    .ksb-thirsty .ksb-close { grid-column: 1; grid-row: 3; text-align: left; margin: 4px 0 0; font-size: 20px; align-self: start; }
+    .ksb-thirsty .ksb-stat { grid-column: 2; grid-row: 1 / 4; margin: 0; align-self: stretch; height: 100%; min-height: 600px; }
+    .ksb-thirsty .ksb-stat .ksb-media { position: absolute; inset: 0; }
+    .ksb-thirsty .ksb-stat .ksb-media img, .ksb-thirsty .ksb-stat .ksb-media video { position: absolute; inset: 0; width: calc(100% + 10px); height: 100%; object-fit: cover; object-position: 0% 0%; -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 20%, #000 78%, transparent 100%), linear-gradient(to right, transparent 0%, rgba(0,0,0,.55) 22%, #000 45%); -webkit-mask-composite: source-in; mask-image: linear-gradient(to bottom, transparent 0%, #000 20%, #000 78%, transparent 100%), linear-gradient(to right, transparent 0%, rgba(0,0,0,.55) 22%, #000 45%); mask-composite: intersect; }
+    .ksb-thirsty .ksb-stat__fade { display: none; }
+    .ksb-thirsty .ksb-stat__text { top: auto; bottom: 4%; left: 44px; width: auto; max-width: 280px; gap: 8px; }
+    .ksb-thirsty .ksb-stat__num { font-size: 87px; white-space: nowrap; }
+    .ksb-thirsty .ksb-stat__label { font-size: 23px; line-height: 1.3; }
+  }
+
+  /* ---------- Plastic vs KittySpout ---------- */
+  .ksb-vs { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .ksb-vs__col { margin: 0; display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; }
+  .ksb-vs__img { width: 100%; aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden; box-shadow: 0 6px 18px rgba(26,26,26,.10); }
+  .ksb-vs__col--ks .ksb-vs__img { box-shadow: 0 0 0 2.5px var(--ksb-accent), 0 10px 26px rgba(221,153,51,.35); }
+  .ksb-vs__cap { font-weight: 700; font-size: 14px; line-height: 1.3; color: var(--ksb-muted); }
+  .ksb-vs__col--ks .ksb-vs__cap { font-weight: 800; font-size: 15px; color: var(--ksb-ink); }
+  .ksb-vs__badge { position: absolute; left: 50%; top: 40%; transform: translate(-50%, -50%); width: 44px; height: 44px; border-radius: 999px; background: var(--ksb-vsbg); color: var(--ksb-vsfg); display: flex; align-items: center; justify-content: center; font: 800 14px/1 Poppins, sans-serif; border: 3px solid #FFFDF9; letter-spacing: .5px; z-index: 2; }
+  .ksb-table { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--ksb-card); border: 1px solid var(--ksb-line); border-radius: 20px; overflow: hidden; box-shadow: 0 6px 18px rgba(26,26,26,.05); }
+  .ksb-table th { font: 700 11px/1 Poppins, sans-serif; letter-spacing: 1px; text-transform: uppercase; color: var(--ksb-muted); text-align: center; padding: 12px 8px 6px; background: var(--ksb-card); }
+  .ksb-table td { width: 50%; vertical-align: top; padding: 4px 12px 14px; font-size: 14px; line-height: 1.4; }
+  .ksb-table tr:not(:last-child) td { border-bottom: 1px solid #F0E6D6; }
+  .ksb-table .pl { color: var(--ksb-muted); }
+  .ksb-table .ks { background: var(--ksb-ksbg); font-weight: 600; }
+  .ksb-cell { display: flex; gap: 8px; align-items: flex-start; }
+  .ksb-cell svg { flex: 0 0 18px; margin-top: 1px; }
+  @media (min-width: 900px) {
+    .ksb-cmp .ksb-wrap { max-width: 1320px; display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr) minmax(0, 380px); grid-template-rows: auto auto 1fr; grid-template-areas: "h h h" "b t f" "b c f"; column-gap: 36px; row-gap: 16px; align-items: start; }
+    .ksb-cmp .ksb-h2 { grid-area: h; margin-bottom: 12px; }
+    .ksb-cmp .ksb-vs { display: contents; }
+    .ksb-cmp .ksb-vs__col--pl { grid-area: b; }
+    .ksb-cmp .ksb-vs__col--ks { grid-area: f; }
+    .ksb-cmp .ksb-vs__img { border-radius: 22px; }
+    .ksb-cmp .ksb-vs__cap { font-size: 22px; margin-top: 6px; }
+    .ksb-cmp .ksb-vs__badge { grid-area: t; position: relative; left: auto; top: auto; transform: none; align-self: center; justify-self: center; width: 60px; height: 60px; font-size: 17px; box-shadow: 0 4px 14px rgba(26,26,26,.25); }
+    .ksb-cmp .ksb-table { grid-area: t; align-self: start; }
+    .ksb-cmp .ksb-table th { font-size: 13px; padding: 12px 12px 2px; }
+    .ksb-cmp .ksb-table td { font-size: 18px; padding: 6px 24px 14px; }
+    .ksb-cmp .ksb-table td.pl { padding-right: 52px; }
+    .ksb-cmp .ksb-table td.ks { padding-left: 52px; }
+    .ksb-cmp .ksb-cta { grid-area: c; justify-self: stretch; align-self: end; margin: 0 0 52px; padding: 20px 24px; font-size: 18px; }
+  }
+
+  /* ---------- Reviews ---------- */
+  .ksb-tp { display: flex; align-items: center; justify-content: center; gap: 8px 10px; flex-wrap: wrap; font: 400 14px/1.3 "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--ksb-tpink); }
+  .ksb-tp strong { font-size: 18px; font-weight: 700; }
+  .ksb-tp a { color: inherit; }
+  .ksb-tpstars { display: inline-flex; gap: 2px; }
+  .ksb-tpstar { width: 22px; height: 22px; display: inline-flex; align-items: center; justify-content: center; background: var(--ksb-tp); }
+  .ksb-tplogo { display: inline-flex; align-items: center; gap: 3px; font-weight: 700; font-size: 16px; color: var(--ksb-tpink); letter-spacing: -.2px; }
+  .ksb-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+  .ksb-pill { font: 600 13px/1 "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--ksb-tpink); background: #FFFFFF; border: 1px solid #DCDCE6; border-radius: 50px; padding: 10px 16px; min-height: 40px; cursor: pointer; }
+  .ksb-pill[aria-pressed="true"] { background: var(--ksb-tpink); border-color: var(--ksb-tpink); color: #FFFFFF; }
+  .ksb-car { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 20px; padding: 4px 20px 14px; margin: 0 -20px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .ksb-car::-webkit-scrollbar { display: none; }
+  .ksb-rcard { flex: 0 0 80%; scroll-snap-align: start; margin: 0; background: #FFFFFF; border: 1px solid #DCDCE6; border-radius: 8px; padding: 20px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 1px 3px rgba(25,25,25,.08); font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--ksb-tpink); }
+  .ksb-rcard[hidden] { display: none; }
+  .ksb-rcard .ksb-tpstar { width: 20px; height: 20px; }
+  .ksb-rtitle { font-weight: 700; font-size: 16px; line-height: 1.3; }
+  .ksb-rquote { font-size: 14.5px; line-height: 1.55; flex: 1; }
+  .ksb-rname { display: flex; align-items: center; justify-content: space-between; gap: 8px; border-top: 1px solid #EEEEF3; padding-top: 12px; font-size: 13px; }
+  .ksb-rwho { display: flex; flex-direction: column; gap: 3px; }
+  .ksb-rwho strong { font-weight: 700; font-size: 14px; }
+  .ksb-rver { display: inline-flex; align-items: center; gap: 4px; color: #6C6C85; font-size: 12px; }
+  .ksb-rname .ksb-tplogo { font-size: 13px; }
+  .ksb-carnav { display: flex; justify-content: center; gap: 4px; margin-top: -2px; }
+  .ksb-carbtn { width: 44px; height: 44px; border: 0; background: none; padding: 0; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; color: var(--ksb-tpink); }
+  .ksb-carbtn span { width: 32px; height: 32px; border-radius: 999px; border: 1.5px solid #DCDCE6; display: inline-flex; align-items: center; justify-content: center; background: #FFFFFF; }
+  .ksb-carbtn:hover span { border-color: var(--ksb-tp); }
+  @media (min-width: 900px) {
+    .ksb-car { margin: 0; padding: 4px 0 14px; scroll-padding: 0; -webkit-mask-image: linear-gradient(to right, #000 88%, transparent 100%); mask-image: linear-gradient(to right, #000 88%, transparent 100%); }
+    .ksb-rcard { flex-basis: calc((100% - 36px) / 3.4); }
+  }
+
+  /* ---------- FAQ ---------- */
+  .ksb-faq .ksb-wrap { padding-left: 15px; padding-right: 15px; gap: 12px; }
+  @media (min-width: 900px) { .ksb-faq .ksb-wrap { padding-left: 24px; padding-right: 24px; } }
+  .ksb-faq .ksb-h2 { margin-bottom: 6px; }
+  .ksb-acc { background: var(--ksb-card); border-radius: var(--ksb-radius); overflow: hidden; }
+  .ksb-acc summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 12px; padding: 16px 18px; font: 600 16px/1.3 Poppins, sans-serif; min-height: 44px; color: var(--ksb-ink); }
+  .ksb-acc summary::-webkit-details-marker { display: none; }
+  .ksb-acc summary svg { margin-left: auto; flex: 0 0 auto; transition: transform .2s; }
+  .ksb-acc[open] summary svg { transform: rotate(180deg); }
+  .ksb-acc__body { padding: 0 20px 18px; font-size: 14px; line-height: 1.65; color: var(--ksb-body); }
+  @media (min-width: 900px) {
+    .ksb-faq .ksb-wrap { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; align-items: start; padding-left: 24px; padding-right: 24px; }
+    .ksb-faq .ksb-h2 { grid-column: 1 / -1; margin-bottom: 16px; }
+  }
+
+  /* ---------- Signup footer ---------- */
+  .ksb-foot .ksb-wrap { gap: 14px; }
+  .ksb-foot__h { margin: 0; font-weight: 800; font-size: 24px; line-height: 1.2; color: var(--ksb-ink); }
+  .ksb-foot__form { display: flex; gap: 8px; background: #FFFFFF; border-radius: 50px; padding: 6px; margin: 0; }
+  .ksb-foot__form input[type="email"] { flex: 1 1 auto; min-width: 0; border: 0; outline: none; background: transparent; padding: 10px 14px; font: 400 15px Poppins, sans-serif; color: #000000; min-height: 44px; box-shadow: none; }
+  .ksb-foot__form button { background: #000000; color: #FFFFFF; border: 0; border-radius: 50px; padding: 10px 26px; font: 700 15px Poppins, sans-serif; text-transform: uppercase; letter-spacing: 1px; cursor: pointer; min-height: 44px; }
+  .ksb-foot__msg { font-size: 14px; font-weight: 600; }
+  .ksb-foot__small { font-size: 12px; line-height: 1.6; }
+  .ksb-foot__rule { height: 1px; background: rgba(0,0,0,.18); margin: 6px 0; }
+  .ksb-foot__logo { width: var(--logo-w); height: auto; }
+  .ksb-foot nav { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 14px; font-weight: 500; }
+  .ksb-foot nav a { color: var(--ksb-ink); text-decoration: none; }
+  .ksb-foot nav a:hover { text-decoration: underline; }
+  .ksb-foot__pay { width: 100%; max-width: 420px; height: auto; border-radius: 4px; }
+  @media (min-width: 900px) {
+    .ksb-foot .ksb-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr); column-gap: 56px; row-gap: 12px; align-items: start; }
+    .ksb-foot__l { grid-column: 1; display: flex; flex-direction: column; gap: 12px; }
+    .ksb-foot__rule { grid-column: 2; width: 1px; height: 100%; margin: 0; }
+    .ksb-foot__r { grid-column: 3; display: flex; flex-direction: column; gap: 12px; }
+    .ksb-foot__h { font-size: 30px; }
+  }
+  @media (max-width: 899px) { .ksb-foot__l, .ksb-foot__r { display: flex; flex-direction: column; gap: 14px; } }
+</style><div id="ksb-template--28376790335708__lp1_top" class="ksb" data-ksb><section class="ksb-panel ksb-hero ksb-hero--center" style="--hero-crop-m: 36px; --hero-top-m: 12px; --hero-align-m: center; --hero-op-m: 0.88; --hero-op-d: 1.0; --hero-dark-m: 0.05; --hero-dark-d: 0.0; --hero-cream-m: 45%; --hero-cream-d1: 82%; --hero-cream-d2: 62%; --hero-cream-d3: 28%; --hero-h-m: 315px; --hero-h-d: 680px; --hero-cta-top-m: 220px; --hero-top-d: 0px; --hero-cta-gap-d: 24px; --hero-pos-m: 50% 62%; --hero-pos-d: center center; background: #F5F0E8;" >
+          <figure class="ksb-hero__art" style="margin: 0;">
+            <div class="ksb-media"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-hero-desktop-v2.jpg?v=1797176596" alt="Anime-Illustration: ein Katzennapf voller Cartoon-Bakterien." srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-hero-desktop-v2.jpg?v=1797176596 2880w" width="2400" height="1133" loading="eager" class="ksb-d" fetchpriority="high" sizes="100vw"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-bowl-bg.jpg?v=1797176596" alt="Anime-Illustration: ein Katzennapf voller Cartoon-Bakterien." srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-bowl-bg.jpg?v=1797176596 1020w" width="1200" height="724" loading="eager" class="ksb-m" fetchpriority="high" sizes="100vw"></div>
+          </figure>
+          <div class="ksb-hero__head">
+            <h1 class="ksb-h1">Das Schrubben des Napfs <span class="ksb-mark">macht Ihre Katze krank</span></h1>
+          </div><a href="#buy" class="ksb-cta ksb-hero__cta">Sauberes Wasser für meine Katze</a></section><section class="ksb-panel ksb-bio" style="--pt-m: 32px; --pb-m: 40px; --pt-d: 44px; --pb-d: 48px; background: linear-gradient(to bottom, #F5F0E8 0px, #FFFAF3 160px, #FFFAF3 100%);" ><div class="ksb-bio__bgd ksb-media" aria-hidden="true"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-bowl-bg.jpg?v=1797176596" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-bowl-bg.jpg?v=1797176596 1020w" width="2000" height="1206" loading="lazy" class="ksb-d" sizes="100vw"></div><div class="ksb-wrap">
+            <h2 class="ksb-h2">Der Schleim im Napf heißt <span class="ksb-mark">Biofilm</span></h2><div class="ksb-p"><p>Biofilm ist eine Bakterienschicht, die am Napf Ihrer Katze haftet und sich mit einem schützenden Schleim überzieht. Schrubben entfernt das meiste davon, aber je mehr Sie schrubben, desto mehr Platz schaffen Sie für Bakterien, die sich verstecken und nachwachsen, sobald Sie den Napf wieder füllen.</p></div><ol class="ksb-stages"><li class="ksb-stage">
+                    <div class="ksb-stage__media"><div class="ksb-media"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-stage-1.png?v=1797176596" alt="Ein sauberer Napf mit frischem, glitzerndem Wasser" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-stage-1.png?v=1797176596 800w" width="600" height="600" loading="lazy" sizes="(min-width: 900px) 280px, 45vw"></div></div><p class="ksb-stage__time">0h</p><p class="ksb-stage__cap">Frisches Wasser, sauberer Napf.</p></li><li class="ksb-stage">
+                    <div class="ksb-stage__media"><div class="ksb-media"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-stage-2.png?v=1797176596" alt="Winzige Bakterien gelangen in den Wassernapf" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-stage-2.png?v=1797176596 800w" width="600" height="600" loading="lazy" sizes="(min-width: 900px) 280px, 45vw"></div></div><p class="ksb-stage__time">6h</p><p class="ksb-stage__cap">Bakterien aus dem Maul Ihrer Katze, aus dem Futter und aus der Luft setzen sich fest.</p></li><li class="ksb-stage">
+                    <div class="ksb-stage__media"><div class="ksb-media"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-stage-3.png?v=1797176596" alt="Bakterien haften unter einem dünnen Schleim an den Napfwänden" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-stage-3.png?v=1797176596 800w" width="600" height="600" loading="lazy" sizes="(min-width: 900px) 280px, 45vw"></div></div><p class="ksb-stage__time">12h</p><p class="ksb-stage__cap">Sie haften am Napf und bilden einen schleimigen Schutzschild.</p></li><li class="ksb-stage">
+                    <div class="ksb-stage__media"><div class="ksb-media"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-stage-4.png?v=1797176596" alt="Ein schleimiger Film überzieht den Napf erneut" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-stage-4.png?v=1797176596 800w" width="600" height="600" loading="lazy" sizes="(min-width: 900px) 280px, 45vw"></div></div><p class="ksb-stage__time">24h</p><p class="ksb-stage__cap">Der Film ist zurück, auch wenn Sie gestern geschrubbt haben.</p></li></ol>
+            <div class="ksb-germbox"><div class="ksb-germbox__bg ksb-media" aria-hidden="true"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-bowl-bg.jpg?v=1797176596" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-bowl-bg.jpg?v=1797176596 1020w" width="1200" height="724" loading="lazy" sizes="100vw"></div><div class="ksb-germbox__shade" aria-hidden="true"></div>
+              <div class="ksb-germbox__body"><p class="ksb-germbox__intro">Futternäpfe gehören zu den 10 keimreichsten Gegenständen im Haushalt (NSF International). Forscher fanden:</p><div class="ksb-germs"><figure class="ksb-germ">
+                        <div class="ksb-germ__disc"><div class="ksb-media"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-germ-1.png?v=1797176596" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-germ-1.png?v=1797176596 512w" width="400" height="400" loading="lazy"></div></div>
+                        <figcaption class="ksb-germ__name">E. coli</figcaption>
+                      </figure><figure class="ksb-germ">
+                        <div class="ksb-germ__disc"><div class="ksb-media"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-germ-2.png?v=1797176596" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-germ-2.png?v=1797176596 512w" width="400" height="400" loading="lazy"></div></div>
+                        <figcaption class="ksb-germ__name">Staph</figcaption>
+                      </figure><figure class="ksb-germ">
+                        <div class="ksb-germ__disc"><div class="ksb-media"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-germ-3.png?v=1797176596" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-germ-3.png?v=1797176596 512w" width="400" height="400" loading="lazy"></div></div>
+                        <figcaption class="ksb-germ__name">Hefen &amp; Schimmel</figcaption>
+                      </figure></div>
+              </div>
+            </div>
+          </div>
+        </section><section class="ksb-panel ksb-thirsty" style="--pt-m: 36px; --pb-m: 0px; --pt-d: 40px; --pb-d: 40px; background: linear-gradient(to bottom, #FFFAF3 0px, #F4EADB 120px, #F4EADB 100%);" >
+          <div class="ksb-wrap">
+            <h2 class="ksb-h2">Wie ein schleimiger Napf Ihre Katze <span class="ksb-mark">durstig</span> lässt</h2>
+            <ol class="ksb-chain"><li>
+                    <span class="ksb-chain__ico" aria-hidden="true"><span class="ksb-media"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-step-1.png?v=1797176596" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-step-1.png?v=1797176596 512w" width="200" height="200" loading="lazy"></span></span>
+                    <p><strong>Der Napf wird schleimig</strong>, wenn sich Biofilm im Napf Ihrer Katze bildet.</p>
+                  </li><li>
+                    <span class="ksb-chain__ico" aria-hidden="true"><span class="ksb-media"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-step-2.png?v=1797176596" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-step-2.png?v=1797176596 512w" width="200" height="200" loading="lazy"></span></span>
+                    <p><strong>Katzen haben empfindliche Nasen</strong> und merken, dass das Wasser komisch riecht.</p>
+                  </li><li>
+                    <span class="ksb-chain__ico" aria-hidden="true"><span class="ksb-media"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-step-3.png?v=1797176596" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-step-3.png?v=1797176596 512w" width="200" height="200" loading="lazy"></span></span>
+                    <p><strong>Sie trinken nur ein paar Schlucke</strong>, bevor sie weggehen.</p>
+                  </li><li>
+                    <span class="ksb-chain__ico" aria-hidden="true"><span class="ksb-media"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-step-4.png?v=1797176596" alt="" srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-step-4.png?v=1797176596 512w" width="200" height="200" loading="lazy"></span></span>
+                    <p><strong>Ihre Nieren beginnen zu leiden</strong>, durch die zusätzliche Belastung bei zu geringer Wasseraufnahme.</p>
+                  </li></ol>
+            <figure class="ksb-stat" style="margin-bottom: 4px;">
+              <div class="ksb-media"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-sad-cat.jpg?v=1797176596" alt="Anime-Illustration: ein trauriger orangefarbener Tigerkater neben einem Napf voller Cartoon-Bakterien." srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-sad-cat.jpg?v=1797176596 1028w" width="1800" height="1768" loading="lazy" class="ksb-d" sizes="60vw"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-sad-cat.jpg?v=1797176596" alt="Anime-Illustration: ein trauriger orangefarbener Tigerkater neben einem Napf voller Cartoon-Bakterien." srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-sad-cat.jpg?v=1797176596 1028w" width="1200" height="1179" loading="lazy" class="ksb-m" sizes="100vw"></div>
+              <div class="ksb-stat__fade" aria-hidden="true"></div>
+              <figcaption class="ksb-stat__text"><p class="ksb-stat__num">1 von 3</p><p class="ksb-stat__label">Katzen erkrankt an den Nieren.</p></figcaption>
+            </figure><p class="ksb-close">Fester schrubben löst das nicht. Sauberes, fließendes Wasser schon, und <span class="ksb-mark">ein Trinkbrunnen ist der richtige Weg.</span></p></div>
+        </section><section class="ksb-panel ksb-cmp" style="--pt-m: 8px; --pb-m: 40px; --pt-d: 36px; --pb-d: 28px; background: linear-gradient(to bottom, #F4EADB 0px, #FFFDF9 120px, #FFFDF9 100%);" >
+          <div class="ksb-wrap">
+            <h2 class="ksb-h2">In zerkratztem Kunststoff <span class="ksb-mark">nisten sich Bakterien ein</span></h2>
+            <div class="ksb-vs">
+              <figure class="ksb-vs__col ksb-vs__col--pl">
+                <div class="ksb-vs__img"><div class="ksb-media"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-plastic-bowl.jpg?v=1797176596" alt="Ein Plastik-Katzennapf voller Cartoon-Bakterien." srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-plastic-bowl.jpg?v=1797176596 720w" width="800" height="1000" loading="lazy" sizes="(min-width: 900px) 380px, 45vw"></div></div>
+                <figcaption class="ksb-vs__cap">Plastiknapf oder -brunnen</figcaption>
+              </figure><span class="ksb-vs__badge" aria-hidden="true">VS</span><figure class="ksb-vs__col ksb-vs__col--ks">
+                <div class="ksb-vs__img"><div class="ksb-media"><img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-fountain.jpg?v=1797176596" alt="Ein glänzender KittySpout-Edelstahlbrunnen mit sauberem, fließendem Wasser." srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/lp1-biofilm-fountain.jpg?v=1797176596 456w" width="800" height="1000" loading="lazy" sizes="(min-width: 900px) 380px, 45vw"></div></div>
+                <figcaption class="ksb-vs__cap">KittySpout</figcaption>
+              </figure>
+            </div>
+            <table class="ksb-table">
+              <caption class="ksb-sr">Plastiknapf oder -brunnen im Vergleich mit KittySpout</caption>
+              <tbody><tr><th scope="colgroup" colspan="2">Oberfläche</th></tr><tr>
+                      <td class="pl"><span class="ksb-cell"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#E9D9D4"/><path d="M8 8l8 8M16 8l-8 8" stroke="#A4483A" stroke-width="2.4" stroke-linecap="round"/></svg><span><span class="ksb-sr">Plastiknapf oder -brunnen: </span>Verkratzt bei jeder Wäsche</span></span></td>
+                      <td class="ks"><span class="ksb-cell"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#DD9933"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="ksb-sr">KittySpout: </span>Glatter 304-Edelstahl</span></span></td>
+                    </tr><tr><th scope="colgroup" colspan="2">Wasser</th></tr><tr>
+                      <td class="pl"><span class="ksb-cell"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#E9D9D4"/><path d="M8 8l8 8M16 8l-8 8" stroke="#A4483A" stroke-width="2.4" stroke-linecap="round"/></svg><span><span class="ksb-sr">Plastiknapf oder -brunnen: </span>Steht zwischen dem Nachfüllen still</span></span></td>
+                      <td class="ks"><span class="ksb-cell"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#DD9933"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="ksb-sr">KittySpout: </span>Fließt ständig durch einen dreischichtigen Filter</span></span></td>
+                    </tr><tr><th scope="colgroup" colspan="2">Was Katzen bekommen</th></tr><tr>
+                      <td class="pl"><span class="ksb-cell"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#E9D9D4"/><path d="M8 8l8 8M16 8l-8 8" stroke="#A4483A" stroke-width="2.4" stroke-linecap="round"/></svg><span><span class="ksb-sr">Plastiknapf oder -brunnen: </span>Abgestandenes Wasser, das sie meiden</span></span></td>
+                      <td class="ks"><span class="ksb-cell"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#DD9933"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="ksb-sr">KittySpout: </span>Frisches, fließendes Wasser, das sie anzieht</span></span></td>
+                    </tr></tbody>
+            </table><a href="#buy" class="ksb-cta" style="margin-top: 4px;">Meinen Trinkbrunnen holen</a></div>
+        </section><section class="ksb-panel ksb-rv" style="--pt-m: 36px; --pb-m: 40px; --pt-d: 36px; --pb-d: 44px; background: linear-gradient(to bottom, #FFFDF9 0px, #F5F0E8 120px, #F5F0E8 100%);" data-ksb-reviews >
+          <div class="ksb-wrap">
+            <h2 class="ksb-h2">Katzeneltern <span class="ksb-mark">sehen den Unterschied</span></h2><p class="ksb-tp">
+                <strong>Gut</strong>
+                <span class="ksb-tpstars" role="img" aria-label="Mit 4,3 von 5 auf Trustpilot bewertet"><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar" style="background: linear-gradient(to right, var(--ksb-tp) 0%, var(--ksb-tp) 30%, #DCDCE6 30%);"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span></span>
+                <span><a href="https://www.trustpilot.com/review/kittyspout.com" target="_blank" rel="noopener"><u>10.929 Bewertungen</u></a> auf</span>
+                <span class="ksb-tplogo"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00B67A" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg>Trustpilot</span>
+              </p><div class="ksb-pills" role="group" aria-label="Bewertungsthemen"><button type="button" class="ksb-pill" aria-pressed="true" data-ksb-pill="1">Trinkt mehr Wasser</button><button type="button" class="ksb-pill" aria-pressed="false" data-ksb-pill="2">Tierärztlich geprüft</button><button type="button" class="ksb-pill" aria-pressed="false" data-ksb-pill="3">Nieren- &amp; Harnwegsgesundheit</button></div><div class="ksb-car" role="region" aria-roledescription="carousel" aria-label="Kundenbewertungen" tabindex="0" data-ksb-car><figure class="ksb-rcard" data-ksb-topics=",1,3," >
+                    <p class="ksb-tpstars" role="img" aria-label="Mit 5 von 5 Sternen bewertet"><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span></p><p class="ksb-rtitle">Minnie liebt ihren KittySpout-Trinkbrunnen</p><blockquote class="ksb-rquote">„Minnie liebt ihren KittySpout-Trinkbrunnen. Wir haben ihn gekauft, damit sie mehr trinkt, und es hat funktioniert. Ihr letztes Blutbild zeigte eine Verbesserung ihrer Nierenfunktion. Ich bin so froh, dass wir in ihre Gesundheit investiert haben.“</blockquote>
+                    <figcaption class="ksb-rname">
+                      <span class="ksb-rwho"><strong>Carole</strong><span class="ksb-rver"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#6C6C85"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Verifiziert · 09/26</span></span><span class="ksb-tplogo"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00B67A" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg>Trustpilot</span></figcaption>
+                  </figure><figure class="ksb-rcard" data-ksb-topics=",2,3," >
+                    <p class="ksb-tpstars" role="img" aria-label="Mit 5 von 5 Sternen bewertet"><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span></p><p class="ksb-rtitle">Hat unserem Kater bei Harnwegsproblemen wirklich geholfen</p><blockquote class="ksb-rquote">„Unser flauschiger Kerl hatte kürzlich einen Blasenverschluss, also haben wir den Kitty Spout auf Empfehlung unseres Tierarztes bestellt. Er hat ihn direkt aus der Verpackung geliebt und trinkt jetzt regelmäßig viel mehr sauberes, gefiltertes Wasser als früher! Fantastisches Produkt“</blockquote>
+                    <figcaption class="ksb-rname">
+                      <span class="ksb-rwho"><strong>Markierung</strong><span class="ksb-rver"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#6C6C85"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Verifiziert · 04/26</span></span><span class="ksb-tplogo"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00B67A" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg>Trustpilot</span></figcaption>
+                  </figure><figure class="ksb-rcard" data-ksb-topics=",1,2,3," >
+                    <p class="ksb-tpstars" role="img" aria-label="Mit 5 von 5 Sternen bewertet"><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span></p><p class="ksb-rtitle">Ich habe mir immer Sorgen gemacht, dass meine Katze nicht …</p><blockquote class="ksb-rquote">„Ich habe mir immer Sorgen gemacht, dass meine Katze nicht genug trinkt, obwohl ich ihr jeden Tag frisches Wasser gegeben habe. Der Tierarzt sprach von möglichen Nierenproblemen. Mit 12 war das ein Thema. Seit ich einen Trinkbrunnen gekauft habe, sehe ich meine Katze regelmäßig trinken. Sie genießt das fließende Wasser, der Tierarzt ist zufrieden, die Katze ist glücklicher und Katzenmama ist sehr erleichtert“</blockquote>
+                    <figcaption class="ksb-rname">
+                      <span class="ksb-rwho"><strong>Hilda W.</strong><span class="ksb-rver"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#6C6C85"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Verifiziert · 07/26</span></span><span class="ksb-tplogo"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00B67A" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg>Trustpilot</span></figcaption>
+                  </figure><figure class="ksb-rcard" data-ksb-topics=",1,2," >
+                    <p class="ksb-tpstars" role="img" aria-label="Mit 5 von 5 Sternen bewertet"><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span></p><p class="ksb-rtitle">Seit wir den Kittyspout haben, trinkt unsere Katze unglaublich viel Wasser</p><blockquote class="ksb-rquote">„Seit wir den Kittyspout als Weihnachtsgeschenk bekommen haben, trinkt unsere Katze sehr viel Wasser. Ich liebe es zu sehen, wie sie ihre Pfote durch das fließende Wasser zieht und dann noch einmal trinkt. Der Tierarzt sagt, sie ist nicht mehr dehydriert. Das war definitiv ein Volltreffer!“</blockquote>
+                    <figcaption class="ksb-rname">
+                      <span class="ksb-rwho"><strong>Michelle W.</strong><span class="ksb-rver"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#6C6C85"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Verifiziert · 05/26</span></span><span class="ksb-tplogo"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00B67A" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg>Trustpilot</span></figcaption>
+                  </figure><figure class="ksb-rcard" data-ksb-topics=",1,3," >
+                    <p class="ksb-tpstars" role="img" aria-label="Mit 5 von 5 Sternen bewertet"><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span><span class="ksb-tpstar"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="#FFFFFF" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg></span></p><p class="ksb-rtitle">Ein gesünderes, glücklicheres, energiegeladenes Kraftpaket</p><blockquote class="ksb-rquote">„Mein Kater trinkt täglich mehr Wasser. Sein Fell ist gesünder und glänzender als je zuvor. Sein Energielevel ist gestiegen, und ich habe bemerkt, dass sein Urin deutlich weniger riecht.“</blockquote>
+                    <figcaption class="ksb-rname">
+                      <span class="ksb-rwho"><strong>Shawn L.</strong><span class="ksb-rver"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#6C6C85"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Verifiziert · 10/26</span></span><span class="ksb-tplogo"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00B67A" d="M12 2.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.7l7.1-.6z"/></svg>Trustpilot</span></figcaption>
+                  </figure></div><div class="ksb-carnav">
+                <button type="button" class="ksb-carbtn" aria-label="Vorherige Bewertung" data-ksb-step="-1"><span><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+                <button type="button" class="ksb-carbtn" aria-label="Nächste Bewertung" data-ksb-step="1"><span><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+              </div></div>
+        </section><div id="buy" style="position: relative; top: -0px;" ></div></div>
+
+<script>
+  (function () {
+    var root = document.getElementById('ksb-template--28376790335708__lp1_top');
+    if (!root || root.dataset.ksbReady) return;
+    root.dataset.ksbReady = '1';
+    root.querySelectorAll('[data-ksb-reviews]').forEach(function (panel) {
+      var car = panel.querySelector('[data-ksb-car]');
+      if (!car) return;
+      panel.querySelectorAll('[data-ksb-step]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var card = car.querySelector('.ksb-rcard:not([hidden])');
+          var w = card ? card.getBoundingClientRect().width + 12 : car.clientWidth * 0.8;
+          car.scrollBy({ left: Number(btn.dataset.ksbStep) * w, behavior: 'smooth' });
+        });
+      });
+      var pills = panel.querySelectorAll('[data-ksb-pill]');
+      function show(n) {
+        pills.forEach(function (p) { p.setAttribute('aria-pressed', p.dataset.ksbPill === n ? 'true' : 'false'); });
+        var any = false;
+        car.querySelectorAll('.ksb-rcard').forEach(function (c) {
+          var t = c.dataset.ksbTopics || ',,';
+          var match = t === ',,' || t.indexOf(',' + n + ',') !== -1;
+          c.hidden = !match;
+          if (match) any = true;
+        });
+        if (!any) car.querySelectorAll('.ksb-rcard').forEach(function (c) { c.hidden = false; });
+        car.scrollTo({ left: 0 });
+      }
+      pills.forEach(function (p) { p.addEventListener('click', function () { show(p.dataset.ksbPill); }); });
+      if (pills.length) show(pills[0].dataset.ksbPill);
+    });
+  })();
+</script>
+
+
+</div>{% endraw %}

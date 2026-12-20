@@ -1,0 +1,655 @@
+{% raw %}<div id="shopify-section-template--28576896843996__lp5_bottom" class="shopify-section kw3-section"><style>
+  
+  
+header.site-header, .site-header, .header-wrapper, .header-sticky-wrapper,
+    .shopify-section-group-header-group sticky-header { display: none !important; }
+    .main-content { padding-top: 0 !important; margin-top: 0 !important; }
+  
+  
+  /* A hidden store popup can still lock scrolling (SOP §17.6). */
+  html, body { overflow: visible !important; position: static !important; inset: auto !important; }
+
+  #kw3-template--28576896843996__lp5_bottom {
+    --kw3-ink: #1A1A1A;
+    --kw3-muted: #555555;
+    --kw3-accent: #DD9933;
+    --kw3-accent-h: #C4872D;
+    --kw3-btn-text: #1A1A1A;
+    --kw3-btn-shadow: rgba(221, 153, 51, 0.28);
+    --kw3-cream: #FDF3E3;
+    --kw3-star: #DD9933;
+    --kw3-star-off: #D6D3CC;
+    --kw3-h2-m: 32px;
+    --kw3-h2-d: 52px;
+    --kw3-h2-w: 800;
+    --kw3-btn-m: 17px;
+    --kw3-btn-d: 17px;
+    --kw3-btn-r: 60px;
+    --kw3-btn-h: 56px;
+    --kw3-max: 1240px;
+    --kw3-side-m: 20px;
+    --kw3-side-d: 48px;
+    background: #FFFFFF;
+    color: var(--kw3-ink);
+    font-family: Poppins, system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-wrap: break-word;
+    overflow-x: clip;
+    padding-top: 0px;
+    padding-bottom: 0px;
+  }
+  #kw3-template--28576896843996__lp5_bottom *, #kw3-template--28576896843996__lp5_bottom *::before, #kw3-template--28576896843996__lp5_bottom *::after { box-sizing: border-box; }
+  #kw3-template--28576896843996__lp5_bottom h1, #kw3-template--28576896843996__lp5_bottom h2, #kw3-template--28576896843996__lp5_bottom h3, #kw3-template--28576896843996__lp5_bottom p, #kw3-template--28576896843996__lp5_bottom figure, #kw3-template--28576896843996__lp5_bottom blockquote, #kw3-template--28576896843996__lp5_bottom figcaption { margin: 0; padding: 0; }
+  #kw3-template--28576896843996__lp5_bottom h1, #kw3-template--28576896843996__lp5_bottom h2, #kw3-template--28576896843996__lp5_bottom h3 { font-family: inherit; text-transform: none; color: inherit; }
+  #kw3-template--28576896843996__lp5_bottom blockquote { border: 0; background: none; font-family: inherit; font-style: normal; font-weight: 400; letter-spacing: normal; text-align: inherit; color: inherit; quotes: none; }
+  #kw3-template--28576896843996__lp5_bottom blockquote::before, #kw3-template--28576896843996__lp5_bottom blockquote::after { content: none; }
+  #kw3-template--28576896843996__lp5_bottom img { max-width: 100%; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-wrap { max-width: var(--kw3-max); margin: 0 auto; padding-left: var(--kw3-side-m); padding-right: var(--kw3-side-m); }
+  /* One colour per section; the change to the next section's colour is a gradient (Juan, 2026-11-25). */
+  #kw3-template--28576896843996__lp5_bottom .kw3-panel { background: linear-gradient(to bottom, var(--f-from, var(--bg)) 0, var(--bg) var(--ft-m, 0px), var(--bg) calc(100% - var(--fb-m, 0px)), var(--f-to, var(--bg)) 100%); color: var(--ink, inherit); padding-top: var(--pt-m); padding-bottom: var(--pb-m); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-after { height: var(--after-m); background: linear-gradient(to bottom, var(--after-from), var(--after-to)); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-h2 { font-weight: var(--kw3-h2-w); font-size: var(--kw3-h2-m); line-height: 1.08; letter-spacing: -.03em; text-align: center; margin-left: auto; margin-right: auto; max-width: var(--h2-max, none); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-mark { color: var(--mark); text-decoration: underline; text-decoration-thickness: .09em; text-underline-offset: .16em; text-decoration-color: var(--mark-line); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-head { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 16px; margin-bottom: var(--head-gap-m, 32px); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-sub { font-size: var(--sub-m, 16px); line-height: 1.6; color: var(--sub-ink, var(--kw3-muted)); max-width: 600px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-tag { display: inline-block; padding: 7px 14px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; line-height: 1.3; background: var(--tag-bg); color: var(--tag-ink); }
+
+  /* Buttons */
+  #kw3-template--28576896843996__lp5_bottom .kw3-btn {
+    display: inline-flex; align-items: center; justify-content: center; text-align: center; gap: 10px;
+    min-height: var(--kw3-btn-h); padding: 8px 34px; border-radius: var(--kw3-btn-r);
+    background: var(--kw3-accent); color: var(--kw3-btn-text);
+    font-family: inherit; font-weight: 700; font-size: var(--kw3-btn-m); line-height: 1.2;
+    letter-spacing: .01em; text-transform: none; word-spacing: normal; text-decoration: none;
+    border: 0; cursor: pointer; box-shadow: 0 10px 24px var(--kw3-btn-shadow); transition: background .15s;
+  }
+  #kw3-template--28576896843996__lp5_bottom .kw3-btn:hover, #kw3-template--28576896843996__lp5_bottom .kw3-btn:focus-visible { background: var(--kw3-accent-h); color: var(--kw3-btn-text); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cta { display: flex; justify-content: center; margin-top: var(--cta-gap-m, 32px); }
+
+  /* Stars: a grey row with a coloured row clipped over it, so 4.3 can show as 4.3 */
+  #kw3-template--28576896843996__lp5_bottom .kw3-stars { position: relative; display: inline-block; color: var(--kw3-star-off); letter-spacing: 2px; line-height: 1; white-space: nowrap; font-size: var(--star-size, 18px); font-family: Arial, sans-serif; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-stars::after { content: "★★★★★"; position: absolute; left: 0; top: 0; width: var(--fill, 100%); overflow: hidden; color: var(--star, var(--kw3-star)); }
+
+  /* Photo slots */
+  #kw3-template--28576896843996__lp5_bottom .kw3-ph { width: 100%; height: 100%; min-height: 140px; border: 2px dashed #C9C9C1; background: #EEEEEA; color: #555555; display: flex; align-items: center; justify-content: center; padding: 16px; text-align: center; font-size: 14px; font-weight: 600; line-height: 1.4; border-radius: inherit; }
+
+  /* HERO */
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero { background: var(--hero-bg); color: var(--hero-ink); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__grid { display: flex; flex-direction: column; gap: var(--hero-gap-m); padding-top: var(--pt-m); padding-bottom: var(--pb-m); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__h1 { font-weight: var(--h1-w); font-size: var(--h1-m); line-height: 1.06; letter-spacing: -.03em; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__h1 .kw3-mark { white-space: nowrap; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__img { position: relative; margin: 0 calc(var(--kw3-side-m) * -1); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__arch { position: relative; overflow: hidden; aspect-ratio: 1 / var(--hero-ratio-m); background: var(--hero-img-bg); border-radius: var(--hero-r-top-m) var(--hero-r-top-m) var(--hero-r-bot-m) var(--hero-r-bot-m); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__arch img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--hero-pos); transform: translateY(calc(var(--hero-shift-m) * -1)); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__fade { position: absolute; left: 0; right: 0; top: 0; height: var(--hero-fade-m); background: linear-gradient(var(--hero-bg), var(--hero-bg-0)); pointer-events: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__fade-b { position: absolute; left: 0; right: 0; bottom: 0; height: var(--hero-fade-b-m); background: linear-gradient(var(--hero-bg-0), var(--hero-bg-85) 60%, var(--hero-bg) calc(100% - var(--hero-shift-m))); pointer-events: none; }
+  /* Mobile option: no dark band. A second copy of the same picture, stretched from the strip above the fountain,
+     fills the space behind the headline, so the colour there always matches the frame showing (Juan, 2026-11-25). */
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__tint { display: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-m { overflow: hidden; isolation: isolate; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-m .kw3-hero__arch { background: transparent; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-m .kw3-hero__tint { display: block; position: absolute; left: 0; right: 0; bottom: calc(100% - 1px); height: 900px; overflow: hidden; z-index: -1; pointer-events: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__tint img { position: absolute; left: 0; top: calc(100% - 1px); display: block; width: 100%; max-width: none; height: auto; aspect-ratio: 1 / var(--hero-ratio-m); object-fit: cover; object-position: var(--hero-pos); transform-origin: 50% var(--hero-shift-m); transform: translateY(calc(var(--hero-shift-m) * -1)) scaleY(var(--hero-tint-k)); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-m .kw3-hero__h1 .kw3-mark { color: var(--mark-m); text-decoration-color: var(--mark-line-m); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero--auto-m .kw3-hero__t { mix-blend-mode: difference; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__ring { position: absolute; right: 14px; top: -30px; width: var(--ring-m); height: var(--ring-m); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__ring--off-m { display: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__meta { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  /* Mobile option: the stars line and the button sit over the bottom of the picture (Juan, 2026-11-25). */
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero--over-m .kw3-hero__meta { margin-top: calc((var(--hero-over-m) + var(--hero-gap-m)) * -1); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__rate { display: flex; align-items: center; gap: 12px; color: var(--hero-soft); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__rate .kw3-stars { --star-size: 22px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__rate-t { display: flex; flex-direction: column; gap: 2px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__sold { font-size: 15px; font-weight: 700; color: var(--hero-ink); line-height: 1.2; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__sold--off-m { display: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__rating { font-size: var(--rate-m); line-height: 1.2; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__rating a { color: inherit; text-decoration: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-hero__meta .kw3-btn { width: 100%; }
+
+  /* BELT */
+  #kw3-template--28576896843996__lp5_bottom .kw3-belt { background: var(--bg); color: var(--ink); padding: var(--pt-m) 0 var(--pb-m); overflow: hidden; font-weight: 700; font-size: var(--belt-m); letter-spacing: .02em; line-height: 1.3; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-belt__row { display: flex; white-space: nowrap; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-belt__set { display: flex; flex: none; gap: var(--belt-gap-m); padding-right: var(--belt-gap-m); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-belt--run .kw3-belt__row { width: max-content; animation: kw3-belt-template--28576896843996__lp5_bottom var(--belt-speed) linear infinite; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-belt:not(.kw3-belt--run) .kw3-belt__row { justify-content: flex-start; padding-left: var(--kw3-side-m); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-belt:not(.kw3-belt--run) .kw3-belt__set + .kw3-belt__set { display: none; }
+  @keyframes kw3-belt-template--28576896843996__lp5_bottom { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* PRESS ("Loved by" + logos): same look as the store's ks-lander-trust-strip, with a label and any number of logos */
+  #kw3-template--28576896843996__lp5_bottom .kw3-press { background: var(--bg); padding: var(--pt-m) 0 var(--pb-m); border-bottom: var(--rule-w) solid var(--rule); overflow: hidden; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-press__label { text-align: center; font-size: var(--pl-m); font-weight: 700; letter-spacing: .14em; text-transform: uppercase; line-height: 1.3; color: var(--label); margin-bottom: var(--pl-gap); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-press__row { display: flex; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-press__set { display: flex; flex: none; align-items: center; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-press__item { flex: 0 0 var(--tile-m); display: flex; align-items: center; justify-content: center; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-press__item img { display: block; width: 100%; height: var(--logo-m); object-fit: contain; filter: var(--logo-filter); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-press__item span { font-size: 13px; font-weight: 800; letter-spacing: -.04em; white-space: nowrap; color: var(--label); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-press--run .kw3-press__row { width: max-content; animation: kw3-press-template--28576896843996__lp5_bottom var(--press-speed) linear infinite; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-press:not(.kw3-press--run) .kw3-press__row { overflow-x: auto; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-press:not(.kw3-press--run) .kw3-press__set + .kw3-press__set { display: none; }
+  @keyframes kw3-press-template--28576896843996__lp5_bottom { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* INTRO */
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 16px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro__img { grid-column: 1 / -1; grid-row: 1; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro__circle { border-radius: 50%; background: var(--circle-bg); aspect-ratio: 1 / 1; overflow: hidden; max-width: var(--circle-m); margin: 0 auto; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro__circle img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro__col { display: contents; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-co { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; text-align: left; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-co__dot { width: 14px; height: 14px; border-radius: 50%; background: var(--dot); box-shadow: 0 0 0 6px var(--dot-ring); margin: 6px 0 4px 6px; }
+  /* An icon in a ring in place of the dot (Juan, 2026-11-25). */
+  #kw3-template--28576896843996__lp5_bottom .kw3-co__dot.kw3-co__dot--icon { width: var(--ico); height: var(--ico); background: var(--ico-bg); box-shadow: none; border: var(--ico-bw) solid var(--ico-line); color: var(--ico-ink); display: flex; align-items: center; justify-content: center; margin: 0 0 6px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-co__dot--icon svg { display: block; width: 56%; height: 56%; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-co__t { font-size: var(--co-t-m); font-weight: 700; line-height: 1.3; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-co__p { font-size: var(--co-p-m); line-height: 1.5; color: var(--kw3-muted); }
+
+  /* Diagram option: the photo with no circle, bigger, and a line from each callout to its part (Juan, 2026-11-25).
+     The lines are drawn by the small script at the bottom from each callout's dot to its point on the photo. */
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro__grid { position: relative; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro__lines { display: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-intro__lines { display: block; position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 2; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro__lines line { stroke: var(--dg-line); stroke-width: var(--dg-w); stroke-linecap: round; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro__lines circle { fill: var(--dg-line); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-intro__grid { grid-template-areas: "a b" "img img" "c d"; gap: var(--dg-gap-m) 16px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-intro__img { grid-area: img; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-intro__circle { border-radius: 0; background: none; aspect-ratio: auto; overflow: visible; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-intro__circle img { height: auto; object-fit: contain; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-co { position: relative; z-index: 3; }
+  /* Corners (Juan, 2026-11-25): 1 top left, 3 top right, 2 bottom left, 4 bottom right. */
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-co--1 { grid-area: a; align-self: end; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-co--3 { grid-area: b; align-self: end; }
+  /* The two callouts above the photo carry their dot at the bottom, next to the photo. */
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-co--1 .kw3-co__dot, #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-co--3 .kw3-co__dot { order: 3; margin: 8px 0 0 6px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-co--1 .kw3-co__dot.kw3-co__dot--icon, #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-co--3 .kw3-co__dot.kw3-co__dot--icon { margin: 8px 0 0; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-co--2 { grid-area: c; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-co--4 { grid-area: d; }
+
+  /* COMPARE (plastic fountain vs KittySpout): the comparison block from LP2 (ks-plastic-vs-steel), same look */
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__in { display: flex; flex-direction: column; gap: 16px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp .kw3-sub { text-align: center; margin: 0 auto; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__vs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; align-items: end; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__fig { display: flex; flex-direction: column; gap: 8px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__ph { aspect-ratio: 1 / 1; width: 100%; border-radius: 16px; overflow: hidden; background: var(--card); border: 1px solid var(--line); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__fig--ks .kw3-cmp__ph { border: 2px solid var(--kw3-accent); box-shadow: 0 8px 22px var(--kw3-btn-shadow); }
+  /* No-frame option: the photos sit straight on the panel, and a white backdrop blends into it (Juan, 2026-11-25). */
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp--bare .kw3-cmp__ph, #kw3-template--28576896843996__lp5_bottom .kw3-cmp--bare .kw3-cmp__fig--ks .kw3-cmp__ph { background: none; border: 0; box-shadow: none; border-radius: 0; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp--bare .kw3-cmp__ph img { object-fit: contain; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp--blend .kw3-cmp__ph img { mix-blend-mode: multiply; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__fig figcaption { font-weight: 700; font-size: 13px; line-height: 1.3; text-align: center; white-space: nowrap; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__fig figcaption small { white-space: normal; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__fig figcaption small { display: block; font-weight: 500; color: var(--kw3-muted); font-size: 12px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__side { display: flex; flex-direction: column; gap: 14px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__t { width: 100%; margin: 0; border-collapse: separate; border-spacing: 0; background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; table-layout: fixed; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__t th, #kw3-template--28576896843996__lp5_bottom .kw3-cmp__t td { border: 0; font-family: inherit; letter-spacing: normal; text-transform: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__t thead th { font-weight: 700; font-size: 12px; line-height: 1.3; padding: 12px 10px; text-align: center; vertical-align: bottom; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__t thead th span { display: block; font-weight: 400; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__t thead th.pl { color: var(--kw3-muted); background: var(--pl); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__t thead th.kx { background: var(--ks-head); color: var(--ks-head-t); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__t tbody th { text-align: left; font-weight: 700; font-size: 11px; line-height: 1; letter-spacing: 1px; text-transform: uppercase; color: var(--kw3-muted); padding: 14px 12px 6px; background: var(--card); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__t td { vertical-align: top; padding: 4px 10px 14px; font-size: var(--tbl-m); line-height: 1.45; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__t td.pl { color: var(--body); background: var(--pl); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__t td.kx { background: var(--ks); font-weight: 600; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__t tr.rowend td { border-bottom: 1px solid var(--row-line); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__cell { display: flex; gap: 7px; align-items: flex-start; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__cell svg { flex: 0 0 18px; margin-top: 1px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-cmp__side .kw3-btn { width: 100%; }
+
+  /* FEATURE CARDS */
+  #kw3-template--28576896843996__lp5_bottom .kw3-feats__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-feat { background: var(--card-bg); border-radius: var(--card-r); overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 1px 0 var(--card-line); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-feat__m { position: relative; aspect-ratio: 4 / 3.2; background: var(--media-bg); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-feat__m img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-feat__m .kw3-tag { position: absolute; left: 18px; top: 18px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-feat__b { padding: var(--card-pad-m); display: flex; flex-direction: column; gap: 20px; flex-grow: 1; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-feat__t { font-size: var(--ft-t-m); font-weight: 700; letter-spacing: -.01em; line-height: 1.25; margin-bottom: 8px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-feat__p { font-size: var(--ft-p-m); line-height: 1.55; color: var(--kw3-muted); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-bubble { margin-top: auto; background: var(--bubble-bg); border-radius: 22px 22px 22px 6px; padding: 20px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-bubble blockquote { font-size: var(--q-m); line-height: 1.55; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-bubble figcaption { margin-top: 12px; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-bubble .kw3-stars { --star-size: 14px; letter-spacing: 1px; }
+
+  /* STEPS */
+  #kw3-template--28576896843996__lp5_bottom .kw3-steps__media { max-width: var(--steps-media); margin: 0 auto var(--steps-media-gap); border-radius: var(--step-r); overflow: hidden; background: var(--media-bg); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-steps__media img { display: block; width: 100%; height: auto; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-steps__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-step { display: flex; flex-direction: column; gap: 16px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-step__m { position: relative; aspect-ratio: 1 / 1; border-radius: var(--step-r); background: var(--media-bg); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-step__m img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-step__m--empty { aspect-ratio: auto; background: none; min-height: 44px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-step__n { position: absolute; left: -10px; top: -14px; width: var(--num); height: var(--num); border-radius: 50%; background: var(--kw3-accent); color: var(--kw3-btn-text); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: calc(var(--num) * .45); line-height: 1; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-step__m--empty .kw3-step__n { position: static; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-step__t { font-size: var(--st-m); font-weight: 600; line-height: 1.4; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-steps__foot { display: flex; flex-direction: column; align-items: center; gap: 28px; margin-top: var(--head-gap-m, 32px); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-steps__line { font-size: var(--line-m); font-weight: 700; text-align: center; line-height: 1.3; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-steps__foot .kw3-bubble { margin: 0; max-width: 720px; border-radius: 28px 28px 28px 8px; padding: 22px 22px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-steps__foot .kw3-bubble figcaption { font-size: 14px; }
+
+  /* REVIEW WALL */
+  #kw3-template--28576896843996__lp5_bottom .kw3-wall__rate { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 6px 10px; font-size: 15px; color: var(--sub-ink); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-wall__rate a { color: inherit; text-decoration: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-wall__list { display: flex; flex-direction: column; gap: var(--wall-gap-m); max-height: var(--wall-max-m); overflow-y: auto; padding-right: var(--wall-pr-m); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-rv { border-radius: var(--rv-r); padding: var(--rv-pad); border: 1px solid transparent; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-rv--a { background: var(--a-bg); color: var(--a-ink); border-color: var(--a-line); --star: var(--a-star); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-rv--b { background: var(--b-bg); color: var(--b-ink); border-color: var(--b-line); --star: var(--b-star); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-rv--c { background: var(--c-bg); color: var(--c-ink); border-color: var(--c-line); --star: var(--c-star); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-rv .kw3-stars { --star-size: 16px; margin-bottom: 12px; display: block; width: max-content; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-rv blockquote { font-size: var(--rv-q-m); line-height: 1.6; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-rv figcaption { margin-top: 14px; font-size: 14px; font-weight: 700; }
+
+  /* REVIEWS CAROUSEL, Trustpilot look: the same component as LP2, LP3 and LP4 (ks-the-bowl) */
+  #kw3-template--28576896843996__lp5_bottom .kw3-revs { display: flex; flex-direction: column; gap: 16px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-revs .kw3-h2 { padding: 0 var(--kw3-side-m); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-track { list-style: none; margin: 0; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; gap: var(--rv-gap-m); padding: 4px var(--kw3-side-m) 16px; align-items: stretch; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-track::-webkit-scrollbar { display: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-track > li { flex: none; scroll-snap-align: center; width: var(--rv-w-m); display: flex; margin: 0; padding: 0; list-style: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-rcard { width: 100%; background: var(--rc-card); border: 1px solid var(--rc-line); border-radius: var(--rc-r); padding: var(--rv-pad-m); display: flex; flex-direction: column; gap: 12px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-tp { display: inline-flex; gap: 2px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-tp__s { width: 20px; height: 20px; background: var(--rc-tp); display: flex; align-items: center; justify-content: center; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-tp__s svg { width: 70%; height: 70%; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-tp__s--off { background: var(--rc-tp-off); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-rquote { flex: 1; text-align: left; font-size: var(--rv-q-m); line-height: 1.55; color: var(--rc-ink); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-rfoot { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; padding-top: 12px; border-top: 1px solid var(--rc-divider); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-rname { font-weight: 600; font-size: 16px; color: var(--rc-ink); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-rdate { font-size: 13px; color: var(--rc-muted); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-nav { display: flex; align-items: center; justify-content: center; gap: 20px; padding: 0 24px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-navbtn { width: 48px; height: 48px; min-width: 0; border-radius: 50%; border: 1px solid var(--rc-line); background: var(--rc-card); color: var(--kw3-ink); display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; margin: 0; box-shadow: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-navbtn:hover { border-color: var(--kw3-ink); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-dots { display: flex; align-items: center; gap: 6px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-dots span { width: 8px; height: 8px; border-radius: 999px; background: var(--rc-dot); transition: width .2s, background .2s; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-dots span.is-on { width: 22px; background: var(--rc-dot-on); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-tpline { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 12px; padding: 0 24px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-tpline p { font-size: var(--tp-m); line-height: 1.5; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-tpline a { color: inherit; }
+
+  /* UGC VIDEO CAROUSEL (Juan, 2026-11-26): customer videos, 9:16, play muted when in view, tap for sound.
+     Uses the reviews carousel's track, arrows and dots. Off the live page until a video is picked. */
+  #kw3-template--28576896843996__lp5_bottom .kw3-ugc { display: flex; flex-direction: column; gap: 16px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-ugc .kw3-h2 { padding: 0 var(--kw3-side-m); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-ugc__sub { text-align: center; font-size: 16px; line-height: 1.5; padding: 0 var(--kw3-side-m); margin-top: -4px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-ugc .kw3-track > li { width: var(--ug-w-m); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vcard { position: relative; width: 100%; aspect-ratio: 9 / 16; border-radius: var(--ug-r); overflow: hidden; background: #1A1A1A; margin: 0; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vcard video { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; display: block; cursor: pointer; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vcard .kw3-ph { position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; color: #FFFFFF; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vcard__snd { position: absolute; right: 10px; top: 10px; width: 38px; height: 38px; min-width: 0; border-radius: 50%; border: 0; margin: 0; padding: 0; background: rgba(0, 0, 0, .55); color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vcard__snd svg { width: 20px; height: 20px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vcard__snd .kw3-snd-on, #kw3-template--28576896843996__lp5_bottom .kw3-vcard__snd.is-on .kw3-snd-off { display: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vcard__snd.is-on .kw3-snd-on { display: block; }
+  /* Pause / play (Juan, 2026-12-07): top left, same look as the speaker. A video the shopper pauses stays paused until they press play. */
+  #kw3-template--28576896843996__lp5_bottom .kw3-vcard__play { position: absolute; left: 10px; top: 10px; width: 38px; height: 38px; min-width: 0; border-radius: 50%; border: 0; margin: 0; padding: 0; background: rgba(0, 0, 0, .55); color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vcard__play svg { width: 18px; height: 18px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vcard__play .kw3-play-go, #kw3-template--28576896843996__lp5_bottom .kw3-vcard__play.is-paused .kw3-play-stop { display: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vcard__play.is-paused .kw3-play-go { display: block; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vcard__cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 36px 14px 12px; background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, .65)); color: #FFFFFF; display: flex; flex-direction: column; gap: 4px; pointer-events: none; text-align: left; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vcard__cap .kw3-stars { --star-size: 14px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vcard__name { font-size: 14px; font-weight: 700; line-height: 1.3; }
+
+  /* VETS */
+  #kw3-template--28576896843996__lp5_bottom .kw3-vets__label { text-align: center; font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; line-height: 1.4; color: var(--label); margin-bottom: 18px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vets__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vet { border: 1px solid var(--vet-line); border-radius: 22px; padding: 22px; display: flex; flex-direction: column; gap: 14px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vet blockquote { font-size: var(--vet-q); line-height: 1.6; color: var(--vet-ink); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vet figcaption { display: flex; align-items: center; gap: 12px; margin-top: auto; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vet__av { flex: none; width: 40px; height: 40px; border-radius: 50%; background: var(--kw3-accent); color: var(--kw3-btn-text); display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 14px; overflow: hidden; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vet__av img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vet__n { display: block; font-size: 14px; font-weight: 700; line-height: 1.3; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-vet__r { display: block; font-size: 12px; line-height: 1.4; color: var(--label); }
+
+  /* BUY BAND */
+  #kw3-template--28576896843996__lp5_bottom .kw3-buyh .kw3-h2 { font-size: var(--bh-m); }
+
+  /* FAQ */
+  #kw3-template--28576896843996__lp5_bottom .kw3-faq .kw3-wrap { max-width: var(--faq-max); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-faq .kw3-h2 { margin-bottom: var(--head-gap-m, 32px); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-faq__list { border-top: 1px solid var(--faq-line); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-faq details { border-bottom: 1px solid var(--faq-line); padding: var(--faq-pad-m) 4px; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; font-size: var(--faq-q-m); font-weight: 600; line-height: 1.35; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-faq summary::-webkit-details-marker { display: none; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-faq__plus { flex: none; color: var(--kw3-accent); font-size: 26px; line-height: 1; font-weight: 400; transition: transform .2s; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-faq details[open] .kw3-faq__plus { transform: rotate(45deg); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-faq__a { margin-top: 12px; font-size: var(--faq-a-m); line-height: 1.6; color: var(--faq-a-ink); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-faq__a p { margin: 0 0 .6em; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-faq__a p:last-child { margin-bottom: 0; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-faq__a a { color: inherit; }
+
+  /* SIGNUP */
+  #kw3-template--28576896843996__lp5_bottom .kw3-foot { background: var(--bg); color: var(--ink); padding: var(--pt-m) 0 var(--pb-m); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-foot__in { display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-foot__h { font-size: var(--foot-h-m); font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-foot__h span { color: var(--foot-mark); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-foot__p { font-size: 14px; line-height: 1.5; color: var(--foot-soft); }
+  #kw3-template--28576896843996__lp5_bottom .kw3-foot__form { display: flex; gap: 10px; width: 100%; max-width: 520px; flex-wrap: wrap; justify-content: center; margin: 0; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-foot__form label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); margin: 0; padding: 0; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-foot__form input[type="email"] {
+    flex: 1 1 240px; width: auto; min-height: var(--kw3-btn-h); height: auto; border-radius: 999px; border: 1px solid var(--foot-input-line);
+    background: var(--foot-input-bg); color: var(--ink); padding: 0 22px; font-family: inherit; font-size: 16px; margin: 0 !important; box-shadow: none;
+  }
+  #kw3-template--28576896843996__lp5_bottom .kw3-foot__form input[type="email"]::placeholder { color: var(--foot-soft); opacity: 1; }
+  #kw3-template--28576896843996__lp5_bottom .kw3-foot__msg { font-size: 15px; }
+
+  @media (min-width: 750px) {
+    #kw3-template--28576896843996__lp5_bottom { padding-top: 0px; padding-bottom: 0px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-wrap { padding-left: var(--kw3-side-d); padding-right: var(--kw3-side-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-panel { background: linear-gradient(to bottom, var(--f-from, var(--bg)) 0, var(--bg) var(--ft-d, 0px), var(--bg) calc(100% - var(--fb-d, 0px)), var(--f-to, var(--bg)) 100%); padding-top: var(--pt-d); padding-bottom: var(--pb-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-after { height: var(--after-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-h2 { font-size: var(--kw3-h2-d); line-height: 1.06; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-head { margin-bottom: var(--head-gap-d, 52px); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-sub { font-size: var(--sub-d, 18px); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-btn { font-size: var(--kw3-btn-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-cta { margin-top: var(--cta-gap-d, 48px); }
+
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero__grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); column-gap: var(--hero-col-d); row-gap: var(--hero-gap-d); padding-top: var(--pt-d); padding-bottom: var(--pb-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero__h1 { grid-column: 1; grid-row: 1; align-self: end; font-size: var(--h1-d); line-height: 1.04; letter-spacing: -.035em; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero__img { grid-column: 2; grid-row: 1 / span 2; align-self: center; margin: 0; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero__arch { aspect-ratio: 1 / var(--hero-ratio); border-radius: var(--hero-r-top-d) var(--hero-r-top-d) var(--hero-r-bot-d) var(--hero-r-bot-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-m .kw3-hero__tint { display: none; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-m .kw3-hero__arch { background: var(--hero-img-bg); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-m .kw3-hero__h1 .kw3-mark { color: var(--mark); text-decoration-color: var(--mark-line); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero--auto-m .kw3-hero__t { mix-blend-mode: normal; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero__fade { height: var(--hero-fade-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero__arch img { transform: translateY(calc(var(--hero-shift-d) * -1)); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero__fade-b { height: var(--hero-fade-b-d); background: linear-gradient(var(--hero-bg-0), var(--hero-bg-85) 60%, var(--hero-bg) calc(100% - var(--hero-shift-d))); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero__ring { right: -26px; top: -34px; width: var(--ring-d); height: var(--ring-d); display: block; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero__ring--off-d { display: none; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero__meta, #kw3-template--28576896843996__lp5_bottom .kw3-hero--over-m .kw3-hero__meta { grid-column: 1; grid-row: 2; align-self: start; align-items: flex-start; gap: var(--hero-gap-d); margin-top: 0; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero__rate { gap: 10px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero__rate .kw3-stars { --star-size: 18px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero__sold { display: block; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero__sold--off-d { display: none; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero__rating { font-size: var(--rate-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero__meta .kw3-btn { width: auto; margin-top: 6px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-d { position: relative; overflow: hidden; isolation: isolate; background: var(--hero-end-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-d .kw3-hero__img { position: static; justify-self: center; width: 100%; max-width: 600px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-d .kw3-hero__tint { display: block; position: absolute; top: 0; left: 0; right: 0; bottom: 0; height: auto; z-index: -1; overflow: hidden; pointer-events: none; -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-d .kw3-hero__tint img { top: 0; left: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 0 0; transform-origin: 0 0; transform: scale(40); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-d .kw3-hero__arch { aspect-ratio: 1 / 1; background: transparent; border-radius: 0; -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 50%, transparent 100%); mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 50%, transparent 100%); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-d .kw3-hero__arch img { transform: none; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-d .kw3-hero__fade, #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-d .kw3-hero__fade-b { display: none; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-d .kw3-hero__h1 .kw3-mark { color: var(--mark-m); text-decoration-color: var(--mark-line-m); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-d.kw3-hero--auto-m .kw3-hero__t, #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-d.kw3-hero--auto-m .kw3-hero__rate-t { mix-blend-mode: difference; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-d + .kw3-after { display: none; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-hero--tint-d .kw3-hero__meta { z-index: auto; }
+
+    #kw3-template--28576896843996__lp5_bottom .kw3-belt { padding: var(--pt-d) 0 var(--pb-d); font-size: var(--belt-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-belt .kw3-belt__row, #kw3-template--28576896843996__lp5_bottom .kw3-belt--run .kw3-belt__row { width: auto; animation: none; justify-content: center; flex-wrap: wrap; padding: 0 var(--kw3-side-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-belt__set { gap: var(--belt-gap-d); padding-right: 0; flex-wrap: wrap; justify-content: center; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-belt .kw3-belt__set + .kw3-belt__set { display: none; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-belt__set > span:last-child { display: none; }
+
+    #kw3-template--28576896843996__lp5_bottom .kw3-press { padding: var(--pt-d) 0 var(--pb-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-press__label { font-size: var(--pl-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-press .kw3-press__row, #kw3-template--28576896843996__lp5_bottom .kw3-press--run .kw3-press__row { width: min(var(--press-max), calc(100% - var(--kw3-side-d) * 2)); margin: 0 auto; animation: none; overflow: visible; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-press__set { flex: 1 1 auto; justify-content: center; gap: var(--press-gap-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-press .kw3-press__set + .kw3-press__set { display: none; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-press__item { flex: 1 1 0; min-width: 0; max-width: var(--tile-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-press__item img { height: var(--logo-d); }
+
+    #kw3-template--28576896843996__lp5_bottom .kw3-intro__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1fr); gap: 36px; align-items: center; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-intro__img { grid-column: auto; grid-row: auto; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-intro__circle { max-width: none; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-intro__col { display: flex; flex-direction: column; gap: 44px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-intro__col--l { align-items: flex-end; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-intro__col--l .kw3-co { align-items: flex-end; text-align: right; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-co { max-width: 260px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-co__dot { margin: 6px 6px 4px 6px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-co__t { font-size: var(--co-t-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-co__p { font-size: var(--co-p-d); }
+
+    #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-intro__grid { grid-template-areas: none; grid-template-columns: minmax(0, 1fr) minmax(0, var(--dg-img-d)) minmax(0, 1fr); gap: 36px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-intro__img { grid-area: auto; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-co { grid-area: auto; align-self: auto; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-co--1 .kw3-co__dot, #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-co--3 .kw3-co__dot { order: 0; margin: 6px 6px 4px 6px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-co--1 .kw3-co__dot.kw3-co__dot--icon, #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-co--3 .kw3-co__dot.kw3-co__dot--icon { margin: 0 0 6px; }
+    /* Desktop: each column's two callouts sit at the photo's corners, top and bottom. */
+    #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-intro__grid { align-items: stretch; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-intro__img { align-self: center; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-intro--diagram .kw3-intro__col { justify-content: space-between; padding: var(--dg-inset-d) 0; }
+
+    #kw3-template--28576896843996__lp5_bottom .kw3-cmp__in { gap: 24px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-cmp__grid { display: grid; grid-template-columns: var(--cmp-photo-d) minmax(0, 1fr); gap: 32px; align-items: start; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-cmp__vs { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-cmp__t td { font-size: var(--tbl-d); padding: 6px 20px 18px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-cmp__t thead th { font-size: 14px; padding: 16px 18px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-cmp__t tbody th { padding: 16px 20px 6px; }
+
+    #kw3-template--28576896843996__lp5_bottom .kw3-feats__grid { grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 28px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-feat__b { padding: var(--card-pad-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-feat__t { font-size: var(--ft-t-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-feat__p { font-size: var(--ft-p-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-bubble blockquote { font-size: var(--q-d); }
+
+    #kw3-template--28576896843996__lp5_bottom .kw3-steps__grid { grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-step__t { font-size: var(--st-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-steps__line { font-size: var(--line-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-steps__foot .kw3-bubble { padding: 26px 30px; }
+
+    #kw3-template--28576896843996__lp5_bottom .kw3-wall__list { max-height: none; overflow: visible; padding-right: 0; gap: var(--wall-gap-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-wall__list--masonry { display: block; columns: var(--cols); column-gap: var(--wall-gap-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-wall__list--masonry > .kw3-rv { break-inside: avoid; margin-bottom: var(--wall-gap-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-wall__list--grid { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-rv blockquote { font-size: var(--rv-q-d); }
+
+    #kw3-template--28576896843996__lp5_bottom .kw3-revs { gap: 24px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-revs .kw3-h2 { padding: 0 var(--kw3-side-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-track { gap: var(--rv-gap-d); padding: 4px max(var(--kw3-side-d), calc((100% - var(--rv-row-d)) / 2)) 16px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-track > li { width: var(--rv-w-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-rcard { padding: var(--rv-pad-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-rquote { font-size: var(--rv-q-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-tpline p { font-size: var(--tp-d); }
+
+    #kw3-template--28576896843996__lp5_bottom .kw3-ugc { gap: 24px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-ugc .kw3-h2 { padding: 0 var(--kw3-side-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-ugc__sub { font-size: 18px; padding: 0 var(--kw3-side-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-ugc .kw3-track > li { width: var(--ug-w-d); }
+
+    #kw3-template--28576896843996__lp5_bottom .kw3-vets__grid { grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-buyh .kw3-h2 { font-size: var(--bh-d); }
+
+    #kw3-template--28576896843996__lp5_bottom .kw3-faq .kw3-h2 { margin-bottom: var(--head-gap-d, 40px); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-faq details { padding: var(--faq-pad-d) 4px; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-faq summary { font-size: var(--faq-q-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-faq__a { font-size: var(--faq-a-d); }
+
+    #kw3-template--28576896843996__lp5_bottom .kw3-foot { padding: var(--pt-d) 0 var(--pb-d); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-foot__h { font-size: var(--foot-h-d); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #kw3-template--28576896843996__lp5_bottom .kw3-belt--run .kw3-belt__row { animation: none; width: auto; padding-left: var(--kw3-side-m); }
+    #kw3-template--28576896843996__lp5_bottom .kw3-press--run .kw3-press__row { animation: none; width: auto; overflow-x: auto; }
+    #kw3-template--28576896843996__lp5_bottom .kw3-faq__plus { transition: none; }
+  }
+</style><div id="kw3-template--28576896843996__lp5_bottom" class="kw3"><section class="kw3-panel kw3-revs" aria-labelledby="kw3-rev-reviews" data-kw3-car style="--f-from: #F2E9D7; --f-to: #FFFFFF; --ft-m: 56px; --fb-m: 0px; --ft-d: 96px; --fb-d: 0px; --bg: #FFFFFF; --mark: #B5761B; --mark-line: #F2B860; --rc-card: #FFFFFF; --rc-line: #E3DCCD; --rc-dot: #D6CDB9; --rc-dot-on: #171717; --rc-tp: #00B67A; --rc-tp-off: #D6CDB9; --rc-ink: #191919; --rc-muted: #555555; --rc-divider: #E5E5E5; --rc-r: 18px; --h2-max: 820px; --rv-w-m: 300px; --rv-w-d: 380px; --rv-gap-m: 12px; --rv-gap-d: 20px; --rv-row-d: 1200px; --rv-pad-m: 16px; --rv-pad-d: 24px; --rv-q-m: 15px; --rv-q-d: 16px; --tp-m: 16px; --tp-d: 16px; --pt-m: 88px; --pb-m: 40px; --pt-d: 136px; --pb-d: 64px;" >
+          <h2 id="kw3-rev-reviews" class="kw3-h2">Katzeneltern haben es <span class="kw3-mark">selbst</span> gesagt</h2>
+          <ul class="kw3-track" data-kw3-track tabindex="0" aria-label="Kundenbewertungen"><li >
+                  <figure class="kw3-rcard">
+                    <span class="kw3-tp" role="img" aria-label="5 von 5 Sternen"><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span>
+                    <blockquote class="kw3-rquote">„Ich wollte etwas Besseres als die Plastik-Katzenbrunnen und war bereit, etwas mehr auszugeben, und es war jeden Cent wert. Meine Katzen lieben ihn, und ich bin kein Sklave der Reinigung!“</blockquote>
+                    <figcaption class="kw3-rfoot"><span class="kw3-rname">Francine Salaices</span><span class="kw3-rdate">Aug 2026</span></figcaption>
+                  </figure>
+                </li><li >
+                  <figure class="kw3-rcard">
+                    <span class="kw3-tp" role="img" aria-label="5 von 5 Sternen"><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span>
+                    <blockquote class="kw3-rquote">„Meine 3 Katzen hatten schon einen anderen Trinkbrunnen von Amazon, der nach wenigen Monaten kaputtging. Vom KittySpout-Trinkbrunnen waren sie sofort angezogen. Meine älteste Katze Sansa hat sofort gut 5 Minuten daraus getrunken. Sie lieben ihn!“</blockquote>
+                    <figcaption class="kw3-rfoot"><span class="kw3-rname">Kayla Cross</span><span class="kw3-rdate">Nov. 2026</span></figcaption>
+                  </figure>
+                </li><li >
+                  <figure class="kw3-rcard">
+                    <span class="kw3-tp" role="img" aria-label="5 von 5 Sternen"><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span>
+                    <blockquote class="kw3-rquote">„Im Vergleich zum billigen Plastikbrunnen eines bekannten Onlinehändlers ist dieses Produkt eine ganz andere Liga! Wunderschön verarbeitet, die Farbe ist herrlich (Lavendel, unsere Katze heißt Plum!) und so leise. Absolut jeden Cent wert!“</blockquote>
+                    <figcaption class="kw3-rfoot"><span class="kw3-rname">Mml</span><span class="kw3-rdate">Okt. 2026</span></figcaption>
+                  </figure>
+                </li><li >
+                  <figure class="kw3-rcard">
+                    <span class="kw3-tp" role="img" aria-label="5 von 5 Sternen"><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span>
+                    <blockquote class="kw3-rquote">„Ich habe 2 Kittyspout-Trinkbrunnen, und alle meine Katzen lieben sie. Sie sind viel leiser als andere Katzenbrunnen und so viel leichter zu reinigen als andere teure Katzenbrunnen, die ich hatte. Ich kann den kabellosen Trinkbrunnen sehr empfehlen.“</blockquote>
+                    <figcaption class="kw3-rfoot"><span class="kw3-rname">John Arellano II</span><span class="kw3-rdate">Sep 2026</span></figcaption>
+                  </figure>
+                </li><li >
+                  <figure class="kw3-rcard">
+                    <span class="kw3-tp" role="img" aria-label="5 von 5 Sternen"><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span>
+                    <blockquote class="kw3-rquote">„Meine Katzen haben sofort daraus getrunken! Ich liebe es, dass sie jetzt regelmäßig Wasser trinken. Sehr zu empfehlen. Mir gefällt, dass die Füllstandslinie leuchtet und von außen zu sehen ist.“</blockquote>
+                    <figcaption class="kw3-rfoot"><span class="kw3-rname">Laura Bravo</span><span class="kw3-rdate">Okt. 2026</span></figcaption>
+                  </figure>
+                </li></ul>
+          <div class="kw3-nav">
+            <button type="button" class="kw3-navbtn" aria-label="Vorherige Bewertung" data-kw3-step="-1"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4l-6 6 6 6"/></svg></button><div class="kw3-dots" aria-hidden="true" data-kw3-dots></div><button type="button" class="kw3-navbtn" aria-label="Nächste Bewertung" data-kw3-step="1"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 4l6 6-6 6"/></svg></button>
+          </div><div class="kw3-tpline">
+              <span class="kw3-tp" role="img" aria-label="4 von 5 Sternen"><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span><span class="kw3-tp__s kw3-tp__s--off"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="#FFFFFF" d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span>
+              <p><a href="https://www.trustpilot.com/review/kittyspout.com" target="_blank" rel="noopener">4,3★ auf Trustpilot aus 11.355 Bewertungen</a></p>
+            </div></section><section class="kw3-panel kw3-faq" aria-labelledby="kw3-faq-faq" style="--f-from: #FFFFFF; --f-to: #1A1A1A; --ft-m: 0px; --fb-m: 72px; --ft-d: 0px; --fb-d: 120px; --bg: #FFFFFF; --faq-max: 860px; --faq-line: #E8E8E1; --faq-a-ink: #555555; --faq-q-m: 17px; --faq-q-d: 18px; --faq-a-m: 16px; --faq-a-d: 16px; --faq-pad-m: 20px; --faq-pad-d: 22px; --head-gap-m: 28px; --head-gap-d: 40px; --pt-m: 40px; --pb-m: 112px; --pt-d: 64px; --pb-d: 168px;" >
+          <div class="kw3-wrap">
+            <h2 id="kw3-faq-faq" class="kw3-h2">Fragen, die Katzeneltern stellen</h2>
+            <div class="kw3-faq__list"><details open >
+                    <summary>Wird er schleimig?<span class="kw3-faq__plus" aria-hidden="true">+</span></summary>
+                    <div class="kw3-faq__a"><p>Jeder Napf und jeder Trinkbrunnen bildet einen Film, wenn man ihn stehen lässt. Eine Reinigung alle 2 Wochen hält das Wasser frisch. Das Wasser steht in 304-Edelstahl.</p></div>
+                  </details><details >
+                    <summary>Wie oft wechsle ich den Filter und was kostet das?<span class="kw3-faq__plus" aria-hidden="true">+</span></summary>
+                    <div class="kw3-faq__a"><p>Alle 2 Wochen. Nachfüllungen verlängern sich für 29,99 $ + Versand alle 4 Wochen. Jederzeit pausierbar oder kündbar.</p></div>
+                  </details><details >
+                    <summary>Wie lange hält eine Akkuladung?<span class="kw3-faq__plus" aria-hidden="true">+</span></summary>
+                    <div class="kw3-faq__a"><p>Je nach Modus bis zu 30 Tage.</p></div>
+                  </details><details >
+                    <summary>Wird meine Katze ihn benutzen?<span class="kw3-faq__plus" aria-hidden="true">+</span></summary>
+                    <div class="kw3-faq__a"><p>Viele Katzen trinken am ersten Tag. Manche brauchen ein paar Wochen. Lassen Sie den alten Napf daneben stehen; Ihre Katze hat 365 Tage Zeit zu entscheiden.</p></div>
+                  </details><details >
+                    <summary>Was, wenn die Pumpe ausfällt?<span class="kw3-faq__plus" aria-hidden="true">+</span></summary>
+                    <div class="kw3-faq__a"><p>Sie ist durch unsere lebenslange Garantie abgedeckt. Kontaktieren Sie uns, und wir ersetzen sie.</p></div>
+                  </details></div>
+          </div>
+        </section><footer class="kw3-foot" style="--bg: #1A1A1A; --ink: #FFFFFF; --foot-mark: #F2B860; --foot-soft: #CFC6B8; --foot-input-bg: #26221E; --foot-input-line: #3A342C; --foot-h-m: 28px; --foot-h-d: 36px; --pt-m: 56px; --pb-m: 56px; --pt-d: 80px; --pb-d: 80px;" >
+          <div class="kw3-wrap">
+            <div class="kw3-foot__in">
+              <h2 class="kw3-foot__h">Treten Sie dem <span>VIP Cat Club</span> bei</h2><form method="post" action="/contact#kw3-signup-template--28576896843996__lp5_bottom" id="kw3-signup-template--28576896843996__lp5_bottom" accept-charset="UTF-8" class="kw3-foot__form"><input type="hidden" name="form_type" value="customer" /><input type="hidden" name="utf8" value="✓" /><input type="hidden" name="contact[tags]" value="newsletter, lp5-worth3x-wf2">
+                <label for="kw3-signup-template--28576896843996__lp5_bottom-email">E-Mail-Adresse</label>
+                <input id="kw3-signup-template--28576896843996__lp5_bottom-email" type="email" name="contact[email]" placeholder="Ihre E-Mail" autocomplete="email" required>
+                <button type="submit" class="kw3-btn">Ich melde mich an</button></form></div>
+          </div>
+        </footer></div>
+
+<script>
+  (function () {
+    var root = document.getElementById('kw3-template--28576896843996__lp5_bottom');
+    if (!root || root.dataset.kw3Ready) return;
+    root.dataset.kw3Ready = '1';
+    var NS = 'http://www.w3.org/2000/svg';
+    /* Reviews carousel: arrows step one card, dots follow the scroll (same behaviour as LP4). */
+    root.querySelectorAll('[data-kw3-car]').forEach(function (panel) {
+      var track = panel.querySelector('[data-kw3-track]');
+      if (!track) return;
+      var items = track.children;
+      var dots = panel.querySelector('[data-kw3-dots]');
+      if (dots) { for (var i = 0; i < items.length; i++) dots.appendChild(document.createElement('span')); }
+      function step() {
+        var li = items[0];
+        if (!li) return track.clientWidth * 0.8;
+        var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+        return li.getBoundingClientRect().width + gap;
+      }
+      function current() {
+        var mid = track.getBoundingClientRect().left + track.clientWidth / 2, best = 0, bestD = Infinity;
+        for (var i = 0; i < items.length; i++) {
+          var r = items[i].getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - mid);
+          if (d < bestD) { bestD = d; best = i; }
+        }
+        return best;
+      }
+      function paint() {
+        if (!dots) return;
+        var c = current();
+        for (var i = 0; i < dots.children.length; i++) dots.children[i].classList.toggle('is-on', i === c);
+      }
+      panel.querySelectorAll('[data-kw3-step]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          track.scrollBy({ left: Number(btn.getAttribute('data-kw3-step')) * step(), behavior: 'smooth' });
+        });
+      });
+      var t;
+      track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(paint, 60); }, { passive: true });
+      paint();
+    });
+
+    /* UGC videos: play muted while mostly on screen, pause when not; the speaker button (or a tap on the
+       video) turns sound on for that one and off for the rest. The pause button stops a video and holds it:
+       scrolling away and back won't restart it until play is pressed. Reduced motion: nothing autoplays. */
+    root.querySelectorAll('[data-kw3-ugc]').forEach(function (panel) {
+      var vids = Array.prototype.slice.call(panel.querySelectorAll('[data-kw3-vid]'));
+      var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function setSound(v, on) {
+        v.muted = !on;
+        var b = v.parentNode.querySelector('[data-kw3-snd]');
+        if (b) { b.classList.toggle('is-on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+      }
+      function syncPlay(v) {
+        var b = v.parentNode.querySelector('[data-kw3-play]');
+        if (b) { b.classList.toggle('is-paused', v.paused); b.setAttribute('aria-pressed', v.paused ? 'true' : 'false'); }
+      }
+      function toggle(v) {
+        var turnOn = v.muted || v.paused;
+        if (turnOn) delete v.dataset.kw3Held;
+        vids.forEach(function (o) { if (o !== v) setSound(o, false); });
+        setSound(v, turnOn);
+        if (turnOn) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      }
+      vids.forEach(function (v) {
+        v.addEventListener('click', function () { toggle(v); });
+        var b = v.parentNode.querySelector('[data-kw3-snd]');
+        if (b) b.addEventListener('click', function () { toggle(v); });
+        var pb = v.parentNode.querySelector('[data-kw3-play]');
+        if (pb) pb.addEventListener('click', function () {
+          if (v.paused) { delete v.dataset.kw3Held; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+          else { v.dataset.kw3Held = '1'; v.pause(); }
+        });
+        v.addEventListener('play', function () { syncPlay(v); });
+        v.addEventListener('pause', function () { syncPlay(v); });
+        syncPlay(v);
+      });
+      if (still || !('IntersectionObserver' in window)) return;
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          var v = e.target;
+          if (e.isIntersecting && e.intersectionRatio >= 0.6) { if (v.dataset.kw3Held) return; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+          else { v.pause(); if (!v.muted) setSound(v, false); }
+        });
+      }, { threshold: [0, 0.6] });
+      vids.forEach(function (v) { io.observe(v); });
+    });
+
+    /* Diagram: a line from each callout's dot to its point on the photo, redrawn whenever the layout changes. */
+    root.querySelectorAll('.kw3-intro--diagram').forEach(function (sec) {
+      var grid = sec.querySelector('.kw3-intro__grid');
+      var svg = sec.querySelector('.kw3-intro__lines');
+      var img = sec.querySelector('.kw3-intro__img img');
+      if (!grid || !svg || !img) return;
+      var rad = parseFloat(svg.getAttribute('data-r')) || 4;
+      function draw() {
+        var g = grid.getBoundingClientRect(), r = img.getBoundingClientRect();
+        while (svg.firstChild) svg.removeChild(svg.firstChild);
+        if (!r.width || !r.height || !g.width) return;
+        svg.setAttribute('viewBox', '0 0 ' + g.width + ' ' + g.height);
+        sec.querySelectorAll('.kw3-co[data-ax]').forEach(function (co) {
+          var dot = co.querySelector('.kw3-co__dot');
+          if (!dot) return;
+          var d = dot.getBoundingClientRect();
+          var x1 = d.left + d.width / 2 - g.left, y1 = d.top + d.height / 2 - g.top;
+          var x2 = r.left - g.left + r.width * parseFloat(co.getAttribute('data-ax')) / 100;
+          var y2 = r.top - g.top + r.height * parseFloat(co.getAttribute('data-ay')) / 100;
+          var l = document.createElementNS(NS, 'line');
+          l.setAttribute('x1', x1); l.setAttribute('y1', y1); l.setAttribute('x2', x2); l.setAttribute('y2', y2);
+          svg.appendChild(l);
+          var c = document.createElementNS(NS, 'circle');
+          c.setAttribute('cx', x2); c.setAttribute('cy', y2); c.setAttribute('r', rad);
+          svg.appendChild(c);
+        });
+      }
+      draw();
+      img.addEventListener('load', draw);
+      window.addEventListener('load', draw);
+      window.addEventListener('resize', draw);
+      if (window.ResizeObserver) new ResizeObserver(draw).observe(grid);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
+    });
+  })();
+</script>
+
+
+</div>{% endraw %}

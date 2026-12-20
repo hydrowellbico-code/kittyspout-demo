@@ -1,0 +1,450 @@
+{% raw %}<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+  .ks-article *{box-sizing:border-box;}
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+  .ks-a__header{max-width:var(--ks-max);}
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+  .ks-a__meta>span{white-space:nowrap;}
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+  .ks-a__body p{margin:0 0 1.15em;}
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+  .ks-a__body li{margin:.4em 0;}
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+  .ks-a__toc li{margin:0 0 9px;}
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+  .ks-a__byline:hover{color:var(--ks-accent);}
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+  .ks-a__ab-bio p{margin:0 0 10px;}
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+  @media (max-width:989px){
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+    .ks-a__sidebar{display:none;}
+    .ks-a__body{font-size:16px;}
+    .ks-a__meta{row-gap:4px;}
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+    .ks-a__ab-media{flex:none;}
+  }
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+</style>
+
+<article class="ks-article">
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Startseite</a></li>
+      <li><a href="/blogs/blog">Blogs</a></li>
+      <li aria-current="page">Wie Sie erkennen, warum Ihre Katze so viel Wasser trinkt</li>
+    </ol>
+  </nav>
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Wie Sie erkennen, warum Ihre Katze so viel Wasser trinkt</h1>
+    <p class="ks-a__meta">
+      <span>Von <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Veröffentlicht am <time datetime="2026-12-03">3. Dez. 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>11 Min. Lesezeit</span>
+    </p>
+  </header>
+
+  <div class="ks-a__grid">
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+          <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/F10-2-5L-jc-13.jpg?v=1797175511"
+               srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/F10-2-5L-jc-13.jpg?v=1797175511 1450w"
+               sizes="(min-width: 990px) 760px, 100vw"
+               alt="Wie Sie erkennen, warum Ihre Katze so viel Wasser trinkt"
+               width="1400" height="1043" fetchpriority="high">
+        </figure><details class="ks-a__toc-mobile">
+          <summary>Auf dieser Seite</summary>
+          <nav aria-label="Auf dieser Seite (mobil)"><ol><li><a href="#sec-what-your-cats-other-signs-say-about-the-cause-of-heavy-drinking-1">Was die anderen Anzeichen Ihrer Katze über die Ursache des vielen Trinkens verraten</a></li><li><a href="#sec-how-to-measure-the-drinking-then-book-the-vet-and-read-the-test-results-2">Wie Sie das Trinken messen, dann den Tierarzt aufsuchen und die Testergebnisse lesen</a></li></ol></nav>
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+        <p><meta charset="utf-8"></p>
+<p dir="ltr"><span>Sie haben Ihre Katze viel häufiger als sonst am Wassernapf gesehen. Was Sie zu Hause sonst noch bemerken, weist meist darauf hin, warum Ihre Katze so viel Wasser trinkt. Dieselben Hinweise sagen Ihnen, wie schnell sie zum Tierarzt muss. Nierenerkrankung und Diabetes sind meist die ersten Befürchtungen, zusammen mit dem Gefühl, dass Ihnen die frühen Anzeichen bereits entgangen sind.</span></p>
+<p dir="ltr"><span>Unten steht jede wahrscheinliche Ursache neben einem zweiten Anzeichen, das Sie zu Hause erkennen können, etwa Gewichtsverlust oder größere Klumpen im Katzenklo. Wir würden uns Katzenklo und Gewicht Ihrer Katze vor dem Wassernapf ansehen, denn das zweite Anzeichen unterscheidet die Ursachen. Danach verwandelt ein gemessener Trinktag die Sorge in Zahlen, mit denen Ihr Tierarzt arbeiten kann.</span></p>
+<h2 id="sec-what-your-cats-other-signs-say-about-the-cause-of-heavy-drinking-1" dir="ltr"><span>Was die anderen Anzeichen Ihrer Katze über die Ursache des vielen Trinkens verraten</span></h2>
+<p dir="ltr"><span>Tierärzte nennen vermehrtes Trinken Polydipsie. Es sieht unabhängig von der Ursache recht gleich aus, daher grenzt das zweite Anzeichen die Liste ein. Suchen Sie die Zeile, die zu Ihrer Katze passt.</span></p>
+<!-- KittySpout branded table: thirst signs -->
+<style>
+  .ks-tbl-scroll {
+    font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 14px;
+    border: 1px solid #ece3d2;
+    box-shadow: 0 6px 24px rgba(221, 153, 51, 0.12);
+    margin: 24px 0;
+    background: #ffffff;
+  }
+  .ks-tbl {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    min-width: 640px;
+  }
+  .ks-tbl thead th {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 15px;
+    text-align: left;
+    padding: 16px 22px;
+    vertical-align: top;
+    line-height: 1.35;
+  }
+  .ks-tbl thead th.ks-spec-head { background: #c9b89a; color: #4a3a1d; }
+  .ks-tbl thead th.ks-brand-head { background: #dd9933; }
+  .ks-tbl tbody td {
+    padding: 15px 22px;
+    font-size: 14px;
+    color: #3f3a32;
+    border-bottom: 1px solid #f1ece1;
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  .ks-tbl tbody td.ks-spec { font-weight: 600; color: #6b5733; }
+  .ks-tbl tbody tr:nth-child(odd) td { background: #ffffff; }
+  .ks-tbl tbody tr:nth-child(even) td { background: #fdf7ec; }
+  .ks-tbl tbody tr:hover td { background: #f7ecd5; transition: background .18s ease; }
+  .ks-tbl tbody tr:last-child td { border-bottom: none; }
+  @media (max-width: 600px) {
+    .ks-tbl thead th, .ks-tbl tbody td { padding: 12px 16px; font-size: 13px; }
+  }
+</style>
+<div class="ks-tbl-scroll">
+<table class="ks-tbl">
+<thead>
+<tr>
+<th class="ks-spec-head">Worauf es hindeuten kann</th>
+<th class="ks-brand-head">Das Anzeichen, das mit dem Durst einhergeht</th>
+<th class="ks-brand-head">Wie schnell Sie handeln sollten</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="ks-spec">Diabetes</td>
+<td>Gewichtsverlust, obwohl Ihre Katze so gut frisst wie immer oder besser</td>
+<td>Innerhalb weniger Tage einen Tierarzttermin vereinbaren</td>
+</tr>
+<tr>
+<td class="ks-spec">Nierenerkrankung</td>
+<td>Größere, schwerere Klumpen im Katzenklo bei einer Katze mittleren oder höheren Alters</td>
+<td>Innerhalb weniger Tage einen Tierarzttermin vereinbaren</td>
+</tr>
+<tr>
+<td class="ks-spec">Schilddrüsenüberfunktion</td>
+<td>Gewichtsverlust trotz großem Appetit bei einer älteren Katze, die unruhig ist oder nachts jault</td>
+<td>Innerhalb weniger Tage einen Tierarzttermin vereinbaren</td>
+</tr>
+<tr>
+<td class="ks-spec">Blasenentzündung oder andere Blasenprobleme zusätzlich zum Durst</td>
+<td>Viele kleine Urinflecken und häufige Gänge zum Katzenklo</td>
+<td>Noch am selben Tag den Tierarzt anrufen</td>
+</tr>
+<tr>
+<td class="ks-spec">Eine verstopfte Blase</td>
+<td>Ein Kater, der presst und wenig oder keinen Urin absetzt</td>
+<td>Sofort zum tierärztlichen Notdienst</td>
+</tr>
+<tr>
+<td class="ks-spec">Diabetes nach einer Steroidbehandlung</td>
+<td>Durst, der nach der letzten Steroiddosis anhält</td>
+<td>Bitten Sie Ihren Tierarzt um einen Blutzuckertest</td>
+</tr>
+<tr>
+<td class="ks-spec">Gebärmutterentzündung (Pyometra)</td>
+<td>Eine unkastrierte Kätzin, die mehr trinkt und krank wirkt</td>
+<td>Noch am selben Tag den Tierarzt anrufen</td>
+</tr>
+<tr>
+<td class="ks-spec">Trockeneres Futter, Hitze oder ein neues Medikament</td>
+<td>Durst, der mit der Veränderung begann, bei einer ansonsten gesunden Katze</td>
+<td>Messen Sie ihn und rufen Sie Ihren Tierarzt an, wenn er nicht nachlässt</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><meta charset="utf-8"></p>
+<p dir="ltr"><span>Eine Katze, die viel trinkt und dann nicht mehr frisst, erbricht oder in Lethargie verfällt, muss sofort zum Tierarzt, egal wie die Ursache zuerst aussah. Eine Katze, die plötzlich aufhört zu trinken, braucht ebenso schnell einen Termin.</span></p>
+<h3 dir="ltr"><span>Deutlich über dem täglichen Wasserwert Ihrer Katze zu trinken gilt als zu viel</span></h3>
+<p dir="ltr"><span>Wir würden vermehrtes Trinken zuerst an der eigenen Gewohnheit Ihrer Katze messen, denn eine Abweichung davon zeigt sich vor jeder Zahl. Eine Katze, die selten zum Napf ging und jetzt mehrmals täglich auftaucht, hat sich verändert, auch wenn jeder Besuch klein aussieht.</span></p>
+<p dir="ltr"><span>Multiplizieren Sie das Gewicht Ihrer Katze in Kilogramm mit 100, und Sie haben die Milliliter pro Tag, ab denen Tierärzte von zu viel sprechen: etwa 400 ml bei einer 4-kg-Katze. Unser Ratgeber dazu, </span><a href="/blogs/blog/how-much-water-cat-drink"><span>wie viel Wasser eine Katze täglich trinken sollte</span></a><span>, berechnet den Normalwert Ihrer eigenen Katze.</span></p>
+<h3 dir="ltr"><span>Durst mit Gewichtsverlust trotz gutem Appetit kann Diabetes bedeuten</span></h3>
+<p dir="ltr"><span>Eine durstige Katze, die immer dünner wird, obwohl sie so gut frisst wie immer oder sogar um mehr bettelt, passt zum Diabetes-Muster. Diabetes tritt am häufigsten bei übergewichtigen Katzen auf, und kastrierte Kater haben ein höheres Risiko als Kätzinnen gleichen Gewichts. Bei einer älteren, unruhigen Katze sieht eine überaktive Schilddrüse sehr ähnlich aus.</span></p>
+<p dir="ltr"><span>Gewichtsverlust bei vollem Appetit ist die Hälfte des Musters, die man leicht übersieht, denn eine Katze, die ihren Napf leert, wirkt gesund, und ihr Fell verbirgt einen schmaler werdenden Rücken. Fahren Sie mit der Hand über Wirbelsäule und Hüften, und Knochen, die sich spitzer anfühlen als vor einem Monat, sollten Sie dem Tierarzt melden.</span></p>
+<p dir="ltr"><span>Vereinbaren Sie innerhalb weniger Tage Blut- und Urintests, fragen Sie zusätzlich zum Blutzucker nach einer Schilddrüsenkontrolle und notieren Sie das Gewicht Ihrer Katze, damit jeder weitere Verlust sichtbar wird. Bestätigen die Tests Diabetes, erklärt unser Ratgeber zu </span><a href="/blogs/blog/cat-diabetes"><span>Diabetes bei Katzen</span></a><span> die Chancen auf Remission.</span></p>
+<h3 dir="ltr"><span>Größere Klumpen im Katzenklo bei einer älteren Katze deuten auf eine Nierenerkrankung hin</span></h3>
+<p dir="ltr"><span>Bei Katzen mittleren und höheren Alters verrät das Katzenklo eine chronische Nierenerkrankung oft vor dem Wassernapf, denn das Klo reinigen Sie täglich, den Napf messen Sie selten. Nieren, die nachlassen, können den Urin nicht konzentrieren, also verlässt mehr Wasser den Körper und die Katze trinkt, um es zu ersetzen.</span></p>
+<p dir="ltr"><span>Dieses zusätzliche Urinieren zeigt sich als größere, schwerere Klumpen und ein Katzenklo, das sich schneller füllt als früher. Die Veränderung schleicht sich über Monate ein, zu langsam, um sie von einem Tag auf den anderen zu bemerken. Behalten Sie dieselbe Streu bei, während Sie beobachten, denn eine neue Marke kann anders klumpen. Teilen sich zwei Katzen das Klo, können Sie nicht sagen, wessen Klumpen gewachsen sind.</span></p>
+<p dir="ltr"><span>Mit fortschreitender Erkrankung fressen viele Katzen auch weniger und nehmen ab. Dieser nachlassende Appetit ist ein Unterschied zu Diabetes, bei dem die Katze hungrig bleibt.</span></p>
+<p dir="ltr"><span>Eine schwerere Schaufel bei einer älteren Katze ist ein Grund, Blut- und Urintests auf eine </span><a href="/blogs/blog/cat-kidney-disease"><span>Nierenerkrankung bei Katzen</span></a><span> zu vereinbaren, auch wenn Ihr Tier noch ganz es selbst zu sein scheint.</span></p>
+<h3 dir="ltr"><span>Viele kleine Urinflecken im Katzenklo können eine Blasenentzündung bedeuten</span></h3>
+<p dir="ltr"><span>Bei einer Blasenentzündung gibt eine gereizte Blase der Katze das Gefühl, immer wieder zu müssen, doch sie setzt jedes Mal nur wenig ab.</span></p>
+<p dir="ltr"><span>Achten Sie auf die Größe der Klumpen und auf ihre Anzahl, denn viele kleine Flecken deuten auf die Blase, größere, schwerere Klumpen dagegen auf Durst.</span></p>
+<p dir="ltr"><span>Ein Kater, der immer wieder im Klo hockt, aber wenig oder nichts hinterlässt, hat vielleicht eine verstopfte Harnröhre, bei der ein Pfropf den Urin in der Blase zurückhält. Das ist ein Notfall, bringen Sie ihn also sofort zum Tierarzt oder in eine Notfallklinik, wenn Ihre Praxis geschlossen ist.</span></p>
+<p dir="ltr"><span>Eine Katze mit kleinen Urinflecken, die zudem viel trinkt, hat vielleicht zwei Probleme gleichzeitig. Blasenentzündungen treten oft zusammen mit Nierenerkrankung oder Diabetes auf.</span></p>
+<p dir="ltr"><span>Bei jungen Katzen ist eine einfache Blasenentzündung häufiger als eine echte Harnwegsinfektion. Beide haben gemeinsame Anzeichen, und unser Ratgeber zu </span><a href="/blogs/blog/cat-uti-symptoms"><span>Harnwegssymptomen bei Katzen</span></a><span> listet sie auf.</span></p>
+<h3 dir="ltr"><span>Durst, der nach einer Steroidbehandlung anhält, ist ein Grund, den Blutzucker zu testen</span></h3>
+<p dir="ltr"><span>Eine Katze unter einem Steroid wie Prednison oder Prednisolon kann während der Tabletteneinnahme mehr trinken, daher liegt es nahe, das Medikament für den Durst verantwortlich zu machen.</span></p>
+<p dir="ltr"><span>Bis zu </span><a href="https://www.dvm360.com/view/study-links-older-age-to-early-mortality-and-treatment-gaps-in-feline-diabetes"><span>1 von 10 Katzen</span></a><span> unter hochdosiertem Prednison entwickelt Diabetes, meist in den ersten drei Monaten.</span></p>
+<p dir="ltr"><span>Führen Sie das Wasserprotokoll nach der letzten Tablette weiter, denn ein Durst, der nachlassen sollte, es aber nicht tut, ist genau das, was Sie erkennen wollen. Ist er Wochen später noch stark, bitten Sie Ihren Tierarzt um einen Blutzuckertest. Nehmen Sie den Namen des Steroids und die Daten der Behandlung mit, denn der Tierarzt wird wissen wollen, wann sie endete.</span></p>
+<p dir="ltr"><span>Ist Ihre Katze noch in Behandlung, geben Sie das Medikament weiter wie verordnet und rufen Sie den Tierarzt an, bevor Sie etwas ändern.</span></p>
+<h2 id="sec-how-to-measure-the-drinking-then-book-the-vet-and-read-the-test-results-2" dir="ltr"><span>Wie Sie das Trinken messen, dann den Tierarzt aufsuchen und die Testergebnisse lesen</span></h2>
+<p dir="ltr"><span>Messen Sie einige Tage lang nach den Schritten unten. Liegt der Tagesdurchschnitt über der Zu-viel-Grenze für das Gewicht Ihrer Katze, vereinbaren Sie in den nächsten Tagen einen Tierarzttermin, denn ein so hoher Durchschnitt bedeutet, dass das zusätzliche Trinken beständig ist und kein Ausreißer.</span></p>
+<h3 dir="ltr"><span>Messen Sie einen ganzen Tag, denn Katzen trinken am meisten nach den Mahlzeiten</span></h3>
+<p dir="ltr"><span>Katzen trinken am meisten in den Stunden nach dem Fressen, egal ob das Futter nass oder trocken ist.</span></p>
+<p dir="ltr"><span>Eine Messung nach dem Abendessen lässt den Tag hoch aussehen, eine über Nacht niedrig.</span></p>
+<p dir="ltr"><span>Beginnen Sie kurz vor einer Mahlzeit und lesen Sie die Näpfe am nächsten Tag zur selben Zeit ab, sodass jede Mahlzeit und das Trinken danach in die Messung fallen. Machen Sie das an einigen Tagen hintereinander und bilden Sie den Durchschnitt, denn ein heißer Nachmittag oder ein trubeliges Haus kann einen Tag verfälschen.</span></p>
+<h3 dir="ltr"><span>Zählen Sie jeden Napf und Trinkbrunnen im Haus</span></h3>
+<p dir="ltr"><span>Füllen Sie jeden Napf und den Trinkbrunnen aus einem Messbecher und notieren Sie, wie viel in jeden ging. Gießen Sie am nächsten Tag zur selben Zeit den Rest jedes Napfs zurück in den Becher. Füllen Sie den Trinkbrunnen zuletzt bis zur Markierung auf und notieren Sie, wie viel das brauchte.</span></p>
+<p dir="ltr"><span>Hier ein gemessener Tag für eine 4-kg-Katze mit zwei Näpfen und einem Trinkbrunnen.</span></p>
+<!-- KittySpout branded table: water intake -->
+<style>
+  .ks-tbl-scroll {
+    font-family: 'Poppins', 'Helvetica Neue', Arial, sans-serif;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 14px;
+    border: 1px solid #ece3d2;
+    box-shadow: 0 6px 24px rgba(221, 153, 51, 0.12);
+    margin: 24px 0;
+    background: #ffffff;
+  }
+  .ks-tbl {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    min-width: 600px;
+  }
+  .ks-tbl thead th {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 15px;
+    text-align: left;
+    padding: 16px 22px;
+    vertical-align: top;
+    line-height: 1.35;
+  }
+  .ks-tbl thead th.ks-spec-head { background: #c9b89a; color: #4a3a1d; }
+  .ks-tbl thead th.ks-brand-head { background: #dd9933; }
+  .ks-tbl tbody td {
+    padding: 15px 22px;
+    font-size: 14px;
+    color: #3f3a32;
+    border-bottom: 1px solid #f1ece1;
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  .ks-tbl tbody td.ks-spec { font-weight: 600; color: #6b5733; }
+  .ks-tbl tbody tr:nth-child(odd) td { background: #ffffff; }
+  .ks-tbl tbody tr:nth-child(even) td { background: #fdf7ec; }
+  .ks-tbl tbody tr:hover td { background: #f7ecd5; transition: background .18s ease; }
+  .ks-tbl tbody tr:last-child td { border-bottom: none; }
+  @media (max-width: 600px) {
+    .ks-tbl thead th, .ks-tbl tbody td { padding: 12px 16px; font-size: 13px; }
+  }
+</style>
+<div class="ks-tbl-scroll">
+<table class="ks-tbl">
+<thead>
+<tr>
+<th class="ks-spec-head">Wasserquelle</th>
+<th class="ks-brand-head">Eingefüllt</th>
+<th class="ks-brand-head">Übrig nach einem ganzen Tag</th>
+<th class="ks-brand-head">Getrunken</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="ks-spec">Küchennapf</td>
+<td>250 ml</td>
+<td>130 ml</td>
+<td>120 ml</td>
+</tr>
+<tr>
+<td class="ks-spec">Schlafzimmernapf</td>
+<td>200 ml</td>
+<td>160 ml</td>
+<td>40 ml</td>
+</tr>
+<tr>
+<td class="ks-spec">Trinkbrunnen</td>
+<td>Bis zur Markierung gefüllt</td>
+<td>150 ml zum Nachfüllen</td>
+<td>150 ml</td>
+</tr>
+<tr>
+<td class="ks-spec">Tagesgesamtmenge</td>
+<td></td>
+<td></td>
+<td><strong>310 ml</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><meta charset="utf-8"></p>
+<p dir="ltr"><span>Die Summe in der untersten Zeile ist die Wasseraufnahme Ihrer Katze aus Näpfen und Trinkbrunnen für diesen Tag und der Wert für Ihr Protokoll. Trinkbrunnen verlieren etwas durch Verdunstung und Spritzer, betrachten Sie den Anteil des Brunnens also als leicht überschätzt. Liegt die Summe dagegen deutlich unter dem Normalwert Ihrer Katze, lesen Sie unseren Ratgeber für den Fall, dass eine </span><a href="/blogs/blog/cat-stops-drinking-water"><span>Katze nicht mehr trinkt</span></a><span>.</span></p>
+<p dir="ltr"><span>Teilen sich zwei Katzen das Wasser, deckt diese Summe beide ab, und eine steigende Haushaltssumme zeigt trotzdem, dass sich etwas verändert hat. Nehmen Sie nie eine Quelle weg, um das Zählen zu erleichtern, denn eine durstige Katze ersetzt Wasser, das sie bereits verloren hat.</span></p>
+<h3 dir="ltr"><span>Behalten Sie das Futter während der Messung bei</span></h3>
+<p dir="ltr"><span>Dosenfutter und Beutel bestehen größtenteils aus Wasser, Trockenfutter enthält sehr wenig. Ein Wechsel von Dosen zu Trockenfutter treibt den Napfwert nach oben, Messungen vor und nach einem Wechsel lassen sich also nicht vergleichen. Selbst der Tausch einer Dosenrezeptur gegen eine andere kann ihn verschieben, weil Rezepturen unterschiedlich viel Wasser und Salz enthalten.</span></p>
+<p dir="ltr"><span>Behalten Sie deshalb die Mahlzeiten genau so bei, bis Ihr Tierarzt das Protokoll gesehen hat, und ändern Sie die Ernährung erst danach auf seinen Rat. Neue Leckerlis und salzige Essensreste zählen ebenfalls als Änderungen. Haben Sie gerade erst das Futter gewechselt, warten Sie ein paar Tage, bevor Sie mit dem Messen beginnen. Ein Futterwechsel kann für etwa einen Tag selbst einen kurzen Anstieg des Trinkens bewirken, zusätzlich zu jeder dauerhaften Veränderung.</span></p>
+<h3 dir="ltr"><span>Notieren Sie die täglichen Milliliter in einem datierten Protokoll, denn Besitzer bemerken vermehrtes Trinken irgendwann nicht mehr</span></h3>
+<p dir="ltr"><span>Ein schriftliches Protokoll hält den Vergleich stabil, denn eine Zahl, die Sie letzten Monat notiert haben, kann nicht abdriften wie Ihre Erinnerung an den Napf.</span></p>
+<p dir="ltr"><span>Geben Sie jedem Tag eine Zeile in einem Notizbuch oder einer Handynotiz:</span></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Das Datum und die getrunkenen Milliliter.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Was Ihre Katze an diesem Tag gefressen hat.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Alles Ungewöhnliche, etwa ein heißer Tag oder eine ausgelassene Mahlzeit.</span></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>Die Anzahl der Urinklumpen, wenn nur eine Katze das Klo benutzt.</span></p>
+</li>
+</ul>
+<p dir="ltr"><span>Wenn Sie jede Woche mit der vorherigen vergleichen, sehen Sie, ob das Trinken steigt, gleich bleibt oder nach einer Behandlung nachlässt.</span></p>
+<h3 dir="ltr"><span>Auch lang bestehender Durst ist eine Untersuchung wert</span></h3>
+<p dir="ltr"><span>Eine Katze, die schon immer viel zu trinken schien oder deren Durst über ein, zwei Jahre langsam gestiegen ist, wird leicht als einfach so abgetan. Niemand hat ihren Normalwert damals gemessen, also zeigt nichts, dass die Gewohnheit je gesund war.</span></p>
+<p dir="ltr"><span>Manche trocken gefütterten Katzen trinken tatsächlich ihr Leben lang viel, aber nur Tests können diese Gewohnheit von Nieren unterscheiden, die langsam aufgehört haben, Wasser zurückzuhalten. Katzen, deren Nierenerkrankung in einem früheren Stadium erkannt wird, geht es meist länger gut. Wir würden die Untersuchung vereinbaren, solange Ihre Katze noch gesund wirkt, und das Protokoll mitbringen, damit der Tierarzt es neben die Ergebnisse legen kann.</span></p>
+<h3 dir="ltr"><span>Fragen Sie den Tierarzt, bevor Sie zu Hause eine Urinprobe sammeln</span></h3>
+<p dir="ltr"><span>Eine Urinanalyse zeigt, wie konzentriert der Urin ist und ob er Zucker oder Anzeichen einer Infektion enthält.</span></p>
+<p dir="ltr"><span>Heimsets erleichtern das Sammeln. Sie tauschen die übliche Streu gegen Sand, der nichts aufsaugt, und der Urin bleibt oben liegen, wo eine Pipette ihn aufnehmen kann.</span></p>
+<p dir="ltr"><span>Rufen Sie die Praxis an, bevor Sie etwas sammeln, denn eine Kultur auf Infektionen wird meist an einer sterilen Probe gemacht, die der Tierarzt in der Praxis entnimmt. Sammeln Sie eine Probe zu Hause nur so, wie man Sie bittet, und bringen Sie sie frisch für die Tests vorbei, die am selben Tag laufen können.</span></p>
+<h3 dir="ltr"><span>Ein Diabetes-Befund kann für manche Katzen ein orales Medikament statt Insulin bedeuten</span></h3>
+<p dir="ltr"><span>Für eine ansonsten gesunde Katze, die noch nie Insulin bekommen hat, ist ein tägliches orales Medikament eine Alternative zu Spritzen.</span></p>
+<p dir="ltr"><span>Diese Medikamente gehören zur Gruppe der SGLT2-Hemmer und lassen die Nieren den überschüssigen Zucker mit dem Urin ausscheiden. Der Blutzucker sinkt ohne Insulin, und bei den meisten Katzen lässt das starke Trinken dann nach.</span></p>
+<p dir="ltr"><span>Die Kehrseite ist ein Risiko für Ketoazidose, ein ernstes Problem, das selbst bei normal wirkendem Blutzucker auftreten kann. Deshalb brauchen die ersten Wochen engmaschige Kontrollen.</span></p>
+<p dir="ltr"><span>Hört eine Katze unter einem dieser Medikamente auf zu fressen oder beginnt zu erbrechen, muss sie sofort zum Tierarzt.</span></p>
+<h3 dir="ltr"><span>Tierärzte stufen Nierenerkrankungen nach der IRIS-Skala ein</span></h3>
+<p dir="ltr"><span>Zeigen die Tests eine Nierenerkrankung, fragen Sie, in welchem Stadium Ihre Katze ist. Das Stadium sagt Ihnen, wie viel Nierenfunktion noch übrig ist und worauf der Behandlungsplan abzielt.</span></p>
+<p dir="ltr"><span>Ihr Tierarzt stuft sie von Stadium 1 bis Stadium 4 auf der Skala für chronische Nierenerkrankung (CNE) ein, die die </span><a href="https://iris-kidney.com/iris-guidelines-1"><span>International Renal Interest Society</span></a><span> (IRIS) veröffentlicht. Eine höhere Zahl bedeutet weniger funktionierende Niere, deshalb kann eine Katze in Stadium 1 noch völlig gesund wirken.</span></p>
+<p dir="ltr"><span>In diesem Rahmen beruht das Stadium hauptsächlich auf zwei Nierenwerten im Blut: Kreatinin und einem neueren Marker namens SDMA, der früher steigen kann. Zwei Unterstadien folgen, eines für Eiweiß im Urin und eines für den Blutdruck. Bluthochdruck geht oft mit einer Nierenerkrankung einher und ist behandelbar, rechnen Sie also mit einer Blutdruckmessung als Teil der Untersuchung.</span></p>
+<h3 dir="ltr"><span>Normale Blutwerte bei verdünntem Urin bedeuten wiederholte Urintests an verschiedenen Tagen</span></h3>
+<p dir="ltr"><span>Unauffällige Blutwerte beenden die Suche nicht, denn frühe Nierenprobleme können eine Katze mehr trinken und urinieren lassen, bevor sich ihre Blutwerte überhaupt verändern.</span></p>
+<p dir="ltr"><span>Zuerst bittet der Tierarzt meist um einige weitere Urinproben, an verschiedenen Tagen und zu verschiedenen Zeiten genommen. Gesunde Nieren sollten in mindestens einer davon kräftigen, konzentrierten Urin bilden.</span></p>
+<p dir="ltr"><span>Ist keine dieser Proben konzentriert, folgt ein weiterer Schritt: Ihr Tierarzt wird meist einen Nierenfiltrationstest oder einen Ultraschall vorschlagen.</span></p>
+<p dir="ltr"><span>Ist eine dieser Proben konzentriert, wird eine Nierenerkrankung unwahrscheinlicher, und der Tierarzt betrachtet erneut die anderen Ursachen in der Tabelle oben.</span></p>
+<h3 dir="ltr"><span>Ein Wasserstandsfenster am Trinkbrunnen zeigt, wann er nachgefüllt werden muss</span></h3>
+<p dir="ltr"><span>Unser 2,2L Trinkbrunnen hat eine eingebaute Wasserstandsanzeige, sodass Sie auf einen Blick sehen, wann er zur Neige geht.</span></p>
+<p dir="ltr"><span>Ein voller KittySpout 2,2L Trinkbrunnen reicht für eine Katze typischerweise 8 bis 10 Tage, notieren Sie also, wie lange er bei Ihrer meist hält. Geht er deutlich vor dem üblichen Nachfülltag zur Neige, trinkt Ihre Katze vielleicht mehr, was eine Zeile in Ihrem Protokoll und einen Anruf beim Tierarzt wert ist.</span></p>
+<p dir="ltr"><span>Holen Sie sich einen unserer </span><a href="/"><span>Trinkbrunnen für Katzen</span></a><span>, um diese Nachfüllkontrolle zwischen den Messtagen fortzuführen.</span></p>
+      </div>
+
+    </div><aside class="ks-a__sidebar" aria-label="Quellen zum Artikel">
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+              <p class="ks-a__toc-title" id="ksTocTitle">Auf dieser Seite</p>
+              <ol><li><a href="#sec-what-your-cats-other-signs-say-about-the-cause-of-heavy-drinking-1">Was die anderen Anzeichen Ihrer Katze über die Ursache des vielen Trinkens verraten</a></li><li><a href="#sec-how-to-measure-the-drinking-then-book-the-vet-and-read-the-test-results-2">Wie Sie das Trinken messen, dann den Tierarzt aufsuchen und die Testergebnisse lesen</a></li></ol>
+            </nav></div>
+      </aside></div>
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+    <div class="ks-a__ab-media">
+      <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/ks-logo.gif?v=1797176460" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+    </div>
+    <div class="ks-a__ab-body">
+      <p class="ks-a__ab-kicker">Über den Autor</p>
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+      <div class="ks-a__ab-bio"><p>Alle, die für diesen Blog schreiben, teilen ihr Zuhause mit Katzen, daher sind die Fragen, die wir behandeln, oft solche, vor denen wir selbst standen. Durch den Verkauf von mehr als 1.100.000 Trinkbrunnen stehen wir außerdem mit sehr vielen Besitzern in Kontakt, und was sie uns über ihre eigenen Katzen erzählen, prägt die Themen, die wir wählen. Zusätzlich zu dieser Erfahrung arbeiten wir mit Tiermedizinern zusammen und recherchieren unsere Ratgeber anhand tiermedizinischer und wissenschaftlicher Quellen.</p></div><a class="ks-a__ab-link" href="/pages/about">Unsere Geschichte lesen</a>
+    </div>
+  </aside>
+</article><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "So erkennen Sie, warum Ihre Katze so viel Wasser trinkt",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/why-is-my-cat-drinking-so-much-water" },
+  "inLanguage": "de",
+  "description": "Find out why your cat is drinking so much water: the sign that points to each cause, how to measure the drinking at home, and how soon to see the vet.",
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/F10-2-5L-jc-13.jpg?v=1796312642\u0026width=1400" ],
+  "datePublished": "2026-12-03T09:45:18-06:00",
+  "dateModified": "2026-12-03T09:45:37-06:00",
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+  "author": {
+    "@type": "Organization",
+    "name": "KittySpout Team",
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+  },
+  "publisher": {
+  "@type": "Organization",
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+  "name": "KittySpout",
+  "url": "https:\/\/www.kittyspout.com",
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+}
+}
+</script><script>
+(function(){
+  var nav = document.getElementById('ksTocDesktop');
+  if(!nav || !('IntersectionObserver' in window)) return;
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+  links.forEach(function(a){
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+    if(h){ map[id] = a; heads.push(h); }
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting && map[e.target.id]){
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+        map[e.target.id].classList.add('is-active');
+      }
+    });
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+  heads.forEach(function(h){ io.observe(h); });
+})();
+</script>
+</section>{% endraw %}

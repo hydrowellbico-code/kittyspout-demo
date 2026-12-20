@@ -1,0 +1,4411 @@
+{% raw %}<div id="shopify-section-template--22421655093468__cw_main_product_mD3nX4" class="shopify-section">
+
+
+
+
+<style>
+
+  .cbb-frequently-bought-container {
+    display: none;
+  }
+  #shopify-section-template--22421655093468__cw_main_product_mD3nX4 {
+    --v-bg: #F3EFE7;
+    --v-white: #FFFFFF;
+    --v-orange: #E69634;
+    --v-orange-hover: #d3852a;
+    --v-green: #2A9D57;
+    --v-text: #1a1a1a;
+    --v-border: #e1e1e1;
+    --v-radius: 12px;
+  }
+
+  .main-product {
+    background-color: #F2E9D7;
+    padding: 40px 0;
+    font-family: -apple-system
+    , BlinkMacSystemFont
+    , "Segoe UI"
+    , Roboto
+    , Helvetica
+    , Arial
+    , sans-serif;
+    color: var(--v-text);
+
+  }
+
+  .main-product__container {
+    max-width: 1300px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.1877fr) minmax(0, 1fr);
+    gap: 80px;
+  }
+
+  .main-product__container * {
+    box-sizing: border-box;
+  }
+
+
+  .main-product__gallery-column {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    min-width: 0;
+  }
+
+  .main-product__gallery {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .main-product__gallery-main {
+    border-radius: var(--v-radius);
+    overflow: hidden;
+    margin-bottom: 12px;
+    background: white;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    touch-action: pan-y pinch-zoom;
+
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+
+    transform: translateZ(0);
+
+  }
+
+  #mainImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+
+  .main-product__gallery-badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    background-color: var(--v-orange);
+
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-family: Poppins
+    , sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    z-index: 2;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+
+
+  .main-product__arrow-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    transition: all 0.2s ease;
+    color: #333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .main-product__arrow-btn:hover {
+    background: #fff;
+    transform: translateY(-50%) scale(1.05);
+  }
+
+  .main-product__arrow-btn--prev {
+    left: 16px;
+  }
+
+  .main-product__arrow-btn--next {
+    right: 16px;
+  }
+
+
+  .main-product__gallery-thumbs {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 5px;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* Esconde as bolinhas por padrão (desktop) */
+  .main-product__gallery-pagination-dots {
+    display: none;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 15px;
+  }
+
+  .gallery-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: 1px solid #000;
+    background: transparent;
+    transition: all 0.3s ease;
+  }
+
+  .gallery-dot.is-active {
+    background: #000;
+  }
+
+  @media (max-width: 768px) {
+    
+      .main-product__gallery-thumbs {
+        display: none !important;
+      }
+      .main-product__gallery-pagination-dots.mobile-only {
+        display: flex !important;
+      }
+    
+  }
+
+  .gallery-badge-icon {
+
+    position: absolute;
+    top: 15px;
+    
+      left: 15px;
+      right: auto;
+    
+    z-index: 5;
+    /* pointer-events: none; */
+    /* object-fit: contain; */
+    width: 200px;
+    height: 200px;
+    background: #D93;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+  }
+
+  .gallery-badge-icon p {
+    margin: 0;
+    color: var(--Black, #000);
+    font-family: Poppins;
+    font-size: 21.453px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 25.743px;
+    letter-spacing: 0.536px;
+    text-align: center;
+  }
+
+  .gallery-badge-icon strong {
+    font-weight: 800;
+    font-size: 32.179px;
+  }
+
+  .gallery-badge {
+    display: block;
+    width: 200px;
+    height: auto;
+  }
+
+
+  @media(max-width: 768px) {
+
+    .gallery-badge-icon {
+      width: 114px;
+      height: 114px;
+
+    }
+
+    .gallery-badge-icon p {
+      margin: 0;
+      color: var(--Black, #000);
+      font-family: Poppins;
+      font-size: 12.181px;
+      font-style: normal;
+      font-weight: 800;
+      line-height: 14.617px;
+      letter-spacing: 0.305px;
+      text-align: center;
+    }
+
+    .gallery-badge-icon strong {
+      font-weight: 800;
+      font-size: 18.272px;
+    }
+
+  }
+
+  .main-product__gallery-thumbs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .main-product__gallery-thumb {
+    border-radius: 12px;
+    cursor: pointer;
+    opacity: 0.5;
+    transition: 0.3s;
+    border: 2px solid transparent;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    position: relative;
+    flex: 0 0 calc(25% - 9px);
+    max-width: calc(25% - 9px);
+  }
+
+  .main-product__gallery-thumb::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.05);
+  }
+
+  .main-product__gallery-thumb.is-active {
+    opacity: 1;
+    border-color: var(--v-orange);
+  }
+
+  .main-product__gallery-thumb.is-active::after {
+    display: none;
+  }
+
+  .main-product__gallery-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+  }
+
+
+  .main-product__trust-section {
+    margin-top: 10px;
+  }
+
+  .main-product__trust-title {
+    color: #000;
+    font-family: Poppins;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 44.2px;
+
+    margin-bottom: 24px;
+  }
+
+  .main-product__trust-carousel {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+
+
+    -ms-overflow-style: none;
+
+    scrollbar-width: none;
+  }
+
+  .main-product__trust-carousel::-webkit-scrollbar {
+    display: none;
+
+  }
+
+  .main-product__vet-card {
+    border-radius: 24px;
+    border-bottom: 1px solid #E8E8E1;
+    background: var(--White, #FFF);
+    padding: 25px;
+    flex: 0 0 300px;
+    scroll-snap-align: start;
+  }
+
+
+  .main-product__trust-indicators {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+    justify-content: flex-start;
+
+    padding-bottom: 10px;
+  }
+
+  .main-product__trust-indicator {
+    height: 5px;
+    width: 72px;
+    border-radius: 12px;
+    background: rgba(221, 153, 51, 0.45);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+
+  .main-product__trust-indicator.is-active {
+    background-color: #DD9933;
+    width: 132px;
+  }
+
+  .main-product__quote-icon {
+    color: var(--v-orange);
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+
+  .main-product__vet-text {
+    color: var(--Base-02, #090914);
+    font-family: Poppins;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24.5px;
+
+    margin-bottom: 36px;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 6;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .main-product__vet-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .main-product__vet-img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .main-product__vet-info {
+    font-size: 13px;
+  }
+
+  .main-product__vet-name {
+    color: #18181B;
+    font-family: Poppins;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 30.299px;
+
+    text-transform: capitalize;
+  }
+
+  .main-product__vet-ocuppation {
+    color: #52525B;
+    font-family: Poppins;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  }
+
+
+  .main-product__info-column {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .main-product__info-column > * {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    flex-shrink: 0;
+    min-width: 0;
+  }
+
+  .main-product__info-column * {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+
+  .main-product__badge-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 5px;
+  }
+
+  .main-product__stars--green {
+    color: #00b67a;
+  }
+
+
+  .main-product__title {
+    color: #000;
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .main-product__pre-title {
+    color: #000;
+    leading-trim: both;
+    text-edge: cap;
+    font-family: Poppins;
+    font-size: 39px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 53px;
+
+    text-transform: capitalize;
+    margin-bottom: 19px;
+  }
+
+
+  .main-product__benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 10px;
+  }
+
+  .main-product__benefit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 0;
+  }
+  .main-product__benefit-item p {
+    color: #000;
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 30px;
+    margin: 0;
+  }
+
+  .main-product__check-icon svg {
+    flex-shrink: 0;
+  }
+
+
+  
+
+  .main-product__stock {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    align-items: center;
+  }
+
+  .main-product__availability {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+
+    color: #000;
+
+
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 22px;
+
+  }
+
+  .main-product__dot {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 5px;
+    animation: pulse 2s infinite;
+  }
+
+  .main-product__dot--red {
+    background: #C53030;
+    border: 3px solid #FEB2B2;
+  }
+
+  .main-product__dot--green {
+    background: #137333;
+    border: 3px solid #89b999;
+  }
+
+  .main-product__delivrey-time {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .main-product__delivrey-time p {
+    margin: 0;
+
+    color: #000;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+
+  }
+
+  .main-product__delivrey-time strong {
+    font-weight: 700;
+  }
+
+  /* Circular flag modifier */
+  .main-product__country-flag-large--circle {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    object-position: center;
+  }
+
+  .main-product .btn.btn--full.add-to-cart {
+    width: 100%;
+    box-sizing: border-box;
+    display: block;
+
+    padding: 14px 40px;
+
+    color: #000 !important;
+    text-align: center;
+
+
+    font-family: Poppins;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+
+  .main-product .product-block {
+    margin: 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .main-product .product-block form {
+    width: 100%;
+  }
+
+
+  .main-product__secure-block {
+    margin-bottom: 14px;
+  }
+
+  .main-product__guarantee-grid {
+    display: none;
+    justify-content: center;
+    margin-bottom: 14px;
+    gap: 5px;
+  }
+  .main-product__guarantee-grid span {
+    width: 62%;
+  }
+
+  .main-product__guarantee-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #000;
+    font-family: Poppins;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 600;
+
+    text-transform: capitalize;
+
+    max-width: 185px;
+  }
+
+  .main-product__icon-svg {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+  }
+
+  .main-product__icon-img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+  }
+
+  .main-product__secure-header {
+    color: #000;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 19.6px;
+
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    margin-bottom: 12px;
+  }
+
+  .main-product__lock-icon {
+    width: 14px;
+    height: 14px;
+  }
+
+
+  .main-product__flags-container {
+    text-align: center;
+    display: flex;
+    gap: 4px;
+    justify-content: center;
+    margin-top: 0;
+    margin-bottom: 12px;
+  }
+
+
+  .main-product__flags-container .icon--payment:nth-child(3),
+  .main-product__flags-container .icon--payment:nth-child(4),
+  .main-product__flags-container .icon--payment:nth-child(7) {
+    display: none;
+  }
+
+  .main-product__secure-block .payment-icons li {
+    margin: 0;
+  }
+
+  .main-product__flags-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .main-product__pay-card {
+    width: 38px;
+    height: 24px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  }
+
+  .main-product__pay-card svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  .main-product__flags-custom-img {
+    max-width: 100%;
+    height: 28px;
+    object-fit: contain;
+    display: inline-block;
+  }
+
+  .main-product__disclaimer {
+    display: flex;
+    justify-content: center;
+  }
+
+  .main-product__disclaimer-text {
+    color: #000;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 11px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+
+    margin-bottom: 12px;
+    width: 100%;
+  }
+
+
+  .main-product__accordion {
+    background: var(--v-white);
+    border-radius: 24px;
+
+    width: 100%;
+    box-sizing: border-box;
+
+    margin-bottom: 16px;
+
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+
+    border: 1px solid transparent;
+
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+
+  .main-product__accordion-summary {
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    list-style: none;
+
+    color: #000;
+    font-family: Poppins;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 26px;
+
+    text-transform: capitalize;
+
+  }
+
+
+  .main-product__accordion-summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .main-product__accordion-header-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+
+  .main-product__accordion-icon {
+    width: 24px;
+    height: 24px;
+    color: var(--v-orange);
+
+    fill: currentColor;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .main-product__accordion-icon svg {
+    width: 100%;
+    height: 100%;
+  }
+
+
+  .main-product__arrow {
+    width: 20px;
+    height: 20px;
+    color: #000;
+    transition: transform 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+
+  .main-product__accordion[open] .main-product__arrow {
+    transform: rotate(180deg);
+  }
+
+
+  .main-product__accordion-content {
+    padding: 0 24px 24px;
+
+    font-size: 14px;
+    line-height: 1.6;
+    color: #4a4a4a;
+    border-top: none;
+  }
+
+
+  .main-product__accordion-content ul {
+    margin: 0;
+    padding-left: 18px;
+    list-style-type: disc;
+  }
+
+  .main-product__accordion-content li,
+  .main-product__accordion-content p {
+    color: #000;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+  }
+
+  .main-product__accordion-content strong {
+    font-weight: 700;
+  }
+  @media(max-width: 768px) {
+
+    .main-product__gallery-column {
+      min-width: 0;
+      display: contents;
+      gap: 15px;
+    }
+
+    .main-product__guarantee-grid {
+    box-sizing: border-box;
+    }
+
+
+    .main-product__gallery-main {
+      margin-bottom: 10px;
+      border-radius: 0;
+    }
+
+    .main-product__gallery-badge {
+      left: auto;
+      right: 15px;
+      top: 15px;
+      font-size: 11px;
+      padding: 5px 12px;
+    }
+
+    .main-product__arrow-btn {
+      width: 32px;
+      height: 32px;
+    }
+    .main-product__arrow-btn--prev {
+      left: 10px;
+    }
+    .main-product__arrow-btn--next {
+      right: 10px;
+    }
+
+    .main-product__gallery-thumbs {
+      gap: 8px;
+      padding: 0 22px;
+    }
+
+    .main-product__trust-section {
+      padding: 0 22px;
+    }
+
+    .main-product__gallery-thumb {
+      border-radius: 8px;
+
+      flex: 0 0 calc(20% - 7px);
+      min-width: 64px;
+      height: 65px;
+    }
+
+    .main-product__bundle-grid {
+      gap: 5px;
+    }
+
+    .main-product__trust-carousel {
+      padding-bottom: 20px;
+
+    }
+
+    .main-product__vet-card {
+      flex: 0 0 280px;
+      padding: 20px;
+    }
+
+    .main-product__vet-name {
+      font-size: 17px;
+    }
+  }
+
+  @media(max-width: 768px) {
+
+    .main-product {
+      padding-top: 0;
+      
+      overflow-x: hidden;
+    }
+
+    .main-product__container {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      width: 100%;
+      padding: 0;
+      box-sizing: border-box;
+      overflow-anchor: none;
+    }
+    .main-product__gallery-column {
+      display: contents;
+    }
+
+    .main-product__gallery {
+      order: 1;
+      width: 100%;
+    }
+
+    .main-product__info-column {
+      order: 2;
+      display: flex;
+      flex-direction: column;
+      padding: 0 15px;
+    }
+
+    .main-product__trust-section {
+      order: 3;
+      margin-top: 10px;
+      width: 100%;
+    }
+
+    .main-product__gallery-main {
+      margin-bottom: 10px;
+    }
+
+    .main-product__gallery-badge {
+      left: auto;
+      right: 15px;
+      top: 15px;
+      font-size: 11px;
+      padding: 5px 12px;
+    }
+
+    .main-product__arrow-btn {
+      width: 32px;
+      height: 32px;
+    }
+    .main-product__arrow-btn--prev {
+      left: 10px;
+    }
+    .main-product__arrow-btn--next {
+      right: 10px;
+    }
+
+    .main-product__gallery-thumbs {
+      gap: 8px;
+    }
+
+    .main-product__gallery-thumb {
+      border-radius: 8px;
+      flex: 0 0 calc(20% - 7px);
+
+      max-width: calc(20% - 7px);
+    }
+
+    .main-product__pre-title {
+      font-size: 25px;
+      line-height: 26px;
+      margin-bottom: 15px;
+    }
+
+    .main-product__title {
+      font-size: 15px;
+      letter-spacing: 1.12px;
+    }
+
+      .main-product__benefits {
+        gap: 0px;
+
+      }
+
+    .main-product__benefit-item {
+      align-items: center;
+      gap: 6px;
+    }
+
+    .main-product__benefit-item p {
+      font-size: 16px;
+      line-height: 22.4px;
+    }
+
+    .bundle-img--desktop {
+      display: none !important;
+    }
+
+    .bundle-img--mobile {
+      display: block !important;
+    }
+
+    .bundle-box {
+      margin-top: 30px;
+    }
+
+    .main-product__availability,
+    .main-product__delivrey-time p {
+      font-size: 11px;
+      line-height: 15px;
+    }
+
+    .main-product .btn.btn--full.add-to-cart {
+      font-size: 16px;
+      letter-spacing: normal;
+    }
+
+    .main-product__guarantee-item {
+      color: #000;
+      font-family: Poppins;
+      font-size: 9px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 13px;
+      flex: 1;
+      text-transform: capitalize;
+    }
+
+    .main-product__icon-img {
+      width: 30px;
+      height: 30px;
+    }
+
+    .main-product__accordion-summary {
+  
+      font-size: 16px;
+      line-height: 22px;
+    }
+
+    .main-product__accordion-content li,
+    .main-product__accordion-content p {
+      font-size: 12px;
+    }
+
+    .main-product__trust-title {
+      font-size: 24px;
+      line-height: 1.3;
+    }
+
+    .main-product__bundle-grid {
+      gap: 5px;
+    }
+
+    .main-product__trust-carousel {
+      padding-bottom: 20px;
+    }
+
+    .main-product__vet-card {
+      flex: 0 0 280px;
+      padding: 20px;
+    }
+
+    .main-product__trust-indicator {
+      width: 21px;
+    }
+  }
+
+
+  /* --- Product Price Block (Mobile First) --- */
+  .main-product__price-block {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 16px;
+    font-family: Poppins, sans-serif;
+  }
+
+  .main-product__price-compare {
+    color: #000;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-decoration-line: line-through;
+  }
+
+  .main-product__price-current {
+    color: var(--Green, #219653);
+    text-align: center;
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+  }
+
+  .main-product__price-badge {
+    background-color: var(--v-green, #2A9D57);
+
+    color: var(--White, #FFF);
+    text-align: center;
+    font-family: Poppins;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 700;
+    
+    letter-spacing: -0.88px;
+
+    padding: 4px 8px; /* Mobile base padding */
+    border-radius: 200px;
+    text-transform: uppercase;
+    letter-spacing: normal;
+  }
+
+  /* Desktop Styles */
+  @media (min-width: 769px) {
+    .main-product__price-compare { 
+      font-size: 20px;
+      line-height: 43.934px; 
+    }
+    
+    .main-product__price-current { 
+      font-size: 26px;
+      line-height: 41.188px; 
+    }
+
+    .main-product__price-badge {
+      font-size: 20px;
+    }
+    
+  }
+</style>
+
+
+<div
+  id="ProductSection-template--22421655093468__cw_main_product_mD3nX4-9244927262940"
+  class="main-product ks-section product-section"
+  data-section-id="template--22421655093468__cw_main_product_mD3nX4"
+  data-product-id="9244927262940"
+  data-section-type="product"
+  data-product-handle="colored-wireless2"
+  data-product-title="Der KittySpout™ – kabelloser Trinkbrunnen 2.0"
+  data-product-url="/products/colored-wireless2"
+  data-aspect-ratio="100.0"
+  data-history="true"
+  data-modal="false">
+  <div id="main-product" class="main-product__container">
+
+    <div class="main-product__gallery-column">
+      <div class="main-product__gallery">
+        <div class="main-product__gallery-main">
+
+          
+
+          
+
+          <button class="main-product__arrow-btn main-product__arrow-btn--prev" onclick="changeGallerySlide(-1)">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M15 18L9 12L15 6"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <img
+            id="mainImage"
+            src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_800x.svg?v=1797176064"
+            alt="Der KittySpout™ – kabelloser Trinkbrunnen 2.0"
+            data-index="0"
+            draggable="false"
+            onmousedown="return false"
+            style="user-select: none;">
+
+          <button class="main-product__arrow-btn main-product__arrow-btn--next" onclick="changeGallerySlide(1)">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="main-product__gallery-thumbs">
+          
+            <div class="main-product__gallery-thumb is-active" onclick="selectGalleryImage(0)">
+              <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_200x.svg?v=1797176064" alt="Thumbnail 1">
+            </div>
+          
+            <div class="main-product__gallery-thumb " onclick="selectGalleryImage(1)">
+              <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/WF2_for_PDP_2_800x_png_200x.png?v=1797176955" alt="Thumbnail 2">
+            </div>
+          
+            <div class="main-product__gallery-thumb " onclick="selectGalleryImage(2)">
+              <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_2_200x.png?v=1797176063" alt="Thumbnail 3">
+            </div>
+          
+            <div class="main-product__gallery-thumb " onclick="selectGalleryImage(3)">
+              <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_1_200x.png?v=1797176063" alt="Thumbnail 4">
+            </div>
+          
+            <div class="main-product__gallery-thumb " onclick="selectGalleryImage(4)">
+              <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/391_200x.png?v=1797175794" alt="Thumbnail 5">
+            </div>
+          
+            <div class="main-product__gallery-thumb " onclick="selectGalleryImage(5)">
+              <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_3_200x.png?v=1797176064" alt="Thumbnail 6">
+            </div>
+          
+            <div class="main-product__gallery-thumb " onclick="selectGalleryImage(6)">
+              <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_5ed99707-a374-46ea-92-1968c2.png?v=1797176324" alt="Thumbnail 7">
+            </div>
+          
+            <div class="main-product__gallery-thumb " onclick="selectGalleryImage(7)">
+              <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Kaching-Bundles-Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_10_20.svg?v=1797176435" alt="Thumbnail 8">
+            </div>
+          
+            <div class="main-product__gallery-thumb " onclick="selectGalleryImage(8)">
+              <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_2_728a9ddd-05f7-4231--6e614f.svg?v=1797176324" alt="Thumbnail 9">
+            </div>
+          
+            <div class="main-product__gallery-thumb " onclick="selectGalleryImage(9)">
+              <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_3_cd3bb69a-092e-4cd2--cdd685.svg?v=1797176324" alt="Thumbnail 10">
+            </div>
+          
+            <div class="main-product__gallery-thumb " onclick="selectGalleryImage(10)">
+              <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_4_4c35a75e-7990-4999--a68337.svg?v=1797176324" alt="Thumbnail 11">
+            </div>
+          
+            <div class="main-product__gallery-thumb " onclick="selectGalleryImage(11)">
+              <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_1_200x.png?v=1797176324" alt="Thumbnail 12">
+            </div>
+          
+            <div class="main-product__gallery-thumb " onclick="selectGalleryImage(12)">
+              <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_18-de.png?v=1797699034" alt="Thumbnail 13">
+            </div>
+          
+        </div>
+        <div class="main-product__gallery-pagination-dots mobile-only">
+          
+            <div class="gallery-dot is-active" data-index="0"></div>
+          
+            <div class="gallery-dot " data-index="1"></div>
+          
+            <div class="gallery-dot " data-index="2"></div>
+          
+            <div class="gallery-dot " data-index="3"></div>
+          
+            <div class="gallery-dot " data-index="4"></div>
+          
+            <div class="gallery-dot " data-index="5"></div>
+          
+            <div class="gallery-dot " data-index="6"></div>
+          
+            <div class="gallery-dot " data-index="7"></div>
+          
+            <div class="gallery-dot " data-index="8"></div>
+          
+            <div class="gallery-dot " data-index="9"></div>
+          
+            <div class="gallery-dot " data-index="10"></div>
+          
+            <div class="gallery-dot " data-index="11"></div>
+          
+            <div class="gallery-dot " data-index="12"></div>
+          
+        </div>
+      </div>
+
+      <div class="main-product__trust-section">
+        <h2 class="main-product__trust-title">Tierärzte vertrauen, Katzen lieben</h2>
+
+        <div class="main-product__trust-carousel" id="vetCarousel">
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+              <div class="main-product__vet-card" >
+                <div class="main-product__quote-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="40"
+                    height="40"
+                    viewBox="0 0 40 40"
+                    fill="none"><circle
+                      cx="20"
+                      cy="20"
+                      r="20"
+                      fill="#DD9933" /><path d="M28.6567 27.4626H22.0065C21.3568 25.3183 21.0319 23.0959 21.0319 20.7956C21.0319 18.4562 21.6243 16.6043 22.8091 15.2397C24.0321 13.8361 25.8284 13.1343 28.1981 13.1343V16.4093C26.2871 16.4093 25.3316 17.5985 25.3316 19.9768V21.088H28.6567V27.4626ZM18.9681 27.4626H12.3179C11.6681 25.3183 11.3433 23.0959 11.3433 20.7956C11.3433 18.4562 11.9357 16.6043 13.1205 15.2397C14.3435 13.8361 16.1398 13.1343 18.5094 13.1343V16.4093C16.5984 16.4093 15.643 17.5985 15.643 19.9768V21.088H18.9681V27.4626Z" fill="black" /></svg>
+                </div>
+                <div class="main-product__vet-text">„Ich empfehle den KittySpout-Wasserbrunnen wärmstens wegen seiner Benutzerfreundlichkeit, der Tatsache, dass meine Katzen ihn sofort benutzt haben, der Geräuscharmut des Geräts und wie einfach er im Vergleich zu anderen Wasserbrunnen zusammenzubauen und zu reinigen war.“</div>
+                <div class="main-product__vet-profile">
+                  
+                    <img
+                      src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/rv-slide-img1_e23f0c4c-0a93-4a34-9e66-ba279b01279d_100x.png?v=1797176767"
+                      alt="Dr. Katie"
+                      class="main-product__vet-img">
+                  
+                  <div class="main-product__vet-info">
+                    <div class="main-product__vet-name">Dr. Katie</div>
+                    <div class="main-product__vet-ocuppation">DVM und Tierarztberater für KittySpout</div>
+                  </div>
+                </div>
+              </div>
+            
+          
+            
+              <div class="main-product__vet-card" >
+                <div class="main-product__quote-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="40"
+                    height="40"
+                    viewBox="0 0 40 40"
+                    fill="none"><circle
+                      cx="20"
+                      cy="20"
+                      r="20"
+                      fill="#DD9933" /><path d="M28.6567 27.4626H22.0065C21.3568 25.3183 21.0319 23.0959 21.0319 20.7956C21.0319 18.4562 21.6243 16.6043 22.8091 15.2397C24.0321 13.8361 25.8284 13.1343 28.1981 13.1343V16.4093C26.2871 16.4093 25.3316 17.5985 25.3316 19.9768V21.088H28.6567V27.4626ZM18.9681 27.4626H12.3179C11.6681 25.3183 11.3433 23.0959 11.3433 20.7956C11.3433 18.4562 11.9357 16.6043 13.1205 15.2397C14.3435 13.8361 16.1398 13.1343 18.5094 13.1343V16.4093C16.5984 16.4093 15.643 17.5985 15.643 19.9768V21.088H18.9681V27.4626Z" fill="black" /></svg>
+                </div>
+                <div class="main-product__vet-text">„In meinen 6 Jahren als Tierärztin habe ich den Unterschied gesehen, den Qualitätsprodukte für die langfristige Gesundheit einer Katze machen können. Diese Produkte zeichnen sich nicht nur durch ihr durchdachtes Design aus, sondern auch dadurch, wie gut sie mit dem übereinstimmen, was wir in der klinischen Versorgung empfehlen – von Hydration bis zur Anreicherung. Es ist erfrischend, eine Marke zu finden, die die Bedürfnisse von Katzen wirklich versteht. Ich empfehle sie meinen Kunden von ganzem Herzen.“</div>
+                <div class="main-product__vet-profile">
+                  
+                    <img
+                      src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/rv-slide-img3_ad8bb727-dbd0-4481-bcb2-63156ccda534_100x.png?v=1797176767"
+                      alt="Dr. Alex Crow, Tierarzt"
+                      class="main-product__vet-img">
+                  
+                  <div class="main-product__vet-info">
+                    <div class="main-product__vet-name">Dr. Alex Crow, Tierarzt</div>
+                    <div class="main-product__vet-ocuppation">DVM und Tierarztberater für KittySpout</div>
+                  </div>
+                </div>
+              </div>
+            
+          
+            
+              <div class="main-product__vet-card" >
+                <div class="main-product__quote-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="40"
+                    height="40"
+                    viewBox="0 0 40 40"
+                    fill="none"><circle
+                      cx="20"
+                      cy="20"
+                      r="20"
+                      fill="#DD9933" /><path d="M28.6567 27.4626H22.0065C21.3568 25.3183 21.0319 23.0959 21.0319 20.7956C21.0319 18.4562 21.6243 16.6043 22.8091 15.2397C24.0321 13.8361 25.8284 13.1343 28.1981 13.1343V16.4093C26.2871 16.4093 25.3316 17.5985 25.3316 19.9768V21.088H28.6567V27.4626ZM18.9681 27.4626H12.3179C11.6681 25.3183 11.3433 23.0959 11.3433 20.7956C11.3433 18.4562 11.9357 16.6043 13.1205 15.2397C14.3435 13.8361 16.1398 13.1343 18.5094 13.1343V16.4093C16.5984 16.4093 15.643 17.5985 15.643 19.9768V21.088H18.9681V27.4626Z" fill="black" /></svg>
+                </div>
+                <div class="main-product__vet-text">„KittySpout-Produkte sind gut recherchiert, gut verarbeitet und fördern die Gesundheit und das Wohlbefinden Ihrer Katze. Als Tierärztin und Mutter von 5 Katzen kann ich sie wärmstens empfehlen.“</div>
+                <div class="main-product__vet-profile">
+                  
+                    <img
+                      src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/rv-slide-img2_f5f2b914-8991-4902-b08f-979478bd99d9_100x.png?v=1797176767"
+                      alt="Dr. Anna Maria Wolf"
+                      class="main-product__vet-img">
+                  
+                  <div class="main-product__vet-info">
+                    <div class="main-product__vet-name">Dr. Anna Maria Wolf</div>
+                    <div class="main-product__vet-ocuppation">DVM und Tierarztberater für KittySpout</div>
+                  </div>
+                </div>
+              </div>
+            
+          
+        </div>
+
+        <div class="main-product__trust-indicators">
+          
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+
+
+              <div class="main-product__trust-indicator is-active" onclick="scrollToVet(0)"></div>
+
+              
+            
+          
+            
+
+
+              <div class="main-product__trust-indicator " onclick="scrollToVet(1)"></div>
+
+              
+            
+          
+            
+
+
+              <div class="main-product__trust-indicator " onclick="scrollToVet(2)"></div>
+
+              
+            
+          
+        </div>
+
+      </div>
+    </div>
+
+    <div class="main-product__info-column">
+
+      
+        <div class="product-info-liquid-block" >
+              <style>
+
+  .trust-badges {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin:0 0 5px;
+  }
+  .badge--filled {
+      background-color: #EDB664!important;
+      color: #000;
+      border: none;
+      line-height: normal !important;
+      letter-spacing: normal !important;
+  }
+
+  .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 13px !important;
+      font-weight: 600;
+      white-space: nowrap;
+      border-radius: 999px;
+      padding: 7px 14px !important;
+  }
+  .badge {
+      border: 1px solid transparent;
+      text-align: center;
+      display: inline-flex;
+      align-items: center;
+      column-gap: .4em;
+  }
+  .badge--outline {
+      background-color: transparent;
+      color: #1a1a1a;
+      border: 1.5px solid #d0d0d0 !important;
+      line-height: normal !important;
+      letter-spacing: normal !important;
+  }
+
+  @media(max-width:750px) {
+    .trust-badges {
+      margin:20px 0 5px;
+    }
+  }
+</style>
+
+<div class="trust-badges">
+  <span class="badge badge--filled">Bestseller</span> <span class="badge badge--outline">Der bestbewertete Katzentrinkbrunnen</span>
+</div>
+            </div>
+
+          
+      
+        
+            <div class="tp-reviews-bar tpb-dynamic-left-24-20-0-4" data-tp-style="dynamic"><div
+        class="trustpilot-widget"
+        data-locale="de-DE"
+        data-template-id="5419b6ffb0d04a076446a9af"
+        data-businessunit-id="612696f3a34a67001d2748e7"
+        data-style-height="24px"
+        data-style-width="420px"
+        data-theme="light"
+        data-text-color="#191919"
+      >
+        <a href="https://www.trustpilot.com/review/kittyspout.com?utm_medium=trustbox&utm_source=MicroCombo" target="_blank" rel="noopener noreferrer">Trustpilot</a>
+      </div>
+      <script>
+        /* Load the TrustBox bootstrap once per page, then init any widgets rendered after load */
+        (function () {
+          function initAll() {
+            if (!window.Trustpilot) return;
+            document.querySelectorAll('.tp-reviews-bar .trustpilot-widget').forEach(function (el) {
+              if (!el.dataset.tpLoaded) {
+                el.dataset.tpLoaded = '1';
+                window.Trustpilot.loadFromElement(el, true);
+              }
+            });
+          }
+          if (window.__tpBootstrapRequested) { initAll(); return; }
+          window.__tpBootstrapRequested = true;
+          var s = document.createElement('script');
+          s.src = '{% endraw %}{{ 'ks-bootstrap.js' | asset_url }}{% raw %}';
+          s.async = true;
+          s.onload = initAll;
+          document.head.appendChild(s );
+        })();
+      </script></div>
+
+<style>
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: flex-start !important;
+    text-align: left !important; margin-left: 0 !important; margin-right: auto !important; width: 100%;
+    margin-top: 0px;
+    margin-bottom: 4px;
+    /* Crop-proofing: never let a parent clip or shrink the widget */
+    overflow: visible !important;
+    flex-shrink: 0;
+  }
+  
+  /* Sections often center everything on mobile (text-align:center or
+     justify-content:center on .review-row / column wrappers ). Force the
+     bar's direct parent back to left so mobile matches desktop. */
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-left-24-20-0-4),
+  div:has(> .tp-reviews-bar.tpb-dynamic-left-24-20-0-4) {
+    text-align: left !important;
+    justify-content: flex-start !important;
+    align-items: flex-start !important;
+    overflow: visible !important;
+  }
+  
+  /* Snug mode: sections wrap this snippet in their own spacer divs
+     (e.g. the hero's .review-row has margin-bottom:15px). Collapse those
+     so the "Space below" slider is the ONLY gap between the bar and the
+     headline — same tight look in every section. */
+  .review-row:has(> .tp-reviews-bar.tpb-dynamic-left-24-20-0-4),
+  .review-row:has(.tp-reviews-bar.tpb-dynamic-left-24-20-0-4) {
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .trustpilot-widget {
+    width: 420px;
+    max-width: 100%;
+    height: 24px;
+    flex-shrink: 0;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .trustpilot-widget iframe {
+    /* The TrustBox sets its own inline size; guard against theme CSS
+       that squeezes iframes (e.g. iframe { max-width:100% } on a
+       narrower parent would crop/center the widget content) */
+    min-width: 100%;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-static-link {
+    display: inline-flex;
+    align-items: center;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-static-img {
+    display: block;
+    height: 24px;
+    width: auto;
+    max-width: none;
+    mix-blend-mode: multiply;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-gold-stars { display: flex; }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-gold-stars svg {
+    width: 16px;
+    height: 16px;
+    fill: #f5a623;
+  }
+  .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-gold-text p {
+    margin: 0;
+    font-size: 16px;
+    line-height: normal;
+    font-family: inherit;
+  }
+  @media screen and (max-width: 768px) {
+    .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .tp-static-img {
+      height: 20px;
+    }
+    /* MOBILE FIX — keep the full desktop widget (stars + "4,562 reviews
+       on Trustpilot") and scale it down proportionally, anchored LEFT.
+       Shrinking the iframe width instead (old behavior) makes the widget
+       drop the review count and center itself. */
+    .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .trustpilot-widget {
+      width: 420px;
+      max-width: none;
+      height: 24px;
+      transform: scale(calc(20 / 24));
+      transform-origin: left center;
+      /* remove the layout gap left behind by the scale-down */
+      margin-right: calc(-420px * (1 - (20 / 24)));
+      margin-top: calc(-24px * (1 - (20 / 24)) / 2);
+      margin-bottom: calc(-24px * (1 - (20 / 24)) / 2);
+    }
+    
+  }
+  /* Small phones (e.g. 360px): the scaled widget is ~350px wide and ran ~7px past the screen edge.
+     Scale it 5% further there so it fits (2026-10-07). */
+  @media screen and (max-width: 374px) {
+    .tp-reviews-bar.tpb-dynamic-left-24-20-0-4 .trustpilot-widget {
+      transform: scale(calc(20 / 24 * 0.95));
+      margin-right: calc(-420px * (1 - (20 / 24 * 0.95)));
+    }
+  }
+</style>
+
+      
+        
+            <h1 class="main-product__title" >
+              
+                Der KittySpout™ - Kabelloser Trinkbrunnen 2.0
+              
+            </h1>
+
+            
+              <h2 class="main-product__pre-title">Der allererste farbige Trinkbrunnen aus 100 % Edelstahl</h2>
+            
+
+      
+        
+              <div class="main-product__price-block" data-cw-price-mirror data-save-label="SPAREN SIE" ><span class="main-product__price-compare">€140,95</span><span class="main-product__price-current">€70,95</span><span class="main-product__price-badge">SPAREN SIE 50%</span></div><script>
+              (function () {
+                if (window.__cwPriceMirrorInit) return;
+                window.__cwPriceMirrorInit = true;
+                if (window.Shopify && window.Shopify.designMode) return;
+
+                function apply(pricing) {
+                  if (!pricing || !pricing.discountedPrice) return;
+                  var wrap = document.querySelector('[data-cw-price-mirror]');
+                  if (!wrap) return;
+
+                  var currentEl = wrap.querySelector('.main-product__price-current');
+                  var compareEl = wrap.querySelector('.main-product__price-compare');
+                  var badgeEl   = wrap.querySelector('.main-product__price-badge');
+
+                  var sale    = pricing.discountedPrice;
+                  var compare = pricing.fullPrice;
+
+                  // Kaching sometimes returns the formatted price wrapped in <span class="money">…</span>.
+                  // Parse to text so tags don't render literally, and set textContent (never innerHTML).
+                  function clean(str) {
+                    if (!str) return '';
+                    var d = document.createElement('div');
+                    d.innerHTML = str;
+                    return (d.textContent || '').replace(/\s*[A-Z]{3}\s*$/, '').trim();
+                  }
+
+                  var saleTxt    = clean(sale.formatted);
+                  var compareTxt = clean(compare && compare.formatted);
+
+                  if (saleTxt && currentEl) currentEl.textContent = saleTxt;
+
+                  var hasCompare = compare
+                    && typeof compare.amount === 'number'
+                    && typeof sale.amount === 'number'
+                    && compare.amount > sale.amount;
+
+                  if (compareEl && badgeEl) {
+                    if (hasCompare) {
+                      compareEl.textContent = compareTxt;
+                      compareEl.hidden = false;
+                      badgeEl.textContent = (wrap.dataset.saveLabel || 'SAVE') + ' ' + Math.round((compare.amount - sale.amount) / compare.amount * 100) + '%';
+                      badgeEl.hidden = false;
+                    } else {
+                      compareEl.hidden = true;
+                      badgeEl.hidden = true;
+                    }
+                  }
+                }
+
+                document.addEventListener('variants-changed', function (e) {
+                  if (e && e.detail && e.detail.pricing) apply(e.detail.pricing);
+                }, true);
+              })();
+              </script>
+
+          
+      
+        
+            <ul class="main-product__benefits" >
+              
+                <li class="main-product__benefit-item">
+                  <span class="main-product__check-icon">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="32"
+                      height="32"
+                      viewBox="0 0 32 32"
+                      fill="none">
+                      <ellipse
+                        cx="16"
+                        cy="18.0861"
+                        rx="8"
+                        ry="7"
+                        fill="black" />
+                      <path d="M16 3C13.4288 3 10.9154 3.76244 8.77759 5.1909C6.63975 6.61935 4.97351 8.64968 3.98957 11.0251C3.00563 13.4006 2.74819 16.0144 3.2498 18.5362C3.75141 21.0579 4.98953 23.3743 6.80762 25.1924C8.6257 27.0105 10.9421 28.2486 13.4638 28.7502C15.9856 29.2518 18.5995 28.9944 20.9749 28.0104C23.3503 27.0265 25.3807 25.3603 26.8091 23.2224C28.2376 21.0846 29 18.5712 29 16C28.9964 12.5533 27.6256 9.24882 25.1884 6.81163C22.7512 4.37445 19.4467 3.00364 16 3ZM21.7075 13.7075L14.7075 20.7075C14.6146 20.8005 14.5043 20.8742 14.3829 20.9246C14.2615 20.9749 14.1314 21.0008 14 21.0008C13.8686 21.0008 13.7385 20.9749 13.6171 20.9246C13.4957 20.8742 13.3854 20.8005 13.2925 20.7075L10.2925 17.7075C10.1049 17.5199 9.99945 17.2654 9.99945 17C9.99945 16.7346 10.1049 16.4801 10.2925 16.2925C10.4801 16.1049 10.7346 15.9994 11 15.9994C11.2654 15.9994 11.5199 16.1049 11.7075 16.2925L14 18.5863L20.2925 12.2925C20.3854 12.1996 20.4957 12.1259 20.6171 12.0756C20.7385 12.0253 20.8686 11.9994 21 11.9994C21.1314 11.9994 21.2615 12.0253 21.3829 12.0756C21.5043 12.1259 21.6146 12.1996 21.7075 12.2925C21.8004 12.3854 21.8741 12.4957 21.9244 12.6171C21.9747 12.7385 22.0006 12.8686 22.0006 13C22.0006 13.1314 21.9747 13.2615 21.9244 13.3829C21.8741 13.5043 21.8004 13.6146 21.7075 13.7075Z" fill="#DD9933" />
+                    </svg>
+                  </span>
+                  <p>Nachweislich hilft es Ihrer Katze, <strong>3x mehr Wasser zu trinken</strong></p></li>
+              
+              
+                <li class="main-product__benefit-item">
+                  <span class="main-product__check-icon">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="32"
+                      height="32"
+                      viewBox="0 0 32 32"
+                      fill="none">
+                      <ellipse
+                        cx="16"
+                        cy="18.0861"
+                        rx="8"
+                        ry="7"
+                        fill="black" />
+                      <path d="M16 3C13.4288 3 10.9154 3.76244 8.77759 5.1909C6.63975 6.61935 4.97351 8.64968 3.98957 11.0251C3.00563 13.4006 2.74819 16.0144 3.2498 18.5362C3.75141 21.0579 4.98953 23.3743 6.80762 25.1924C8.6257 27.0105 10.9421 28.2486 13.4638 28.7502C15.9856 29.2518 18.5995 28.9944 20.9749 28.0104C23.3503 27.0265 25.3807 25.3603 26.8091 23.2224C28.2376 21.0846 29 18.5712 29 16C28.9964 12.5533 27.6256 9.24882 25.1884 6.81163C22.7512 4.37445 19.4467 3.00364 16 3ZM21.7075 13.7075L14.7075 20.7075C14.6146 20.8005 14.5043 20.8742 14.3829 20.9246C14.2615 20.9749 14.1314 21.0008 14 21.0008C13.8686 21.0008 13.7385 20.9749 13.6171 20.9246C13.4957 20.8742 13.3854 20.8005 13.2925 20.7075L10.2925 17.7075C10.1049 17.5199 9.99945 17.2654 9.99945 17C9.99945 16.7346 10.1049 16.4801 10.2925 16.2925C10.4801 16.1049 10.7346 15.9994 11 15.9994C11.2654 15.9994 11.5199 16.1049 11.7075 16.2925L14 18.5863L20.2925 12.2925C20.3854 12.1996 20.4957 12.1259 20.6171 12.0756C20.7385 12.0253 20.8686 11.9994 21 11.9994C21.1314 11.9994 21.2615 12.0253 21.3829 12.0756C21.5043 12.1259 21.6146 12.1996 21.7075 12.2925C21.8004 12.3854 21.8741 12.4957 21.9244 12.6171C21.9747 12.7385 22.0006 12.8686 22.0006 13C22.0006 13.1314 21.9747 13.2615 21.9244 13.3829C21.8741 13.5043 21.8004 13.6146 21.7075 13.7075Z" fill="#DD9933" />
+                    </svg>
+                  </span>
+                  <p>Edelstahl <strong>blockiert 99 % der Bakterien</strong></p></li>
+              
+              
+                <li class="main-product__benefit-item">
+                  <span class="main-product__check-icon">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="32"
+                      height="32"
+                      viewBox="0 0 32 32"
+                      fill="none">
+                      <ellipse
+                        cx="16"
+                        cy="18.0861"
+                        rx="8"
+                        ry="7"
+                        fill="black" />
+                      <path d="M16 3C13.4288 3 10.9154 3.76244 8.77759 5.1909C6.63975 6.61935 4.97351 8.64968 3.98957 11.0251C3.00563 13.4006 2.74819 16.0144 3.2498 18.5362C3.75141 21.0579 4.98953 23.3743 6.80762 25.1924C8.6257 27.0105 10.9421 28.2486 13.4638 28.7502C15.9856 29.2518 18.5995 28.9944 20.9749 28.0104C23.3503 27.0265 25.3807 25.3603 26.8091 23.2224C28.2376 21.0846 29 18.5712 29 16C28.9964 12.5533 27.6256 9.24882 25.1884 6.81163C22.7512 4.37445 19.4467 3.00364 16 3ZM21.7075 13.7075L14.7075 20.7075C14.6146 20.8005 14.5043 20.8742 14.3829 20.9246C14.2615 20.9749 14.1314 21.0008 14 21.0008C13.8686 21.0008 13.7385 20.9749 13.6171 20.9246C13.4957 20.8742 13.3854 20.8005 13.2925 20.7075L10.2925 17.7075C10.1049 17.5199 9.99945 17.2654 9.99945 17C9.99945 16.7346 10.1049 16.4801 10.2925 16.2925C10.4801 16.1049 10.7346 15.9994 11 15.9994C11.2654 15.9994 11.5199 16.1049 11.7075 16.2925L14 18.5863L20.2925 12.2925C20.3854 12.1996 20.4957 12.1259 20.6171 12.0756C20.7385 12.0253 20.8686 11.9994 21 11.9994C21.1314 11.9994 21.2615 12.0253 21.3829 12.0756C21.5043 12.1259 21.6146 12.1996 21.7075 12.2925C21.8004 12.3854 21.8741 12.4957 21.9244 12.6171C21.9747 12.7385 22.0006 12.8686 22.0006 13C22.0006 13.1314 21.9747 13.2615 21.9244 13.3829C21.8741 13.5043 21.8004 13.6146 21.7075 13.7075Z" fill="#DD9933" />
+                    </svg>
+                  </span>
+                  <p><strong>Super leise und einfach zu reinigen</strong>/spülmaschinenfest</p></li>
+              
+              
+                <li class="main-product__benefit-item">
+                  <span class="main-product__check-icon">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="32"
+                      height="32"
+                      viewBox="0 0 32 32"
+                      fill="none">
+                      <ellipse
+                        cx="16"
+                        cy="18.0861"
+                        rx="8"
+                        ry="7"
+                        fill="black" />
+                      <path d="M16 3C13.4288 3 10.9154 3.76244 8.77759 5.1909C6.63975 6.61935 4.97351 8.64968 3.98957 11.0251C3.00563 13.4006 2.74819 16.0144 3.2498 18.5362C3.75141 21.0579 4.98953 23.3743 6.80762 25.1924C8.6257 27.0105 10.9421 28.2486 13.4638 28.7502C15.9856 29.2518 18.5995 28.9944 20.9749 28.0104C23.3503 27.0265 25.3807 25.3603 26.8091 23.2224C28.2376 21.0846 29 18.5712 29 16C28.9964 12.5533 27.6256 9.24882 25.1884 6.81163C22.7512 4.37445 19.4467 3.00364 16 3ZM21.7075 13.7075L14.7075 20.7075C14.6146 20.8005 14.5043 20.8742 14.3829 20.9246C14.2615 20.9749 14.1314 21.0008 14 21.0008C13.8686 21.0008 13.7385 20.9749 13.6171 20.9246C13.4957 20.8742 13.3854 20.8005 13.2925 20.7075L10.2925 17.7075C10.1049 17.5199 9.99945 17.2654 9.99945 17C9.99945 16.7346 10.1049 16.4801 10.2925 16.2925C10.4801 16.1049 10.7346 15.9994 11 15.9994C11.2654 15.9994 11.5199 16.1049 11.7075 16.2925L14 18.5863L20.2925 12.2925C20.3854 12.1996 20.4957 12.1259 20.6171 12.0756C20.7385 12.0253 20.8686 11.9994 21 11.9994C21.1314 11.9994 21.2615 12.0253 21.3829 12.0756C21.5043 12.1259 21.6146 12.1996 21.7075 12.2925C21.8004 12.3854 21.8741 12.4957 21.9244 12.6171C21.9747 12.7385 22.0006 12.8686 22.0006 13C22.0006 13.1314 21.9747 13.2615 21.9244 13.3829C21.8741 13.5043 21.8004 13.6146 21.7075 13.7075Z" fill="#DD9933" />
+                    </svg>
+                  </span>
+                  <p>Reduziert das Risiko für <strong>Nierenerkrankungen &amp; Harnwegsinfekte</strong></p></li>
+              
+              
+            </ul>
+
+          
+      
+        
+            
+
+<div class="cw-colors-swatchers">
+  
+
+
+
+<h3 class="cw-colors-swatchers__title">
+  Wählen Sie Ihre Farbe: <span class="cw-colors-swatchers__selected-name">Silber</span>
+</h3>
+
+  <div class="cw-colors-swatchers__list">
+    
+    
+      
+      
+      
+
+      
+      
+      
+
+      
+        
+
+        
+
+        <button
+          type="button"
+          class="cw-colors-swatchers__item is-active"
+          data-variant-id="47638994190556"
+          data-color-value="Stainless Steel"
+          data-price="7095"
+          data-compare-price="14095"
+          data-image="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Kaching-Bundles-Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_10.svg?v=1797176435"
+          data-bundle-image="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_13_9f749335-7c9b-4e84.svg?v=1797176257"
+        >
+          <span class="cw-colors-swatchers__thumb-wrap"> <img
+                class="cw-colors-swatchers__thumb"
+                src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_8.png?v=1797176324"
+                alt="Edelstahl"
+                loading="lazy"
+                width="70"
+                height="63"
+              > </span> <span class="cw-colors-swatchers__text"> <span class="cw-colors-swatchers__name"> Silber </span> <span class="cw-colors-swatchers__name"> Flieder </span> </span>
+        </button>
+      
+    
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+  </div>
+
+  <script type="application/json" class="cw-colors-swatchers__product-json">
+    {"id":9244927262940,"title":"Der KittySpout™ – kabelloser Trinkbrunnen 2.0","handle":"colored-wireless2","description":"\u003cp\u003eFarbiger Edelstahlbrunnen\u003c\/p\u003e","published_at":"2026-02-16T20:36:22-06:00","created_at":"2026-02-16T20:30:09-06:00","vendor":"KittySpout","type":"Brunnen-Bausätze","tags":["ad listing","block-sticky-atc-bar","exclude_rebuy","hide-subscription","Web Best Sellers","Web Fountain"],"price":7095,"price_min":7095,"price_max":7095,"available":true,"price_varies":false,"compare_at_price":14095,"compare_at_price_min":14095,"compare_at_price_max":14095,"compare_at_price_varies":false,"variants":[{"id":47638994190556,"title":"Stainless Steel","option1":"Stainless Steel","option2":null,"option3":null,"sku":"WF-F9-V1-B1","requires_shipping":true,"taxable":true,"featured_image":{"id":46085884182748,"product_id":9244927262940,"position":8,"created_at":"2026-03-05T13:11:18-06:00","updated_at":"2026-04-21T07:47:25-06:00","alt":null,"width":1080,"height":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Kaching-Bundles-Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_10.svg?v=1776779245","variant_ids":[47638994190556]},"available":true,"name":"Der KittySpout™ – kabelloser Trinkbrunnen 2.0 - Edelstahl","public_title":"Stainless Steel","options":["Stainless Steel"],"price":7095,"weight":1040,"compare_at_price":14095,"inventory_management":"shopify","barcode":"DPED5-QW103009","featured_media":{"alt":null,"id":36653206667484,"position":8,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Kaching-Bundles-Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_10.svg?v=1776779245"}},"requires_selling_plan":true,"selling_plan_allocations":[{"price_adjustments":[{"position":1,"price":7095},{"position":2,"price":2895}],"price":7095,"compare_at_price":7095,"per_delivery_price":7095,"selling_plan_id":33290485980,"selling_plan_group_id":"6c819509c8de19993a9ff16dd38b8fb2fa1a7ee2"}],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":47578024083676,"title":"Schwarz","option1":"Schwarz","option2":null,"option3":null,"sku":"WF-F9-V1-B1-BK","requires_shipping":true,"taxable":true,"featured_image":{"id":46311142981852,"product_id":9244927262940,"position":9,"created_at":"2026-03-17T10:17:19-06:00","updated_at":"2026-04-21T07:47:25-06:00","alt":null,"width":1080,"height":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_2_728a9ddd-05f7-4231-b554-0995a284b5c1.svg?v=1776779245","variant_ids":[47578024083676]},"available":true,"name":"Der KittySpout™ – kabelloser Trinkbrunnen 2.0 - Schwarz","public_title":"Schwarz","options":["Schwarz"],"price":7095,"weight":1040,"compare_at_price":14095,"inventory_management":"shopify","barcode":"DPED5-QW103011","featured_media":{"alt":null,"id":36739630104796,"position":9,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_2_728a9ddd-05f7-4231-b554-0995a284b5c1.svg?v=1776779245"}},"requires_selling_plan":true,"selling_plan_allocations":[{"price_adjustments":[{"position":1,"price":7095},{"position":2,"price":2895}],"price":7095,"compare_at_price":7095,"per_delivery_price":7095,"selling_plan_id":33290485980,"selling_plan_group_id":"6c819509c8de19993a9ff16dd38b8fb2fa1a7ee2"}],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":47578024116444,"title":"Minzblau","option1":"Minzblau","option2":null,"option3":null,"sku":"WF-F9-V1-B1-BL","requires_shipping":true,"taxable":true,"featured_image":{"id":46311143014620,"product_id":9244927262940,"position":10,"created_at":"2026-03-17T10:17:19-06:00","updated_at":"2026-04-21T07:47:25-06:00","alt":null,"width":1080,"height":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_3_cd3bb69a-092e-4cd2-aefb-a0b8efa3f6c1.svg?v=1776779245","variant_ids":[47578024116444]},"available":true,"name":"Der KittySpout™ – kabelloser Trinkbrunnen 2.0 - Minzblau","public_title":"Minzblau","options":["Minzblau"],"price":7095,"weight":1040,"compare_at_price":14095,"inventory_management":"shopify","barcode":"DPED5-QW103012","featured_media":{"alt":null,"id":36739630137564,"position":10,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_3_cd3bb69a-092e-4cd2-aefb-a0b8efa3f6c1.svg?v=1776779245"}},"requires_selling_plan":true,"selling_plan_allocations":[{"price_adjustments":[{"position":1,"price":7095},{"position":2,"price":2895}],"price":7095,"compare_at_price":7095,"per_delivery_price":7095,"selling_plan_id":33290485980,"selling_plan_group_id":"6c819509c8de19993a9ff16dd38b8fb2fa1a7ee2"}],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":47578024149212,"title":"Weiß","option1":"Weiß","option2":null,"option3":null,"sku":"WF-F9-V1-B1-WH","requires_shipping":true,"taxable":true,"featured_image":{"id":46311142949084,"product_id":9244927262940,"position":11,"created_at":"2026-03-17T10:17:19-06:00","updated_at":"2026-04-21T07:47:25-06:00","alt":null,"width":1080,"height":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_4_4c35a75e-7990-4999-8da2-919e2e270cdc.svg?v=1776779245","variant_ids":[47578024149212]},"available":true,"name":"Der KittySpout™ – kabelloser Trinkbrunnen 2.0 - Weiß","public_title":"Weiß","options":["Weiß"],"price":7095,"weight":1040,"compare_at_price":14095,"inventory_management":"shopify","barcode":"DPED5-QW103010","featured_media":{"alt":null,"id":36739630072028,"position":11,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_4_4c35a75e-7990-4999-8da2-919e2e270cdc.svg?v=1776779245"}},"requires_selling_plan":true,"selling_plan_allocations":[{"price_adjustments":[{"position":1,"price":7095},{"position":2,"price":2895}],"price":7095,"compare_at_price":7095,"per_delivery_price":7095,"selling_plan_id":33290485980,"selling_plan_group_id":"6c819509c8de19993a9ff16dd38b8fb2fa1a7ee2"}],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":50714798522588,"title":"Flieder","option1":"Flieder","option2":null,"option3":null,"sku":"WF-F9-V1-B1-PR","requires_shipping":true,"taxable":true,"featured_image":{"id":47752563785948,"product_id":9244927262940,"position":7,"created_at":"2026-05-28T07:57:40-06:00","updated_at":"2026-05-28T07:57:42-06:00","alt":null,"width":1080,"height":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_5ed99707-a374-46ea-9204-d8b5eb65abfd.png?v=1779976662","variant_ids":[50714798522588]},"available":true,"name":"Der KittySpout™ – kabelloser Trinkbrunnen 2.0 - Flieder","public_title":"Flieder","options":["Flieder"],"price":7095,"weight":1040,"compare_at_price":14095,"inventory_management":"shopify","barcode":"DPED5-QW103014","featured_media":{"alt":null,"id":37291669061852,"position":7,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_5ed99707-a374-46ea-9204-d8b5eb65abfd.png?v=1779976662"}},"requires_selling_plan":true,"selling_plan_allocations":[{"price_adjustments":[{"position":1,"price":7095},{"position":2,"price":2895}],"price":7095,"compare_at_price":7095,"per_delivery_price":7095,"selling_plan_id":33290485980,"selling_plan_group_id":"6c819509c8de19993a9ff16dd38b8fb2fa1a7ee2"}],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":50712665063644,"title":"Mintgrün","option1":"Mintgrün","option2":null,"option3":null,"sku":"WF-F9-V1-B1-GR","requires_shipping":true,"taxable":true,"featured_image":{"id":47752563949788,"product_id":9244927262940,"position":12,"created_at":"2026-05-28T07:57:42-06:00","updated_at":"2026-05-28T07:57:44-06:00","alt":null,"width":1080,"height":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_1.png?v=1779976664","variant_ids":[50712665063644]},"available":true,"name":"Der KittySpout™ – kabelloser Trinkbrunnen 2.0 - Mintgrün","public_title":"Mintgrün","options":["Mintgrün"],"price":7095,"weight":1040,"compare_at_price":14095,"inventory_management":"shopify","barcode":null,"featured_media":{"alt":null,"id":37291669094620,"position":12,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_1.png?v=1779976664"}},"requires_selling_plan":true,"selling_plan_allocations":[{"price_adjustments":[{"position":1,"price":7095},{"position":2,"price":2895}],"price":7095,"compare_at_price":7095,"per_delivery_price":7095,"selling_plan_id":33290485980,"selling_plan_group_id":"6c819509c8de19993a9ff16dd38b8fb2fa1a7ee2"}],"quantity_rule":{"min":1,"max":null,"increment":1}}],"images":["\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters.svg?v=1793667375","\/\/www.kittyspout.com\/cdn\/shop\/files\/WF2_for_PDP_2_800x_png.png?v=1776779245","\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_2.png?v=1793667531","\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_1.png?v=1793667531","\/\/www.kittyspout.com\/cdn\/shop\/files\/391.png?v=1776779245","\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_3.png?v=1793667594","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_5ed99707-a374-46ea-9204-d8b5eb65abfd.png?v=1779976662","\/\/www.kittyspout.com\/cdn\/shop\/files\/Kaching-Bundles-Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_10.svg?v=1776779245","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_2_728a9ddd-05f7-4231-b554-0995a284b5c1.svg?v=1776779245","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_3_cd3bb69a-092e-4cd2-aefb-a0b8efa3f6c1.svg?v=1776779245","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_4_4c35a75e-7990-4999-8da2-919e2e270cdc.svg?v=1776779245","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_1.png?v=1779976664","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_18.png?v=1780039648"],"featured_image":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters.svg?v=1793667375","options":["Farbe"],"media":[{"alt":null,"id":46837066268892,"position":1,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters.svg?v=1793667375"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters.svg?v=1793667375","width":1080},{"alt":null,"id":36694572957916,"position":2,"preview_image":{"aspect_ratio":1.0,"height":1316,"width":1316,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/WF2_for_PDP_2_800x_png.png?v=1776779245"},"aspect_ratio":1.0,"height":1316,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/WF2_for_PDP_2_800x_png.png?v=1776779245","width":1316},{"alt":null,"id":46837089566940,"position":3,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_2.png?v=1793667531"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_2.png?v=1793667531","width":1080},{"alt":null,"id":46837089599708,"position":4,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_1.png?v=1793667531"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_1.png?v=1793667531","width":1080},{"alt":null,"id":36694546415836,"position":5,"preview_image":{"aspect_ratio":1.0,"height":2160,"width":2160,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/391.png?v=1776779245"},"aspect_ratio":1.0,"height":2160,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/391.png?v=1776779245","width":2160},{"alt":null,"id":46837099528412,"position":6,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_3.png?v=1793667594"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_3.png?v=1793667594","width":1080},{"alt":null,"id":37291669061852,"position":7,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_5ed99707-a374-46ea-9204-d8b5eb65abfd.png?v=1779976662"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_5ed99707-a374-46ea-9204-d8b5eb65abfd.png?v=1779976662","width":1080},{"alt":null,"id":36653206667484,"position":8,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Kaching-Bundles-Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_10.svg?v=1776779245"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Kaching-Bundles-Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_10.svg?v=1776779245","width":1080},{"alt":null,"id":36739630104796,"position":9,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_2_728a9ddd-05f7-4231-b554-0995a284b5c1.svg?v=1776779245"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_2_728a9ddd-05f7-4231-b554-0995a284b5c1.svg?v=1776779245","width":1080},{"alt":null,"id":36739630137564,"position":10,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_3_cd3bb69a-092e-4cd2-aefb-a0b8efa3f6c1.svg?v=1776779245"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_3_cd3bb69a-092e-4cd2-aefb-a0b8efa3f6c1.svg?v=1776779245","width":1080},{"alt":null,"id":36739630072028,"position":11,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_4_4c35a75e-7990-4999-8da2-919e2e270cdc.svg?v=1776779245"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_4_4c35a75e-7990-4999-8da2-919e2e270cdc.svg?v=1776779245","width":1080},{"alt":null,"id":37291669094620,"position":12,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_1.png?v=1779976664"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_1.png?v=1779976664","width":1080},{"alt":null,"id":37294995931356,"position":13,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_18.png?v=1780039648"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_18.png?v=1780039648","width":1080}],"requires_selling_plan":true,"selling_plan_groups":[{"id":"6c819509c8de19993a9ff16dd38b8fb2fa1a7ee2","name":"Abonnieren und sparen","options":[{"name":"Frequency","position":1,"values":["Filterlieferung alle 4 Wochen"]}],"selling_plans":[{"id":33290485980,"name":"Filterlieferung alle 4 Wochen","description":"","options":[{"name":"Frequency","position":1,"value":"Filterlieferung alle 4 Wochen"}],"recurring_deliveries":true,"price_adjustments":[{"order_count":1,"position":1,"value_type":"fixed_amount","value":0},{"order_count":null,"position":2,"value_type":"price","value":2815}],"checkout_charge":{"value_type":"percentage","value":100}}],"app_id":"5284869"}],"content":"\u003cp\u003eFarbiger Edelstahlbrunnen\u003c\/p\u003e"}
+  </script>
+</div>
+
+<style>
+  .cw-colors-swatchers {
+    margin: 0 0 18px;
+    margin-top: 5px;
+  }
+  .cw-colors-swatchers__title {
+  margin: 0 0 12px;
+  color: #000;
+  font-family: Poppins, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: 0.2px;
+  text-align: left;
+  text-transform: none;
+}
+.cw-colors-swatchers__selected-name {
+  font-weight: 600;
+}
+  .cw-colors-swatchers__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  padding-bottom: 2px;
+}
+  .cw-colors-swatchers__list::-webkit-scrollbar { display: none; }
+  .cw-colors-swatchers__item {
+  max-width: 80px !important;
+  flex: 0 0 130px;
+  height: auto;
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  min-width: 36px;
+}
+  .cw-colors-swatchers__thumb-wrap {
+  width: 70px !important;
+  height: 70px !important;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid transparent;
+  box-sizing: content-box;
+  transition: border-color .2s ease, box-shadow .2s ease;
+  display: block;
+  position: relative;
+}
+  .cw-colors-swatchers__item.is-active .cw-colors-swatchers__thumb-wrap {
+  border-color: #DD9933;
+  box-shadow: 0 0 0 2px #fff inset;
+}
+  .cw-colors-swatchers__thumb {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  pointer-events: none;
+  border-radius: 50%;
+}
+  .cw-colors-swatchers__text {
+  display: none;
+}
+
+
+  @media (max-width: 768px) {
+    .cw-colors-swatchers { margin: 0 0 18px; }
+    .cw-colors-swatchers__title { margin-bottom: 12px; font-size: 18px; line-height: 26px; }
+    .cw-colors-swatchers__list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 8px;
+    padding-bottom: 4px;
+  }
+    .cw-colors-swatchers__list::-webkit-scrollbar { display: none; }
+    .cw-colors-swatchers__item { width: 32px; min-width: 32px; max-width: 32px; flex: 0 0 60px; }
+    .cw-colors-swatchers__thumb-wrap {
+  width: 60px !important;
+  height: 60px !important;
+  max-width: none;
+  aspect-ratio: auto;
+  margin: 0 auto;
+  border-radius: 50%;
+  border-width: 2px;
+}
+
+</style>
+
+<!-- SCRIPT 1: core swatch logic com resolveVariantForColor + kit-selector -->
+<script>
+  (function() {
+    var swatcherRoot = document.querySelector('.cw-colors-swatchers');
+    if (!swatcherRoot) return;
+
+    var productJsonNode = swatcherRoot.querySelector('.cw-colors-swatchers__product-json');
+    if (!productJsonNode) return;
+
+    var productData = JSON.parse(productJsonNode.textContent);
+    var swatches = swatcherRoot.querySelectorAll('.cw-colors-swatchers__item');
+
+    if (!swatches.length || !productData || !productData.variants) return;
+
+    function formatMoney(cents) {
+      cents = Number(cents || 0);
+      if (window.Shopify && typeof window.Shopify.formatMoney === 'function') {
+        return window.Shopify.formatMoney(cents, "$");
+      }
+      return '$' + (cents / 100).toFixed(2);
+    }
+
+    function getVariantById(id) {
+      id = String(id);
+      return productData.variants.find(function(v) { return String(v.id) === id; });
+    }
+
+  function resolveVariantForColor(colorValue) {
+  var activePack = null;
+  var activeCard = document.querySelector('.ks-card.ks-card--selected');
+  if (activeCard) activePack = activeCard.dataset.pack || null;
+
+  var variant = null;
+
+  if (activePack) {
+    variant = productData.variants.find(function(v) {
+      var hasColor = Array.isArray(v.options) && v.options.indexOf(colorValue) > -1;
+      var hasPack = Array.isArray(v.options) && v.options.indexOf(activePack) > -1;
+      return hasColor && hasPack;
+    });
+  }
+
+  if (!variant) {
+    variant = productData.variants.find(function(v) {
+      return Array.isArray(v.options) && v.options.indexOf(colorValue) > -1;
+    });
+  }
+
+  return variant || null;
+}
+    function setActive(button) {
+      swatches.forEach(function(item) { item.classList.remove('is-active'); });
+      button.classList.add('is-active');
+    }
+
+    function updateHiddenVariantInputs(variantId) {
+      document.querySelectorAll(
+        'form[action*="/cart/add"] input[name="id"], product-form input[name="id"], input[name="id"]'
+      ).forEach(function(input) {
+        input.value = variantId;
+        input.dispatchEvent(new Event('change', { bubbles: true }));
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+      });
+    }
+
+    function updateVariantPickers(variant) {
+      if (!variant || !variant.options) return;
+      document.querySelectorAll('variant-radios fieldset').forEach(function(fieldset, index) {
+        var optionValue = variant.options[index];
+        if (typeof optionValue === 'undefined') return;
+        var radio = fieldset.querySelector('input[type="radio"][value="' + optionValue + '"]');
+        if (radio && !radio.checked) {
+          radio.checked = true;
+          radio.dispatchEvent(new Event('change', { bubbles: true }));
+        }
+      });
+      document.querySelectorAll('variant-selects select').forEach(function(select, index) {
+        var optionValue = variant.options[index];
+        if (typeof optionValue === 'undefined') return;
+        if (select.value !== optionValue) {
+          select.value = optionValue;
+          select.dispatchEvent(new Event('change', { bubbles: true }));
+        }
+      });
+    }
+
+    function updateCurrentVariantJson(variant) {
+      var el = document.querySelector('textarea[data-current-variant-json]');
+      if (el && variant) el.value = JSON.stringify(variant);
+    }
+
+    function updateMainImage(image, variant) {
+      var src = image;
+      if (!src && variant && variant.featured_media && variant.featured_media.preview_image) {
+        src = variant.featured_media.preview_image.src;
+      }
+
+      // 1. Try to move the theme slideshow to the correct media for the variant
+      if (variant && variant.featured_media) {
+        var mediaId = variant.featured_media.id;
+
+        // Dawn / Refresh: <li data-media-id="...">
+        var targetSlide = document.querySelector(
+          '[data-media-id="' + mediaId + '"]'
+        );
+        if (targetSlide) {
+          // Try to use the theme's native slider
+          var slider = targetSlide.closest('slider-component');
+          if (slider && typeof slider.goToSlide === 'function') {
+            var slides = Array.from(slider.querySelectorAll('[data-media-id]'));
+            var index  = slides.indexOf(targetSlide);
+            if (index > -1) { slider.goToSlide(index); return; }
+          }
+
+          // Fallback: scroll + click on the corresponding thumbnail
+          targetSlide.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+
+          // Thumbnail nav (Dawn uses <ul> with thumbnail buttons)
+          var mediaIdStr = String(mediaId);
+          var thumbBtn = document.querySelector(
+            '[data-target="' + mediaIdStr + '"], [data-media-id-thumb="' + mediaIdStr + '"],' +
+            '.thumbnail-list__item button[data-media-id="' + mediaIdStr + '"]'
+          );
+          if (thumbBtn) { thumbBtn.click(); return; }
+
+          // Fire the native Dawn event
+          document.dispatchEvent(new CustomEvent('mediaGallery:slideChanged', {
+            bubbles: true,
+            detail: { mediaId: mediaId }
+          }));
+
+          return; // exited via media-id — does not fall through to src fallback
+        }
+      }
+
+      // 2. Raw src fallback (when there is no featured_media / indexed slide)
+      if (!src) return;
+
+      var mainImage = document.querySelector('#mainImage');
+      if (mainImage) { mainImage.src = src; mainImage.removeAttribute('srcset'); }
+
+      document.querySelectorAll('.product__media img, .product-media-container img').forEach(function(img, index) {
+        if (index === 0) { img.src = src; img.removeAttribute('srcset'); }
+      });
+
+      document.dispatchEvent(new CustomEvent('variant:media:changed', {
+        bubbles: true,
+        detail: { variant: variant, src: src }
+      }));
+    }
+
+    function updateBundleImage(button) {
+      var bundleImage = button.getAttribute('data-bundle-image') || '';
+      if (!bundleImage) return;
+      var bundleImg = document.querySelector('.bundle-box__img');
+      if (bundleImg) bundleImg.src = bundleImage;
+    }
+
+    function updateBundlePrice(variant) {
+      if (!variant) return;
+      var newPrice = formatMoney(variant.price);
+      var oldPrice = Number(variant.compare_at_price) > Number(variant.price)
+        ? formatMoney(variant.compare_at_price) : '';
+      var firstBundleItem = document.querySelector('.bundle-box .bundle-box__item');
+      if (!firstBundleItem) return;
+      var oldNode = firstBundleItem.querySelector('.bundle-box__price-old');
+      var newNode = firstBundleItem.querySelector('.bundle-box__price-new');
+      if (newNode) newNode.textContent = newPrice;
+      if (oldNode) {
+        if (oldPrice) { oldNode.textContent = oldPrice; oldNode.style.display = ''; }
+        else { oldNode.textContent = ''; oldNode.style.display = 'none'; }
+      }
+    }
+
+    function updateUrl(variantId) {
+      try {
+        var url = new URL(window.location.href);
+        url.searchParams.set('variant', variantId);
+        window.history.replaceState({}, '', url.toString());
+      } catch (e) {}
+    }
+
+    function applyVariant(button) {
+      var colorValue = button.getAttribute('data-color-value');
+      var image      = button.getAttribute('data-image') || '';
+
+      var variant = resolveVariantForColor(colorValue);
+      if (!variant) return;
+
+      var variantId = String(variant.id);
+
+      setActive(button);
+updateSelectedColorName(colorValue);
+updateVariantPickers(variant);
+function updateSelectedColorName(colorValue) {
+  var nameEl = document.querySelector('.cw-colors-swatchers__selected-name');
+  if (!nameEl) return;
+
+  var displayName = colorValue;
+  if (colorValue && colorValue.toLowerCase().replace(/\s+/g, '-') === 'stainless-steel') {
+    displayName = 'Silber';
+  }
+  if (colorValue && colorValue.toLowerCase().replace(/\s+/g, '-') === 'Lilac') {
+    displayName = 'Flieder';
+  }
+  if (colorValue && colorValue.toLowerCase().replace(/\s+/g, '-') === 'mint-blue') {
+    displayName = 'Blau';
+  }
+
+  nameEl.textContent = displayName;
+}
+
+      setTimeout(function() {
+        updateHiddenVariantInputs(variantId);
+        updateCurrentVariantJson(variant);
+        updateUrl(variantId);
+        window.__ks_variantId = variantId;
+      }, 0);
+
+      updateMainImage(image, variant);
+      updateBundleImage(button);
+      updateBundlePrice(variant);
+    }
+
+    var activeVariantId = null;
+
+    var initialActive = swatcherRoot.querySelector('.cw-colors-swatchers__item.is-active');
+    if (initialActive) {
+      activeVariantId = initialActive.getAttribute('data-variant-id');
+    }
+
+    swatches.forEach(function(button) {
+      button.addEventListener('click', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+
+        var colorValue = button.getAttribute('data-color-value');
+        var variant    = resolveVariantForColor(colorValue);
+        activeVariantId = variant ? String(variant.id) : button.getAttribute('data-variant-id');
+        window.__ks_variantId = activeVariantId;
+
+        applyVariant(button);
+
+        document.dispatchEvent(new CustomEvent('cw:variant:changed', {
+          bubbles: true,
+          detail: {
+            variantId:    activeVariantId,
+            image:        button.getAttribute('data-image') || '',
+            price:        variant ? variant.price        : button.getAttribute('data-price'),
+            comparePrice: variant ? (variant.compare_at_price || 0) : button.getAttribute('data-compare-price'),
+            colorValue:   colorValue
+          }
+        }));
+      });
+    });
+
+    document.querySelectorAll('form[action*="/cart/add"]').forEach(function(form) {
+      form.addEventListener('submit', function() {
+        var id = window.__ks_variantId || activeVariantId;
+        if (!id) return;
+        var idInput = form.querySelector('input[name="id"]');
+        if (idInput) idInput.value = id;
+      }, true);
+    });
+
+    (function() {
+      var _fetch = window.fetch;
+      window.fetch = function(url, options) {
+        var id = window.__ks_variantId || activeVariantId;
+        if (id && options && options.body && typeof url === 'string' && url.indexOf('/cart/add') > -1) {
+          try {
+            if (typeof options.body === 'string') {
+              options.body = options.body.replace(/(id=)\d+/, '$1' + id);
+            } else if (options.body instanceof FormData) {
+              options.body.set('id', id);
+            } else if (options.body instanceof URLSearchParams) {
+              options.body.set('id', id);
+            }
+          } catch(e) {}
+        }
+        return _fetch.apply(this, arguments);
+      };
+    })();
+
+  })();
+</script>
+
+<!-- SCRIPT 2: reset on load — apenas na URL do produto colorido -->
+<script>
+  (function() {
+    if (
+      window.location.pathname.indexOf('colored-wireless') === -1 &&
+      window.location.pathname.indexOf('kittyspout-colored-wf') === -1 &&
+      window.location.pathname.indexOf('newmain-colored-wf-oakley') === -1
+    ) return;
+
+    // Derived from the product's own featured image, NOT hardcoded. This was previously a
+    // literal CDN URL, so whenever the product's main image was replaced this reset silently
+    // pinned the PDP back to the old one: the page rendered the new image correctly, then
+    // DOMContentLoaded fired and overwrote it. Uses the same `img_url: '800x'` form as the
+    // #mainImage tag in cw-main-product.liquid, so the assignment is a no-op (no re-fetch,
+    // no flicker) instead of a visible swap. Empty => skip the image reset entirely and
+    // leave whatever the server rendered.
+    var defaultImage = "\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_800x.svg?v=1793667375";
+
+    function resetSwatchersOnLoad() {
+      document.querySelectorAll('.cw-colors-swatchers__item').forEach(function(item) {
+        item.classList.remove('is-active');
+      });
+
+      var mainImage = document.querySelector('#mainImage');
+      if (mainImage && defaultImage) { mainImage.src = defaultImage; mainImage.removeAttribute('srcset'); }
+
+      document.querySelectorAll('.product__media img, .product-media-container img').forEach(function(img, index) {
+        if (index === 0 && defaultImage) { img.src = defaultImage; img.removeAttribute('srcset'); }
+      });
+
+      try {
+        var url = new URL(window.location.href);
+        url.searchParams.delete('variant');
+        window.history.replaceState({}, '', url.toString());
+      } catch (e) {}
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', resetSwatchersOnLoad);
+    } else {
+      resetSwatchersOnLoad();
+    }
+  })();
+</script>
+
+<!-- SCRIPT 3: sticky bar sync completo -->
+<script>
+  (function() {
+    function formatMoney(cents) {
+      cents = Number(cents || 0);
+      if (window.Shopify && typeof window.Shopify.formatMoney === "function") {
+        return window.Shopify.formatMoney(cents, "$");
+      }
+      return "$" + (cents / 100).toFixed(2);
+    }
+
+    function updateAll(detail) {
+      var price = detail.price;
+      var formatted = formatMoney(price);
+
+      var totalNode = document.querySelector(".bundle-box__total-price");
+      if (totalNode) totalNode.textContent = formatted;
+
+      var paidNode = document.querySelector(".bundle-offer__new-price--paid");
+      if (paidNode) paidNode.textContent = formatted;
+
+      var totalNewNode = document.querySelector(".bundle-offer__total-new");
+      if (totalNewNode) totalNewNode.textContent = formatted;
+
+      document.querySelectorAll(".cw-mobile-price, .cw-price-current").forEach(function(el) {
+        el.textContent = formatted;
+      });
+
+      var compare = Number(detail.comparePrice || 0);
+      var numPrice = Number(price || 0);
+
+      if (compare > numPrice) {
+        var formattedCompare = formatMoney(compare);
+        document.querySelectorAll(".cw-mobile-compare, .cw-price-compare").forEach(function(el) {
+          el.textContent = formattedCompare;
+          el.style.display = "";
+        });
+      } else {
+        document.querySelectorAll(".cw-mobile-compare, .cw-price-compare").forEach(function(el) {
+          el.textContent = "";
+          el.style.display = "none";
+        });
+      }
+
+      if (detail.image) {
+        document.querySelectorAll(".cw-sticky-img-mobile, .cw-sticky-img").forEach(function(img) {
+          img.src = detail.image;
+        });
+      }
+    }
+
+    document.addEventListener("cw:variant:changed", function(e) {
+      if (!e.detail) return;
+      updateAll(e.detail);
+    });
+
+    function initFromActive() {
+      var active = document.querySelector(".cw-colors-swatchers__item.is-active");
+      if (!active) return;
+      updateAll({
+        price: active.getAttribute("data-price"),
+        comparePrice: active.getAttribute("data-compare-price"),
+        image: active.getAttribute("data-image")
+      });
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", initFromActive);
+    } else {
+      initFromActive();
+    }
+  })();
+</script>
+
+<!-- SCRIPT 4: Intl.NumberFormat + bundle gifts total -->
+<script>
+  (function() {
+    function getActiveCurrency() {
+      if (window.Shopify && window.Shopify.currency && window.Shopify.currency.active) {
+        return window.Shopify.currency.active;
+      }
+      if (window.Currency && window.Currency.currentCurrency) {
+        return window.Currency.currentCurrency;
+      }
+      var metaCurr = document.querySelector('meta[property="og:price:currency"]');
+      if (metaCurr && metaCurr.content) return metaCurr.content;
+      return 'USD';
+    }
+
+    function formatMoneyAPI(cents) {
+      var amount = Number(cents || 0) / 100;
+      var currencyCode = getActiveCurrency();
+      var locale = document.documentElement.lang || navigator.language || 'en-US';
+      var formatted;
+      try {
+        formatted = new Intl.NumberFormat(locale, {
+          style: 'currency',
+          currency: currencyCode
+        }).format(amount);
+      } catch (err) {
+        formatted = currencyCode + " " + amount.toFixed(2);
+      }
+      // Strip currency prefix (e.g. CA$, AU$, US$, CAD, AUD, USD, etc.) and replace with plain $
+      formatted = formatted.replace(/^[A-Z]{0,2}\$\s*/, '$').replace(/^[A-Z]{3}\s*/, '$');
+      return formatted;
+    }
+
+    function extractCents(str) {
+      if (!str) return 0;
+      var digitsOnly = str.replace(/[^\d.,]/g, '');
+      if (!digitsOnly) return 0;
+      var lastSep = Math.max(digitsOnly.lastIndexOf(','), digitsOnly.lastIndexOf('.'));
+      if (lastSep === -1) return parseInt(digitsOnly, 10) * 100;
+      var after = digitsOnly.substring(lastSep + 1);
+      if (after.length !== 2) {
+        return parseInt(digitsOnly.replace(/[.,]/g, ''), 10) * 100;
+      }
+      var before = digitsOnly.substring(0, lastSep).replace(/[.,]/g, '');
+      return parseInt(before + after, 10);
+    }
+
+    function syncAllData(detail) {
+      if (!detail) return;
+
+      var price = Number(detail.price || 0);
+      var comparePrice = Number(detail.comparePrice || 0);
+      if (comparePrice <= 0) comparePrice = price;
+
+      var formattedPrice = formatMoneyAPI(price);
+
+      var bundleTotal = document.querySelector(".bundle-box__total-price");
+      if (bundleTotal) bundleTotal.textContent = formattedPrice;
+
+      var firstBundleNewPrice = document.querySelector(".bundle-box__item:first-child .bundle-box__price-new");
+      if (firstBundleNewPrice) firstBundleNewPrice.textContent = formattedPrice;
+
+      var bundlePaid = document.querySelector(".bundle-offer__new-price--paid");
+      if (bundlePaid) bundlePaid.textContent = formattedPrice;
+
+      var bundleTotalNew = document.querySelector(".bundle-offer__total-new");
+      if (bundleTotalNew) bundleTotalNew.textContent = formattedPrice;
+
+      document.querySelectorAll(".cw-mobile-price, .cw-price-current").forEach(function(el) {
+        el.textContent = formattedPrice;
+      });
+
+      var firstBundleOldPrice = document.querySelector(".bundle-box__item:first-child .bundle-box__price-old");
+      if (firstBundleOldPrice) {
+        firstBundleOldPrice.textContent = formatMoneyAPI(comparePrice);
+        firstBundleOldPrice.style.display = "";
+      }
+
+      var giftsTotalCents = 0;
+      document.querySelectorAll(".bundle-box__item:not(:first-child) .bundle-box__price-old").forEach(function(el) {
+        giftsTotalCents += extractCents(el.textContent);
+      });
+
+      var formattedTotalOld = formatMoneyAPI(comparePrice + giftsTotalCents);
+
+      var bundleOriginal = document.querySelector(".bundle-box__original-price");
+      if (bundleOriginal) {
+        bundleOriginal.textContent = formattedTotalOld;
+        bundleOriginal.style.display = "";
+      }
+
+      document.querySelectorAll(".cw-mobile-compare, .cw-price-compare").forEach(function(el) {
+        el.textContent = formattedTotalOld;
+        el.style.display = "";
+      });
+
+      if (detail.image) {
+        document.querySelectorAll(".cw-sticky-img-mobile, .cw-sticky-img").forEach(function(img) {
+          img.src = detail.image;
+        });
+      }
+    }
+
+    document.addEventListener("cw:variant:changed", function(e) {
+      if (e.detail) syncAllData(e.detail);
+    });
+
+    function initOnLoad() {
+      var activeSwatch = document.querySelector(".cw-colors-swatchers__item.is-active");
+      if (activeSwatch) {
+        syncAllData({
+          price: activeSwatch.getAttribute("data-price"),
+          comparePrice: activeSwatch.getAttribute("data-compare-price"),
+          image: activeSwatch.getAttribute("data-image")
+        });
+      }
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", initOnLoad);
+    } else {
+      initOnLoad();
+    }
+  })();
+</script>
+
+<!-- SCRIPT 5: border guarantee — apenas colored-wireless2 -->
+<script>
+  (function() {
+    if (
+      window.location.pathname.indexOf('colored-wireless2') === -1 &&
+      window.location.pathname.indexOf('colored-wf-2-0') === -1 &&
+      window.location.pathname.indexOf('colored-oakv2') === -1 &&
+      window.location.pathname.indexOf('kittyspout-colored-wf') === -1 &&
+      window.location.pathname.indexOf('newmain-colored-wf-oakley') === -1
+    ) return;
+
+    function updateMainImageS5(image, variant) {
+      var src = image;
+      if (!src && variant && variant.featured_media && variant.featured_media.preview_image) {
+        src = variant.featured_media.preview_image.src;
+      }
+
+      // 1. Try to move the theme slideshow to the correct media for the variant
+      if (variant && variant.featured_media) {
+        var mediaId = variant.featured_media.id;
+
+        var targetSlide = document.querySelector('[data-media-id="' + mediaId + '"]');
+        if (targetSlide) {
+          var slider = targetSlide.closest('slider-component');
+          if (slider && typeof slider.goToSlide === 'function') {
+            var slides = Array.from(slider.querySelectorAll('[data-media-id]'));
+            var index  = slides.indexOf(targetSlide);
+            if (index > -1) { slider.goToSlide(index); return; }
+          }
+
+          targetSlide.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+
+          var mediaIdStr = String(mediaId);
+          var thumbBtn = document.querySelector(
+            '[data-target="' + mediaIdStr + '"], [data-media-id-thumb="' + mediaIdStr + '"],' +
+            '.thumbnail-list__item button[data-media-id="' + mediaIdStr + '"]'
+          );
+          if (thumbBtn) { thumbBtn.click(); return; }
+
+          document.dispatchEvent(new CustomEvent('mediaGallery:slideChanged', {
+            bubbles: true,
+            detail: { mediaId: mediaId }
+          }));
+
+          return;
+        }
+      }
+
+      // 2. Raw src fallback
+      if (!src) return;
+
+      var mainImage = document.querySelector('#mainImage');
+      if (mainImage) { mainImage.src = src; mainImage.removeAttribute('srcset'); }
+
+      document.querySelectorAll('.product__media img, .product-media-container img').forEach(function(img, index) {
+        if (index === 0) { img.src = src; img.removeAttribute('srcset'); }
+      });
+
+      document.dispatchEvent(new CustomEvent('variant:media:changed', {
+        bubbles: true,
+        detail: { variant: variant, src: src }
+      }));
+    }
+
+    function guaranteeBorder() {
+      var swatcherRoot = document.querySelector('.cw-colors-swatchers');
+      var productJsonNode = swatcherRoot ? swatcherRoot.querySelector('.cw-colors-swatchers__product-json') : null;
+      var productData = productJsonNode ? JSON.parse(productJsonNode.textContent) : null;
+
+      var swatches = document.querySelectorAll('.cw-colors-swatchers__item');
+      swatches.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          // Re-force is-active after any external handler that might remove it
+          setTimeout(function() {
+            swatches.forEach(function(b) { b.classList.remove('is-active'); });
+            btn.classList.add('is-active');
+
+            // Trigger gallery image update
+            var image      = btn.getAttribute('data-image') || '';
+            var colorValue = btn.getAttribute('data-color-value');
+            var variant    = null;
+
+            if (productData && productData.variants && colorValue) {
+              var activeCard = document.querySelector('.ks-card.ks-card--selected');
+              var activePack = activeCard ? (activeCard.dataset.pack || null) : null;
+              if (activePack) {
+                variant = productData.variants.find(function(v) {
+                  return v.option2 === colorValue && v.option1 === activePack;
+                });
+              }
+              if (!variant) {
+                variant = productData.variants.find(function(v) {
+                  return v.option2 === colorValue;
+                });
+              }
+            }
+
+            updateMainImageS5(image, variant);
+
+            // Update bundle-box__img
+            var bundleImage = btn.getAttribute('data-bundle-image') || '';
+            if (bundleImage) {
+              var bundleImg = document.querySelector('.bundle-box__img');
+              if (bundleImg) bundleImg.src = bundleImage;
+            }
+          }, 10);
+        }, true); // capture — runs before other handlers
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', guaranteeBorder);
+    } else {
+      guaranteeBorder();
+    }
+  })();
+</script>
+
+          
+      
+        
+          
+            
+            <script>/* BFCM 2026 (Dante 11-27): ribbon timers count to the next 12am EST Nov 27-Dec 1; off from Dec 2 12am EST */window.cwSaleEstMidnight=window.cwSaleEstMidnight||function(){var t=Date.now();if(t<1795755600000||t>=1796187600000)return 0;try{var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hourCycle:'h23',hour:'2-digit',minute:'2-digit',second:'2-digit'}).formatToParts(new Date(t));var g=function(k){for(var i=0;i<p.length;i++)if(p[i].type===k)return +p[i].value;return 0;};return t-(t%1000)+(86400-((g('hour')%24)*3600+g('minute')*60+g('second')))*1000;}catch(e){return 0;}};</script>
+
+<script>
+  (function() {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('view') === 'cw-new-pdp') {
+      document.documentElement.classList.add('dp-hide-bundle-timer');
+    }
+  })();
+</script>
+
+<style>
+  .dp-hide-bundle-timer .bundle-box .ribbon-timer {
+    display: none !important;
+  }
+</style>
+
+<style>
+
+  .kaching-bundles .kaching-bundles__block {
+    margin-top: 0 !important;
+  }
+  @media(min-width: 768px) {
+    .kaching-bundles .kaching-bundles__bars,
+    .kaching-bundles .kaching-bundles__bar-content-left {
+      flex-direction: row !important;
+    }
+  }
+
+  span.kaching-bundles__bar-title {
+    display: none !important;
+  }
+
+  .dp-kaching-text {
+    margin-left: 15px;
+  }
+  .bundle-box {
+    border: none;
+    padding: 60px 18px 22px;
+
+    border-radius: 24px;
+    border-bottom: 1px solid #E8E8E1;
+
+    background: #FFF;
+    margin: 30px 0 20px;
+    position: relative;
+    text-align: center;
+  }
+
+  .bundle-box__ribbon {
+    background-color: #EBC06D;
+
+    color: #000;
+    width: calc(100% + 20px);
+
+    margin-left: -10px;
+    padding: 10px 0;
+    position: relative;
+    top: -15px;
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-weight: 800;
+    font-size: 13px;
+    text-transform: uppercase;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+    clip-path: polygon(0 0, 100% 0, 98% 100%, 2% 100%);
+  }
+
+  .bundle-box__ribbon-text {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .bundle-box__timer {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+  }
+
+  .bundle-box__time-block {
+    background: #fff;
+    color: #000;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-family: monospace;
+    font-weight: 700;
+    font-size: 14px;
+    min-width: 24px;
+    text-align: center;
+  }
+
+  .bundle-box__time-label {
+    font-size: 8px;
+    display: block;
+    text-align: center;
+    margin-top: 2px;
+    font-weight: normal;
+  }
+
+  .bundle-box__grid {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 14px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+  }
+
+  .bundle-box__item {
+    width: 108px;
+    gap: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .bundle-box__img-wrapper {
+    border-radius: 9.171px;
+    border: 0.917px solid rgba(0, 0, 0, 0.14);
+    background: #FFF;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  .bundle-box__img {
+    object-fit: contain;
+  }
+
+  .bundle-text-mobile {
+    display: none !important;
+  }
+  .bundle-text-desktop {
+    display: block !important;
+  }
+
+  .bundle-box__price-old {
+    color: #000;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 14.249px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22.391px;
+    text-decoration-line: line-through;
+  }
+
+  .bundle-box__price-new {
+    color: #219653;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 19.949px;
+    text-transform: uppercase;
+  }
+
+  .bundle-box__summary {
+    font-size: 16px;
+    color: #444;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .bundle-box__total-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    color: #000;
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 30px;
+  }
+
+  .bundle-box__original-price {
+    text-decoration: line-through;
+  }
+
+  .bundle-box__total-price {
+    color: var(--Green, #219653);
+    text-align: center;
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 30px;
+  }
+
+  .bundle-box__save-badge {
+    border-radius: 200px;
+    background: var(--Green, #219653);
+    padding: 0 10px;
+    text-transform: uppercase;
+    color: var(--White, #FFF);
+    text-align: center;
+    font-family: Poppins;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 26px;
+    letter-spacing: -0.6px;
+  }
+
+  .bundle-box__footer-text {
+    color: #000;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32px;
+  }
+  .bundle-box__footer-text b {
+    font-weight: 700;
+  }
+
+  @media(max-width: 768px) {
+    .bundle-box {
+      padding: 30px 12px 22px;
+    }
+    .bundle-box__grid {
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .bundle-box__item {
+      width: 60px;
+      gap: 4px;
+    }
+    .bundle-box__img {
+      width: 50px;
+    }
+    .bundle-box__item:nth-child(2) .bundle-box__img {
+      width: 40px;
+    }
+    .bundle-box__item {
+      order: initial;
+    }
+    .bundle-box__item {
+      order: 0 !important;
+    }
+
+    .bundle-text-mobile {
+      display: block !important;
+    }
+    .bundle-text-desktop {
+      display: none !important;
+    }
+
+    .bundle-box__prices {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .bundle-box__price-old {
+      font-size: 12px;
+      line-height: 12.582px;
+    }
+    .bundle-box__price-new {
+      font-size: 16px;
+      line-height: 11.209px;
+    }
+    .bundle-box__original-price {
+      font-size: 16px;
+      line-height: normal;
+    }
+    .bundle-box__save-badge {
+      font-size: 13px;
+      letter-spacing: -0.52px;
+    }
+    .bundle-box__footer-text {
+      font-size: 18px;
+      line-height: 28px;
+    }
+  }
+
+  .bundle-box__grid > .bundle-box__item:first-child {
+    position: relative;
+    z-index: 5;
+  }
+  .bundle-box__grid > .bundle-box__item:first-child .bundle-box__name {
+    width: 125%;
+    position: relative;
+    background: transparent;
+  }
+</style>
+
+<style>
+  .bundle-box {
+    position: relative;
+    margin: 50px 0 26px;
+    text-align: center;
+    border: none;
+  }
+
+  .ribbon-wrapper {
+    position: absolute;
+    top: -27px;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    pointer-events: none;
+  }
+
+  .ribbon-trapezoid {
+    position: relative;
+    border-radius: 0 0 8px 8px;
+    background: #EDB664;
+    width: 345px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 7px 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+    pointer-events: auto;
+  }
+
+  .ribbon-trapezoid::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 100%;
+    border-style: solid;
+    border-width: 0 27px 27px 0;
+    border-color: transparent #D99333 transparent transparent;
+    z-index: -1;
+    transform: rotate(90deg);
+  }
+
+  .ribbon-trapezoid::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 100%;
+    border-style: solid;
+    border-width: 27px 27px 0 0;
+    border-color: #D99333 transparent transparent transparent;
+    z-index: -1;
+    transform: rotate(270deg);
+  }
+
+  .ribbon-text {
+    color: #000;
+    text-align: center;
+    font-family: Poppins
+    , sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 19.6px;
+  }
+
+  .ribbon-text p {
+    margin: 0;
+  }
+
+  .ribbon-timer {
+    display: flex;
+    gap: 6px;
+    align-items: flex-start;
+    flex-shrink: 0;
+  }
+
+  .timer-slot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+  }
+
+  .timer-block {
+    background: #fff;
+    width: 28px;
+    height: 22px;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    font-family: Inter
+    , sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .timer-label {
+    color: #000;
+    text-align: center;
+    font-family: Poppins
+    , sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+
+  .bundle-box__included-list {
+    margin-top: 12px;
+    text-align: left;
+  }
+
+  .bundle-box__included-title {
+    text-align: center;
+    font-family: Poppins
+    , sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #000;
+    position: relative;
+    margin: 4px 0 10px;
+  }
+
+  .bundle-box__included-title:before,
+  .bundle-box__included-title:after {
+    content: '';
+    display: inline-block;
+    height: 1px;
+    background: #DD99334D;
+    width: 90px;
+    vertical-align: middle;
+    margin: 0 12px;
+  }
+
+
+  .bundle-box__included-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px solid #E8E8E1;
+  }
+
+  .bundle-box__included-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+  }
+
+  .bundle-box__included-check {
+    width: 26px;
+    height: 26px;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .bundle-box__included-name {
+    font-family: Poppins
+    , sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #000;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .bundle-box__included-right {
+    display: flex;
+    align-items: baseline;
+    gap: 18px;
+    flex-shrink: 0;
+  }
+
+  .bundle-box__included-old {
+    font-family: Poppins
+    , sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #000;
+    text-decoration: line-through;
+    opacity: 0.8;
+  }
+
+  .bundle-box__included-new {
+    font-family: Poppins
+    , sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #219653;
+    text-transform: uppercase;
+  }
+
+  .dp-size-mount {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+  .dp-kaching-icon {
+    width: 54px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .dp-kaching-icon svg {
+    width: 54px;
+    height: 54px;
+    display: block;
+  }
+
+  @media(max-width: 768px) {
+    .bundle-box {
+      margin-top: 30px;
+    }
+    .ribbon-wrapper {
+      top: -21px;
+    }
+    .ribbon-trapezoid {
+      width: 285px;
+      padding: 5px 12px;
+    }
+    .ribbon-trapezoid::before {
+      border-width: 0 21px 21px 0;
+    }
+    .ribbon-trapezoid::after {
+      border-width: 21px 21px 0 0;
+    }
+    .ribbon-text {
+      font-size: 9px;
+      line-height: 15.3px;
+    }
+    .timer-label {
+      font-size: 8px;
+    }
+    .timer-block {
+      width: 22px;
+      height: 17px;
+      font-size: 12.5px;
+    }
+
+    .bundle-box__included-title:before,
+    .bundle-box__included-title:after {
+      width: 58px;
+      margin: 0 10px;
+    }
+    .bundle-box__included-name {
+      font-size: 16px;
+    }
+    .bundle-box__included-old {
+      font-size: 16px;
+    }
+    .bundle-box__included-new {
+      font-size: 18px;
+    }
+    .kaching-bundles .kaching-bundles__bar-content-left {
+      flex-direction: row !important;
+    }
+  }
+</style>
+
+<style>
+
+  .bundle-box {
+    border: none;
+    padding: 60px 18px 22px;
+
+    border-radius: 24px;
+    border-bottom: 1px solid #E8E8E1;
+
+    background: #FFF;
+    margin: 30px 0 20px;
+    position: relative;
+    text-align: center;
+  }
+
+  .bundle-box__ribbon {
+    background-color: #EBC06D;
+
+    color: #000;
+    width: calc(100% + 20px);
+
+    margin-left: -10px;
+    padding: 10px 0;
+    position: relative;
+    top: -15px;
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-weight: 800;
+    font-size: 13px;
+    text-transform: uppercase;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+    clip-path: polygon(0 0, 100% 0, 98% 100%, 2% 100%);
+  }
+
+
+  .bundle-box__ribbon-text {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+
+  .bundle-box__timer {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+  }
+
+  .bundle-box__time-block {
+    background: #fff;
+    color: #000;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-family: monospace;
+    font-weight: 700;
+    font-size: 14px;
+    min-width: 24px;
+    text-align: center;
+  }
+
+  .bundle-box__time-label {
+    font-size: 8px;
+    display: block;
+    text-align: center;
+    margin-top: 2px;
+    font-weight: normal;
+  }
+
+
+  .bundle-box__grid {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 14px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+  }
+
+  .bundle-box__item {
+    width: 108px;
+    gap: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+
+  .bundle-box__img-wrapper {
+    border-radius: 9.171px;
+    border: 0.917px solid rgba(0, 0, 0, 0.14);
+    background: #FFF;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  .bundle-box__img {
+    border-radius: 14px;
+    object-fit: contain;
+  }
+
+
+  .bundle-box__name p {
+    color: #000;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 15px;
+    width: 104%;
+    letter-spacing: 0;
+
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 0;
+  }
+
+  .bundle-text-mobile {
+    display: none !important;
+  }
+  .bundle-text-desktop {
+    display: block !important;
+  }
+
+  .bundle-box__price-old {
+    color: #000;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 14.249px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22.391px;
+
+    text-decoration-line: line-through;
+  }
+
+  .bundle-box__price-new {
+    color: #219653;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 19.949px;
+
+    text-transform: uppercase;
+  }
+
+
+  .bundle-box__summary {
+    font-size: 16px;
+    color: #444;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .bundle-box__total-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    color: #000;
+
+
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 30px;
+
+  }
+  .bundle-box__original-price {
+    text-decoration: line-through;
+  }
+
+  .bundle-box__total-price {
+    color: var(--Green, #219653);
+    text-align: center;
+
+
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 30px;
+
+  }
+
+  .bundle-box__save-badge {
+    border-radius: 200px;
+    background: var(--Green, #219653);
+    font-size: 12px;
+    padding: 0 10px;
+    text-transform: uppercase;
+
+    color: var(--White, #FFF);
+    text-align: center;
+    font-family: Poppins;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 26px;
+
+    letter-spacing: -0.6px;
+  }
+
+  .bundle-box__footer-text {
+    color: #000;
+    text-align: center;
+
+
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32px;
+
+  }
+  .bundle-box__footer-text b {
+    font-weight: 700;
+  }
+
+  .bundle-box__item:nth-child(2) .bundle-box__img {
+    border-radius: 0;
+  }
+
+  @media(max-width: 768px) {
+
+    .bundle-box {
+      padding: 30px 12px 22px;
+
+    }
+
+    .bundle-box__grid {
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .bundle-box__item {
+      width: 60px;
+      gap: 4px;
+    }
+
+    .bundle-box__img {
+      width: 50px;
+    }
+
+    .bundle-box__item:nth-child(2) .bundle-box__img {
+      width: 40px;
+      border-radius: 0;
+    }
+
+    .bundle-box__item:nth-child(1) {
+      order: 1;
+    }
+
+    .bundle-box__item:nth-child(2) {
+      order: 3;
+    }
+
+    .bundle-box__item:nth-child(3) {
+      order: 5;
+    }
+
+    .bundle-box__item:nth-child(4) {
+      order: 4;
+    }
+
+    .bundle-box__item:nth-child(5) {
+      order: 2;
+    }
+
+
+    .bundle-box__name p {
+      font-size: 10px;
+      line-height: 100%;
+      letter-spacing: normal;
+      height: 45px;
+      margin-bottom: 9px;
+    }
+
+
+    .bundle-text-mobile {
+      display: block !important;
+    }
+    .bundle-text-desktop {
+      display: none !important;
+    }
+
+    .bundle-box__prices {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .bundle-box__price-old {
+      font-size: 12px;
+      line-height: 12.582px;
+    }
+
+    .bundle-box__price-new {
+      font-size: 16px;
+      line-height: 11.209px;
+    }
+
+    .bundle-box__original-price {
+      font-size: 16px;
+      line-height: normal;
+    }
+
+    .bundle-box__save-badge {
+      font-size: 13px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 26px;
+      letter-spacing: -0.52px;
+    }
+
+
+    .bundle-box__ribbon {
+      flex-direction: column;
+      gap: 5px;
+      font-size: 11px;
+    }
+
+    .bundle-box__name {
+      font-size: 9px;
+    }
+
+    .bundle-box__footer-text {
+      font-size: 18px;
+      line-height: 28px;
+    }
+  }
+
+
+  .bundle-box__grid > .bundle-box__item:first-child {
+    position: relative;
+    z-index: 5;
+  }
+
+  .bundle-box__grid > .bundle-box__item:first-child .bundle-box__name {
+    width: 125%;
+    position: relative;
+    background: transparent;
+  }
+
+  .bundle-box__grid > .bundle-box__item:first-child .bundle-box__name p {
+    justify-content: center;
+  }
+</style><style>/* Oakley 11-06: gift tiles keep their price rows on one line even when a name wraps to 3 lines */ .bundle-box__item > .bundle-box__prices { margin-top: auto; }</style>
+<div class="bundle-box" id="bundle-box-offer_bundle_box_fkhF6a" data-market-handle="eurozone" data-prices-localized="true" >
+
+  <div class="ribbon-wrapper">
+    <div class="ribbon-trapezoid">
+      <div class="ribbon-text"><p>SANTA PAWS SALE – 50 % RABATT + 4 GRATISGESCHENKE!</p>
+      </div>
+
+      <div class="ribbon-timer">
+        <div class="timer-slot">
+          <div class="timer-block" id="timer-day">03</div>
+          <span class="timer-label">TAG</span>
+        </div>
+        <div class="timer-slot">
+          <div class="timer-block" id="timer-hr">00</div>
+          <span class="timer-label">HR</span>
+        </div>
+        <div class="timer-slot">
+          <div class="timer-block" id="timer-min">00</div>
+          <span class="timer-label">MIN.</span>
+        </div>
+        <div class="timer-slot">
+          <div class="timer-block" id="timer-sec">00</div>
+          <span class="timer-label">SEC</span>
+        </div>
+      </div>
+    </div>
+  </div><style>
+      /* Gift badges: wrap to 2 lines max, bottom edge fixed 6px into the image so extra lines grow upward */
+      .bundle-box__grid .bundle-box__badge { white-space: normal !important; text-align: center; line-height: 1.1 !important; width: max-content; max-width: calc(100% + 8px) !important; top: auto !important; bottom: calc(100% - 6px) !important; border-radius: 10px !important; padding: 3px 8px !important; display: -webkit-box !important; -webkit-box-orient: vertical; -webkit-line-clamp: 2; max-height: calc(2.2em + 6px); overflow: hidden !important; }
+      .bundle-box__grid:has(.bundle-box__badge) { margin-top: 24px; }
+      .bundle-box__grid--fit { gap: 8px; }
+      .bundle-box__grid--fit .bundle-box__item { width: auto; flex: 1 1 0; min-width: 0; max-width: 108px; }
+      .bundle-box__grid--gifts-6 .bundle-box__price-old { font-size: 12px; }
+      .bundle-box__grid--fit .bundle-box__badge { max-width: calc(100% + 8px) !important; }
+      @media (max-width: 768px) {
+        .bundle-box__grid .bundle-box__badge { font-size: 8px !important; padding: 2px 4px !important; max-width: calc(100% + 12px) !important; max-height: calc(2.2em + 4px); }
+        .bundle-box__grid--gifts-6 .bundle-box__badge { -webkit-line-clamp: 3; max-height: calc(3.3em + 4px); }
+        .bundle-box__grid--fit { gap: 5px; }
+        .bundle-box__grid--fit .bundle-box__item { max-width: 60px; }
+        .bundle-box__grid--fit .bundle-box__img { width: 100%; max-width: 50px; }
+        .bundle-box__grid--fit .bundle-box__price-old { font-size: 9px; }
+        .bundle-box__grid--fit .bundle-box__price-new { font-size: 12px; }
+        .bundle-box__grid--fit .bundle-box__item:first-child .bundle-box__price-new { font-size: 11px; }
+        .bundle-box__grid--gifts-6 .bundle-box__badge { font-size: 7px !important; padding: 2px 3px !important; }
+        .bundle-box__grid--gifts-6 { gap: 3px; }
+        .bundle-box__grid--gifts-6 .bundle-box__name p { font-size: 8px; letter-spacing: -0.1px; }
+        .bundle-box__grid--gifts-6 .bundle-box__price-old { font-size: 8px; }
+        .bundle-box__grid--gifts-6 .bundle-box__price-new { font-size: 10px; }
+        .bundle-box__grid--gifts-6 .bundle-box__item:first-child .bundle-box__price-new { font-size: 9px; }
+      }
+    </style><style>
+      #bundle-box-offer_bundle_box_fkhF6a .bundle-box__img-wrapper--border { border: 2px solid #DD9933; }
+      /* Gift images: square, filling the box; the box clips them to its own rounded corners (unless it carries a badge, which overhangs the top edge) */
+      #bundle-box-offer_bundle_box_fkhF6a .bundle-box__img-wrapper { overflow: hidden; }
+      #bundle-box-offer_bundle_box_fkhF6a .bundle-box__img-wrapper:has(.bundle-box__badge) { overflow: visible; }
+      #bundle-box-offer_bundle_box_fkhF6a .bundle-box__img-wrapper .bundle-box__img { width: 100%; height: 100%; max-width: none; object-fit: contain; border-radius: 0; }
+      /* Every tile (main product + gifts) gets an equal share of the row, so all images are the same size; long names and prices wrap inside their own tile */
+      #bundle-box-offer_bundle_box_fkhF6a .bundle-box__grid > .bundle-box__item { flex: 1 1 0; min-width: 0; }
+      #bundle-box-offer_bundle_box_fkhF6a .bundle-box__grid > .bundle-box__item:first-child .bundle-box__name { width: 100%; }
+      #bundle-box-offer_bundle_box_fkhF6a .bundle-box__grid > .bundle-box__item .bundle-box__price-new { white-space: nowrap; }
+    </style>
+    <script>
+      /* Equal tiles leave less room for long prices in some currencies (e.g. ₱3,900.00): shrink a price's font only when it overflows its tile */
+      (function () {
+        var box = document.getElementById('bundle-box-offer_bundle_box_fkhF6a');
+        if (!box) return;
+        function fit() {
+          box.querySelectorAll('.bundle-box__grid > .bundle-box__item .bundle-box__price-new').forEach(function (el) {
+            el.style.fontSize = '';
+            var item = el.closest('.bundle-box__item');
+            var fs = parseFloat(getComputedStyle(el).fontSize), guard = 0;
+            while (el.scrollWidth > item.clientWidth && fs > 9 && guard < 40) { fs -= 0.5; el.style.fontSize = fs + 'px'; guard++; }
+          });
+        }
+        fit();
+        window.addEventListener('resize', fit);
+        window.addEventListener('load', fit);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+        if (window.ResizeObserver) { var grid = box.querySelector('.bundle-box__grid'); if (grid) new ResizeObserver(function () { fit(); }).observe(grid); }
+        document.addEventListener('currency:changed', function () { setTimeout(fit, 50); });
+      })();
+    </script>
+
+    <div class="bundle-box__grid bundle-box__grid--gifts-3">
+      <div class="bundle-box__item">
+        <div class="bundle-box__img-wrapper"><img
+            class="bundle-box__img"
+            src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Santa_Paws_2026_first_tile_wireless_2_0_1000x.png?v=1797176815"
+            alt="Der KittySpout™ – kabelloser Trinkbrunnen 2.0">
+        </div>
+        <div class="bundle-box__name">
+          <span class="bundle-text-desktop">
+            <p>Kabellos 2.0 <br>+2x Filter-Sets</p>
+          </span>
+
+          <span class="bundle-text-mobile">
+            
+              <p>Wireless 2.0 <br>+2x Filter-Sets</p>
+            
+          </span>
+        </div>
+        <div class="bundle-box__prices">
+          <div class="bundle-box__price-old">
+            
+              €140,95
+            
+          </div>
+          <div class="bundle-box__price-new">€70,95</div>
+        </div>
+      </div>
+
+      
+      
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+      
+      
+
+
+
+
+
+
+      
+      
+
+        
+        
+        
+        
+        
+
+        
+          <div class="bundle-box__item"><div class="bundle-box__img-wrapper"><img
+                class="bundle-box__img"
+                src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Santa_Paws_2026_gift_free_shipping_1000x.png?v=1797176815"
+                alt="Geschenk">
+            </div>
+
+            <div class="bundle-box__name"><p>Kostenloser <br>Versand</p></div>
+            <div class="bundle-box__prices">
+              <div class="bundle-box__price-old">10 $</div>
+              <div class="bundle-box__price-new">GRATIS</div>
+            </div>
+          </div>
+        
+      
+
+        
+        
+        
+        
+        
+
+        
+      
+
+        
+        
+        
+        
+        
+
+        
+          <div class="bundle-box__item"><div class="bundle-box__img-wrapper"><img
+                class="bundle-box__img"
+                src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Santa_Paws_2026_gift_2_cat_toys_1000x.png?v=1797176815"
+                alt="Geschenk">
+            </div>
+
+            <div class="bundle-box__name"><p>2 Katzen-<br>Spielzeuge</p></div>
+            <div class="bundle-box__prices">
+              <div class="bundle-box__price-old">20 $</div>
+              <div class="bundle-box__price-new">GRATIS</div>
+            </div>
+          </div>
+        
+      
+
+        
+        
+        
+        
+        
+
+        
+          <div class="bundle-box__item"><div class="bundle-box__img-wrapper"><img
+                class="bundle-box__img"
+                src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/Santa_Paws_2026_gift_cleaning_kit_1000x.png?v=1797176815"
+                alt="Geschenk">
+            </div>
+
+            <div class="bundle-box__name"><p>Reinigungs-<br>Set</p></div>
+            <div class="bundle-box__prices">
+              <div class="bundle-box__price-old">10 $</div>
+              <div class="bundle-box__price-new">GRATIS</div>
+            </div>
+          </div>
+        
+      
+
+        
+        
+        
+        
+        
+
+        
+      
+
+        
+        
+        
+        
+        
+
+        
+      
+      
+    </div>
+
+    <div class="bundle-box__summary">
+      <div class="bundle-box__total-row">
+        GESAMT:
+        <span class="bundle-box__original-price">
+          
+<span class="cw-orig-total" data-compare="14095" data-gifts-usd="4000" data-symbol="€">€140,95</span>
+              <script>(function(){var r=(window.Shopify&&Shopify.currency&&+Shopify.currency.rate)||0;document.querySelectorAll('.cw-orig-total:not([data-done])').forEach(function(el){el.setAttribute('data-done','1');if(!r)return;var c=+el.dataset.compare+Math.round(+el.dataset.giftsUsd*r);el.textContent=el.dataset.symbol+(c/100).toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2});});})();</script>
+        </span>
+        <span class="bundle-box__total-price">€70,95</span>
+        
+          <span class="bundle-box__save-badge">SPAREN SIE 50%</span>
+        
+      </div>
+
+      <div class="bundle-box__footer-text">
+        <b>4 Gratis-Geschenke</b> inklusive
+      </div>
+    </div>
+
+
+</div>
+
+<script>
+  (function() {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('view') === 'cw-new-pdp') return;
+
+    const elDay = document.getElementById('timer-day');
+    const elHr = document.getElementById('timer-hr');
+    const elMin = document.getElementById('timer-min');
+    const elSec = document.getElementById('timer-sec');
+
+    if (!elDay || !elHr || !elMin || !elSec) return;
+
+    function pad(value) {
+      return String(value).padStart(2, '0');
+    }
+
+    function updateTimer() {
+      const now = new Date();
+
+      // Midnight at the end of today in the visitor's local timezone.
+      const endOfDay = new Date((window.cwSaleEstMidnight && window.cwSaleEstMidnight()) || new Date(
+        now.getFullYear(),
+        now.getMonth(),
+        now.getDate() + 1,
+        0, 0, 0, 0
+      ).getTime());
+
+      // 72h flash (Oct 29–31): hero offers count down to the fixed flash end instead of midnight (snippets/flash-sale.liquid)
+      const flashEnd = window.SaleFlash && window.SaleFlash.target();
+      let distance = Math.max(
+        0,
+        Math.floor(((flashEnd || endOfDay).getTime() - now.getTime()) / 1000)
+      );
+
+      const days = Math.floor(distance / 86400);
+      distance %= 86400;
+
+      const hours = Math.floor(distance / 3600);
+      distance %= 3600;
+
+      const minutes = Math.floor(distance / 60);
+      const seconds = distance % 60;
+
+      elDay.textContent = pad(days);
+      elHr.textContent = pad(hours);
+      elMin.textContent = pad(minutes);
+      elSec.textContent = pad(seconds);
+    }
+  
+    updateTimer();
+    setInterval(updateTimer, 1000);
+  })();
+</script>
+
+
+            
+
+          
+      
+        
+            <div class="main-product__buy-button" >
+              <div class="main-product__stock">
+                <div class="main-product__availability">
+                  <span class="main-product__dot main-product__dot--red"></span>
+                  Nur noch wenige Artikel auf Lager
+                </div>
+                <div class="main-product__delivrey-time"><img
+                    src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/de.png?v=1797179808"
+                    class="main-product__country-flag-large"
+                    alt="Deutschland"
+                    onerror="this.style.display='none'">
+                  <div><p>Schneller Versand<br>Versand bis <strong>Do., 10. Dez.</strong></p>
+</div>
+                </div>
+              </div>
+
+              
+<div class="product-block">
+<script id="pf-config" type="application/json">
+  {
+    "product": {"id":9244927262940,"title":"Der KittySpout™ – kabelloser Trinkbrunnen 2.0","handle":"colored-wireless2","description":"\u003cp\u003eFarbiger Edelstahlbrunnen\u003c\/p\u003e","published_at":"2026-02-16T20:36:22-06:00","created_at":"2026-02-16T20:30:09-06:00","vendor":"KittySpout","type":"Brunnen-Bausätze","tags":["ad listing","block-sticky-atc-bar","exclude_rebuy","hide-subscription","Web Best Sellers","Web Fountain"],"price":7095,"price_min":7095,"price_max":7095,"available":true,"price_varies":false,"compare_at_price":14095,"compare_at_price_min":14095,"compare_at_price_max":14095,"compare_at_price_varies":false,"variants":[{"id":47638994190556,"title":"Stainless Steel","option1":"Stainless Steel","option2":null,"option3":null,"sku":"WF-F9-V1-B1","requires_shipping":true,"taxable":true,"featured_image":{"id":46085884182748,"product_id":9244927262940,"position":8,"created_at":"2026-03-05T13:11:18-06:00","updated_at":"2026-04-21T07:47:25-06:00","alt":null,"width":1080,"height":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Kaching-Bundles-Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_10.svg?v=1776779245","variant_ids":[47638994190556]},"available":true,"name":"Der KittySpout™ – kabelloser Trinkbrunnen 2.0 - Edelstahl","public_title":"Stainless Steel","options":["Stainless Steel"],"price":7095,"weight":1040,"compare_at_price":14095,"inventory_management":"shopify","barcode":"DPED5-QW103009","featured_media":{"alt":null,"id":36653206667484,"position":8,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Kaching-Bundles-Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_10.svg?v=1776779245"}},"requires_selling_plan":true,"selling_plan_allocations":[{"price_adjustments":[{"position":1,"price":7095},{"position":2,"price":2895}],"price":7095,"compare_at_price":7095,"per_delivery_price":7095,"selling_plan_id":33290485980,"selling_plan_group_id":"6c819509c8de19993a9ff16dd38b8fb2fa1a7ee2"}],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":47578024083676,"title":"Schwarz","option1":"Schwarz","option2":null,"option3":null,"sku":"WF-F9-V1-B1-BK","requires_shipping":true,"taxable":true,"featured_image":{"id":46311142981852,"product_id":9244927262940,"position":9,"created_at":"2026-03-17T10:17:19-06:00","updated_at":"2026-04-21T07:47:25-06:00","alt":null,"width":1080,"height":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_2_728a9ddd-05f7-4231-b554-0995a284b5c1.svg?v=1776779245","variant_ids":[47578024083676]},"available":true,"name":"Der KittySpout™ – kabelloser Trinkbrunnen 2.0 - Schwarz","public_title":"Schwarz","options":["Schwarz"],"price":7095,"weight":1040,"compare_at_price":14095,"inventory_management":"shopify","barcode":"DPED5-QW103011","featured_media":{"alt":null,"id":36739630104796,"position":9,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_2_728a9ddd-05f7-4231-b554-0995a284b5c1.svg?v=1776779245"}},"requires_selling_plan":true,"selling_plan_allocations":[{"price_adjustments":[{"position":1,"price":7095},{"position":2,"price":2895}],"price":7095,"compare_at_price":7095,"per_delivery_price":7095,"selling_plan_id":33290485980,"selling_plan_group_id":"6c819509c8de19993a9ff16dd38b8fb2fa1a7ee2"}],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":47578024116444,"title":"Minzblau","option1":"Minzblau","option2":null,"option3":null,"sku":"WF-F9-V1-B1-BL","requires_shipping":true,"taxable":true,"featured_image":{"id":46311143014620,"product_id":9244927262940,"position":10,"created_at":"2026-03-17T10:17:19-06:00","updated_at":"2026-04-21T07:47:25-06:00","alt":null,"width":1080,"height":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_3_cd3bb69a-092e-4cd2-aefb-a0b8efa3f6c1.svg?v=1776779245","variant_ids":[47578024116444]},"available":true,"name":"Der KittySpout™ – kabelloser Trinkbrunnen 2.0 - Minzblau","public_title":"Minzblau","options":["Minzblau"],"price":7095,"weight":1040,"compare_at_price":14095,"inventory_management":"shopify","barcode":"DPED5-QW103012","featured_media":{"alt":null,"id":36739630137564,"position":10,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_3_cd3bb69a-092e-4cd2-aefb-a0b8efa3f6c1.svg?v=1776779245"}},"requires_selling_plan":true,"selling_plan_allocations":[{"price_adjustments":[{"position":1,"price":7095},{"position":2,"price":2895}],"price":7095,"compare_at_price":7095,"per_delivery_price":7095,"selling_plan_id":33290485980,"selling_plan_group_id":"6c819509c8de19993a9ff16dd38b8fb2fa1a7ee2"}],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":47578024149212,"title":"Weiß","option1":"Weiß","option2":null,"option3":null,"sku":"WF-F9-V1-B1-WH","requires_shipping":true,"taxable":true,"featured_image":{"id":46311142949084,"product_id":9244927262940,"position":11,"created_at":"2026-03-17T10:17:19-06:00","updated_at":"2026-04-21T07:47:25-06:00","alt":null,"width":1080,"height":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_4_4c35a75e-7990-4999-8da2-919e2e270cdc.svg?v=1776779245","variant_ids":[47578024149212]},"available":true,"name":"Der KittySpout™ – kabelloser Trinkbrunnen 2.0 - Weiß","public_title":"Weiß","options":["Weiß"],"price":7095,"weight":1040,"compare_at_price":14095,"inventory_management":"shopify","barcode":"DPED5-QW103010","featured_media":{"alt":null,"id":36739630072028,"position":11,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_4_4c35a75e-7990-4999-8da2-919e2e270cdc.svg?v=1776779245"}},"requires_selling_plan":true,"selling_plan_allocations":[{"price_adjustments":[{"position":1,"price":7095},{"position":2,"price":2895}],"price":7095,"compare_at_price":7095,"per_delivery_price":7095,"selling_plan_id":33290485980,"selling_plan_group_id":"6c819509c8de19993a9ff16dd38b8fb2fa1a7ee2"}],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":50714798522588,"title":"Flieder","option1":"Flieder","option2":null,"option3":null,"sku":"WF-F9-V1-B1-PR","requires_shipping":true,"taxable":true,"featured_image":{"id":47752563785948,"product_id":9244927262940,"position":7,"created_at":"2026-05-28T07:57:40-06:00","updated_at":"2026-05-28T07:57:42-06:00","alt":null,"width":1080,"height":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_5ed99707-a374-46ea-9204-d8b5eb65abfd.png?v=1779976662","variant_ids":[50714798522588]},"available":true,"name":"Der KittySpout™ – kabelloser Trinkbrunnen 2.0 - Flieder","public_title":"Flieder","options":["Flieder"],"price":7095,"weight":1040,"compare_at_price":14095,"inventory_management":"shopify","barcode":"DPED5-QW103014","featured_media":{"alt":null,"id":37291669061852,"position":7,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_5ed99707-a374-46ea-9204-d8b5eb65abfd.png?v=1779976662"}},"requires_selling_plan":true,"selling_plan_allocations":[{"price_adjustments":[{"position":1,"price":7095},{"position":2,"price":2895}],"price":7095,"compare_at_price":7095,"per_delivery_price":7095,"selling_plan_id":33290485980,"selling_plan_group_id":"6c819509c8de19993a9ff16dd38b8fb2fa1a7ee2"}],"quantity_rule":{"min":1,"max":null,"increment":1}},{"id":50712665063644,"title":"Mintgrün","option1":"Mintgrün","option2":null,"option3":null,"sku":"WF-F9-V1-B1-GR","requires_shipping":true,"taxable":true,"featured_image":{"id":47752563949788,"product_id":9244927262940,"position":12,"created_at":"2026-05-28T07:57:42-06:00","updated_at":"2026-05-28T07:57:44-06:00","alt":null,"width":1080,"height":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_1.png?v=1779976664","variant_ids":[50712665063644]},"available":true,"name":"Der KittySpout™ – kabelloser Trinkbrunnen 2.0 - Mintgrün","public_title":"Mintgrün","options":["Mintgrün"],"price":7095,"weight":1040,"compare_at_price":14095,"inventory_management":"shopify","barcode":null,"featured_media":{"alt":null,"id":37291669094620,"position":12,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_1.png?v=1779976664"}},"requires_selling_plan":true,"selling_plan_allocations":[{"price_adjustments":[{"position":1,"price":7095},{"position":2,"price":2895}],"price":7095,"compare_at_price":7095,"per_delivery_price":7095,"selling_plan_id":33290485980,"selling_plan_group_id":"6c819509c8de19993a9ff16dd38b8fb2fa1a7ee2"}],"quantity_rule":{"min":1,"max":null,"increment":1}}],"images":["\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters.svg?v=1793667375","\/\/www.kittyspout.com\/cdn\/shop\/files\/WF2_for_PDP_2_800x_png.png?v=1776779245","\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_2.png?v=1793667531","\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_1.png?v=1793667531","\/\/www.kittyspout.com\/cdn\/shop\/files\/391.png?v=1776779245","\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_3.png?v=1793667594","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_5ed99707-a374-46ea-9204-d8b5eb65abfd.png?v=1779976662","\/\/www.kittyspout.com\/cdn\/shop\/files\/Kaching-Bundles-Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_10.svg?v=1776779245","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_2_728a9ddd-05f7-4231-b554-0995a284b5c1.svg?v=1776779245","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_3_cd3bb69a-092e-4cd2-aefb-a0b8efa3f6c1.svg?v=1776779245","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_4_4c35a75e-7990-4999-8da2-919e2e270cdc.svg?v=1776779245","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_1.png?v=1779976664","\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_18.png?v=1780039648"],"featured_image":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters.svg?v=1793667375","options":["Farbe"],"media":[{"alt":null,"id":46837066268892,"position":1,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters.svg?v=1793667375"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters.svg?v=1793667375","width":1080},{"alt":null,"id":36694572957916,"position":2,"preview_image":{"aspect_ratio":1.0,"height":1316,"width":1316,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/WF2_for_PDP_2_800x_png.png?v=1776779245"},"aspect_ratio":1.0,"height":1316,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/WF2_for_PDP_2_800x_png.png?v=1776779245","width":1316},{"alt":null,"id":46837089566940,"position":3,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_2.png?v=1793667531"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_2.png?v=1793667531","width":1080},{"alt":null,"id":46837089599708,"position":4,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_1.png?v=1793667531"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_1.png?v=1793667531","width":1080},{"alt":null,"id":36694546415836,"position":5,"preview_image":{"aspect_ratio":1.0,"height":2160,"width":2160,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/391.png?v=1776779245"},"aspect_ratio":1.0,"height":2160,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/391.png?v=1776779245","width":2160},{"alt":null,"id":46837099528412,"position":6,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_3.png?v=1793667594"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Copy_of_Rey_listing_-_Stainless_Steel_Replacement_Filters_3.png?v=1793667594","width":1080},{"alt":null,"id":37291669061852,"position":7,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_5ed99707-a374-46ea-9204-d8b5eb65abfd.png?v=1779976662"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_5ed99707-a374-46ea-9204-d8b5eb65abfd.png?v=1779976662","width":1080},{"alt":null,"id":36653206667484,"position":8,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Kaching-Bundles-Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_10.svg?v=1776779245"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Kaching-Bundles-Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_10.svg?v=1776779245","width":1080},{"alt":null,"id":36739630104796,"position":9,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_2_728a9ddd-05f7-4231-b554-0995a284b5c1.svg?v=1776779245"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_2_728a9ddd-05f7-4231-b554-0995a284b5c1.svg?v=1776779245","width":1080},{"alt":null,"id":36739630137564,"position":10,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_3_cd3bb69a-092e-4cd2-aefb-a0b8efa3f6c1.svg?v=1776779245"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_3_cd3bb69a-092e-4cd2-aefb-a0b8efa3f6c1.svg?v=1776779245","width":1080},{"alt":null,"id":36739630072028,"position":11,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_4_4c35a75e-7990-4999-8da2-919e2e270cdc.svg?v=1776779245"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_4_4c35a75e-7990-4999-8da2-919e2e270cdc.svg?v=1776779245","width":1080},{"alt":null,"id":37291669094620,"position":12,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_1.png?v=1779976664"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_1.png?v=1779976664","width":1080},{"alt":null,"id":37294995931356,"position":13,"preview_image":{"aspect_ratio":1.0,"height":1080,"width":1080,"src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_18.png?v=1780039648"},"aspect_ratio":1.0,"height":1080,"media_type":"image","src":"\/\/www.kittyspout.com\/cdn\/shop\/files\/Imagery_web_assets_for_pdps_sebmannyjc_-_Colored_Fountains_18.png?v=1780039648","width":1080}],"requires_selling_plan":true,"selling_plan_groups":[{"id":"6c819509c8de19993a9ff16dd38b8fb2fa1a7ee2","name":"Abonnieren und sparen","options":[{"name":"Frequency","position":1,"values":["Filterlieferung alle 4 Wochen"]}],"selling_plans":[{"id":33290485980,"name":"Filterlieferung alle 4 Wochen","description":"","options":[{"name":"Frequency","position":1,"value":"Filterlieferung alle 4 Wochen"}],"recurring_deliveries":true,"price_adjustments":[{"order_count":1,"position":1,"value_type":"fixed_amount","value":0},{"order_count":null,"position":2,"value_type":"price","value":2815}],"checkout_charge":{"value_type":"percentage","value":100}}],"app_id":"5284869"}],"content":"\u003cp\u003eFarbiger Edelstahlbrunnen\u003c\/p\u003e"},
+    "moneyFormat": "€{{amount_with_comma_separator}}",
+    "giftRule": {
+      "triggerIds": [
+        9244927262940
+,47638994190556
+,47578024083676
+,47578024116444
+,47578024149212
+,50714798522588
+,50712665063644
+],
+      "gifts": [{
+              "productId": 7922457215196,
+              "variantId": 43869303701724,
+              "title": "Überraschungsgeschenk",
+              "url": "\/products\/gift?variant=43869303701724",
+              "handle": "gift",
+              "image": "\/\/www.kittyspout.com\/cdn\/shop\/products\/FreeGift_1131dc90-c9b1-4f1e-9fb5-27287be91703.png?v=1762197954\u0026width=160",
+              "compareAtPrice": 995
+            },{
+              "productId": 9216068190428,
+              "variantId": 47474420154588,
+              "title": "Reinigungsbürste",
+              "url": "\/products\/cleaning-brush?variant=47474420154588",
+              "handle": "cleaning-brush",
+              "image": "\/\/www.kittyspout.com\/cdn\/shop\/files\/Valentines_day_sale_2026_bundles_2.png?v=1768929056\u0026width=160",
+              "compareAtPrice": 995
+            },{
+              "productId": 7922521440476,
+              "variantId": 43628209078492,
+              "title": "Kostenloses Katzenspielzeug",
+              "url": "\/products\/free-cat-toy?variant=43628209078492",
+              "handle": "free-cat-toy",
+              "image": "\/\/www.kittyspout.com\/cdn\/shop\/files\/a9ed2c1b-f712-4708-83c6-c10b58038883.png?v=1756411422\u0026width=160",
+              "compareAtPrice": 995
+            }]
+    },
+    "variantGiftRules": {}
+  }
+</script>
+<script>
+  /* ============================================================
+   Pre-order button label  —  self-contained, Liquid-independent
+   ------------------------------------------------------------
+   Shows "PRE-ORDER" on the Add-to-Cart button for the listed
+   variant IDs, and the normal label for every other variant.
+   Reacts to variant changes, survives add-to-cart, and re-asserts
+   itself if the button is ever re-rendered. It only ever touches
+   its OWN label — it never disturbs "Ausverkauft" or "Adding…".
+   ============================================================ */
+(function () {
+  'use strict';
+
+  /* ── The only things you ever need to edit ── */
+  var PREORDER_IDS   = [];
+  var PREORDER_LABEL = 'PRE-ORDER';
+
+  /* DOM hooks (these come from the theme, not from your edits) */
+  var FORM_SELECTOR = 'form.product-single__form';
+  var TEXT_SELECTOR = '[data-add-to-cart-text]';
+
+  /* Remembers the normal label per button so we can restore it. */
+  var cleanLabel = new WeakMap();
+
+  function idFromDetail(d) {
+    if (!d) return '';
+    var c = [d.variantId, d.id, d.variant && d.variant.id, d.variant && d.variant.variantId];
+    for (var i = 0; i < c.length; i++) {
+      if (c[i] != null && String(c[i]).length) return String(c[i]);
+    }
+    return '';
+  }
+
+  function currentVariantId(detail) {
+    return idFromDetail(detail)                                              // 1) event payload
+        || window.__ks_variantId                                            // 2) swatcher's synchronous source of truth
+        || new URLSearchParams(location.search).get('variant')              // 3) ?variant= in URL
+        || (document.querySelector(FORM_SELECTOR + ' [name="id"]') || {}).value // 4) form id input
+        || '';
+  }
+
+  function apply(detail) {
+    var isPre = PREORDER_IDS.indexOf(String(currentVariantId(detail))) !== -1;
+    var els = document.querySelectorAll(TEXT_SELECTOR);
+    var ship = document.querySelector('[data-ships-by-june16]');
+if (ship) ship.style.display = isPre ? '' : 'none';
+
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+
+      /* Don't fight the transient "Adding…" loading state. */
+      var loading = el.getAttribute('data-loading-text') || 'Wird hinzugefügt …';
+      if (el.textContent.trim() === loading) continue;
+
+      /* Capture the normal label once (anything that isn't our override). */
+      var dd = el.getAttribute('data-default-text') || '';
+      if (dd && dd !== PREORDER_LABEL && !cleanLabel.has(el)) cleanLabel.set(el, dd);
+      var clean = cleanLabel.get(el) || dd;
+
+      if (isPre) {
+        if (el.textContent.trim() !== PREORDER_LABEL) el.textContent = PREORDER_LABEL;
+        /* keep the theme's submit-restore value correct too, so it survives add-to-cart */
+        if (el.getAttribute('data-default-text') !== PREORDER_LABEL) {
+          el.setAttribute('data-default-text', PREORDER_LABEL);
+        }
+      } else {
+        /* only undo OUR label — leave "Ausverkauft" / custom labels alone */
+        if (el.textContent.trim() === PREORDER_LABEL && clean) el.textContent = clean;
+        if (el.getAttribute('data-default-text') === PREORDER_LABEL && clean) {
+          el.setAttribute('data-default-text', clean);
+        }
+      }
+    }
+  }
+
+  function bind() {
+    /* primary: the theme's own variant-change event */
+    document.addEventListener('cw:variant:changed', function (e) { apply(e.detail); });
+
+    /* fallbacks for however the variant actually gets selected */
+    document.addEventListener('change', function (e) {
+      if (e.target.closest && e.target.closest(FORM_SELECTOR)) apply();
+    }, true);
+    document.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest(FORM_SELECTOR)) setTimeout(apply, 80);
+    }, true);
+    window.addEventListener('popstate', function () { apply(); });
+
+    /* self-heal: if the button is re-rendered or reset, re-assert the label */
+    var host = document.querySelector(FORM_SELECTOR) || document.body;
+    if (host && window.MutationObserver) {
+      new MutationObserver(function () { apply(); })
+        .observe(host, { childList: true, subtree: true, characterData: true });
+    }
+
+    apply(); /* initial state on load */
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bind);
+  } else {
+    bind();
+  }
+})();
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script type="text/javascript">
+    var shipTimerData = {"timezone":"America/New_York","today_message":"Bestellen Sie innerhalb der nächsten $time$ für den Versand am selben Tag.","tomorrow_message":"Bestellen Sie innerhalb der nächsten $time$, damit Ihre Bestellung morgen versandt wird.","fallback_message":"","days":{"0":null,"1":null,"2":null,"3":null,"4":null,"5":null,"6":null},"dates":{"20220427":{"hour":"18","minute":"00"}}};
+  </script>
+
+  <div class="ship-timer-display-box" style="padding:10px 0px;">
+    <span class='ship-timer-display'></span>
+  </div>
+
+
+<form method="post" action="/cart/add" id="AddToCartForm-template--22421655093468__cw_main_product_mD3nX4-9244927262940" accept-charset="UTF-8" class="product-single__form" enctype="multipart/form-data" data-productid="9244927262940"><input type="hidden" name="form_type" value="product" /><input type="hidden" name="utf8" value="✓" /><input
+      type="hidden"
+      name="selling_plan"
+      value="33290485980"
+    ><div id="hidden-gifts-container">
+    <input
+      type="hidden"
+      name="properties[Selected Kit]"
+      id="buy-box-kit-property"
+      value=""
+    >
+  </div>
+  
+
+    <input
+      type="hidden"
+      name="quantity"
+      value="1"
+      id="product-form-quantity-input"
+    ><button
+    type="submit"
+    name="add"
+    data-add-to-cart
+    class="btn btn--full add-to-cart"
+    
+  >
+<span
+  data-add-to-cart-text
+  data-default-text="In den Warenkorb — 50% sparen"
+>
+  In den Warenkorb — 50% sparen
+</span>
+  </button><div data-ships-by-june16 style="display:none; text-align:center; font-size:16px; font-weight:bold; margin-top:15px;">
+  <span>📦 Versand bis 18. September</span>
+</div><div class="shopify-payment-terms product__policies">
+    
+  </div><select
+    name="id"
+    data-productid="9244927262940"
+    data-product-select
+    class="product-single__variants no-js"
+  ><option
+          selected="selected"
+          value="47638994190556"
+          data-title="Stainless Steel"
+        >
+          Edelstahl — €70,95 EUR
+        </option><option
+          
+          value="47578024083676"
+          data-title="Schwarz"
+        >
+          Schwarz — €70,95 EUR
+        </option><option
+          
+          value="47578024116444"
+          data-title="Minzblau"
+        >
+          Minzblau — €70,95 EUR
+        </option><option
+          
+          value="47578024149212"
+          data-title="Weiß"
+        >
+          Weiß — €70,95 EUR
+        </option><option
+          
+          value="50714798522588"
+          data-title="Flieder"
+        >
+          Flieder — €70,95 EUR
+        </option><option
+          
+          value="50712665063644"
+          data-title="Mintgrün"
+        >
+          Mintgrün — €70,95 EUR
+        </option></select><input type="hidden" name="product-id" value="9244927262940" /><input type="hidden" name="section-id" value="template--22421655093468__cw_main_product_mD3nX4" /></form>
+<script src="{% endraw %}{{ 'ks-product-form-atc.js' | asset_url }}" defer></script>
+
+
+<script src="{{ 'ks-gift-sync.js' | asset_url }}{% raw %}" defer></script></div></div>
+
+          
+      
+        <div class="product-info-liquid-block" >
+              <style>
+  .ks-status-pill {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 8px 14px;
+    border: 1px solid #dd9933;
+    border-radius: 50px;
+    background: #fdf8f0;
+    font-family: Poppins, sans-serif;
+margin-bottom: 12px;
+  }
+
+  .ks-status-icon {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+  }
+
+  .ks-status-label {
+    color: #000000;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: 0.2px;
+  }
+</style>
+
+<div class="ks-status-pill">
+  <svg
+    class="ks-status-icon"
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="none"
+  >
+    <circle
+      cx="12"
+      cy="12"
+      r="9"
+      stroke="#219653"
+      stroke-width="2"
+    ></circle>
+
+    <path
+      d="M8.5 12.2l2.4 2.4 4.6-4.9"
+      stroke="#219653"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    ></path>
+  </svg>
+
+  <span class="ks-status-label"> Zeitlich begrenzter Rabatt automatisch angewendet </span>
+</div>
+            </div>
+
+          
+      
+        <div class="product-info-liquid-block" >
+              <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    .custom-shipping-container {
+display: none;
+      padding: 6px 16px;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #f6f6f6;
+      border-radius: 20px;
+margin-bottom: 20px;
+    }
+
+    .custom-shipping-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .text-block-shipping {
+      font-size: 12px;
+      color: #000;
+    }
+
+    .shipping-date {
+      font-weight: bold;
+    }
+
+    .shipping-worldwide {
+      font-size: 12px;
+      color: #000;
+    }
+
+    .shipping-worldwide .bold {
+      font-weight: bold;
+    }
+
+    .green-circle {
+      animation: fade 1s ease-in-out infinite;
+    }
+
+    @keyframes fade {
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.5;
+      }
+    }
+
+    .flags-container {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .custom-icon {
+      width: 16px;
+      height: 12px;
+    }
+  </style>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      function getShippingDate(date) {
+        var shippingDate = new Date(date);
+        shippingDate.setDate(shippingDate.getDate() + 2);
+        return shippingDate;
+      }
+
+      var today = new Date();
+      var shipDate = getShippingDate(today);
+
+      var options = {
+        weekday: "short",
+        month: "short",
+        day: "numeric"
+      };
+
+      var formattedDate = shipDate.toLocaleDateString("de-DE", options);
+
+      document.getElementById("shipping-date").textContent = formattedDate;
+
+      fetch("{% endraw %}{{ 'ks-geojs.json' | asset_url }}

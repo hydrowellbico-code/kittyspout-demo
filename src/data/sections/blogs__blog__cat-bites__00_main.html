@@ -1,0 +1,439 @@
+<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+
+  .ks-article *{box-sizing:border-box;}
+
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+
+  .ks-a__header{max-width:var(--ks-max);}
+
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+
+  .ks-a__meta>span{white-space:nowrap;}
+
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+
+  .ks-a__body p{margin:0 0 1.15em;}
+
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+
+  .ks-a__body li{margin:.4em 0;}
+
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+
+  .ks-a__toc li{margin:0 0 9px;}
+
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+
+  .ks-a__byline:hover{color:var(--ks-accent);}
+
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+
+  .ks-a__ab-bio p{margin:0 0 10px;}
+
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+
+  @media (max-width:989px){
+
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+
+    .ks-a__sidebar{display:none;}
+
+    .ks-a__body{font-size:16px;}
+
+    .ks-a__meta{row-gap:4px;}
+
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+
+    .ks-a__ab-media{flex:none;}
+
+  }
+
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+
+</style>
+
+
+
+<article class="ks-article">
+
+
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+
+    <ol>
+
+      <li><a href="/">Home</a></li>
+
+      <li><a href="/blogs/blog">Blogs</a></li>
+
+      <li aria-current="page">Why Does My Cat Bite Me? A Guide to Fewer Bites</li>
+
+    </ol>
+
+  </nav>
+
+
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Why Does My Cat Bite Me? A Guide to Fewer Bites</h1>
+
+    <p class="ks-a__meta">
+
+      <span>By <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Published <time datetime="2026-09-29">29 Sep 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>10 min read</span>
+
+    </p>
+
+  </header>
+
+
+
+  <div class="ks-a__grid">
+
+
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+
+          <img src="/cdn/shop/articles/cat-bite_d2410238-33ec-487c-b552-87c86980e12c.jpg"
+
+               srcset="/cdn/shop/articles/cat-bite_d2410238-33ec-487c-b552-87c86980e12c.jpg 700w, /cdn/shop/articles/cat-bite_d2410238-33ec-487c-b552-87c86980e12c.jpg 1100w, /cdn/shop/articles/cat-bite_d2410238-33ec-487c-b552-87c86980e12c.jpg 1400w"
+
+               sizes="(min-width: 990px) 760px, 100vw"
+
+               alt="Why Does My Cat Bite Me? A Guide to Fewer Bites"
+
+               width="1400" height="788" fetchpriority="high">
+
+        </figure><details class="ks-a__toc-mobile">
+
+          <summary>On this page</summary>
+
+          <nav aria-label="On this page (mobile)"><ol><li><a href="#sec-five-reasons-cats-bite-1">Five Reasons Cats Bite</a></li><li><a href="#sec-how-to-stop-your-cat-from-biting-you-2">How to Stop Your Cat From Biting You</a></li><li><a href="#sec-do-cats-grow-out-of-biting-3">Do Cats Grow Out of Biting?</a></li><li><a href="#sec-cat-bites-that-break-skin-4">Cat Bites That Break Skin</a></li><li><a href="#sec-a-quieter-water-station-5">A Quieter Water Station</a></li></ol></nav>
+
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+
+        <p dir="ltr"><span>Nobody likes to be bitten by the pet you give so much affection to. But what’s important to know is that it's usually not an act of aggression, it's your cat trying to communicate with you the best way they know how.</span></p>
+<p dir="ltr"><span>I’ve written this guide to explain to you the reasons why cats bite their owners and how to prevent it from happening again in the future, safely for both you and your feline friend.</span></p>
+<h2 id="sec-five-reasons-cats-bite-1" dir="ltr"><span>Five Reasons Cats Bite</span></h2>
+<div style="max-width: 340px; aspect-ratio: 9/16; margin: 0 auto;"><iframe src="https://www.youtube-nocookie.com/embed/hzRp4OCZl6o?rel=0&amp;playsinline=1" title="YouTube Shorts video" style="width: 100%; height: 100%; border: 0;">
+  </iframe></div>
+<p dir="ltr"><span>Owners who ask ‘why does my cat bite me?’ are usually looking for a single cause, and almost every bite comes down to 1 of the 5 reasons I’ve listed below.</span></p>
+<h3 dir="ltr"><span>1. Touching Them When They Don’t Want To Be Handled</span></h3>
+<p dir="ltr"><span>Being petted, groomed or picked up is the commonest trigger for a bite aimed at an owner.</span></p>
+<p dir="ltr"><span>Petting is the interaction we repeat most often and it is easy to not recognize when your cat has had enough - which is where the biting comes from. Part of it is overstimulation. The rest is your cat controlling when the contact ends.</span></p>
+<p dir="ltr"><span>Let me be clear that your cat is not objecting to being touched at all; she is objecting to being touched </span><span>now</span><span>, and she has run out of politer ways of saying so.</span></p>
+<h3 dir="ltr"><span>2. Play Bites Escalate When You Pull Away</span></h3>
+<p dir="ltr"><span>Pull your hand back and your kitty comes after it, because a hand retreating at speed looks a great deal like prey escaping.</span></p>
+<p dir="ltr"><span>If your cat bites once and settles the moment you lift your hand clear, you are looking at overstimulation. If her ears are back and she escalates the instant she gets another chance, that is play.</span></p>
+<p dir="ltr"><span>Across 462 households surveyed in 2026, owners of a single cat reported </span><a href="https://sciencedirect.com/science/article/pii/S0168159126001498"><span>aggression towards people</span></a><span> noticeably more often than owners of multiple cats.</span></p>
+<p dir="ltr"><span>This is because a cat with no sibling to wrestle has exactly one animal available to play with: YOU.</span></p>
+<h3 dir="ltr"><span>3. A Soft Bite Means Give Me Attention</span></h3>
+<p dir="ltr"><span>Cats have no hands and rely on their mouths to communicate both verbally and non-verbally. When your cat softly nibbles on you without breaking the skin, they are usually trying to make contact or hold your attention.</span></p>
+<h3 dir="ltr"><span>4. For No Reason Means a Trigger You Missed</span></h3>
+<p dir="ltr"><span>Bites that feel unprovoked are usually redirected aggression, and they feel random because of the timing.</span></p>
+<p dir="ltr"><span>Something set your cat off and they could not physically reach it, leading to the bite and frustration. It’s your cat's natural instincts kicking in, usually triggered by a sudden noise or interaction with another animal.</span></p>
+<p dir="ltr"><span>A cat in this state may need only a few minutes apart from you, though </span><a href="https://vcahospitals.com/know-your-pet/cat-behavior-problems-aggression-redirected"><span>VCA's guidance</span></a><span> notes that hours or even days are not unusual before she is calm enough to approach safely.</span></p>
+<p dir="ltr"><span>Owners often describe this as the bite that came from nowhere, and it almost never did. When you work backwards there is usually always a trigger point.</span></p>
+<h3 dir="ltr"><span>5. Sudden Biting Is Pain Until Proven Otherwise</span></h3>
+<p dir="ltr"><span>If you have an older cat that has always tolerated handling and only began biting recently, this is the most concerning.</span></p>
+<p dir="ltr"><span>Begin by ruling out any medical problems. A cat in pain will act aggressively to avoid being touched or moved.</span></p>
+<p dir="ltr"><span>If possible and without hurting them try to examine your cat for any lumps, bruises, marks, or signs of infection.</span></p>
+<h2 id="sec-how-to-stop-your-cat-from-biting-you-2" dir="ltr"><span>How to Stop Your Cat From Biting You</span></h2>
+<p style="text-align: center;"><span><iframe src="https://www.instagram.com/reel/DT0qacWEg6T/embed" width="400" height="700" title="Instagram Reel" style="border: 0; overflow: hidden; max-width: 100%;">
+</iframe></span></p>
+<p dir="ltr"><span>Once you know what’s causing the biting, you can take the right steps to rectify it. Different causes require different solutions, which I will dive into below.</span></p>
+<h3 dir="ltr"><span>Punishment Raises the Severity</span></h3>
+<p dir="ltr"><span>Cats tracked from kittenhood into adult life show </span><span>more</span><span> severe aggression towards people where their owners used punishment. That covers shouting and scruffing as much as spray bottles or a tap on the nose. Physical punishment raises fear, and fear is what you are trying to take out of the interaction.</span></p>
+<p dir="ltr"><span>Given what the bite was, that follows. She bit to end an interaction she had had enough of, so adding fear to that same interaction gives her a stronger reason to end it faster next time.</span></p>
+<h3 dir="ltr"><span>Yelp, Then Walk Away</span></h3>
+<p dir="ltr"><span>Kittens learn to control bite pressure because play stops when they bite too hard, and you can supply that same feedback yourself: make a short sharp sound of pain, then get up and leave the room without saying anything else.</span></p>
+<p dir="ltr"><span>Watch for the signals that arrive before the teeth do. When a cat is irritated or over-stimulated her pupils dilate, her ears turn back and her tail starts twitching or lashing, and some cats put their teeth on you as a warning before they ever bite properly. A few show a rippling twitch of the skin along the back. Disengage at any of those and the bite never lands. Redirect her onto a wand toy afterwards if she still wants to play.</span></p>
+<p dir="ltr"><span>Sequence matters more than force. Mark it, leave, redirect.</span></p>
+<h3 dir="ltr"><span>Let Her Start the Session, and Stick to Chin and Cheeks</span></h3>
+<p dir="ltr"><span>Start with who begins the session. The bite keeps happening because it works: it ends the contact, every time, and a behaviour that works gets repeated.</span></p>
+<p dir="ltr"><span>Take the reward away, which is simpler than it sounds. Keep sessions brief and let her start them, and the bite has nothing left to earn. Shelter cats put through exactly that protocol stopped biting and were rehomed.</span></p>
+<p dir="ltr"><span>Next, where your hand goes. Cats accept touch around the chin, muzzle and cheeks, which carry the scent glands they mark with willingly. The belly is defended by reflex instead, and no amount of patience trains that out of her.</span></p>
+<p dir="ltr"><span>That mismatch is the whole problem, because owners tend to pet the parts they enjoy touching, which is usually the back and the tummy. Your cat's preferences and yours are not the same, and hers decide whether you get bitten.</span></p>
+<h3 dir="ltr"><span>Expect a Worse Fortnight First</span></h3>
+<p dir="ltr"><span>Stop responding to a behaviour that has always worked and it usually intensifies before it fades, a pattern behaviourists call an extinction burst. Expect a fortnight of it, and expect that fortnight to feel like proof the method is failing when it is actually evidence the method has started.</span></p>
+<p dir="ltr"><span>Which is why it helps to keep a rough count on your phone. Your memory of how often she bites is far less reliable than a note, and the note is what will show you the trend when your patience is running short.</span></p>
+<h3 dir="ltr"><span>Move the Bowls Away From Food and Noise</span></h3>
+<p dir="ltr"><span>Now the half that gets skipped. Every cat has a daily budget for being handled, and a cat who spends her day mildly on guard starts each interaction with less of it. Where you have put her things decides how much of that budget is left by the time you reach for her.</span></p>
+<p dir="ltr"><span>The veterinary standard for laying a home out is settled, and it is not complicated. Food, water, litter and resting places each get </span><a href="https://www.canadianveterinarians.net/media/04gh2nhv/2013-aafp_isfm-environmental-needs-guidelines.pdf"><span>their own separate location</span></a><span>. She should never have to choose between two needs in one spot, because that is where a lot of household tension starts.</span></p>
+<p dir="ltr"><span>Most homes do not manage it. Veterinary Record's 2025 survey of 565 UK homes found 67.1% had water where the cat could see it while eating, and 30.4% keeping bowls within 50cm of a dishwasher or washing machine. Two-thirds of those households reported a behaviour problem of some kind, and biting is one of the behaviours that shortens when the alerts stop.</span></p>
+<p dir="ltr"><span>That is easier to picture if you count the moments. Think about how many times a day she puts her head down to drink. Each one beside a washing machine is a small alert she cannot switch off, and by evening those add up to a cat who has less patience left for your hands than she started with. If she has also gone off her water entirely, </span><a href="/blogs/blog/cat-stops-drinking-water"><span>why cats stop drinking</span></a><span> is worth reading separately.</span></p>
+<p dir="ltr"><span>Our guide to </span><a href="/blogs/blog/fountain-bowl"><span>fountains against bowls</span></a><span> covers the set-up itself. Moving the water somewhere quiet costs nothing at all, and it is worth doing first: the effect of changing a cat's surroundings is larger in an aggressive cat than in an easy-going one. The animal biting you has more to gain here than the one who never does.</span></p>
+<h2 id="sec-do-cats-grow-out-of-biting-3" dir="ltr"><span>Do Cats Grow Out of Biting?</span></h2>
+<p dir="ltr"><span>Mostly yes, and where they do not, they still change. This is the question sitting underneath all the others, so here is a straight answer.</span></p>
+<h3 dir="ltr"><span>The Peak Is Six Months to Two Years</span></h3>
+<p dir="ltr"><span>Kittens bite as part of learning to hunt, roughly from eight weeks to six or seven months old. Adolescence then lands somewhere between six months and two years.</span></p>
+<p dir="ltr"><span>For a lot of cats the behaviour gets worse before it settles, and there is a developmental reason for that: drive matures ahead of the impulse control that reins it in, so an adolescent cat wants more and restrains less.</span></p>
+<p dir="ltr"><span>Owners who are nine months in and finding her harder than she was as a kitten have usually reached the steepest part of that curve. They are not looking at a permanent state.</span></p>
+<h3 dir="ltr"><span>Five Years Old Is Not Too Late</span></h3>
+<p dir="ltr"><span>The fear that comes up most often is from owners of adult cats who assume the window has shut on them.</span></p>
+<p dir="ltr"><span>Biting is not one thing with one cause. Genetics, early life, environment and handling all feed into it. Two of those four are yours to change at any age.</span></p>
+<p dir="ltr"><span>The shelter cats I mentioned earlier were adults whose biting had been blocking their adoption. Every one of them improved. Age slowed the process without closing it, which is the single most useful thing to know if you have decided your cat is like this now.</span></p>
+<p dir="ltr"><span>I understand why owners assume otherwise. Writing on </span><a href="https://www.reddit.com/r/CatAdvice/comments/1t5k7vf/my_cat_uses_biting_to_control_me_and_im_at_my/"><span>r/CatAdvice</span></a><span>, u/Stock_Hope_6880 put it this way: "I'm starting to dread interacting with her because I'm always anticipating getting bitten. Since she's already 5 years old, I'm scared it's too late to change this behavior." It is not too late. It is slower, and it asks more consistency of you than it would have done at eight months.</span></p>
+<h3 dir="ltr"><span>Early Weaning Shows With Strangers, Not You</span></h3>
+<p dir="ltr"><span>Weaning age does leave a mark, and kittens taken from the litter before eight weeks carry more behaviour problems into adult life than those left until twelve or thirteen.</span></p>
+<p dir="ltr"><span>Where it shows up matters more than the size of it. The effect lands on how they treat </span><span>strangers</span><span>, and towards their own family there is no measurable difference at all. So early weaning is real and it does shape a cat, but since you are family it is probably not the explanation for the bites you are getting.</span></p>
+<p dir="ltr"><span>Single kitten syndrome deserves less weight than its reputation suggests. It rarely holds up, and what does hold up is personality, home environment and how you respond. Two of those three are still yours to work with.</span></p>
+<h2 id="sec-cat-bites-that-break-skin-4" dir="ltr"><span>Cat Bites That Break Skin</span></h2>
+<p dir="ltr"><span>This section answers a different question from why does my cat bite me. It is about you. If a bite has punctured the skin, deal with the wound before you go back to thinking about behaviour, because cat bites are disproportionately dangerous for how small they look.</span></p>
+<h3 dir="ltr"><span>Cat Teeth Seal Bacteria In</span></h3>
+<p dir="ltr"><span>A cat's teeth are narrow and sharp. They puncture. That drives bacteria deep and leaves a small hole that closes over the top of them.</span></p>
+<p dir="ltr"><span>Wounds like that cannot drain. Whatever went in stays in, underneath skin that has already sealed itself, which is exactly why the bite that looks like nothing is so often the one that causes trouble.</span></p>
+<h3 dir="ltr"><span>Eight Hours Is the Window</span></h3>
+<p dir="ltr"><span>Emergency medicine guidance </span><a href="https://health.clevelandclinic.org/cat-bites-scratches"><span>puts the share</span></a><span> of reported cat bites that become infected between 20% and 80%, and advises seeing a doctor within eight hours of one that breaks skin. Dog bites sit far below that range, which is the comparison worth holding onto: the wound that worries people less is the one that infects more.</span></p>
+<p dir="ltr"><span>Waiting gives bacteria time to establish, and on a sealed puncture there is nowhere for them to go but inward.</span></p>
+<p dir="ltr"><span>Get it looked at the same day. Move faster than that if you are immunocompromised or diabetic. Treat an unknown vaccination status the same way, or a tetanus booster more than five years old. Whether you need antibiotics or a booster is a decision for a doctor.</span></p>
+<h3 dir="ltr"><span>Hand Bites Send People to Hospital</span></h3>
+<p dir="ltr"><span>Location matters more here than the wound's appearance suggests. Trauma surgeons reviewing 102 adult patients treated for cat bites to the hand and forearm found 61% grew bacteria, with Pasteurella multocida behind 53% of the positive cultures, and an average hospital stay of 3.1 days.</span></p>
+<p dir="ltr"><span>Tendon sheaths and joint spaces sit just under the skin of the hand. A puncture reaching them creates compartments that are hard to clear, so a hand or wrist bite that breaks skin is worth same-day attention even when it looks minor.</span></p>
+<h2 id="sec-a-quieter-water-station-5" dir="ltr"><span>A Quieter Water Station</span></h2>
+<p dir="ltr"><span>Separating resources is easy to agree with and awkward to arrange, because a bowl ends up wherever there is a socket or a spare corner. That is why the advice above so often stays advice. Veterinary Record's UK survey found only 19.1% of households had a </span><a href="/"><span>water fountain for cats</span></a><span> at all.</span></p>
+<p dir="ltr"><span>Removing that constraint is what the </span><a href="/products/kittyspout-colored-wf"><span>KittySpout Wireless Fountain 2.0</span></a><span> is built for. Its battery runs for up to 30 days on a charge, so the bowl stops being tethered to a socket and starts going wherever your cat is calmest. That is the difference between knowing where her water should be and being able to put it there.</span></p>
+<p dir="ltr"><span>What matters here is where she can drink from, not how much.</span></p>
+<p dir="ltr"><span>Placement is only half of it, because a noisy fountain would undo the corner you just chose. Its pump runs under 25 decibels, quieter than a whisper, so the quiet spot stays quiet once the fountain is in it. The bowl is wide and shallow, which keeps her whiskers off the sides while she drinks.</span></p>
+<p dir="ltr"><span>Give her water its own quiet corner, well away from the food and the noise. You can </span><a href="/products/kittyspout-colored-wf"><span>pick up the Wireless Fountain 2.0 here</span></a><span> and have it sorted tonight.</span></p>
+<p dir="ltr"><span>If the biting began suddenly, or your cat is getting older, see your vet before you try any of this. Pain is the first thing to rule out, and your vet can examine her in a way an article never can.</span></p>
+
+      </div>
+
+
+
+    </div><aside class="ks-a__sidebar" aria-label="Article resources">
+
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+
+              <p class="ks-a__toc-title" id="ksTocTitle">On this page</p>
+
+              <ol><li><a href="#sec-five-reasons-cats-bite-1">Five Reasons Cats Bite</a></li><li><a href="#sec-how-to-stop-your-cat-from-biting-you-2">How to Stop Your Cat From Biting You</a></li><li><a href="#sec-do-cats-grow-out-of-biting-3">Do Cats Grow Out of Biting?</a></li><li><a href="#sec-cat-bites-that-break-skin-4">Cat Bites That Break Skin</a></li><li><a href="#sec-a-quieter-water-station-5">A Quieter Water Station</a></li></ol>
+
+            </nav></div>
+
+      </aside></div>
+
+
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+
+    <div class="ks-a__ab-media">
+
+      <img src="/cdn/shop/files/ks-logo.gif" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+
+    </div>
+
+    <div class="ks-a__ab-body">
+
+      <p class="ks-a__ab-kicker">About the author</p>
+
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+
+      <div class="ks-a__ab-bio"><p>Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.</p></div><a class="ks-a__ab-link" href="/pages/about">Read our story</a>
+
+    </div>
+
+  </aside>
+
+</article><script type="application/ld+json">
+
+{
+
+  "@context": "https://schema.org",
+
+  "@type": "BlogPosting",
+
+  "headline": "Why Does My Cat Bite Me? A Guide to Fewer Bites",
+
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/cat-bites" },
+
+  "inLanguage": "en",
+
+  "description": "Most cat bites are communication, not aggression. See the five real causes, how to stop them safely, and when a skin-breaking bite needs a doctor.",
+
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/cat-bite_d2410238-33ec-487c-b552-87c86980e12c.jpg?v=1790718532\u0026width=1400" ],
+
+  "datePublished": "2026-09-29T15:48:51-06:00",
+
+  "dateModified": "2026-09-29T15:48:52-06:00",
+
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+
+  "author": {
+
+    "@type": "Organization",
+
+    "name": "KittySpout Team",
+
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+
+  },
+
+  "publisher": {
+
+  "@type": "Organization",
+
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+
+  "name": "KittySpout",
+
+  "url": "https:\/\/www.kittyspout.com",
+
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+
+}
+
+}
+
+</script><script>
+
+(function(){
+
+  var nav = document.getElementById('ksTocDesktop');
+
+  if(!nav || !('IntersectionObserver' in window)) return;
+
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+
+  links.forEach(function(a){
+
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+
+    if(h){ map[id] = a; heads.push(h); }
+
+  });
+
+  var io = new IntersectionObserver(function(entries){
+
+    entries.forEach(function(e){
+
+      if(e.isIntersecting && map[e.target.id]){
+
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+
+        map[e.target.id].classList.add('is-active');
+
+      }
+
+    });
+
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+
+  heads.forEach(function(h){ io.observe(h); });
+
+})();
+
+</script>
+
+</section>

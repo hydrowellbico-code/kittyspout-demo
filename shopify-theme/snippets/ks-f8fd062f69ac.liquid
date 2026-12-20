@@ -1,0 +1,247 @@
+{% raw %}<section id="shopify-section-template--27722491298012__main" class="shopify-section ks-article-section"><style>
+  .ks-article{--ks-accent:#dd9933;--ks-ink:#1c1d1d;--ks-muted:#6b6b66;--ks-line:#e8e8e1;--ks-soft:#faf9f6;--ks-max:760px;--ks-side:308px;
+    max-width:1140px;margin:0 auto;padding:24px 20px 64px;color:var(--ks-ink);
+    font-family:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;}
+  .ks-article *{box-sizing:border-box;}
+  .ks-a__breadcrumb ol{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 18px;padding:0;font-size:13px;color:var(--ks-muted);}
+  .ks-a__breadcrumb li+li::before{content:'›';margin-right:6px;color:var(--ks-line);}
+  .ks-a__breadcrumb a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__breadcrumb a:hover{color:var(--ks-accent);}
+  .ks-a__breadcrumb [aria-current]{color:var(--ks-ink);}
+  .ks-a__header{max-width:var(--ks-max);}
+  .ks-a__eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__title{margin:0 0 22px;font-size:clamp(28px,4.4vw,46px);line-height:1.12;font-weight:700;letter-spacing:-.01em;}
+  .ks-a__meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:14px 0;border-top:1px solid var(--ks-line);border-bottom:1px solid var(--ks-line);font-size:13px;color:var(--ks-muted);}
+  .ks-a__meta>span{white-space:nowrap;}
+  .ks-a__dot{color:var(--ks-line);margin-right:8px;}
+  .ks-a__grid{display:grid;grid-template-columns:minmax(0,1fr) var(--ks-side);gap:56px;margin-top:34px;}
+  .ks-a__grid--single{grid-template-columns:minmax(0,1fr);}
+  .ks-a__main{min-width:0;max-width:var(--ks-max);}
+  .ks-a__hero{margin:0 0 30px;border-radius:16px;overflow:hidden;}
+  .ks-a__hero img{width:100%;height:auto;display:block;}
+  .ks-a__body{font-size:17px;line-height:1.72;color:#232323;}
+  .ks-a__body h2{scroll-margin-top:96px;font-size:26px;line-height:1.2;font-weight:700;margin:2.2em 0 .6em;letter-spacing:-.01em;}
+  .ks-a__body h3{scroll-margin-top:96px;font-size:20px;font-weight:600;margin:1.6em 0 .5em;color:var(--ks-accent);}
+  .ks-a__body p{margin:0 0 1.15em;}
+  .ks-a__body a{color:var(--ks-accent);text-underline-offset:2px;}
+  .ks-a__body img{max-width:100%;height:auto;border-radius:12px;margin:1.4em 0;}
+  .ks-a__body ul,.ks-a__body ol{margin:0 0 1.2em;padding-left:1.3em;}
+  .ks-a__body li{margin:.4em 0;}
+  .ks-a__body blockquote{margin:1.6em 0;padding:4px 0 4px 20px;border-left:3px solid var(--ks-accent);font-size:19px;font-style:italic;color:#333;}
+  .ks-a__toc-mobile{margin:0 0 26px;border:1px solid var(--ks-line);border-radius:12px;background:var(--ks-soft);}
+  .ks-a__toc-mobile summary{cursor:pointer;padding:13px 16px;font-weight:600;font-size:14px;list-style:none;}
+  .ks-a__toc-mobile summary::-webkit-details-marker{display:none;}
+  .ks-a__toc-mobile summary::after{content:'+';float:right;color:var(--ks-accent);font-weight:700;}
+  .ks-a__toc-mobile[open] summary::after{content:'–';}
+  .ks-a__toc-mobile ol{margin:0;padding:0 16px 14px 32px;font-size:14px;}
+  .ks-a__toc-mobile a{color:var(--ks-muted);text-decoration:none;}
+  .ks-a__sidebar-inner{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px;}
+  .ks-a__toc{border-left:2px solid var(--ks-line);padding-left:16px;}
+  .ks-a__toc-title{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ks-muted);}
+  .ks-a__toc ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.35;}
+  .ks-a__toc li{margin:0 0 9px;}
+  .ks-a__toc a{color:var(--ks-muted);text-decoration:none;display:block;transition:color .15s;}
+  .ks-a__toc a:hover{color:var(--ks-ink);}
+  .ks-a__toc a.is-active{color:var(--ks-accent);font-weight:600;}
+  .ks-a__cta{border:1px solid var(--ks-line);border-radius:14px;padding:18px 16px;text-align:center;background:var(--ks-soft);}
+  .ks-a__cta img{width:104px;height:104px;object-fit:contain;margin:0 auto 8px;display:block;}
+  .ks-a__cta-title{margin:0 0 4px;font-weight:700;font-size:15px;}
+  .ks-a__cta-text{margin:0 0 12px;font-size:13px;color:var(--ks-muted);line-height:1.4;}
+  .ks-a__cta-btn{display:block;background:var(--ks-accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:11px 16px;border-radius:999px;}
+  .ks-a__cta-btn:hover{filter:brightness(.95);}
+  .ks-a__byline{color:var(--ks-ink);font-weight:600;text-decoration:none;}
+  .ks-a__byline:hover{color:var(--ks-accent);}
+  .ks-a__authorbox{display:flex;gap:28px;align-items:center;margin:56px 0 0;padding:28px;border:1px solid var(--ks-line);border-radius:18px;background:var(--ks-soft);scroll-margin-top:96px;}
+  .ks-a__ab-media{flex:0 0 220px;display:grid;place-items:center;align-self:stretch;padding:24px 20px;background:#fff;border:1px solid var(--ks-line);border-radius:14px;}
+  .ks-a__ab-media img{width:100%;max-width:180px;height:auto;display:block;}
+  .ks-a__ab-kicker{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ks-accent);}
+  .ks-a__ab-name{margin:0 0 10px;font-size:20px;font-weight:700;}
+  .ks-a__ab-bio{font-size:14.5px;line-height:1.6;color:#333;}
+  .ks-a__ab-bio p{margin:0 0 10px;}
+  .ks-a__ab-bio a{color:var(--ks-accent);}
+  .ks-a__ab-facts{list-style:none;margin:4px 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+  .ks-a__ab-facts li{font-size:12.5px;font-weight:600;color:var(--ks-ink);background:#fff;border:1px solid var(--ks-line);border-radius:999px;padding:5px 12px;}
+  .ks-a__ab-facts li::before{content:'';display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--ks-accent);vertical-align:middle;}
+  .ks-a__ab-link{display:inline-block;margin-top:4px;font-size:13.5px;font-weight:600;color:var(--ks-ink);text-decoration:none;border-bottom:2px solid var(--ks-accent);}
+  .ks-a__ab-link:hover{color:var(--ks-accent);}
+  @media (max-width:989px){
+    .ks-a__grid{grid-template-columns:1fr;gap:0;}
+    .ks-a__sidebar{display:none;}
+    .ks-a__body{font-size:16px;}
+    .ks-a__meta{row-gap:4px;}
+    .ks-a__meta>span:first-child{flex-basis:100%;}
+    .ks-a__meta>span:nth-child(2) .ks-a__dot{display:none;}
+    .ks-a__authorbox{flex-direction:column;align-items:stretch;gap:18px;padding:22px;}
+    .ks-a__ab-media{flex:none;}
+  }
+  @media (min-width:990px){ .ks-a__toc-mobile{display:none;} }
+</style>
+
+<article class="ks-article">
+
+  <nav class="ks-a__breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Startseite</a></li>
+      <li><a href="/blogs/blog">Blogs</a></li>
+      <li aria-current="page">Anzeichen einer trächtigen Katze und was als Nächstes zu tun ist</li>
+    </ol>
+  </nav>
+
+  <header class="ks-a__header"><p class="ks-a__eyebrow">Blogs</p><h1 class="ks-a__title">Anzeichen einer trächtigen Katze und was als Nächstes zu tun ist</h1>
+    <p class="ks-a__meta">
+      <span>Von <a class="ks-a__byline" href="#ksAuthor">KittySpout Team</a></span><span><span class="ks-a__dot" aria-hidden="true">·</span>Veröffentlicht am <time datetime="2026-09-29">29. Sep. 2026</time></span><span><span class="ks-a__dot" aria-hidden="true">·</span>9 Min. Lesezeit</span>
+    </p>
+  </header>
+
+  <div class="ks-a__grid">
+
+    <div class="ks-a__main"><figure class="ks-a__hero">
+          <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/pregnant_cat_sleeping_c97e8933-be13-4217-8957-cf778fdee789.jpg?v=1797175577"
+               srcset="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/pregnant_cat_sleeping_c97e8933-be13-4217-8957-cf778fdee789.jpg?v=1797175577 1279w"
+               sizes="(min-width: 990px) 760px, 100vw"
+               alt="Anzeichen einer trächtigen Katze und was als Nächstes zu tun ist"
+               width="1400" height="934" fetchpriority="high">
+        </figure><details class="ks-a__toc-mobile">
+          <summary>Auf dieser Seite</summary>
+          <nav aria-label="Auf dieser Seite (mobil)"><ol><li><a href="#sec-reliable-signs-your-cat-is-pregnant-1">Verlässliche Anzeichen, dass Ihre Katze trächtig ist</a></li><li><a href="#sec-how-long-cat-pregnancy-lasts-2">Wie lange eine Katze trächtig ist</a></li><li><a href="#sec-the-belly-stage-by-stage-3">Der Bauch Schritt für Schritt</a></li><li><a href="#sec-caring-for-her-through-the-nine-weeks-4">Versorgung in den neun Wochen</a></li><li><a href="#sec-confirming-the-pregnancy-5">Die Trächtigkeit bestätigen</a></li></ol></nav>
+        </details><div class="ks-a__body rte" id="ksArticleBody">
+        <p dir="ltr"><span>Verlässliche Anzeichen einer trächtigen Katze treten in einer ziemlich vorhersehbaren Reihenfolge auf, und das erste, das Sie mit eigenen Augen sehen können, sind ihre Zitzen. Sie werden etwa ab Tag 16 rosiger und treten deutlicher hervor, Wochen bevor ihre Figur etwas verrät. Das meiste, worauf Menschen achten, zeigt sich entweder viel später oder bedeutet für sich allein sehr wenig.</span></p>
+<p dir="ltr"><span>„Ist meine Katze trächtig?“ ist eine Frage, die mir oft gestellt wird. Im Folgenden finden Sie die Handvoll Anzeichen, die wirklich etwas aussagen, wie lange eine Katze trächtig ist und was Sie tun sollten, während Sie auf eine Antwort warten.</span></p>
+<h2 id="sec-reliable-signs-your-cat-is-pregnant-1" dir="ltr"><span>Verlässliche Anzeichen, dass Ihre Katze trächtig ist</span></h2>
+<div style="max-width: 340px; aspect-ratio: 9/16; margin: 0 auto;"><iframe src="https://www.youtube-nocookie.com/embed/gLVr2diXulA?rel=0&amp;playsinline=1" title="YouTube Shorts video" style="width: 100%; height: 100%; border: 0;">
+  </iframe></div>
+<p dir="ltr"><span>Besitzer gehen oft davon aus, dass ihre Katze unmöglich trächtig sein kann, weil sie selbst noch ein Kätzchen ist, doch International Cat Care setzt die Geschlechtsreife bei etwa vier Monaten an. Eine Katze, die noch wie ein Kätzchen aussieht und sich so verhält, kann einen Wurf tragen.</span></p>
+<p dir="ltr"><span>Hier sind die Anzeichen, auf die Sie achten sollten.</span></p>
+<h3 dir="ltr"><span>Rosigere Zitzen ab Tag 16</span></h3>
+<p dir="ltr"><span>Ihre Zitzen sind das Früheste, was Ihnen zur Verfügung steht. </span><a href="https://www.petmd.com/cat/conditions/reproductive/cat-pregnancy-and-kittens-complete-guide"><span>PetMD</span></a><span> stellt fest, dass „frühe Anzeichen einer Trächtigkeit Veränderungen der Zitzen umfassen können“, und datiert den Wandel auf etwa Tag 16 bis 20. Züchter nennen das „Anrosen“.</span></p>
+<p dir="ltr"><span>Das ist auch nicht nur die Meinung einer Quelle, was hier wichtig ist. International Cat Care beschreibt dieselbe Veränderung als eines der ersten Dinge, die Besitzer bemerken, und wenn zwei unabhängige Stellen beim gleichen Anzeichen landen, sollte man das ernst nehmen.</span></p>
+<p dir="ltr"><span>Hinter beiden Beschreibungen steckt ein einfacher Mechanismus. Die Durchblutung der Milchleiste nimmt zu, während sich ihre Hormone verändern, und das zeigt sich im Gewebe lange bevor sich ihre Silhouette verändert.</span></p>
+<h3 dir="ltr"><span>Appetit und Schlaf als schwache Hinweise</span></h3>
+<p dir="ltr"><span>Im Gegensatz dazu sagen die Anzeichen, auf die sich Besitzer am häufigsten konzentrieren, am wenigsten aus. Mehr Schlaf steht auf fast jeder Liste von Trächtigkeitssymptomen. CareCredit führt es auf, weil die Trächtigkeit anstrengend ist und ihren Energieverbrauch erhöht. Trotzdem ist es seltsam, von Besitzern zu verlangen, das bei einem Tier zu bemerken, das ohnehin zwei Drittel des Tages schläft.</span></p>
+<p dir="ltr"><span>Der Appetit hat dasselbe Problem, auch wenn sein Zeitpunkt zumindest real ist. Die Züchterempfehlungen von Arden Grange sind genau: „Trächtige Kätzinnen beginnen in der Regel etwa in der zweiten Trächtigkeitswoche zuzunehmen und mehr Appetit zu zeigen“. Es ist aber auch eine Veränderung, die eine Katze zeigt, weil ihr kalt oder langweilig ist oder weil sie großzügiger gefüttert wird als im Vormonat.</span></p>
+<p dir="ltr"><span>Mehr Anhänglichkeit gehört in dieselbe Kategorie, und ich würde alle drei gleich behandeln. Jedes davon ist ein Grund, sich ihre Zitzen anzusehen. Keines ist ein Grund, sich sicher zu sein.</span></p>
+<h2 id="sec-how-long-cat-pregnancy-lasts-2" dir="ltr"><span>Wie lange eine Katze trächtig ist</span></h2>
+<p dir="ltr"><span>Wie lange Katzen trächtig sind, wird meist mit 63 Tagen beantwortet, und diese Zahl ist ein Richtwert, kein Datum, mit dem Sie planen können. In der Praxis ist die Tragzeit von Katzen breiter.</span></p>
+<p dir="ltr"><span>Wie </span><a href="https://vcahospitals.com/know-your-pet/feeding-the-pregnant-cat"><span>VCA Animal Hospitals</span></a><span> es formuliert: „Katzen sind in der Regel 63–65 Tage trächtig, die Trächtigkeit kann aber zwischen 58 und 70 Tagen liegen“.</span></p>
+<h3 dir="ltr"><span>Keine äußere Veränderung bis Woche drei</span></h3>
+<p dir="ltr"><span>Diesen Zeitrahmen sollten Sie am Anfang ernst nehmen, denn in der ersten Phase passiert fast nichts, was Sie sehen können. PetMD ist beim ersten Drittel deutlich und beschreibt wenig bis nichts, was die meisten Besitzer in diesen ersten drei Wochen bemerken.</span></p>
+<p dir="ltr"><span>Ich erwähne es wegen dessen, was Besitzer daraus machen. Jemand prüft seine Katze, sieht ein normal aussehendes Tier und schließt daraus, dass sie nicht trächtig sein kann. Eine Katze, die an Tag 18 völlig unverändert aussieht, kann trotzdem fünf Kätzchen tragen, die noch zu klein sind, um ihre Silhouette zu verändern.</span></p>
+<h3 dir="ltr"><span>Gewichtszunahme in Woche vier und fünf</span></h3>
+<p dir="ltr"><span>Etwa zur Halbzeit fühlt sie sich schwerer in Ihren Händen an und wirkt von oben runder. Das ist meist die Veränderung, die Besitzer wahrnehmen, und ein guter Zeitpunkt, mit dem Rätseln aufzuhören und Vorbereitungen zu treffen.</span></p>
+<p dir="ltr"><span>Zwei Dinge treiben das an. Das Wachstum der Föten nimmt in der zweiten Hälfte stark zu, und gleichzeitig legt sie Körperreserven an, die das Säugen eines Wurfs später aufbraucht.</span></p>
+<h3 dir="ltr"><span>Ein zählbarer Wurf ab Woche sechs</span></h3>
+<p dir="ltr"><span>Ab etwa sechs Wochen lässt sich der Wurf zählen, das erste wirklich Nützliche, das Sie herausfinden können. </span><a href="https://www.carecredit.com/well-u/pet-care/cat-pregnancy-owners-guide/"><span>CareCredit</span></a><span> erklärt, woher dieser Zeitpunkt kommt. Ein Röntgenbild funktioniert erst, wenn die Knochen der Kätzchen mineralisiert sind, was etwa in Woche sechs geschieht, und das Röntgen ist der beste Weg, eine Zahl zu ermitteln.</span></p>
+<p dir="ltr"><span>Ein Ultraschall liefert Ihnen früher eine Antwort, aber eine andere. Laut CareCredit „kann Ultraschall bereits nach drei bis vier Wochen zur Bestätigung der Trächtigkeit eingesetzt werden“, liefert aber keine verlässliche Anzahl.</span></p>
+<p dir="ltr"><span>Lassen Sie den Wurf vor der Geburt zählen, nicht danach. Wenn die Zählung fünf ergibt und vier Kätzchen da sind, wissen Sie, dass die Nacht noch nicht vorbei ist.</span></p>
+<h3 dir="ltr"><span>Nestbau in den letzten zwei Wochen</span></h3>
+<p dir="ltr"><span>Ganz am Ende verändert sich ihr Verhalten auf eine Weise, die kaum zu übersehen ist. Sie sucht sich einen ruhigen, geschützten Ort für die Geburt, meist einen, den Sie selbst nicht gewählt hätten. Auch das Putzen ihres Bauchs und der Region unter dem Schwanz nimmt zu.</span></p>
+<p dir="ltr"><span>Besitzer deuten den Nestbau häufig als frühes Zeichen, dass sie trächtig sein könnte. Er ist das Letzte, was passiert. Wenn sie also ein Nest baut, geht es nicht mehr um Wochen, sondern um Tage.</span></p>
+<h2 id="sec-the-belly-stage-by-stage-3" dir="ltr"><span>Der Bauch Schritt für Schritt</span></h2>
+<p style="text-align: center;"><span><iframe src="https://www.tiktok.com/player/v1/7324383096386637062?music_info=1&amp;description=1" width="325" height="580" title="TikTok-Video von @msmisca" style="border: 0;">
+</iframe></span></p>
+<p dir="ltr"><span>Ihren Bauch beobachten, fotografieren und vergleichen alle mit Bildern aus dem Internet. Er ist auch das Unzuverlässigste am ganzen Bild.</span></p>
+<h3 dir="ltr"><span>Ein Bauch, der sich spät zeigt</span></h3>
+<p dir="ltr"><span>Etwa in der ersten Hälfte der Trächtigkeit bleibt ihr Bauch unauffällig, dann verändert er sich schnell. Das meiste Wachstum der Föten fällt in das letzte Drittel, sodass die ganze sichtbare Entwicklung auf die letzten zwei Wochen zusammengedrängt ist.</span></p>
+<p dir="ltr"><span>Eine frühe Trächtigkeit an ihrer Figur zu beurteilen heißt, sie an dem einen Merkmal zu beurteilen, das noch nicht eingetreten ist. Das Ergebnis sind Besitzer, die sicher sind, dass ihre Katze nicht trächtig sein kann, weil sie in Woche drei noch völlig normal aussieht – und damit haben sie recht.</span></p>
+<h3 dir="ltr"><span>Wurfgröße hinter der Bauchgröße</span></h3>
+<p dir="ltr"><span>Die Bauchgröße wird zudem durch die Wurfgröße verkompliziert. Ein runder Bauch spiegelt die Zahl der Kätzchen mindestens so sehr wider wie die vergangene Zeit, und Würfe variieren enorm. </span><a href="https://www.agriapet.co.uk/guides-and-advice/how-many-kittens-can-cats-have/"><span>Agria</span></a><span> nennt die Spanne klar: „Im Durchschnitt sind 4 bis 6 Kätzchen pro Wurf recht typisch. Aber alles von 1 bis 12 ist nicht ungewöhnlich“. Agria fügt hinzu: „Jüngere Katzen, besonders bei ihren ersten Würfen, bekommen oft weniger Kätzchen“.</span></p>
+<p dir="ltr"><span>CareCredit nennt dieselbe Spanne von vier bis sechs und denselben Hinweis zu ersten Trächtigkeiten. Zusammengenommen sieht eine Kätzin mit drei Kätzchen in Woche sieben ganz anders aus als eine mit neun.</span></p>
+<p dir="ltr"><span>Die Wurfgröße erklärt die meiste Verwirrung. Erstgebärende tragen kleinere Würfe, und ihre Besitzer sind überzeugt, dass die Daten falsch sein müssen, weil ihr Bauch so viel kleiner ist als auf den Fotos, mit denen sie sie verglichen haben.</span></p>
+<p dir="ltr"><span>Die Bauchgröße lässt sich daher nicht als Geburtstermin lesen. Ein kleiner Bauch bedeutet keine frühe Trächtigkeit und ein großer nicht, dass sie überfällig ist; meist bedeutet er einfach mehr Kätzchen.</span></p>
+<h2 id="sec-caring-for-her-through-the-nine-weeks-4" dir="ltr"><span>Versorgung in den neun Wochen</span></h2>
+<p dir="ltr"><span>Wenn sie trächtig ist, ist das meiste, was sie in den neun Wochen braucht, unspektakulär. Dem stärksten Instinkt der meisten Besitzer sollten Sie widerstehen.</span></p>
+<h3 dir="ltr"><span>Keine größeren Futtermengen in den ersten beiden Dritteln</span></h3>
+<p dir="ltr"><span>Hier ist die Korrektur, die Besitzer am häufigsten brauchen. VCA ist eindeutig: „In den ersten beiden Dritteln der Trächtigkeit entspricht der Nährstoffbedarf der Mutter dem einer jungen erwachsenen Katze“.</span></p>
+<p dir="ltr"><span>Sie früh aufzupäppeln hilft nicht und kann schaden. VCA benennt die Folgen genau: „Übergewicht kann die Zahl der beim Eisprung freigesetzten Eizellen verringern, was zu kleineren Würfen führt“.</span></p>
+<p dir="ltr"><span>Überfütterung gegen Ende erhöht zudem das Risiko einer schweren Geburt. Besitzer tun es aus Freundlichkeit und zielen damit auf das falsche Drittel der Trächtigkeit.</span></p>
+<p dir="ltr"><span>Heben Sie die Erhöhung für das Ende auf. Arden Grange empfiehlt: „Die Futtermenge sollte mit fortschreitender Trächtigkeit schrittweise erhöht werden“, bis sie zum Geburtstermin etwa 25 bis 50 Prozent über dem Normalwert liegt.</span></p>
+<h3 dir="ltr"><span>Steigender Wasserbedarf während des Säugens</span></h3>
+<p dir="ltr"><span>Wasser folgt demselben verzögerten Zeitplan, aus einem Grund, den Sie kennen sollten. Arden Grange sagt es direkt: „Die Flüssigkeitsaufnahme ist auch für eine ausreichende Milchmenge entscheidend (die zu 78 % aus Wasser besteht)“.</span></p>
+<p dir="ltr"><span>Ihr Bedarf steigt also spät. Wie VCA anmerkt, „erreicht die Milchproduktion nach 3–4 Wochen Laktation ihren Höhepunkt“, lange nachdem die meisten Besitzer noch genau hinsehen. Unser Ratgeber dazu, </span><a href="/blogs/blog/cat-stops-drinking-water"><span>was zu tun ist, wenn eine Katze nicht mehr trinkt</span></a><span>, behandelt die Warnzeichen, falls ihre Aufnahme sinkt.</span></p>
+<p dir="ltr"><span>Die Einschränkung ist hier nicht, wie viel sie trinkt, sondern wo das Wasser steht. Eine säugende Kätzin verlässt einen Wurf Neugeborener nicht, um durchs ganze Haus zu laufen, ein Napf in der Küche ist also praktisch ein Napf, den sie nicht hat. Woraus sie auch trinkt, Napf oder </span><a href="/"><span>Trinkbrunnen für Katzen</span></a><span>, gehört ins Nestzimmer, solange sie noch bereit ist, dorthin zu gehen. Die Folgen, wenn das schiefgeht, behandelt unser Beitrag darüber, </span><a href="/blogs/blog/how-long-without-water"><span>wie lange eine Katze ohne Wasser auskommt</span></a><span>.</span></p>
+<h3 dir="ltr"><span>Ein ruhiger, gut einsehbarer Rückzugsort</span></h3>
+<p dir="ltr"><span>Wo sie gebärt, sollten Sie entscheiden, bevor sie es für Sie entscheidet. Kätzinnen suchen sich vor der Geburt einen abgeschiedenen Ort, genau deshalb landet eine sich selbst überlassene Katze hinter einem Schrank oder unter einem Schuppen.</span></p>
+<p dir="ltr"><span>Ein mit alten Handtüchern ausgelegter Karton in einem Raum, durch den niemand geht, erfüllt den Zweck. Die beiden Anforderungen widersprechen sich etwas, denn er muss sich für sie privat anfühlen und gleichzeitig für Sie erreichbar sein. Sie an einem Ort unterzubringen, an dem sie sich sicher fühlt, folgt derselben Logik wie </span><a href="/blogs/blog/indoor-happy"><span>es einer Wohnungskatze gemütlich zu machen</span></a><span>.</span></p>
+<h3 dir="ltr"><span>Blut oder Ausfluss vor der Geburt</span></h3>
+<p dir="ltr"><span>Eines hier wartet nicht auf einen gebuchten Termin. PetMD ist unmissverständlich: Ausfluss, besonders Blut, ist in jeder Phase der Trächtigkeit abnormal und muss noch am selben Tag untersucht werden. Pressen oder offensichtliches Unbehagen verdienen dieselbe Dringlichkeit, und unser Beitrag zu </span><a href="/blogs/blog/cat-uti-symptoms"><span>Harnwegssymptomen bei Katzen</span></a><span> erklärt, warum.</span></p>
+<p dir="ltr"><span>Alles andere hier können Sie in Ruhe über ein paar Tage durcharbeiten. Das hier ist ein Anruf noch heute.</span></p>
+<h2 id="sec-confirming-the-pregnancy-5" dir="ltr"><span>Die Trächtigkeit bestätigen</span></h2>
+<p dir="ltr"><span>Genaues Beobachten hat eine Grenze, und sie liegt tiefer, als die meisten erwarten. Irgendwann brauchen Sie jemanden, der es Ihnen klar sagt, denn die Anzeichen einer trächtigen Katze sind im ersten Monat schwer zu deuten.</span></p>
+<h3 dir="ltr"><span>Ab wann ein Tierarzt Ihnen überhaupt etwas sagen kann</span></h3>
+<p dir="ltr"><span>Buchen Sie zu früh, verschwenden Sie den Besuch. Zuerst kommt das Abtasten, und es bedeutet genau das, wonach es klingt. PetMD setzt das Abtasten bei etwa zweieinhalb Wochen an. Herzschläge der Kätzchen zeigen sich im Ultraschall ab drei bis vier Wochen.</span></p>
+<p dir="ltr"><span>Vor diesen Zeitpunkten gibt es für keine der beiden Methoden etwas zu finden. Die Föten sind zu klein zum Ertasten und es gibt noch keinen Herzschlag, also ist der Zeitpunkt des Termins fast so wichtig wie der Termin selbst.</span></p>
+<h3 dir="ltr"><span>Eine Kontrolle zu Hause kann keine Trächtigkeit bestätigen</span></h3>
+<p dir="ltr"><span>Dafür gibt es keinen Heimtest. Ihre eigene Kontrolle zu Hause ist ein Hinweis, kein Beweis, egal wie sorgfältig Sie vorgehen. Jedes Anzeichen, das Sie von außen beobachten können, entsteht auch durch gewöhnliche Gewichtszunahme, deshalb bringt Sie genaueres Hinsehen einer Antwort nicht näher.</span></p>
+<p dir="ltr"><span>Mir ist es viel lieber, ein Besitzer ruft seinen Tierarzt an und beschreibt, was er sieht, als noch zwei Wochen zuzuschauen. Ihr Tierarzt kann sie abtasten, per Ultraschall untersuchen und Ihnen schließlich eine Zahl nennen. Ein Artikel kann weder das eine noch das andere.</span></p>
+<p dir="ltr"><span>Eine Kontrolle zu Hause lohnt sich, verlassen sollten Sie sich aber nicht darauf. Wenn Sie die Anzeichen einer trächtigen Katze kennen, wissen Sie, wann Sie den Termin buchen sollten, und ein einziger Besuch klärt, was wochenlange Kontrollen zu Hause nicht können. Sie muss dorthin getragen werden, und </span><a href="/blogs/blog/traveling-with-cats"><span>unsere Tipps für Autofahrten</span></a><span> gelten für eine trächtige Kätzin doppelt.</span></p>
+<p dir="ltr"><span>Wenn Kontrolle und Tierarzt in dieselbe Richtung weisen, haben Sie ein paar Wochen Zeit, sich zu organisieren, und unsere </span><a href="/blogs/blog/new-kitten-checklist"><span>Checkliste für neue Kätzchen</span></a><span> zeigt, was Sie brauchen, sobald sie da sind.</span></p>
+      </div>
+
+    </div><aside class="ks-a__sidebar" aria-label="Quellen zum Artikel">
+        <div class="ks-a__sidebar-inner"><nav class="ks-a__toc" id="ksTocDesktop" aria-labelledby="ksTocTitle">
+              <p class="ks-a__toc-title" id="ksTocTitle">Auf dieser Seite</p>
+              <ol><li><a href="#sec-reliable-signs-your-cat-is-pregnant-1">Verlässliche Anzeichen, dass Ihre Katze trächtig ist</a></li><li><a href="#sec-how-long-cat-pregnancy-lasts-2">Wie lange eine Katze trächtig ist</a></li><li><a href="#sec-the-belly-stage-by-stage-3">Der Bauch Schritt für Schritt</a></li><li><a href="#sec-caring-for-her-through-the-nine-weeks-4">Versorgung in den neun Wochen</a></li><li><a href="#sec-confirming-the-pregnancy-5">Die Trächtigkeit bestätigen</a></li></ol>
+            </nav></div>
+      </aside></div>
+
+  <aside class="ks-a__authorbox" id="ksAuthor" aria-labelledby="ksAuthorName">
+    <div class="ks-a__ab-media">
+      <img src="https://cdn.shopify.com/s/files/1/1043/4523/9918/files/ks-logo.gif?v=1797176460" alt="KittySpout logo" width="240" height="51" loading="lazy" decoding="async">
+    </div>
+    <div class="ks-a__ab-body">
+      <p class="ks-a__ab-kicker">Über den Autor</p>
+      <h2 class="ks-a__ab-name" id="ksAuthorName">KittySpout Team</h2>
+      <div class="ks-a__ab-bio"><p>Alle, die für diesen Blog schreiben, teilen ihr Zuhause mit Katzen, daher sind die Fragen, die wir behandeln, oft solche, vor denen wir selbst standen. Durch den Verkauf von mehr als 1.100.000 Trinkbrunnen stehen wir außerdem mit sehr vielen Besitzern in Kontakt, und was sie uns über ihre eigenen Katzen erzählen, prägt die Themen, die wir wählen. Zusätzlich zu dieser Erfahrung arbeiten wir mit Tiermedizinern zusammen und recherchieren unsere Ratgeber anhand tiermedizinischer und wissenschaftlicher Quellen.</p></div><a class="ks-a__ab-link" href="/pages/about">Unsere Geschichte lesen</a>
+    </div>
+  </aside>
+</article><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Anzeichen, dass eine Katze trächtig ist, und was Sie als Nächstes tun sollten",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog\/cat-pregnancy" },
+  "inLanguage": "de",
+  "description": "Belly size is the least reliable pregnancy clue. Learn the signs that count, the gestation timeline, when a vet can confirm it and how to care for her.",
+  "image": [ "https:\/\/www.kittyspout.com\/cdn\/shop\/articles\/pregnant_cat_sleeping_c97e8933-be13-4217-8957-cf778fdee789.jpg?v=1790719710\u0026width=1400" ],
+  "datePublished": "2026-09-29T15:57:03-06:00",
+  "dateModified": "2026-09-29T16:08:30-06:00",
+  "isPartOf": { "@type": "Blog", "@id": "https:\/\/www.kittyspout.com\/blogs\/blog", "name": "Blogs" },
+  "author": {
+    "@type": "Organization",
+    "name": "KittySpout Team",
+    "url": "https:\/\/www.kittyspout.com\/pages\/about",
+    "description": "Everyone who writes for this blog shares their home with cats, so the questions we cover are often ones we've faced ourselves. Selling more than 1,100,000 fountains has also put us in touch with a huge number of owners, and what they tell us about their own cats shapes the topics we choose. Alongside that experience, we work with veterinary professionals, and we research our guides using veterinary and scientific sources.",
+    "logo": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/ks-logo.gif?v=13218596152692672133",
+    "knowsAbout": ["Cat hydration","Cat water fountains","Cat care","Cat nutrition","Cat health and wellbeing"],
+    "parentOrganization": { "@id": "https:\/\/www.kittyspout.com\/#organization" }
+  },
+  "publisher": {
+  "@type": "Organization",
+  "@id": "https:\/\/www.kittyspout.com\/#organization",
+  "name": "KittySpout",
+  "url": "https:\/\/www.kittyspout.com",
+  "logo": { "@type": "ImageObject", "url": "https:\/\/www.kittyspout.com\/cdn\/shop\/files\/logo-small_copy.png?v=1698040779" },
+  "sameAs": ["https:\/\/www.facebook.com\/groups\/kittyspoutcatclub","https:\/\/www.instagram.com\/kittyspout","https:\/\/www.youtube.com\/channel\/UCAbcPmm4XyP7EHbb8gVJKpA"]
+}
+}
+</script><script>
+(function(){
+  var nav = document.getElementById('ksTocDesktop');
+  if(!nav || !('IntersectionObserver' in window)) return;
+  var links = nav.querySelectorAll('a'), map = {}, heads = [];
+  links.forEach(function(a){
+    var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+    if(h){ map[id] = a; heads.push(h); }
+  });
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting && map[e.target.id]){
+        links.forEach(function(a){ a.classList.remove('is-active'); });
+        map[e.target.id].classList.add('is-active');
+      }
+    });
+  }, {rootMargin:'-88px 0px -70% 0px', threshold:0});
+  heads.forEach(function(h){ io.observe(h); });
+})();
+</script>
+</section>{% endraw %}

@@ -1,0 +1,223 @@
+<section id="shopify-section-template--22421641560284__hike_adv_e3EcVU" class="shopify-section advertorial-section"><style>
+  #shopify-section-header,#shopify-section-announcement-bar,#shopify-section-announcement,.shopify-section-header,.announcement-bar-section,header.site-header,.site-header,.header-wrapper,#header,.header,.header-section,.section-header,[data-section-type="header"],#shopify-section-sections--header,.shopify-section-group-header-group,sticky-header,.header__wrapper{display:none!important}
+  #shopify-section-footer,#shopify-section-sections--footer,.shopify-section-footer,.shopify-section-group-footer-group,footer.footer,footer.site-footer,.site-footer,.footer-section,.section-footer,[data-section-type="footer"],footer#footer,.footer__wrapper,.footer{display:none!important}
+  body,main,#MainContent,.main-content,#main{padding-top:0!important;margin-top:0!important}
+</style><style>
+  .adv{--adv-primary:#dd9933;--adv-primary-hover:#bd7e20;--adv-btn-bg:#dd9933;--adv-btn-bg-hover:#bd7e20;--adv-btn-text:#ffffff;--adv-heading:#111111;--adv-body:#444444;--adv-light-bg:#f5f5f0;--adv-header-bg:#dd9933;--adv-header-text:#ffffff;--adv-progress-bg:#dd9933;--adv-progress-track:#e8e8e0;--adv-bar-bg:#f5f5f0;--adv-bar-text:#333333;--adv-table-win:#dd9933;--adv-check:#dd9933;--adv-sidebar-header:#dd9933;--adv-sidebar-header-text:#ffffff;--adv-white:#ffffff;--adv-border:#e5e7eb;--adv-max:750px;--adv-max-wide:1200px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:var(--adv-body);line-height:1.7;background:var(--adv-white)}
+  .adv *,.adv *::before,.adv *::after{box-sizing:border-box;margin:0;padding:0}
+  .adv-w{max-width:var(--adv-max);margin:0 auto;padding:0 20px}
+
+  /* STICKY HEADER */
+  .adv-stickyheader{position:sticky;top:0;z-index:9999;background:var(--adv-header-bg);padding:12px 24px;display:flex;align-items:center;justify-content:center;gap:14px}
+  .adv-stickyheader__avatar{width:38px;height:38px;border-radius:50%;overflow:hidden;border:2px solid rgba(255,255,255,0.35);flex-shrink:0}
+  .adv-stickyheader__avatar img{width:100%;height:100%;object-fit:cover}
+  .adv-stickyheader__title{font-size:16px;font-weight:700;color:var(--adv-header-text)}
+
+  /* PROGRESS BAR */
+  .adv-progress-wrap{position:sticky;top:62px;z-index:9998;background:var(--adv-white);padding:10px 24px;box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+  .adv-progress{background:var(--adv-progress-track);height:10px;width:100%;border-radius:20px;overflow:visible;position:relative;border:1px solid rgba(0,0,0,0.06)}
+  .adv-progress__fill{height:100%;width:0%;background:var(--adv-progress-bg);transition:width 0.15s ease-out;border-radius:20px;position:relative}
+  .adv-progress__icon{position:absolute;right:-16px;top:50%;transform:translateY(-50%);width:30px;height:30px;display:flex;align-items:center;justify-content:center;font-size:20px;z-index:2;filter:drop-shadow(0 1px 3px rgba(0,0,0,0.15))}
+  .adv-progress__icon img{width:30px;height:30px;object-fit:contain}
+
+  /* TICKER */
+  .adv-ticker-top{background:var(--adv-bar-bg);color:var(--adv-bar-text);overflow:hidden;white-space:nowrap;padding:10px 0;border-bottom:1px solid rgba(0,0,0,0.05)}
+  .adv-ticker-top__track{display:inline-flex;gap:60px;animation:adv-scroll 20s linear infinite}
+  .adv-ticker-top__item{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;white-space:nowrap;flex-shrink:0}
+  .adv-ticker-top__icon{width:18px;height:18px;flex-shrink:0}
+  .adv-ticker-top__icon img{width:100%;height:100%;object-fit:contain}
+  @keyframes adv-scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+  /* LAYOUT */
+  .adv-layout{max-width:var(--adv-max-wide);margin:0 auto;padding:0 24px;display:flex;gap:40px;align-items:flex-start}
+  .adv-layout__main{flex:1;max-width:var(--adv-max);min-width:0}
+  .adv-layout__sidebar{width:360px;flex-shrink:0;position:sticky;top:90px;display:none}
+  @media(min-width:1024px){.adv-layout__sidebar{display:block;opacity:0;pointer-events:none;transition:opacity 0.4s ease}}
+  @media(min-width:1024px){.adv-layout__sidebar--visible{opacity:1;pointer-events:auto}}
+
+  /* SIDEBAR */
+  .adv-sidebar{border:1px solid var(--adv-border);border-radius:12px;overflow:hidden;background:var(--adv-white);box-shadow:0 4px 20px rgba(0,0,0,0.08)}
+  .adv-sidebar__header{background:var(--adv-sidebar-header);color:var(--adv-sidebar-header-text);text-align:center;padding:12px 16px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1.5px}
+  .adv-sidebar__body{padding:24px 22px}
+  .adv-sidebar__img{width:100%;aspect-ratio:4/3;overflow:hidden;border-radius:8px;margin-bottom:18px;background:var(--adv-light-bg)}
+  .adv-sidebar__img img{width:100%;height:100%;object-fit:cover}
+  .adv-sidebar__name{font-size:18px;font-weight:800;color:var(--adv-heading);line-height:1.3;margin-bottom:18px}
+  .adv-sidebar__checks{list-style:none;margin:0 0 22px;padding:0}
+  .adv-sidebar__checks li{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px;font-size:14px;line-height:1.5;color:var(--adv-body)}
+  .adv-sidebar__checkicon{color:var(--adv-check);font-weight:800;font-size:16px;flex-shrink:0;margin-top:1px}
+  .adv-sidebar__cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 24px;background:var(--adv-btn-bg);color:var(--adv-btn-text);border:none;border-radius:10px;font-size:16px;font-weight:800;text-decoration:none;cursor:pointer;transition:all 0.3s ease;box-shadow:0 4px 14px rgba(0,0,0,0.12)}
+  .adv-sidebar__cta:hover{background:var(--adv-btn-bg-hover);color:var(--adv-btn-text);transform:translateY(-2px);text-decoration:none}
+  .adv-sidebar__cta svg{width:18px;height:18px;flex-shrink:0}
+  .adv-sidebar__features{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:20px;padding-top:18px;border-top:1px solid var(--adv-border)}
+  .adv-sidebar__feat{text-align:center}
+  .adv-sidebar__feat-img{width:48px;height:48px;margin:0 auto 6px;overflow:hidden;border-radius:6px}
+  .adv-sidebar__feat-img img{width:100%;height:100%;object-fit:cover}
+  .adv-sidebar__feat-label{font-size:10px;font-weight:700;color:var(--adv-body);line-height:1.2}
+
+  /* MOBILE ATC */
+  .adv-mobile-atc{display:none;position:fixed;bottom:0;left:0;right:0;z-index:9999;background:var(--adv-white);padding:12px 16px;box-shadow:0 -4px 20px rgba(0,0,0,0.12);border-top:1px solid var(--adv-border);transform:translateY(100%);transition:transform 0.35s ease}
+  .adv-mobile-atc--visible{transform:translateY(0)}
+  .adv-mobile-atc__inner{max-width:600px;margin:0 auto}
+  .adv-mobile-atc__btn{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;padding:16px 22px;background:var(--adv-btn-bg);color:var(--adv-btn-text);border:none;border-radius:10px;font-size:15px;font-weight:800;text-decoration:none;cursor:pointer;white-space:nowrap;transition:all 0.2s;box-shadow:0 4px 14px rgba(0,0,0,0.12)}
+  .adv-mobile-atc__btn:hover{background:var(--adv-btn-bg-hover);color:var(--adv-btn-text);text-decoration:none}
+  .adv-mobile-atc__btn svg{width:14px;height:14px}
+  @media(max-width:1023px){.adv-mobile-atc{display:block}}
+
+  /* HERO */
+  .adv-hero{padding:24px 0 0;text-align:center}
+  .adv-hero__avatar{width:80px;height:80px;border-radius:50%;overflow:hidden;margin:0 auto 16px;border:3px solid var(--adv-primary);background:var(--adv-light-bg)}
+  .adv-hero__avatar img{width:100%;height:100%;object-fit:cover}
+  .adv-hero__label{font-size:18px;font-weight:700;color:var(--adv-heading);margin-bottom:28px}
+  .adv-hero__gift{display:block;margin:20px 0 28px;max-width:100%;border-radius:12px;overflow:hidden}
+  .adv-hero__gift img{max-width:100%;height:auto;display:block;border-radius:12px}
+
+  /* HEADLINE */
+  .adv-headline{padding:36px 0 28px}
+  .adv-headline h1{font-size:32px;font-weight:800;line-height:1.25;color:var(--adv-heading);margin-bottom:20px}
+  .adv-headline p{font-size:16px;line-height:1.75;color:var(--adv-body);margin-bottom:16px}
+  .adv-byline{display:flex;align-items:center;gap:12px;padding-top:20px;margin-top:24px;border-top:1px solid var(--adv-border)}
+  .adv-byline__img{width:44px;height:44px;border-radius:50%;overflow:hidden;background:var(--adv-light-bg);flex-shrink:0}
+  .adv-byline__img img{width:100%;height:100%;object-fit:cover}
+  .adv-byline__name{font-size:14px;font-weight:700;color:var(--adv-heading)}
+  .adv-byline__role{font-size:12px;color:var(--adv-primary);font-weight:600}
+
+  /* CONTENT */
+  .adv-section{padding:10px 0 40px}
+  .adv-section h2{font-size:26px;font-weight:800;line-height:1.3;color:var(--adv-heading);margin-bottom:20px}
+  .adv-section h2 span{color:var(--adv-primary)}
+  .adv-section p{font-size:16px;line-height:1.75;margin-bottom:16px;color:var(--adv-body)}
+  .adv-section p strong{color:var(--adv-heading)}
+  .adv-callout{background:var(--adv-light-bg);border-left:4px solid var(--adv-primary);padding:18px 22px;margin:24px 0;border-radius:0 8px 8px 0;font-size:15px;font-weight:600;color:var(--adv-heading);line-height:1.5}
+  .adv-bullets{list-style:none;margin:18px 0 24px;padding:0}
+  .adv-bullets li{position:relative;padding-left:28px;margin-bottom:10px;font-size:15px;line-height:1.6;color:var(--adv-body)}
+  .adv-bullets li::before{content:'\2022';position:absolute;left:8px;color:var(--adv-primary);font-size:20px;line-height:1.4;font-weight:800}
+  .adv-bullets--check li::before{content:'\2713';font-size:15px;left:0;color:var(--adv-check);font-weight:800}
+  .adv-media{margin:28px 0;border-radius:12px;overflow:hidden;background:var(--adv-light-bg)}
+  .adv-media img,.adv-media video{width:100%;height:auto;display:block;border-radius:12px}
+  .adv-media--pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:none}
+  .adv-media--pair img{border-radius:12px}
+  .adv-sub{font-size:18px;font-weight:700;color:var(--adv-heading);margin:28px 0 14px}
+
+  /* TABLE */
+  .adv-compare{padding:10px 0 40px}
+  .adv-compare h2{font-size:26px;font-weight:800;color:var(--adv-heading);margin-bottom:20px}
+  .adv-table-wrap{overflow-x:auto;margin:24px 0;border-radius:12px;border:1px solid var(--adv-border)}
+  .adv-table{width:100%;border-collapse:collapse;font-size:14px;min-width:500px}
+  .adv-table thead th{padding:14px 16px;text-align:left;font-size:13px;font-weight:700;background:var(--adv-light-bg);color:var(--adv-body);border-bottom:2px solid var(--adv-border)}
+  .adv-table thead th:first-child{width:30%}
+  .adv-table thead th.adv-table--winner{background:var(--adv-table-win);color:var(--adv-white);font-weight:800}
+  .adv-table thead th.adv-table--winner img{height:22px;width:auto;display:block;margin-bottom:4px}
+  .adv-table tbody td{padding:14px 16px;border-bottom:1px solid var(--adv-border);color:var(--adv-body);vertical-align:top}
+  .adv-table tbody td:first-child{font-weight:700;color:var(--adv-heading)}
+  .adv-table tbody td:first-child span{margin-right:6px}
+  .adv-table .adv-table--winner-cell{background:rgba(221,153,51,0.08);font-weight:700;color:var(--adv-heading)}
+  .adv-table tbody tr:last-child td{border-bottom:none}
+
+  /* BOTTOM LINE */
+  .adv-bottomline{padding:32px 0 40px}
+  .adv-bottomline__text{font-size:16px;line-height:1.75;color:var(--adv-body);margin-bottom:28px}
+  .adv-bottomline__text strong{color:var(--adv-heading)}
+  .adv-bottomline__features{list-style:none;margin:24px 0 32px;padding:0}
+  .adv-bottomline__features li{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px;font-size:15px;line-height:1.5;color:var(--adv-heading);font-weight:600}
+  .adv-bottomline__features li::before{content:'\2713';color:var(--adv-check);font-weight:800;font-size:16px;margin-top:1px;flex-shrink:0}
+  .adv-cta-btn{display:block;width:100%;padding:18px 24px;background:var(--adv-btn-bg);color:var(--adv-btn-text);border:none;border-radius:10px;font-size:18px;font-weight:800;text-align:center;text-decoration:none;cursor:pointer;transition:all 0.3s ease;box-shadow:0 4px 14px rgba(0,0,0,0.12)}
+  .adv-cta-btn:hover{background:var(--adv-btn-bg-hover);color:var(--adv-btn-text);transform:translateY(-2px);text-decoration:none}
+
+  /* FAQ ACCORDION */
+  .adv-faq{padding:40px 0}
+  .adv-faq h2{font-size:26px;font-weight:800;color:var(--adv-heading);margin-bottom:8px}
+  .adv-faq__intro{font-size:15px;color:var(--adv-body);margin-bottom:32px;font-style:italic}
+  .adv-faq__item{border-bottom:1px solid var(--adv-border);margin-bottom:0}
+  .adv-faq__item:first-of-type{border-top:1px solid var(--adv-border)}
+  .adv-faq__item summary{display:flex;align-items:center;justify-content:space-between;padding:18px 0;font-size:16px;font-weight:700;color:var(--adv-heading);cursor:pointer;list-style:none;line-height:1.4;gap:16px}
+  .adv-faq__item summary::-webkit-details-marker{display:none}
+  .adv-faq__item summary::marker{display:none;content:''}
+  .adv-faq__chevron{width:20px;height:20px;flex-shrink:0;transition:transform 0.25s ease;color:var(--adv-body)}
+  .adv-faq__item[open] .adv-faq__chevron{transform:rotate(180deg)}
+  .adv-faq__a{font-size:15px;line-height:1.7;color:var(--adv-body);padding:0 0 20px;animation:adv-faq-open 0.25s ease}
+  .adv-faq__a strong{color:var(--adv-heading)}
+  @keyframes adv-faq-open{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+
+  /* PRODUCT CTA */
+  .adv-product{padding:40px 0}
+  .adv-product__card{background:var(--adv-light-bg);border-radius:16px;padding:36px 28px;text-align:center;border:1px solid var(--adv-border)}
+  .adv-product__image{max-width:320px;margin:0 auto 20px}
+  .adv-product__image img{width:100%;height:auto;border-radius:12px}
+  .adv-product__name{font-size:18px;font-weight:700;color:var(--adv-heading);margin-bottom:20px}
+  .adv-product__checks{list-style:none;text-align:left;max-width:400px;margin:0 auto 24px}
+  .adv-product__checks li{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px;font-size:15px;line-height:1.5;color:var(--adv-heading);font-weight:500}
+  .adv-product__checks li::before{content:'\2713';color:var(--adv-check);font-weight:800;font-size:16px;flex-shrink:0;margin-top:1px}
+
+  /* FEATURE GRID */
+  .adv-features{padding:40px 0}
+  .adv-features__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .adv-feat{text-align:center;padding:16px 10px;border-radius:12px;background:var(--adv-light-bg);border:1px solid var(--adv-border);transition:box-shadow 0.3s,transform 0.2s}
+  .adv-feat:hover{box-shadow:0 4px 14px rgba(0,0,0,0.06);transform:translateY(-2px)}
+  .adv-feat__img{width:100%;aspect-ratio:1;overflow:hidden;border-radius:8px;margin-bottom:10px}
+  .adv-feat__img img{width:100%;height:100%;object-fit:cover}
+  .adv-feat__label{font-size:13px;font-weight:700;color:var(--adv-heading)}
+
+  /* BOTTOM TICKER */
+  .adv-ticker-bottom{background:var(--adv-primary);color:var(--adv-white);overflow:hidden;white-space:nowrap;padding:12px 0}
+  .adv-ticker-bottom__track{display:inline-flex;gap:48px;animation:adv-scroll 15s linear infinite}
+  .adv-ticker-bottom__item{font-size:14px;font-weight:700;white-space:nowrap;flex-shrink:0}
+
+  /* RESPONSIVE */
+  @media(max-width:1023px){
+    .adv-layout{display:block;padding:0}
+    .adv-layout__main{max-width:var(--adv-max);margin:0 auto;padding:0 20px}
+    .adv-layout__sidebar{display:none!important}
+    .adv{padding-bottom:80px}
+  }
+  @media(max-width:768px){
+    .adv-headline h1{font-size:26px}
+    .adv-section h2,.adv-compare h2,.adv-faq h2{font-size:22px}
+    .adv-features__grid{grid-template-columns:repeat(2,1fr)}
+    .adv-media--pair{grid-template-columns:1fr}
+    .adv-table{min-width:420px}
+    .adv-stickyheader{padding:10px 16px;gap:10px}
+    .adv-stickyheader__avatar{width:32px;height:32px}
+    .adv-stickyheader__title{font-size:14px}
+    .adv-progress-wrap{top:52px;padding:8px 16px}
+  }
+  @media(max-width:480px){
+    .adv-headline h1{font-size:22px}
+    .adv-section h2,.adv-compare h2,.adv-faq h2{font-size:20px}
+    .adv-cta-btn{font-size:16px;padding:16px 20px}
+    .adv-progress-wrap{top:50px;padding:6px 12px}
+  }
+</style>
+<div class="adv"><div class="adv-stickyheader"><div class="adv-stickyheader__avatar"><img src="/cdn/shop/files/Screenshot_2026-02-09_at_18.25.03.png" alt="Kevin M." loading="eager"></div><div class="adv-stickyheader__title">Kevin's 30-Day Experience</div>
+  </div><div class="adv-progress-wrap" id="adv-progress-wrap"><div class="adv-progress"><div class="adv-progress__fill" id="adv-progress-fill"><div class="adv-progress__icon">&#x1f381;</div></div></div></div><section class="adv-hero"><div class="adv-w"></div></section>
+
+  <div class="adv-layout">
+    <div class="adv-layout__main">
+      <section class="adv-headline">
+        <h1>I Trusted the Pet Industry With My Cat's Health. Here Are the 4 Things They Didn't Tell Me.</h1><div class="adv-hero__gift"><img src="/cdn/shop/files/5_44f9885b-e1ca-4dfa-ac87-599cc7a9ae1a.png" alt="" loading="eager"></div><p>After my vet told me Oliver's kidneys were showing early signs of disease, I went down a rabbit hole researching cat hydration. What I found shocked me — and made me realize the water bowl I'd been using for 6 years was part of the problem.</p><p>Here's what I wish I knew sooner — and the one change that finally got my faucet-obsessed cat to drink on his own</p><div class="adv-byline"><div class="adv-byline__img"><img src="/cdn/shop/files/Screenshot_2026-02-09_at_18.25.03.png" alt="" loading="lazy"></div><div><div class="adv-byline__name">Written by Kevin M.</div><div class="adv-byline__role">Cat Dad & Health Advocate</div></div>
+        </div></section><section class="adv-section" ><h2>If You're Giving Your Cat Water in a Bowl, <span>You Need to Read This</span></h2><p>Most cat owners don't realize that cats are naturally poor drinkers. In the wild, cats get moisture from prey — they were never designed to drink still water from a bowl.</p><p>This creates a chain reaction of health problems most vets don't warn you about until it's too late. When your cat doesn't drink enough, their <strong>kidneys and urinary tract</strong> pay the price.</p><div class="adv-callout">75% of cats are chronically dehydrated — and most owners have no idea until the vet bill arrives</div><ul class="adv-bullets"><li>This leads to kidney disease and urinary issues — the #1 killer of indoor cats</li><li>Lethargy, decreased quality of life, and a shorter lifespan</li><li>Expensive vet bills ($1,000–$3,000+) that could have been prevented</li><li>Constant worry about your cat's health every time they refuse water</li></ul><div class="adv-media"><img src="/cdn/shop/files/Hike_Adv_Photos.png" alt="" loading="lazy"></div></section><section class="adv-section" ><h2>What I discovered about <span>the KittySpout</span></h2><p>While researching alternatives, I came across KittySpout. A company that's revolutionizing cat hydration with their FaucetFlow™ design.</p><p>What caught my attention wasn't just their approach to cat health, but the <strong>science backing their design.</strong></p><p>he first thing I noticed was how <strong>easy it was to set up.</strong> No complicated assembly, no confusing parts. Just fill, plug in, and watch your cat's reaction.</p><div class="adv-sub">What Made Me Feel Confident About Trying It</div><p>That's why more veterinarians are recommending fountains that:</p><ul class="adv-bullets adv-bullets--check"><li>Replicate the faucet stream cats instinctively crave</li><li>Use stainless steel instead of bacteria-harboring plastic</li><li>Filter water through a 6-layer active carbon system</li></ul><p>Oliver walked up to the KittySpout within 20 minutes. The same cat who had rejected 3 other fountains and would only drink from the kitchen faucet. I couldn't believe it.</p><div class="adv-media"><img src="/cdn/shop/files/Hike_Adv_Photos_10.png" alt="" loading="lazy"></div><div style="margin-top:28px"><a href="/products/2-2l-fountain" class="adv-cta-btn">Try It Yourself</a></div></section><section class="adv-section" ><h2>Here's What the Pet Industry <span>Doesn't Want You to Know</span></h2><p>Most cat fountains on the market are made of cheap plastic. They look fine on the outside. But here's what happens inside after just a few weeks:</p><ul class="adv-bullets"><li>Plastic harbors bacteria 10x more than stainless steel — even when cleaned regularly</li><li>Biofilm (invisible slime) forms inside plastic within 48 hours of use</li><li>BPA and other chemicals leach into your cat's water over time</li><li>Plastic fountains cause feline acne — those black spots on your cat's chin</li><li>Most pumps die within 3–6 months, turning your "fountain" into an expensive bowl</li></ul><p>When I discovered this, I threw away my old plastic fountain immediately. The thought of Oliver drinking bacteria-laced water for years made me sick.</p><p>KittySpout solved every single one of these problems with <strong>100% food-grade 304 stainless steel</strong> and a pump designed to last for years, not months.</p><div class="adv-media"><img src="/cdn/shop/files/2.2L_comparison_slime.png" alt="" loading="lazy"></div></section><section class="adv-section" ><h2>Recommended by <span>veterinarians Across the U.S.</span></h2><p>KittySpout is the #1 recommended cat fountain by U.S. veterinarians and on TrustPilot. Every detail was designed, tested, and vetted by leading vet professionals — because your cat deserves more than a cheap plastic trickle.</p><p>What gave me confidence was learning it was designed with <strong>veterinary input specifically for picky cats</strong> who refuse bowls and demand the faucet.</p><div class="adv-callout">Why the FaucetFlow™ Design Works When Others Fail:</div><ul class="adv-bullets"><li>FaucetFlow™ replicates the exact stream pattern cats love at the kitchen faucet</li><li>Wide stainless steel bowl prevents whisker fatigue that causes cats to refuse water</li><li>Ultra-quiet pump (<20dB) — won't scare noise-sensitive cats</li></ul><div class="adv-sub">My honest results after 30 days:</div><p>Oliver's coat got noticeably shinier. His energy came back. He stopped begging at the kitchen faucet completely. And at his follow-up vet visit, his kidney values had <strong>actually improved.</strong> I wish I'd found this years ago.</p><div class="adv-media"><img src="/cdn/shop/files/Hike_Adv_Photos_4.png" alt="" loading="lazy"></div><div style="margin-top:28px"><a href="/products/2-2l-fountain" class="adv-cta-btn">Try It Yourself</a></div></section><section class="adv-section" ><h2>What 1,100,000+ Cat Owners <span>Have Discovered</span></h2><p>Don't just take my word for it. Here's what real customers are saying:</p><div class="adv-callout">"I was skeptical at first but my 15-year-old furbaby needs to stay hydrated to keep healthy. Within 48 hours, he was using it instead of his old water bowl. My cat is drinking more, more often." — Diana L.</div><div class="adv-callout">"The company uses great, quality material. The pump is very quiet and the double filter is a plus. I chose the large capacity and my cats love it. I only wish I would've found this sooner." — Raymond M.</div><div class="adv-callout">"I was afraid it might take my two kitties a while to adjust, but they took right to it and both love it! I do feel like they drink more water now than they ever have before." — Sarah M.</div><div class="adv-media"><img src="/cdn/shop/files/2.2_Social.png" alt="" loading="lazy"></div><div style="margin-top:28px"><a href="/products/2-2l-fountain" class="adv-cta-btn">Try It Yourself</a></div></section><section class="adv-compare" ><h2>My Honest Assessment</h2><p style="margin-bottom:20px">I've tried multiple fountains over 6 years. Here's how KittySpout stacks up against everything else I tested.</p><div class="adv-table-wrap"><table class="adv-table"><thead><tr><th></th><th class="adv-table--winner">KittySpout</th><th>Generic Fountains</th><th>Plastic Fountains</th></tr></thead><tbody><tr><td><span>🐱</span> Cat Acceptance</td><td class="adv-table--winner-cell">96% drink more</td><td>Hit or miss</td><td>Low acceptance</td></tr><tr><td><span>🧹</span> Cleaning</td><td class="adv-table--winner-cell">60 seconds, 3 parts</td><td>10+ min, crevices</td><td>Slime buildup</td></tr><tr><td><span>🛡</span> Material</td><td class="adv-table--winner-cell">100% Stainless steel</td><td>Mixed/plastic parts</td><td>BPA plastic</td></tr><tr><td><span>⏰</span> Durability</td><td class="adv-table--winner-cell">Built to last years</td><td>Pump dies in 6mo</td><td>Replace in 3-6mo</td></tr></tbody></table></div>
+        </section><section class="adv-bottomline" ><div class="adv-bottomline__text"><strong>The bottom line:</strong> If your cat drinks from the faucet, ignores their bowl, or you're worried about kidney health — <strong>the science and my 30-day experience both point to the same solution.</strong></div><div class="adv-sub">What you get with KittySpout:</div><ul class="adv-bottomline__features"><li>FaucetFlow™ mechanism — the stream your cat can't resist</li><li>100% stainless steel — no plastic, no bacteria, no slime</li><li>Ultra-quiet wireless design (<20dB)</li><li>365-day satisfaction guarantee — no questions asked</li><li>Free shipping + 50% off + 5 free gifts today</li></ul>
+          <a href="/products/2-2l-fountain" class="adv-cta-btn">Try It Yourself</a>
+        </section><section class="adv-faq" ><h2>The Questions I Had Before Clicking "Buy Now"</h2><p class="adv-faq__intro">I had this tab open for 3 days before ordering. Here's what finally convinced me...</p><details class="adv-faq__item"><summary>1) Will my picky cat actually use this?<svg class="adv-faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></summary><div class="adv-faq__a">This was my #1 concern. Oliver had rejected 3 other fountains. But KittySpout's FaucetFlow™ design replicates the exact faucet stream cats instinctively crave — not a weak trickle or a bubble. 96% of cats drink more water within the first week. And with a <strong>365-day guarantee, there's literally zero risk.</strong></div></details><details class="adv-faq__item"><summary>2) Is it really that easy to clean?<svg class="adv-faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></summary><div class="adv-faq__a">This is what sold me. Only 3 main parts — no crevices, no hidden corners where bacteria hides. Disassembles in seconds, <strong>most owners clean it in under 60 seconds.</strong> Stainless steel naturally resists the biofilm and slime that plagues plastic fountains. You can even toss parts in the dishwasher.</div></details><details class="adv-faq__item"><summary>3) Is it worth the price compared to cheaper fountains?<svg class="adv-faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></summary><div class="adv-faq__a">I used to think the same thing. Then I calculated what I'd spent on cheap fountains that broke (3 in 2 years) plus one emergency vet visit for urinary crystals ($1,400). KittySpout is <strong>built to last for years</strong> and costs less than a single vet visit. Best investment I've made for Oliver's health.</div></details><details class="adv-faq__item"><summary>4) How quiet is it really?<svg class="adv-faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></summary><div class="adv-faq__a">Under 20 decibels — that's quieter than a whisper. I have it in my bedroom and <strong>can't hear it at all.</strong> Oliver used to be scared of our old fountain's motor noise. With KittySpout, he walked right up to it.</div></details><details class="adv-faq__item"><summary>5) What about the filters? Are they expensive?<svg class="adv-faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></summary><div class="adv-faq__a">The 6-layer active carbon filters last about 2–4 weeks depending on use. <strong>Bundle deals save you a significant amount</strong> and you can set up a subscription so you never forget. Way cheaper than the vet bills from not filtering.</div></details></section><section class="adv-product" >
+          <div class="adv-product__card"><div style="font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;color:var(--adv-body);opacity:0.6;margin-bottom:12px">THE SOLUTION I FOUND</div><div class="adv-product__image"><img src="/cdn/shop/files/Hike_Adv_Photos_10.png" alt="" loading="lazy"></div><div class="adv-product__name">KittySpout™ Wireless Fountain 2.0</div><ul class="adv-product__checks"><li>Click below to claim your 50% discount + 5 free gifts</li><li>365-Day Satisfaction Guarantee</li><li>Experience the FaucetFlow™ difference</li></ul>
+            <a href="/products/2-2l-fountain" class="adv-cta-btn">Try It Yourself</a>
+          </div>
+        </section><section class="adv-features" >
+          <div class="adv-features__grid"><div class="adv-feat"><div class="adv-feat__img"><img src="/cdn/shop/files/DSC_7688_7b053491-f1ea-4cb4-a730-7593e0f4e660.jpg" alt="" loading="lazy"></div><div class="adv-feat__label">Stainless Steel</div></div><div class="adv-feat"><div class="adv-feat__img"><img src="/cdn/shop/files/22_7578a42f-9a8c-4393-994e-c32830b227cc_1.png" alt="" loading="lazy"></div><div class="adv-feat__label">Easy Clean</div></div><div class="adv-feat"><div class="adv-feat__img"><img src="/cdn/shop/files/29_2bfdfbfd-d0a4-4dea-a0de-f5bd1a91c949.png" alt="" loading="lazy"></div><div class="adv-feat__label">Whisper Quiet</div></div><div class="adv-feat"><div class="adv-feat__img"><img src="/cdn/shop/files/03._health_insight_1.png" alt="" loading="lazy"></div><div class="adv-feat__label">FaucetFlow™</div></div></div></section></div>
+
+    <div class="adv-layout__sidebar" id="adv-sidebar">
+      <div class="adv-sidebar"><div class="adv-sidebar__header">THE SOLUTION I FOUND</div><div class="adv-sidebar__body"><div class="adv-sidebar__img"><img src="/cdn/shop/files/02._desktop.png" alt="" loading="lazy"></div><div class="adv-sidebar__name">KittySpout™ Wireless Fountain 2.0</div><ul class="adv-sidebar__checks"><li><span class="adv-sidebar__checkicon">&#x2713;</span> FaucetFlow™ stream cats can't resist</li><li><span class="adv-sidebar__checkicon">&#x2713;</span> 100% stainless steel — zero plastic</li><li><span class="adv-sidebar__checkicon">&#x2713;</span> 365-day satisfaction guarantee</li></ul>
+          <a href="/products/2-2l-fountain" class="adv-sidebar__cta">CLAIM 50% DISCOUNT<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>
+      </div>
+    </div>
+  </div><div class="adv-mobile-atc" id="adv-mobile-atc">
+    <div class="adv-mobile-atc__inner">
+      <a href="/products/2-2l-fountain" class="adv-mobile-atc__btn">CLAIM 50% DISCOUNT + 5 FREE GIFTS<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </div>
+  </div>
+</div>
+<script>
+(function(){var f=document.getElementById('adv-progress-fill');if(f){function u(){var s=window.pageYOffset||document.documentElement.scrollTop,d=document.documentElement.scrollHeight-document.documentElement.clientHeight,p=d>0?(s/d)*100:0;f.style.width=Math.min(p,100)+'%'}window.addEventListener('scroll',u,{passive:true});u()}var m=document.getElementById('adv-mobile-atc');var sb=document.getElementById('adv-sidebar');function h(){var s=window.pageYOffset||document.documentElement.scrollTop,d=document.documentElement.scrollHeight-document.documentElement.clientHeight,p=d>0?(s/d)*100:0;if(m){if(p>30){m.classList.add('adv-mobile-atc--visible')}else{m.classList.remove('adv-mobile-atc--visible')}}if(sb){if(p>45){sb.classList.add('adv-layout__sidebar--visible')}else{sb.classList.remove('adv-layout__sidebar--visible')}}}window.addEventListener('scroll',h,{passive:true});h()})();
+</script>
+
+
+</section>
