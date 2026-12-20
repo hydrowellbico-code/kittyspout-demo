@@ -187,10 +187,10 @@ if (fs.existsSync(notFound)) fs.copyFileSync(notFound, path.join(OUT, "404.html"
 fs.mkdirSync(path.join(OUT, "checkout"), { recursive: true });
 fs.writeFileSync(
   path.join(OUT, "checkout", "index.html"),
-  `<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Paiement désactivé — démo portfolio</title>
+  `<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Checkout disabled — portfolio demo</title>
 <style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;background:#f7f4ef;color:#111;text-align:center;padding:24px}a{color:inherit}</style></head>
-<body><main><h1 style="font-size:22px">Portfolio demo: checkout disabled</h1><p>Cette boutique est une reproduction réalisée pour mon portfolio — ce n'est pas le site officiel de la marque. Aucun achat possible.</p>
-<p><a href="${BASE}/">← Retour à la boutique</a> · <a href="https://github.com/hydrowellbico-code/kittyspout-demo">View code</a></p></main></body></html>\n`,
+<body><main><h1 style="font-size:22px">Portfolio demo: checkout disabled</h1><p>This store is a portfolio rebuild, not the official brand website. No purchases possible.</p>
+<p><a href="${BASE}/">← Back to the store</a> · <a href="https://github.com/hydrowellbico-code/kittyspout-demo">View code</a></p></main></body></html>\n`,
 );
 
 // store URL redirect of the live shop (Shopify admin): the old handle points at the 2.2L fountain
